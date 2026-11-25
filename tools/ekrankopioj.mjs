@@ -1,6 +1,8 @@
 // ekrankopioj: plays the built wiki in headless Chromium over the DevTools
-// protocol: opens pages, answers exercises, reloads to see progress kept in
-// localStorage, and saves screenshots.
+// protocol. It answers activities of each kind on the stage, checks progress
+// survives a reload, reader mode for visitors and ?redakti for Joop, an old
+// permalink and the arrival from esperanto-kurso.net, and saves screenshots on
+// a phone and a desktop, in light and dark.
 //
 //   node tools/ekrankopioj.mjs <output-dir>
 // Needs chromium on PATH and wiki/output/index.html (npm run build).
@@ -13,21 +15,13 @@ const outDir = path.resolve(process.argv[2] || "ekrankopioj");
 fs.mkdirSync(outDir, { recursive: true });
 const page = "file://" + path.join(ROOT, "wiki", "output", "index.html");
 const port = 9300 + Math.floor(Math.random() * 500);
+const profile = path.join(outDir, ".profilo");
 
 const chrome = spawn(
   "chromium",
-  [
-    "--headless=new",
-    "--disable-gpu",
-    "--hide-scrollbars",
-    `--remote-debugging-port=${port}`,
-    `--user-data-dir=${path.join(outDir, ".profilo")}`,
-    "--window-size=1200,1400",
-    "about:blank",
-  ],
+  ["--headless=new", "--disable-gpu", "--hide-scrollbars", `--remote-debugging-port=${port}`, `--user-data-dir=${profile}`, "about:blank"],
   { stdio: "ignore" },
 );
-
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 async function target() {
   for (let i = 0; i < 50; i++) {
@@ -47,6 +41,8 @@ let seq = 0;
 const pending = new Map();
 ws.addEventListener("message", (e) => {
   const m = JSON.parse(e.data);
+  if (m.method === "Runtime.exceptionThrown") console.log("JS-eraro:", m.params.exceptionDetails.exception?.description || m.params.exceptionDetails.text);
+  if (m.method === "Runtime.consoleAPICalled" && m.params.type === "error") console.log("konzolo:", m.params.args.map((a) => a.value ?? a.description).join(" "));
   if (m.id && pending.has(m.id)) {
     pending.get(m.id)(m);
     pending.delete(m.id);
@@ -60,93 +56,139 @@ const send = (method, params = {}) =>
   });
 const evaluate = async (expr) => {
   const r = await send("Runtime.evaluate", { expression: expr, awaitPromise: true, returnByValue: true });
-  if (r.exceptionDetails) throw new Error(r.exceptionDetails.exception?.description || expr);
+  if (r.exceptionDetails) throw new Error((r.exceptionDetails.exception && r.exceptionDetails.exception.description) || expr);
   return r.result.value;
 };
-const shot = async (name, height = 1400) => {
-  await send("Emulation.setDeviceMetricsOverride", { width: 1200, height, deviceScaleFactor: 1, mobile: false });
-  const { data } = await send("Page.captureScreenshot", { format: "png" });
-  fs.writeFileSync(path.join(outDir, name + ".png"), Buffer.from(data, "base64"));
-  console.log("ekrankopio:", name);
+
+const PHONE = { width: 390, height: 844, mobile: true };
+const DESK = { width: 1280, height: 860, mobile: false };
+let view = PHONE;
+let dark = false;
+const setView = async (v, d) => {
+  view = v;
+  dark = d;
+  await send("Emulation.setDeviceMetricsOverride", { width: v.width, height: v.height, deviceScaleFactor: 1, mobile: v.mobile });
+  await send("Emulation.setEmulatedMedia", { features: [{ name: "prefers-color-scheme", value: d ? "dark" : "light" }] });
+  await sleep(300);
+};
+const shot = async (name, full = true) => {
+  let height = view.height;
+  if (full) height = Math.min(4000, Math.max(view.height, await evaluate("document.documentElement.scrollHeight")));
+  const { data } = await send("Page.captureScreenshot", {
+    format: "png",
+    captureBeyondViewport: true,
+    clip: { x: 0, y: 0, width: view.width, height, scale: 1 },
+  });
+  const file = `${view === PHONE ? "telefono" : "labortablo"}-${dark ? "malhela" : "hela"}-${name}.png`;
+  fs.writeFileSync(path.join(outDir, file), Buffer.from(data, "base64"));
+  console.log("ekrankopio:", file);
 };
 const open = async (title) => {
   await evaluate(`$tw.wiki.addTiddler({title: "$:/StoryList", list: ${JSON.stringify("[[" + title + "]]")}}); window.scrollTo(0,0); true`);
-  await sleep(600);
+  await sleep(700);
 };
+const reopen = async (title) => {
+  await open("Bonvenon");
+  await open(title);
+};
+const load = async (url) => {
+  await send("Page.navigate", { url });
+  await sleep(3500);
+};
+// Answer the current activity on the stage.
+const act = (js) =>
+  evaluate(`(async () => {
+    const cur = [...document.querySelectorAll('.ak-ero')].find(e => !e.hidden);
+    const btn = cur.querySelector('.dock .btn.big');
+    const typeIn = (inp, v) => { inp.value = v; inp.dispatchEvent(new Event('input', {bubbles:true})); };
+    const tile = (label) => [...cur.querySelectorAll('.tile')].find(t => t.firstChild.nodeValue === label && !t.disabled);
+    ${js}
+    await new Promise(r => setTimeout(r, 250));
+    return { dock: cur.querySelector('.dock').className, text: cur.querySelector('.dock').textContent };
+  })()`);
+const next = () => evaluate(`(() => { const cur = [...document.querySelectorAll('.ak-ero')].find(e => !e.hidden); cur.querySelector('.dock .btn.big').click(); return true; })()`);
 
 const results = [];
-const check = (name, ok) => {
-  results.push(`${ok ? "bone" : "MALBONE"}: ${name}`);
-};
+const check = (name, ok) => results.push(`${ok ? "bone" : "MALBONE"}: ${name}`);
 
 try {
   await send("Page.enable");
   await send("Runtime.enable");
-  await send("Page.navigate", { url: page });
-  await sleep(4000);
+  await setView(PHONE, false);
+  await load(page);
 
-  // The sample topic, a level page, the contrast index.
-  await open("Gramatiko - Verboj - Perfekto");
-  await shot("1-perfekto");
-  await open("A2");
-  await shot("2-nivelo-A2");
-  await open("Kontrasto kun Esperanto");
-  await shot("3-kontrasto");
-  await open("Gramatiko");
-  await shot("4-gramatiko");
+  // Reader mode: no editing tools for visitors.
+  const hidden = await evaluate(`getComputedStyle(document.querySelector('.tc-tiddler-controls') || document.body).display === 'none' || !document.querySelector('.tc-tiddler-controls')`);
+  check("legantoj ne vidas la redaktilojn", hidden);
 
-  // Exercises: a fill-in (right), a multiple choice (wrong), sentence building (right).
-  await open("Ekzerco - Simpla Prezenco");
-  const r = await evaluate(`(async () => {
-    const box = id => [...document.querySelectorAll('.ak-ekzerco')][id];
-    const all = [...document.querySelectorAll('.ak-ekzerco')];
-    // prez-04: "He ___ (not / like) coffee." — accepts both forms
-    const fill = all[3];
-    const inp = fill.querySelector('input');
-    inp.value = 'does not like';
-    fill.querySelector('.ak-kontroli').click();
-    // prez-05: build "Does your sister live in Paris?"
-    const order = all[4];
-    const tiles = [...order.querySelectorAll('.ak-kahelo')];
-    for (const w of ['Does','your','sister','live','in','Paris']) {
-      tiles.find(t => t.textContent === w && !t.disabled).click();
+  for (const [v, d] of [[PHONE, false], [DESK, false], [PHONE, true], [DESK, true]]) {
+    await setView(v, d);
+    await open("Bonvenon");
+    await shot("1-hejmo");
+    await open("Mapo");
+    await shot("2-mapo");
+    await open("Gramatiko - Verboj - Perfekto - Daŭro ĝis nun: since kaj for");
+    await shot("3-gramatiko");
+
+    await reopen("Ekzercoj - Sonoj");
+    await act(`tile('sheep').click();`);
+    await shot("4-aktiveco-elektita", false);
+    const r1 = await act(`btn.click();`);
+    if (!d && v === PHONE) check("aŭskulti + kaheloj: ĝusta respondo", r1.dock.includes("right"));
+    await shot("5-aktiveco-gusta", false);
+
+    await reopen("Ekzercoj - Artikoloj");
+    await act(`tile('a').click();`);
+    await act(`btn.click();`);
+    await next();
+    const r2 = await act(`tile('a').click(); btn.click();`);
+    if (!d && v === PHONE) check("elekto: malĝusta respondo montras la ĝustan (the)", r2.dock.includes("wrong") && r2.text.includes("the"));
+    await shot("6-aktiveco-malgusta", false);
+
+    await reopen("Ekzercoj - Prezenco");
+    const r3 = await act(`typeIn(cur.querySelector('input'), 'lives'); btn.click();`);
+    if (!d && v === PHONE) check("plenigi: 'lives'", r3.dock.includes("right"));
+    for (let i = 0; i < 4; i++) {
+      await next();
+      if (i < 3) await act(`const inp = cur.querySelector('input'); if (inp) { typeIn(inp, 'x'); } else { cur.querySelector('.tile').click(); } btn.click();`);
     }
-    order.querySelector('.ak-kontroli').click();
-    await new Promise(r => setTimeout(r, 300));
-    return {
-      fill: fill.querySelector('.ak-rezulto').textContent,
-      order: order.querySelector('.ak-rezulto').textContent,
-    };
-  })()`);
-  check("plenigi: 'does not like' akceptita", r.fill.startsWith("✓"));
-  check("ordigi: la frazo konstruita", r.order.startsWith("✓"));
-  await shot("5-ekzercoj-prezenco", 1600);
+    await act(`for (const w of ['Where','does','your','brother','work']) tile(w).click();`);
+    await shot("7-konstrui-frazon", false);
+    const r4 = await act(`btn.click();`);
+    if (!d && v === PHONE) check("ordigi: la frazo konstruita", r4.dock.includes("right"));
+    await next();
+    await sleep(300);
+    const fin = await evaluate(`!!document.querySelector('.ak-fino .stamp')`);
+    if (!d && v === PHONE) check("la aro finiĝas per la stampo", fin);
+    await shot("8-fino", false);
+  }
 
-  await open("Ekzerco - Artikoloj");
-  const mc = await evaluate(`(async () => {
-    const ex = document.querySelectorAll('.ak-ekzerco')[1];
-    [...ex.querySelectorAll('.ak-opcio')][0].click(); // "a apple": wrong
-    await new Promise(r => setTimeout(r, 300));
-    return ex.querySelector('.ak-rezulto').textContent;
-  })()`);
-  check("elekto: malĝusta respondo montras la ĝustan", mc.startsWith("✗") && mc.includes("an"));
-  await shot("6-ekzercoj-artikoloj");
+  // Progress survives a reload; home shows the next set.
+  await setView(PHONE, false);
+  await load(page);
+  const kept = await evaluate(`$tw.wiki.filterTiddlers('[prefix[$:/state/angla-kurso/progreso/]solvita[jes]]').length`);
+  check(`progreso post reŝargo (${kept} solvitaj)`, kept >= 3);
 
-  // Progress survives a reload (browser-storage).
-  await sleep(500);
-  await send("Page.reload");
-  await sleep(4000);
-  const kept = await evaluate(`$tw.wiki.filterTiddlers('[prefix[$:/state/angla-kurso/progreso/]]').length`);
-  check(`progreso post reŝargo (${kept} ekzercoj)`, kept >= 3);
-  await open("Mia progreso");
-  await shot("7-mia-progreso", 900);
+  // An old permalink of a dropped page shows its replacement.
+  await load(page + "#Lerni%20la%20alfabeton%20-%20A");
+  const alias = await evaluate(`document.querySelector('.tc-story-river').textContent.includes('Literoj')`);
+  check("malnova ligilo #Lerni la alfabeton - A → Literoj kaj sonoj", alias);
 
-  // An old angla.org permalink.
-  await send("Page.navigate", { url: page + "#Gramatiko%20-%20Verboj%20-%20Prezenco%20Perfekta" });
-  await sleep(4000);
-  const alias = await evaluate(`document.querySelector('.tc-tiddler-frame .tc-title').textContent.trim()`);
-  check(`malnova ligilo #Gramatiko - Verboj - Prezenco Perfekta (${alias})`, alias.includes("Prezenco Perfekta"));
-  await shot("8-malnova-ligilo", 1000);
+  // Arrival from esperanto-kurso.net, with the way back.
+  await load(page + "?de=esperanto-kurso");
+  const arr = await evaluate(`!!document.querySelector('.stamp') && [...document.querySelectorAll('a')].some(a => a.href.startsWith('https://esperanto-kurso.net'))`);
+  check("alveno el esperanto-kurso.net kun la vojo reen", arr);
+  await shot("9-alveno");
+  await setView(DESK, true);
+  await shot("9-alveno");
+
+  // Joop: ?redakti shows the tools.
+  await setView(DESK, false);
+  await load(page + "?redakti#Pri%20Angla.org");
+  const tools = await evaluate(`!!document.querySelector('.tc-tiddler-controls') && getComputedStyle(document.querySelector('.tc-tiddler-controls')).display !== 'none'`);
+  check("?redakti montras la redaktilojn", tools);
+  await shot("10-redaktado");
+  await load(page + "?redakti=0");
 } finally {
   console.log(results.join("\n"));
   ws.close();

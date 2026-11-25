@@ -1,0 +1,13 @@
+title: Alveno
+caption: Bonvenon el esperanto-kurso.net
+ak-sen-kapo: jes
+
+<div class="ak-wrap">
+<div class="flow" style="margin-bottom:var(--space-3)">
+<div><p class="muted" style="font-size:var(--text-sm);margin:0 0 var(--space-1)">De esperanto-kurso.net</p><h1 style="font-size:var(--text-2xl);margin:0">Bonvenon! <span lang="en">Welcome!</span></h1></div>
+<span class="stamp" aria-hidden="true">Alveno<b>angla.org</b></span>
+</div>
+<p class="muted">Samaj niveloj, samaj aktivecoj, sama mapo. Nur la lingvo estas nova, kaj ĉio estas klarigita en Esperanto.</p>
+<div class="next"><span class="big-ico"><<ak-ikono sound>></span><div><p class="what">Unua aktiveco: la sonoj</p><p class="from">La angla distingas sonojn, kiujn Esperanto ne distingas: <span lang="en">ship</span> kaj <span lang="en">sheep</span>.</p></div><$link to="Ekzercoj - Sonoj" class="btn">Komenci <<ak-ikono right>></$link></div>
+<div class="card other-site"><p class="from">esperanto-kurso.net</p><p>Ĉu la klarigoj en Esperanto ankoraŭ malfacilas? Revenu; via progreso tie atendas vin.</p><a class="btn ghost" href="https://esperanto-kurso.net/?de=angla"><<ak-ikono left>>Reen al esperanto-kurso.net</a></div>
+</div>

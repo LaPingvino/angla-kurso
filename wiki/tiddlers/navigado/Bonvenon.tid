@@ -1,15 +1,27 @@
 title: Bonvenon
 tags: Enhavtabelo
-caption: Bonvenon
+caption: Hejmo
+ak-sen-kapo: jes
 
-Bonvenon ĉe angla.org: kurso de la angla por esperantistoj, de la unuaj vortoj ĝis la plej alta nivelo (KER A0–C2).
-
-La vojo estas: unue Esperanto ĉe [[esperanto-kurso.net|https://esperanto-kurso.net]], poste la angla ĉi tie. Ĉio estas klarigita en Esperanto, kaj ĉie ni montras, kie la angla diferencas de Esperanto.
-
-* [[Gramatiko]]: la tuta angla gramatiko, temo post temo
-* [[Niveloj]]: la gramatiko laŭ nivelo, de A0 ĝis C2
-* [[Kontrasto kun Esperanto]]: la punktoj, kie esperantistoj plej ofte eraras
-* [[Ekzercoj]]: ekzercoj kun tuja kontrolo
-* [[Mia progreso]]: kion vi jam solvis (konservita en via retumilo)
-
-Ĉi tiu retejo estas ~TiddlyWiki: unu sola dosiero, kiu funkcias ankaŭ senrete.
+\define ak-vico(aro)
+<$let stato={{{ [[$aro$]akstato[]] }}}>
+<li class=<<stato>>><$link to="$aro$"><span class="k"><<ak-ikono blocks>></span><span class="t"><$transclude tiddler="$aro$" field="caption"/><small><$macrocall $name="ak-aro-nivelo" aro="$aro$"/> · <$text text={{{ [[$aro$]akkalkulo[]] }}}/></small></span><span class={{{ [[s]addsuffix[ ]addsuffix<stato>] }}}><$list filter="[<stato>match[farita]]" variable="ignore"><<ak-ikono check>>Farita</$list><$list filter="[<stato>match[nun]]" variable="ignore">Nun <<ak-ikono right>></$list><$list filter="[<stato>match[nova]]" variable="ignore">Nova</$list></span></$link></li>
+</$let>
+\end
+<div class="ak-wrap">
+<div class="hello"><h1>Bonvenon!</h1><span class="streak" title="Solvitaj ekzercoj"><<ak-ikono star>><$count filter="[prefix[$:/state/angla-kurso/progreso/]solvita[jes]]"/></span></div>
+<$let sekva=<<ak.sekva>>>
+<$list filter="[<sekva>!match[]]" variable="ignore" emptyMessage="""<div class="next"><span class="big-ico"><<ak-ikono check>></span><div><p class="what">Ĉiuj ekzercoj farite!</p><p class="from">Legu la gramatikon, aŭ ripetu aron.</p></div><$link to="Gramatiko" class="btn">Al la gramatiko <<ak-ikono right>></$link></div>""">
+<div class="next"><span class="big-ico"><$list filter="[<sekva>match[Ekzercoj - Sonoj]]" variable="ignore" emptyMessage=<<ak-ikono blocks>>><<ak-ikono sound>></$list></span><div><p class="what"><$transclude tiddler=<<sekva>> field="caption"/></p><p class="from"><$macrocall $name="ak-aro-nivelo" aro=<<sekva>>/> · <$text text={{{ [<sekva>akkalkulo[]] }}}/> solvitaj</p></div><$link to=<<sekva>> class="btn">Komenci <<ak-ikono right>></$link></div>
+</$list>
+<h2>Hodiaŭ</h2>
+<ul class="today">
+<$list filter="[list[Ekzercoj]aknefinitaj[]] :and[first[4]]" variable="aro" emptyMessage="""<li class="farita"><$link to="Ekzercoj"><span class="k"><<ak-ikono check>></span><span class="t">Ĉio farita<small>Vidu ĉiujn arojn</small></span><span class="s farita">Farita</span></$link></li>""">
+<$macrocall $name="ak-vico" aro=<<aro>>/>
+</$list>
+</ul>
+<div class="lvlrow"><$let n={{{ [ak.nivelo[]] }}} fin={{{ [list[Ekzercoj]tag<n>akfinitaj[]count[]] }}} sum={{{ [list[Ekzercoj]tag<n>count[]] }}}><$link to=<<n>> class="chip lvl solid"><<n>></$link><div class="bar" role="progressbar" aria-label="Progreso en la nivelo" aria-valuenow=<<fin>> aria-valuemax=<<sum>>><i style={{{ [<fin>multiply[100]divide<sum>else[0]addprefix[width:]addsuffix[%]] }}}/></div><span class="muted"><<fin>>/<<sum>> aroj</span></$let></div>
+</$let>
+<div class="card other-site"><p class="from">esperanto-kurso.net</p><p>Ĉi tie ĉio estas klarigita en Esperanto. Ĉu vi ankoraŭ ne legas ĝin flue? <a href="https://esperanto-kurso.net/?de=angla">Lernu Esperanton unue</a>; via progreso tie restas via.</p></div>
+<p class="muted" style="margin-top:var(--space-4)">Pli: <$link to="Gramatiko">la tuta gramatiko</$link>, <$link to="Kontrasto kun Esperanto">kie la angla diferencas de Esperanto</$link>, <$link to="Mia progreso">mia progreso</$link>.</p>
+</div>

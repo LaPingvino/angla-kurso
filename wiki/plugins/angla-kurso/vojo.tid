@@ -1,0 +1,16 @@
+title: $:/plugins/angla-kurso/ekzercoj/vojo
+tags: $:/tags/BelowStory
+
+<footer class="vojo"><div class="vojo-line">
+<span class="leg eo" aria-hidden="true"><i/><i/><i/><i/></span><span aria-hidden="true">→</span>
+<$let nun={{{ [ak.nivelo[]] }}}>
+<span class="leg en" aria-label={{{ [[La angla, vi estas ĉe ]addsuffix<nun>] }}}>
+<$list filter="A0 A1 A2 B1 B2 C1 C2" variable="n">
+<$list filter="[<n>match<nun>]" emptyMessage="""<i class={{{ [[A0 A1 A2 B1 B2 C1 C2]split[ ]allbefore<nun>match<n>then[]else[off]] }}}/>""" variable="ignore"><i class="me"/></$list>
+</$list>
+</span>
+</$let>
+<span><a href="https://esperanto-kurso.net/?de=angla">esperanto-kurso.net</a> → angla.org</span>
+</div>
+<small>Enhavo CC BY-SA 4.0 · <a href="https://t.me/anglaorg">Laborgrupo en Telegram</a> · [[Pri angla.org|Pri Angla.org]]</small>
+</footer>

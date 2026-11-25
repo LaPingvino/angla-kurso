@@ -1,7 +1,19 @@
 title: Ekzercoj
 tags: Kursoj
 caption: Ekzercoj
+list: [[Ekzercoj - Sonoj]] [[Ekzercoj - Artikoloj]] [[Ekzercoj - Substantivoj]] [[Ekzercoj - Pronomoj]] [[Ekzercoj - Prezenco]] [[Ekzercoj - Prepozicioj]] [[Ekzercoj - Adjektivoj kaj Adverboj]] [[Ekzercoj - Pasivo]] [[Ekzercoj - Kondiĉaj Frazoj]] [[Ekzercoj - Nerekta Parolo]]
+ak-sen-kapo: jes
 
-Ekzercoj kun tuja kontrolo. Via progreso restas en via retumilo: vidu [[Mia progreso]]. Ĉiu aro apartenas al gramatika temo; la nivelo (KER) estas en la etikedoj.
+<div class="ak-wrap">
+<div class="hello"><h1>Ekzercoj</h1></div>
 
-<<list-links filter:"[tag[Ekzercoj]sort[caption]]">>
+Ĉiuj aroj, en la ordo de la kurso. Via progreso restas en ĉi tiu retumilo: vidu [[Mia progreso]].
+
+<ul class="today">
+<$list filter="[list[Ekzercoj]]" variable="aro">
+<$let stato={{{ [<aro>akstato[]] }}}>
+<li class=<<stato>>><$link to=<<aro>>><span class="k"><<ak-ikono blocks>></span><span class="t"><$transclude tiddler=<<aro>> field="caption"/><small><$macrocall $name="ak-aro-nivelo" aro=<<aro>>/> · <$text text={{{ [<aro>akkalkulo[]] }}}/></small></span><span class={{{ [[s]addsuffix[ ]addsuffix<stato>] }}}><$list filter="[<stato>match[farita]]" variable="ignore"><<ak-ikono check>>Farita</$list><$list filter="[<stato>match[nun]]" variable="ignore">Nun <<ak-ikono right>></$list><$list filter="[<stato>match[nova]]" variable="ignore">Nova</$list></span></$link></li>
+</$let>
+</$list>
+</ul>
+</div>

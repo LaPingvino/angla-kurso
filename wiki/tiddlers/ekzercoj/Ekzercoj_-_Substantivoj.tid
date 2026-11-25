@@ -2,12 +2,13 @@ title: Ekzercoj - Substantivoj
 tags: Ekzercoj A1
 angla-temo: substantivoj
 caption: Substantivoj: multenombro kaj kalkuleblo
+angla-priskribo: Vidu [[Gramatiko - Substantivoj]].
 
-Vidu [[Gramatiko - Substantivoj]].
-
+<$ekzercaro reen="Gramatiko - Substantivoj">
 <$ekzerco id="su-01" speco="plenigi" demando="one box, three ___" respondoj="boxes" traduko="unu skatolo, tri skatoloj"/>
 <$ekzerco id="su-02" speco="plenigi" demando="one child, four ___" respondoj="children" traduko="unu infano, kvar infanoj"/>
 <$ekzerco id="su-03" speco="plenigi" demando="one leaf, many ___" respondoj="leaves" traduko="unu folio, multaj folioj"/>
 <$ekzerco id="su-04" speco="plenigi" demando="one tooth, two ___" respondoj="teeth" traduko="unu dento, du dentoj"/>
 <$ekzerco id="su-05" speco="elekto" demando="Thank you for your ___." opcioj="advice|advices|an advice" gusta="0" traduko="Dankon pro viaj konsiloj." klarigo="Advice ne havas multenombron en la angla."/>
 <$ekzerco id="su-06" speco="elekto" demando="The news ___ good today." opcioj="is|are" gusta="0" traduko="La novaĵoj estas bonaj hodiaŭ." klarigo="News estas ununombra, kvankam ĝi finiĝas per -s."/>
+</$ekzercaro>

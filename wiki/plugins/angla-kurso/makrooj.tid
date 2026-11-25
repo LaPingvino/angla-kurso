@@ -1,8 +1,24 @@
 title: $:/plugins/angla-kurso/ekzercoj/makrooj
-tags: $:/tags/Macro
+tags: $:/tags/Global
+
+\define ak-re() ^[ABC][0-2]$
+\function ak.nivelo() [list[Ekzercoj]aknefinitaj[]first[]tags[]regexp<ak-re>else[A0]]
+\function ak.sekva() [list[Ekzercoj]aknefinitaj[]first[]]
+\function ak.niveloj() A0 A1 A2 B1 B2 C1 C2
 
 \define ak-insignoj()
-<$link to={{!!angla-nivelo}} class="ak-insigno">{{!!angla-nivelo}}</$link><$list filter="[all[current]tag[Kontrasto kun Esperanto]]" variable="ignore"><$link to="Kontrasto kun Esperanto" class="ak-insigno ak-insigno-kontrasto">kontrasto kun Esperanto</$link></$list>
+<$link to={{!!angla-nivelo}} class="chip lvl">{{!!angla-nivelo}}</$link><$list filter="[all[current]tag[Kontrasto kun Esperanto]]" variable="ignore"><$link to="Kontrasto kun Esperanto" class="chip note">kontrasto kun Esperanto</$link></$list>
+\end
+
+\define ak-aro-nivelo(aro) <$text text={{{ [[$aro$]tags[]regexp<ak-re>] }}}/>
+
+\define ak-praktiko(temo)
+<$list filter="[tag[Ekzercoj]angla-temo[$temo$]]" variable="aro" emptyMessage="""<div class="practice"><span class="k"><<ak-ikono blocks>></span><p><$link to="Mapo">Ekzercu sur la mapo</$link><br/><small>Ekzercoj por ĉi tiu temo venos; la mapo montras, kio jam pretas.</small></p></div>""">
+<div class="flow">
+<div class="practice" style="flex:1"><span class="k"><<ak-ikono blocks>></span><p><$link to=<<aro>>>Ekzercu: <$transclude tiddler=<<aro>> field="caption"/></$link><br/><small><$text text={{{ [<aro>akkalkulo[]] }}}/> solvitaj · <$macrocall $name="ak-aro-nivelo" aro=<<aro>>/></small></p></div>
+<$list filter="[<aro>akfinitaj[]]" variable="ignore"><span class="stamp" aria-label="Temo finita">Finita<b><$transclude tiddler=<<aro>> field="caption"/></b></span></$list>
+</div>
+</$list>
 \end
 
 \define ak-nivelo(nivelo)
@@ -28,7 +44,7 @@ tags: $:/tags/Macro
 
 <ul>
 <$list filter="[tag<temo>tag[Kontrasto kun Esperanto]]">
-<li><$link><$transclude field="caption"/></$link> <span class="ak-insigno">{{!!angla-nivelo}}</span></li>
+<li><$link><$transclude field="caption"/></$link> <span class="chip lvl">{{!!angla-nivelo}}</span></li>
 </$list>
 </ul>
 </$list>

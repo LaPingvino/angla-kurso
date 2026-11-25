@@ -218,8 +218,19 @@ change. Not pushed yet.
   `node tools/el-retejo.mjs`: it rewrites the `.tid` files of changed pages,
   adds new ones under `wiki/tiddlers/el-retejo/`, and lists changed grammar
   pages, whose change goes into `gramatiko/*.md` by hand (the Markdown stays
-  the source of the grammar). Then `npm run build` and commit the new
-  `index.html` there.
+  the source of the grammar). Then `npm run build` and `npm run publiki`,
+  which commits the new `index.html` and `_redirects` into
+  `anglaorg-tiddlywiki` on the branch `angla-kurso`. Merging that into
+  `main` and pushing is Joop's step.
+- **Look:** kurso-design (`~/Projects/kurso-design`, approved). `tokens.css` is
+  copied verbatim into the plugin; the components are rebuilt in one
+  stylesheet tiddler: the activity stage for `<$ekzerco>` (five tile states,
+  the dock with *Kontroli* / *Daŭrigi*, a finish screen), home with the big
+  "next" card and *Hodiaŭ*, the map with square stations, grammar pages
+  ending in a practice card, the arrival page for `?de=esperanto-kurso` and
+  the permanent way back. Whimsy: the passport stamp and the wonky display
+  face. `tools/kontrasto.mjs` checks every colour pair (7:1 text, 3:1 edges)
+  and that the tokens still match the design's.
 - **Later, if wanted:** a sync API on esperanto-kurso's App Engine for
   accounts and item calibration (§2). App Engine for the whole site
   (option 2) is not planned.

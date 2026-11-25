@@ -5,18 +5,14 @@ import vm from "node:vm";
 import assert from "node:assert/strict";
 import { ROOT } from "./gramatiko.mjs";
 
-const src = fs.readFileSync(path.join(ROOT, "wiki", "plugins", "angla-kurso", "ekzerco.js"), "utf8");
+const src = fs.readFileSync(path.join(ROOT, "wiki", "plugins", "angla-kurso", "reguloj.js"), "utf8");
 const exports = {};
-vm.runInNewContext(src, {
-  exports,
-  require: () => ({ widget: function Widget() {} }),
-  $tw: {},
-});
+vm.runInNewContext(src, { exports });
 // Arrays from the vm context are another realm's; compare through JSON.
 const plain = (f) => (...a) => JSON.parse(JSON.stringify(f(...a)));
-const { normalize, matches } = exports._test;
-const parseAnswers = plain(exports._test.parseAnswers);
-const seededShuffle = plain(exports._test.seededShuffle);
+const { normalize, matches } = exports;
+const parseAnswers = plain(exports.parseAnswers);
+const seededShuffle = plain(exports.seededShuffle);
 
 let n = 0;
 const t = (name, fn) => {

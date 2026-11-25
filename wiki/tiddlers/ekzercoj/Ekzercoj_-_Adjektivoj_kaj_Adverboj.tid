@@ -2,11 +2,12 @@ title: Ekzercoj - Adjektivoj kaj Adverboj
 tags: Ekzercoj A2
 angla-temo: adjektivoj
 caption: Adjektivoj kaj adverboj
+angla-priskribo: Vidu [[Gramatiko - Adjektivoj]] kaj [[Gramatiko - Adverboj]].
 
-Vidu [[Gramatiko - Adjektivoj]] kaj [[Gramatiko - Adverboj]].
-
+<$ekzercaro reen="Gramatiko - Adjektivoj">
 <$ekzerco id="aa-01" speco="plenigi" demando="Please drive ___. (zorge)" respondoj="carefully" traduko="Bonvolu stiri zorge."/>
 <$ekzerco id="aa-02" speco="plenigi" demando="This soup tastes ___. (bona)" respondoj="good" traduko="Ĉi tiu supo bongustas." klarigo="Post taste, look, sound: adjektivo."/>
 <$ekzerco id="aa-03" speco="plenigi" demando="Today is ___ than yesterday. (pli varma)" respondoj="warmer" traduko="Hodiaŭ estas pli varme ol hieraŭ."/>
 <$ekzerco id="aa-04" speco="plenigi" demando="It's the ___ film I've ever seen. (plej malbona)" respondoj="worst" traduko="Ĝi estas la plej malbona filmo, kiun mi iam vidis."/>
 <$ekzerco id="aa-05" speco="ordigi" respondoj="She has a beautiful old wooden house." traduko="Ŝi havas belan malnovan lignan domon." klarigo="Ordo: opinio – aĝo – materialo."/>
+</$ekzercaro>

@@ -51,6 +51,62 @@ function checkCollisions() {
   }
 }
 
+// examples turns runs of example lines ("- *English.* — Esperanto" and
+// "- ✗ *wrong* → ✓ *right* — Esperanto") into the design's example list:
+// <ul class="examples"> with the English and its translation on two lines and
+// mistakes marked. Runs with anything unusual stay plain Markdown.
+const esc = (t) => t.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+const inline = (t) =>
+  esc(t)
+    .replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>")
+    .replace(/\*([^*]+)\*/g, '<span lang="en">$1</span>');
+function splitExample(line) {
+  const body = line.replace(/^- /, "");
+  let inItalic = false;
+  for (let i = 0; i < body.length; i++) {
+    if (body[i] === "*") inItalic = !inItalic;
+    else if (!inItalic && body.startsWith(" — ", i)) return [body.slice(0, i), body.slice(i + 3)];
+  }
+  return null;
+}
+function exampleItem(line) {
+  if (/\{\{|<<|\[\[|\]\(|`/.test(line)) return null;
+  const parts = splitExample(line);
+  if (!parts) return null;
+  const [left, tr] = parts;
+  if (left.startsWith("✗")) {
+    const k = left.indexOf(" → ✓");
+    if (k < 0) return null;
+    return `<li class="mistake"><span class="src"><span class="x">${inline(left.slice(0, k))}</span> → <span class="ok">${inline(left.slice(k + 3))}</span></span><span class="tr">${inline(tr)}</span></li>`;
+  }
+  return `<li><span class="src">${inline(left)}</span><span class="tr">${inline(tr)}</span></li>`;
+}
+function examples(text) {
+  const lines = text.split("\n");
+  const out = [];
+  let i = 0;
+  let fence = false;
+  while (i < lines.length) {
+    if (/^```/.test(lines[i])) fence = !fence;
+    const isEx = (l) => /^- (✗ )?\*[^*]+\*/.test(l) && splitExample(l);
+    if (!fence && isEx(lines[i])) {
+      let j = i;
+      while (j < lines.length && isEx(lines[j])) j++;
+      const items = lines.slice(i, j).map(exampleItem);
+      if (items.every(Boolean)) {
+        out.push("", '<ul class="examples">', ...items, "</ul>", "");
+      } else {
+        out.push(...lines.slice(i, j));
+      }
+      i = j;
+      continue;
+    }
+    out.push(lines[i]);
+    i++;
+  }
+  return out.join("\n").replace(/\n{3,}/g, "\n\n");
+}
+
 export function build() {
   const topics = allTopics();
   // file -> topic, file#id -> sub-point title, for link rewriting.
@@ -90,7 +146,7 @@ export function build() {
         "angla-fonto": `gramatiko/${t.file}`,
         type: "text/x-markdown",
       },
-      rewrite(t.intro, t),
+      examples(rewrite(t.intro, t)),
     );
     for (const p of t.points) {
       const tags = [t.title, p.level];
@@ -106,7 +162,7 @@ export function build() {
           "angla-fonto": `gramatiko/${t.file}`,
           type: "text/x-markdown",
         },
-        rewrite(p.text, t),
+        examples(rewrite(p.text, t)),
       );
       index.push({
         id: `${t.slug}/${p.id}`,

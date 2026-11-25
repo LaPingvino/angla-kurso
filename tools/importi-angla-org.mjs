@@ -34,12 +34,8 @@ const KEEP_SYSTEM = new Set([
   "$:/languages/eo",
   "$:/language",
   "$:/favicon.ico",
-  "$:/palette",
   "$:/SiteTitle",
   "$:/SiteSubtitle",
-  "$:/config/plugins/menubar/TableOfContents/Tag",
-  "$:/plugins/tiddlywiki/menubar/items/contents",
-  "$:/plugins/tiddlywiki/menubar/items/search",
   // The GitHub saver's settings, so the built file saves to the same repo
   // (the token stays in each browser, never in the file).
   "$:/GitHub/Repo",
@@ -48,7 +44,7 @@ const KEEP_SYSTEM = new Set([
   "$:/GitHub/Filename",
 ]);
 // "Hazarda Hejmpaĝo": its lists had empty filters and showed nothing; an alias now.
-const SKIP = new Set(["tiddlers.zip", "Export tiddlers as Zip file", "Gramatiko", "Gramatika Referenco", "Hazarda Hejmpaĝo"]);
+const SKIP = new Set(["Laborgrupo", "https://t.me/angla.org", "tiddlers.zip", "Export tiddlers as Zip file", "Gramatiko", "Gramatika Referenco", "Hazarda Hejmpaĝo"]);
 
 function keep(t) {
   const title = t.title;

@@ -14,6 +14,9 @@ this browser, "?redakti=0" turns them off (the state is kept by browser-storage)
   exports.platforms = ["browser"];
   exports.synchronous = true;
   exports.startup = function () {
+    // kurso-design: the angla.org flavour of the shared tokens.
+    document.documentElement.setAttribute("data-site", "en");
+    document.documentElement.setAttribute("lang", "eo");
     var m = /[?&]redakti(=([^&#]*))?/.exec(window.location.search || "");
     if (!m) return;
     var on = m[2] !== "0" && m[2] !== "ne";

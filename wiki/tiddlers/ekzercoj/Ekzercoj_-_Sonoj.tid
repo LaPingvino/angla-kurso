@@ -1,0 +1,14 @@
+title: Ekzercoj - Sonoj
+tags: Ekzercoj A0
+angla-temo: sonsistemo
+caption: Sonoj: ship aŭ sheep?
+angla-priskribo: Aŭskultu kaj elektu la vorton, kiun vi aŭdas. La angla havas sonojn, kiujn Esperanto ne distingas.
+
+<$ekzercaro reen="Gramatiko - Sonsistemo">
+<$ekzerco id="so-01" speco="auskulti" opcioj="ship|sheep" ipa="ʃɪp|ʃiːp" gusta="1" traduko="sheep = ŝafo; ship = ŝipo" klarigo="Esperanto havas unu i; la angla havas du: mallongan /ɪ/ kaj longan /iː/."/>
+<$ekzerco id="so-02" speco="auskulti" opcioj="live|leave" ipa="lɪv|liːv" gusta="0" traduko="live = loĝi, vivi; leave = foriri" klarigo="Mallonga /ɪ/ en live, longa /iː/ en leave."/>
+<$ekzerco id="so-03" speco="auskulti" opcioj="think|sink" ipa="θɪŋk|sɪŋk" gusta="0" traduko="think = pensi; sink = sinki, lavujo" klarigo="/θ/: la langopinto inter la dentoj; ĝi ne estas s."/>
+<$ekzerco id="so-04" speco="auskulti" opcioj="three|tree" ipa="θriː|triː" gusta="0" traduko="three = tri; tree = arbo" klarigo="/θ/ en three, /t/ en tree."/>
+<$ekzerco id="so-05" speco="auskulti" opcioj="bad|bed" ipa="bæd|bed" gusta="1" traduko="bed = lito; bad = malbona" klarigo="/æ/ (bad) estas pli malfermita ol e; /e/ (bed) proksimas al la Esperanta e."/>
+<$ekzerco id="so-06" speco="auskulti" opcioj="full|fool" ipa="fʊl|fuːl" gusta="1" traduko="fool = malsaĝulo; full = plena" klarigo="Mallonga /ʊ/ en full, longa /uː/ en fool."/>
+</$ekzercaro>

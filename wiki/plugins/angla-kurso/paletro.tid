@@ -1,0 +1,150 @@
+title: $:/palettes/AnglaKurso
+name: angla.org
+description: kurso-design tokens (light and dark follow the system)
+tags: $:/tags/Palette
+type: application/x-tiddler-dictionary
+color-scheme: light
+
+alert-background: var(--note-tint)
+alert-border: var(--note-text)
+alert-highlight: var(--note-text)
+alert-muted-foreground: var(--ink-muted)
+background: var(--surface)
+blockquote-bar: var(--accent-line)
+button-background: var(--surface)
+button-foreground: var(--ink)
+button-border: var(--edge)
+code-background: var(--sunk)
+code-border: var(--line)
+code-foreground: var(--ink)
+diff-delete-background: var(--wrong-tint)
+diff-delete-foreground: var(--wrong-text)
+diff-equal-background: 
+diff-equal-foreground: <<colour foreground>>
+diff-insert-background: var(--right-tint)
+diff-insert-foreground: var(--right-text)
+diff-invisible-background: 
+diff-invisible-foreground: <<colour muted-foreground>>
+dirty-indicator: var(--wrong-edge)
+download-background: var(--accent-fill)
+download-foreground: var(--accent-on-fill)
+dragger-background: <<colour foreground>>
+dragger-foreground: <<colour background>>
+dropdown-background: var(--surface)
+dropdown-border: var(--line)
+dropdown-tab-background-selected: var(--surface)
+dropdown-tab-background: var(--sunk)
+dropzone-background: rgba(0,200,0,0.7)
+external-link-background-hover: inherit
+external-link-background-visited: inherit
+external-link-background: inherit
+external-link-foreground-hover: inherit
+external-link-foreground-visited: var(--accent-text)
+external-link-foreground: var(--accent-text)
+footnote-target-background: #ecf2ff
+foreground: var(--ink)
+highlight-background: var(--note-tint)
+highlight-foreground: var(--note-text)
+message-background: #ecf2ff
+message-border: #cfd6e6
+message-foreground: #547599
+modal-backdrop: <<colour foreground>>
+modal-background: var(--surface)
+modal-border: var(--line)
+modal-footer-background: var(--sunk)
+modal-footer-border: var(--line)
+modal-header-border: var(--line)
+muted-foreground: var(--ink-muted)
+network-activity-foreground: #448844
+notification-background: var(--note-tint)
+notification-border: var(--note-text)
+page-background: var(--paper)
+pre-background: var(--sunk)
+pre-border: var(--line)
+primary: var(--accent-text)
+selection-background: var(--accent-tint)
+selection-foreground: var(--ink)
+select-tag-background: var(--surface)
+select-tag-foreground: var(--ink)
+sidebar-button-foreground: var(--ink)
+sidebar-controls-foreground-hover: var(--ink)
+sidebar-controls-foreground: var(--ink-muted)
+sidebar-foreground-shadow: transparent
+sidebar-foreground: var(--ink)
+sidebar-muted-foreground-hover: var(--ink)
+sidebar-muted-foreground: var(--ink-muted)
+sidebar-tab-background-selected: var(--paper)
+sidebar-tab-background: var(--sunk)
+sidebar-tab-border-selected: var(--line)
+sidebar-tab-border: var(--line)
+sidebar-tab-divider: var(--line)
+sidebar-tab-foreground-selected:
+sidebar-tab-foreground: var(--ink)
+sidebar-tiddler-link-foreground-hover: var(--ink)
+sidebar-tiddler-link-foreground: var(--accent-text)
+site-title-foreground: var(--ink)
+stability-stable: #00b700
+stability-experimental: #c07c00
+stability-deprecated: #ff0000
+stability-legacy: #0000ff
+static-alert-foreground: #aaaaaa
+tab-background-selected: var(--surface)
+tab-background: var(--sunk)
+tab-border-selected: var(--line)
+tab-border: var(--line)
+tab-divider: var(--line)
+tab-foreground-selected: var(--ink)
+tab-foreground: var(--ink)
+table-border: var(--line)
+table-footer-background: var(--sunk)
+table-header-background: var(--sunk)
+tag-background: var(--accent-tint)
+tag-foreground: var(--accent-text)
+testcase-accent-level-1: var(--accent-fill)
+testcase-accent-level-2: #E3B740
+testcase-accent-level-3: #5FD564
+tiddler-background: var(--paper)
+tiddler-border: var(--paper)
+tiddler-controls-foreground-hover: #888888
+tiddler-controls-foreground-selected: #444444
+tiddler-controls-foreground: #cccccc
+tiddler-editor-background: #f8f8f8
+tiddler-editor-border-image: #ffffff
+tiddler-editor-border: #cccccc
+tiddler-editor-fields-even: #e0e8e0
+tiddler-editor-fields-odd: #f0f4f0
+tiddler-info-background: var(--surface)
+tiddler-info-border: var(--line)
+tiddler-info-tab-background: #f8f8f8
+tiddler-link-background: var(--paper)
+tiddler-link-foreground: var(--accent-text)
+tiddler-subtitle-foreground: #c0c0c0
+tiddler-title-foreground: var(--ink)
+toolbar-new-button: 
+toolbar-options-button: 
+toolbar-save-button: 
+toolbar-info-button: 
+toolbar-edit-button: 
+toolbar-close-button: 
+toolbar-delete-button: 
+toolbar-cancel-button: 
+toolbar-done-button: 
+untagged-background: #999999
+very-muted-foreground: var(--ink-muted)
+wikilist-background: #e5e5e5
+wikilist-item: #ffffff
+wikilist-info: #000000
+wikilist-title: #666666
+wikilist-title-svg: <<colour wikilist-title>>
+wikilist-url: #aaaaaa
+wikilist-button-open: #4fb82b
+wikilist-button-open-hover: #009300
+wikilist-button-reveal: #5778d8
+wikilist-button-reveal-hover: #0000ff
+wikilist-button-remove: #d85778
+wikilist-button-remove-hover: #ff0000
+wikilist-toolbar-background: #d3d3d3
+wikilist-toolbar-foreground: #888888
+wikilist-droplink-dragover: #ffc0c0
+wikilist-button-background: #acacac
+wikilist-button-foreground: #000000

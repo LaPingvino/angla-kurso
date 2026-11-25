@@ -32,7 +32,9 @@ npm install          # TiddlyWiki 5.3.8, pinned
 npm run kontroli     # format checks of the grammar, widget answer rules
 npm run build        # gramatiko/ → tiddlers → wiki/output/index.html (+ _redirects)
 npm run servi        # or: a local TiddlyWiki server on :8080 for editing
-npm run ekrankopioj -- /some/dir   # play the built wiki in headless Chromium
+npm run ekrankopioj -- /some/dir   # play the built wiki in headless Chromium (phone/desktop, light/dark)
+node tools/el-retejo.mjs          # bring edits saved on angla.org back first
+npm run publiki                   # commit the build into ../anglaorg-tiddlywiki (branch angla-kurso; no push)
 ```
 
 `wiki/output/index.html` is the whole site in one file: it works offline,

@@ -2,12 +2,13 @@ title: Ekzercoj - Prepozicioj
 tags: Ekzercoj A1
 angla-temo: prepozicioj
 caption: Prepozicioj de loko, tempo kaj direkto
+angla-priskribo: Vidu [[Gramatiko - Prepozicioj]].
 
-Vidu [[Gramatiko - Prepozicioj]].
-
+<$ekzercaro reen="Gramatiko - Prepozicioj">
 <$ekzerco id="pp-01" speco="elekto" demando="The meeting is ___ Monday." opcioj="in|on|at" gusta="1" traduko="La kunveno estas lundon."/>
 <$ekzerco id="pp-02" speco="elekto" demando="I was born ___ 1995." opcioj="in|on|at" gusta="0" traduko="Mi naskiĝis en 1995."/>
 <$ekzerco id="pp-03" speco="elekto" demando="See you ___ six o'clock." opcioj="in|on|at" gusta="2" traduko="Ĝis la sesa horo."/>
 <$ekzerco id="pp-04" speco="elekto" demando="She ran ___ the kitchen. (en la kuirejon)" opcioj="in|into|at" gusta="1" traduko="Ŝi kuris en la kuirejon." klarigo="La angla ne havas -n de direkto: into."/>
 <$ekzerco id="pp-05" speco="plenigi" demando="We're waiting ___ the bus." respondoj="for" traduko="Ni atendas la buson."/>
 <$ekzerco id="pp-06" speco="plenigi" demando="It depends ___ the weather." respondoj="on" traduko="Tio dependas de la vetero."/>
+</$ekzercaro>

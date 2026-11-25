@@ -1,0 +1,19 @@
+title: $:/plugins/angla-kurso/ekzercoj/kapo
+tags: $:/tags/PageTemplate
+list-before: $:/core/ui/PageTemplate/topleftbar
+
+\whitespace trim
+\define ak-loko(al,ikono,nomo)
+<li><$link to="$al$" class={{{ [list[$:/StoryList]first[]match[$al$]then[ak-nun]] }}}><<ak-ikono "$ikono$">><span>$nomo$</span></$link></li>
+\end
+<header class="sh">
+<$link to="Bonvenon" class="wordmark"><<ak-ikono marko>><span>angla.org</span></$link>
+<nav aria-label="Ĉefa"><ul>
+<<ak-loko Bonvenon home Hejmo>>
+<<ak-loko Mapo map Mapo>>
+<<ak-loko Vortaro image Vortoj>>
+<<ak-loko Gramatiko gram Gramatiko>>
+<<ak-loko "Gramatiko - Sonsistemo" sound Sonoj>>
+</ul></nav>
+<div class="who"><$link to="Mapo" class="chip lvl solid" aria-label="Via nivelo (KER)"><<ak.nivelo>></$link></div>
+</header>

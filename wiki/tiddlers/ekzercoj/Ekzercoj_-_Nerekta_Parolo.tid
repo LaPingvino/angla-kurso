@@ -2,10 +2,11 @@ title: Ekzercoj - Nerekta Parolo
 tags: Ekzercoj B1
 angla-temo: nerekta-parolo
 caption: Nerekta parolo
+angla-priskribo: Vidu [[Gramatiko - Nerekta Parolo]].
 
-Vidu [[Gramatiko - Nerekta Parolo]].
-
+<$ekzercaro reen="Gramatiko - Nerekta Parolo">
 <$ekzerco id="np-01" speco="plenigi" demando='"I am tired." → He said that he ___ tired.' respondoj="was" traduko="Li diris, ke li estas laca." klarigo="La angla kutime movas la tempon reen; Esperanto ne."/>
 <$ekzerco id="np-02" speco="plenigi" demando='"We have finished." → They said they ___ finished.' respondoj="had" traduko="Ili diris, ke ili finis."/>
 <$ekzerco id="np-03" speco="elekto" demando="She ___ me that she was busy." opcioj="said|told" gusta="1" traduko="Ŝi diris al mi, ke ŝi estas okupata." klarigo="tell + persono; say sen persono."/>
 <$ekzerco id="np-04" speco="ordigi" respondoj="He asked me where I lived." traduko="Li demandis min, kie mi loĝas." klarigo="En nerekta demando: subjekto antaŭ verbo, sen do."/>
+</$ekzercaro>

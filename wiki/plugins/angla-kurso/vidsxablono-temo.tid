@@ -3,18 +3,14 @@ tags: $:/tags/ViewTemplate
 list-after: $:/core/ui/ViewTemplate/body
 
 <$list filter="[all[current]tag[Gramatiko]has[angla-temo]]" variable="ignore">
-<div class="ak-punktokapo">Niveloj: {{!!angla-niveloj}}</div>
+<div class="ak-wrap" style="max-width:var(--content-max)">
 <$list filter="[list<currentTiddler>]">
 <div class="ak-subpunkto">
 <h2><$link><$transclude field="caption"/></$link></h2>
-<div class="ak-punktokapo"><<ak-insignoj>></div>
+<div class="ak-kapo"><div class="meta"><<ak-insignoj>></div></div>
 <$transclude mode="block"/>
 </div>
 </$list>
-<$list filter="[tag[Ekzercoj]angla-temo{!!angla-temo}]" emptyMessage="">
-<div class="ak-subpunkto"><h2>Ekzercoj</h2>
-
-<$link/>
+<$macrocall $name="ak-praktiko" temo={{!!angla-temo}}/>
 </div>
-</$list>
 </$list>
