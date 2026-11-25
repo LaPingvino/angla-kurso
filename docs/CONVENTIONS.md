@@ -44,6 +44,7 @@ key-point id prefix in `data/` and never changes once committed. Full list:
 | 31 | interpunkcio | Gramatiko - Interpunkcio kaj Majuskloj |
 | 32 | registro | Gramatiko - Formala kaj Neformala Lingvaĵo |
 | 33 | brita-kaj-usona | Gramatiko - Brita kaj Usona Angla |
+| 34 | altnivela-stilo | Gramatiko - Altnivela Stilo |
 
 Several titles are the old angla.org tiddler titles on purpose (Artikoloj,
 Substantivoj, Pronomoj, Prepozicioj, Frazstrukturo, Relativaj Subpropozicioj,
@@ -159,6 +160,8 @@ no translation.
 | defining / non-defining relative clause | identiga / aldona rilativa subfrazo |
 | cleft sentence | fenda frazo |
 | fronting | antaŭenmeto |
+| discourse marker | diskursa markilo |
+| end-weight / information structure | fina pezo / informa strukturo |
 
 - Give the English term once in parentheses where learners will meet it
   (*present perfect*, *phrasal verb*), since that is what other English materials

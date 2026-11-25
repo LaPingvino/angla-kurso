@@ -92,8 +92,8 @@ repo does. An honest account of the fit:
 
 ### Where it strains
 
-- **Size at C2 scale.** The build is 3.3 MB now (TiddlyWiki core and plugins
-  ~2.6 MB; the grammar ~0.5 MB). The complete grammar is fine. A full course
+- **Size at C2 scale.** The build is about 4 MB with the complete grammar (TiddlyWiki core and plugins
+  ~2.6 MB; the grammar, ~89,000 words in 361 tiddlers, ~1.2 MB). That is fine. A full course
   — thousands of exercises, vocabulary for 8–16 thousand words, readings —
   would take the single file to perhaps 10–20 MB, and audio cannot live
   inside it at all. Ways out, in order: audio as external files

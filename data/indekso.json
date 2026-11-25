@@ -645,6 +645,27 @@
     "brita-kaj-usona/datoj",
     "brita-kaj-usona/aliaj-variantoj"
    ]
+  },
+  {
+   "temo": "altnivela-stilo",
+   "tiddler": "Gramatiko - Altnivela Stilo",
+   "titolo": "Altnivela stilo: la angla de C1 kaj C2",
+   "niveloj": "C1-C2",
+   "dosiero": "gramatiko/34-altnivela-stilo.md",
+   "punktoj": [
+    "altnivela-stilo/elipso",
+    "altnivela-stilo/anstatauigo",
+    "altnivela-stilo/nominaligo",
+    "altnivela-stilo/singardo",
+    "altnivela-stilo/kohero",
+    "altnivela-stilo/informa-strukturo",
+    "altnivela-stilo/fina-pezo",
+    "altnivela-stilo/antauenmeto",
+    "altnivela-stilo/koncedo",
+    "altnivela-stilo/paralelismo",
+    "altnivela-stilo/tradukado",
+    "altnivela-stilo/kalkoj"
+   ]
   }
  ],
  "punktoj": [
@@ -3788,6 +3809,114 @@
    "nivelo": "B2",
    "kontrasto": false,
    "resumo": "Krom BA kaj UA vi renkontos multajn aliajn variantojn:"
+  },
+  {
+   "id": "altnivela-stilo/elipso",
+   "temo": "altnivela-stilo",
+   "tiddler": "Gramatiko - Altnivela Stilo - Elipso: forlasi tion, kio estas klara",
+   "titolo": "Elipso: forlasi tion, kio estas klara",
+   "nivelo": "C1",
+   "kontrasto": true,
+   "resumo": "La angla ŝatas forlasi vortojn, kiuj estas jam diritaj."
+  },
+  {
+   "id": "altnivela-stilo/anstatauigo",
+   "temo": "altnivela-stilo",
+   "tiddler": "Gramatiko - Altnivela Stilo - Anstataŭigo: so, not, do so, one, that",
+   "titolo": "Anstataŭigo: so, not, do so, one, that",
+   "nivelo": "C1",
+   "kontrasto": true,
+   "resumo": "Anstataŭ ripeti tutan frazon aŭ substantivon, la angla uzas malgrandajn anstataŭigajn vortojn."
+  },
+  {
+   "id": "altnivela-stilo/nominaligo",
+   "temo": "altnivela-stilo",
+   "tiddler": "Gramatiko - Altnivela Stilo - Substantiva stilo kaj nominaligo",
+   "titolo": "Substantiva stilo kaj nominaligo",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Akademia, oficiala kaj ĵurnalista angla ofte esprimas agojn per substantivoj anstataŭ per verboj."
+  },
+  {
+   "id": "altnivela-stilo/singardo",
+   "temo": "altnivela-stilo",
+   "tiddler": "Gramatiko - Altnivela Stilo - Singardaj asertoj: it would seem, arguably, tend to",
+   "titolo": "Singardaj asertoj: it would seem, arguably, tend to",
+   "nivelo": "C1",
+   "kontrasto": true,
+   "resumo": "En akademia kaj profesia angla oni malofte asertas ion kiel absolutan veron."
+  },
+  {
+   "id": "altnivela-stilo/kohero",
+   "temo": "altnivela-stilo",
+   "tiddler": "Gramatiko - Altnivela Stilo - Diskursaj markiloj kaj kohero",
+   "titolo": "Diskursaj markiloj kaj kohero",
+   "nivelo": "C1",
+   "kontrasto": true,
+   "resumo": "Bona teksto ne estas nur vico de bonaj frazoj."
+  },
+  {
+   "id": "altnivela-stilo/informa-strukturo",
+   "temo": "altnivela-stilo",
+   "tiddler": "Gramatiko - Altnivela Stilo - Informa strukturo: konata antaŭ nova",
+   "titolo": "Informa strukturo: konata antaŭ nova",
+   "nivelo": "C1",
+   "kontrasto": true,
+   "resumo": "En angla frazo la konata informo (tio, pri kio oni jam parolas) kutime staras komence, kaj la nova, grava informo fine."
+  },
+  {
+   "id": "altnivela-stilo/fina-pezo",
+   "temo": "altnivela-stilo",
+   "tiddler": "Gramatiko - Altnivela Stilo - Fina pezo: longaj partoj al la fino",
+   "titolo": "Fina pezo: longaj partoj al la fino",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Rilata principo:"
+  },
+  {
+   "id": "altnivela-stilo/antauenmeto",
+   "temo": "altnivela-stilo",
+   "tiddler": "Gramatiko - Altnivela Stilo - Stila antaŭenmeto kaj inversio en skribo",
+   "titolo": "Stila antaŭenmeto kaj inversio en skribo",
+   "nivelo": "C2",
+   "kontrasto": false,
+   "resumo": "La bazoj de antaŭenmeto kaj inversio estas en Vortordo kaj Inversio."
+  },
+  {
+   "id": "altnivela-stilo/koncedo",
+   "temo": "altnivela-stilo",
+   "tiddler": "Gramatiko - Altnivela Stilo - Koncedo kaj kontrasto je C2",
+   "titolo": "Koncedo kaj kontrasto je C2",
+   "nivelo": "C2",
+   "kontrasto": false,
+   "resumo": "Krom although, though kaj despite (vidu Konjunkcioj), la altnivela angla havas multajn pli nuancajn manierojn koncedi ion."
+  },
+  {
+   "id": "altnivela-stilo/paralelismo",
+   "temo": "altnivela-stilo",
+   "tiddler": "Gramatiko - Altnivela Stilo - Paralelismo kaj ritmo",
+   "titolo": "Paralelismo kaj ritmo",
+   "nivelo": "C2",
+   "kontrasto": false,
+   "resumo": "En bona angla skribo, partoj ligitaj per and, or, but, not only..."
+  },
+  {
+   "id": "altnivela-stilo/tradukado",
+   "temo": "altnivela-stilo",
+   "tiddler": "Gramatiko - Altnivela Stilo - Tradukado el Esperanto: kunmetaĵoj kaj participoj",
+   "titolo": "Tradukado el Esperanto: kunmetaĵoj kaj participoj",
+   "nivelo": "C2",
+   "kontrasto": true,
+   "resumo": "Je C2 la plej oftaj problemoj de esperantistoj ne plu estas eraroj, sed tradukitaj strukturoj:"
+  },
+  {
+   "id": "altnivela-stilo/kalkoj",
+   "temo": "altnivela-stilo",
+   "tiddler": "Gramatiko - Altnivela Stilo - Kalkoj kaj troaj formuloj",
+   "titolo": "Kalkoj kaj troaj formuloj",
+   "nivelo": "C2",
+   "kontrasto": true,
+   "resumo": "Iuj esprimoj estas gramatike ĝustaj, sed troe uzataj de ne-denaskuloj, ĉar ili estas laŭvortaj tradukoj el Esperanto aŭ el aliaj Eŭropaj lingvoj."
   }
  ]
 }

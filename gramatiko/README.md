@@ -65,6 +65,7 @@ povas foliumi ankaŭ laŭ nivelo kaj laŭ kontrasto kun Esperanto.
 | 31 | [Interpunkcio kaj majuskloj](31-interpunkcio.md) | A1–B2 |
 | 32 | [Formala kaj neformala lingvaĵo](32-registro.md) | A2–C1 |
 | 33 | [Brita kaj usona angla](33-brita-kaj-usona.md) | A2–B2 |
+| 34 | [Altnivela stilo](34-altnivela-stilo.md) | C1–C2 |
 
 ---
 

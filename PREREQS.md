@@ -148,28 +148,38 @@ out here. Rerun the tool after the course grows.
 | voĉa / senvoĉa / sibla sono | `11-prezenco#s-prononco`, `12-pasinteco#ed-prononco` | B1 |
 | voĉa / senvoĉa konsonanto | `04-substantivoj.md#multenombro` | B1 |
 | ĝermana / latina (lingva deveno) | `32-registro.md#vortoj` | B1 |
+| ĵus + -inta (la ĵus alveninta letero) | `34-altnivela-stilo.md#tradukado` | B1 |
+| akademia, ĵurnalista, oficiala | `34-altnivela-stilo.md#nominaligo` | B2 |
+| aktuale (vs fakte) | `34-altnivela-stilo.md#kohero` | B2 |
+| analizo, tendenco | `34-altnivela-stilo.md#nominaligo` | B2 |
+| aserto, asertas | `34-altnivela-stilo.md#singardo` | B2 |
 | demonstrativo | `05-pronomoj.md#demonstrativoj`, `06-determinantoj.md#this-that` | B2 |
 | determinanto, kvantoro | `06-determinantoj.md` | B2 |
 | ekstrema (adjektivo) | `07-adjektivoj.md#grado` | B2 |
 | emfazo, emfazi, emfaza | `10-verboj#have-do`, `10-verboj#tempo-aspekto` | B2 |
+| eventuale, eventuala | `34-altnivela-stilo.md#kalkoj` | B2 |
 | falsa amiko | `32-registro.md#vortoj` | B2 |
 | fleksii | `03-artikoloj.md#the` | B2 |
 | forpasi (euphemism for morti) | `21#listo` | B2 |
 | idiomo | `21-frazverboj.md#idiomoj` | B2 |
 | IFA (Internacia Fonetika Alfabeto) | `01-sonsistemo.md (intro)` | B2 |
 | intonacio, melodio | `01-sonsistemo.md#intonacio` | B2 |
+| kadro (en la kadro de) | `34-altnivela-stilo.md#kalkoj` | B2 |
+| kiel ajn + -u (Kiel ajn strange tio ŝajnu) | `34-altnivela-stilo.md#antauenmeto` | B2 |
 | kongrui | `03-artikoloj.md#nomoj` | B2 |
 | konsekvenca | `01-sonsistemo.md#modeloj`, `33-brita-kaj-usona.md` | B2 |
 | kunmetitaj verboformoj (estas -anta, estis -inta, estos -inta, estus -inta) | `10-verboj#tempo-aspekto`, `12-pasinteco#progresiva`, `17-kondicionaloj#tria` | B2 |
 | kunmetitaj verboformoj (estas -inta) | `20-participoj.md#kunmetitaj` | B2 |
 | latinida, ĝermana (lingvoj) | `29-vortfarado.md#duobla` | B2 |
 | malnovstila | `27-prepozicioj.md#aliaj-lokaj` | B2 |
+| mildigi (aserton) | `34-altnivela-stilo.md#singardo` | B2 |
 | participo -ante/-inte/-ite (adverbaj participoj) | `20-participoj.md#participaj-frazoj` | B2 |
 | partikulo | `27-prepozicioj.md#partikuloj` | B2 |
 | predikativo | `07-adjektivoj.md#loko` | B2 |
 | progresiva (aspekto) | `19-infinitivo-kaj-gerundio.md#gerundio` | B2 |
 | prudenta | `29-vortfarado.md#falsaj-amikoj` | B2 |
 | raporta verbo | `26-nerekta-parolo.md#verboj` | B2 |
+| referenco (en teksto) | `34-altnivela-stilo.md#kohero` | B2 |
 | retroiro (tempa retroiro, backshift) | `26-nerekta-parolo.md#retroiro` | B2 |
 | rigide | `06-determinantoj.md#much-many` | B2 |
 | rondigi (lipojn), rondigita | `01-sonsistemo.md#mallongaj-vokaloj` | B2 |
@@ -177,16 +187,28 @@ out here. Rerun the tool after the course grows.
 | si vs lia in comparisons (ol lia patro) — construction used | `07-adjektivoj.md#as-as` | B2 |
 | sibla (sono) | `04-substantivoj.md#multenombro` | B2 |
 | slango | `32-registro.md#parola` | B2 |
+| stilo, stila | `34-altnivela-stilo.md (ĉie)` | B2 |
 | subjunktivo | `17-kondicionaloj#were`, `18-subjunktivo`, `26-nerekta-parolo.md#subjunktivo` | B2 |
 | varianto | `22#variantoj` | B2 |
 | verboj de percepto (percepto) | `19-infinitivo-kaj-gerundio.md#percepto` | B2 |
 | "ju ... des" not used; "kiom ajn ..." concessive | `28-konjunkcioj.md#formalaj` | C1 |
+| anstataŭigo (gramatika senco) | `34-altnivela-stilo.md#anstatauigo` | C1 |
 | antaŭenmeto (fronting) | `24-vortordo.md#emfazo` | C1 |
+| antaŭenmeto, inversio | `34-altnivela-stilo.md#antauenmeto` | C1 |
 | arkaika | `22#listo` | C1 |
+| diskursa markilo | `34-altnivela-stilo.md#kohero` | C1 |
+| elipso | `34-altnivela-stilo.md#elipso` | C1 |
 | fenda frazo (cleft) | `24-vortordo.md#fendaj` | C1 |
+| fina pezo | `34-altnivela-stilo.md#fina-pezo` | C1 |
 | fonemo | `01-sonsistemo.md (intro)` | C1 |
 | gradigebla | `07-adjektivoj.md#grado` | C1 |
+| informa strukturo, konata/nova informo | `34-altnivela-stilo.md#informa-strukturo` | C1 |
 | inversio | `24-vortordo.md#inversio` | C1 |
+| kalko | `34-altnivela-stilo.md#kalkoj` | C1 |
+| kohero | `34-altnivela-stilo.md#kohero` | C1 |
+| koncedi, koncedo | `34-altnivela-stilo.md#koncedo` | C1 |
 | konverto (vortspeca) | `29-vortfarado.md#konverto` | C1 |
+| nominaligo | `34-altnivela-stilo.md#nominaligo` | C1 |
+| paralelismo, ritmo, retoriko | `34-altnivela-stilo.md#paralelismo` | C1 |
 | registro (lingva) | `32-registro.md` | C1 |
 | ŝvao | `01-sonsistemo.md#svao` | C1 |
