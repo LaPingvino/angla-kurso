@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Frazstrukturo
 slug: vortordo
-niveloj: A1-C2
+niveloj: A1-C1
 etikedoj: [Frazoj]
 ---
 

@@ -38,6 +38,9 @@ for (const [f, t] of topics) {
     ids.add(p.id);
     if (!LEVELS.includes(p.level)) err(`${f}:${p.line}: bad level "${p.level}"`);
   }
+  const idx = t.points.map((p) => LEVELS.indexOf(p.level)).filter((i) => i >= 0);
+  const range = idx.length ? `${LEVELS[Math.min(...idx)]}-${LEVELS[Math.max(...idx)]}` : "";
+  if (range && t.levels !== range) err(`${f}: niveloj ${t.levels}, but the sub-points span ${range}`);
   const src = fs.readFileSync(path.join(GRAMATIKO, f), "utf8").split("\n");
   src.forEach((line, i) => {
     // An example: a list item whose first italic span is a sentence.

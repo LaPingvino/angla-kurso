@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Formala kaj Neformala Lingvaĵo
 slug: registro
-niveloj: A2-C2
+niveloj: A2-C1
 etikedoj: [Uzo]
 ---
 

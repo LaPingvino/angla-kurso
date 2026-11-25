@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Determinantoj kaj Kvantoroj
 slug: determinantoj
-niveloj: A1-B2
+niveloj: A1-B1
 etikedoj: [Substantivoj]
 ---
 

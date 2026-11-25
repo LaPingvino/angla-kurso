@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Demandoj kaj Neado
 slug: demandoj-kaj-neado
-niveloj: A1-C1
+niveloj: A1-B2
 etikedoj: [Verboj, Frazoj]
 ---
 

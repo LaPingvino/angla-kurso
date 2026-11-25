@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Adverboj
 slug: adverboj
-niveloj: A1-C1
+niveloj: A1-B2
 etikedoj: [Adjektivoj kaj Adverboj]
 ---
 

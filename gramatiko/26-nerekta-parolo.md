@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Nerekta Parolo
 slug: nerekta-parolo
-niveloj: B1-C1
+niveloj: A2-C1
 etikedoj: [Frazoj, Verboj]
 aliasoj: [Gramatiko - Nerektaj Demandoj]
 ---

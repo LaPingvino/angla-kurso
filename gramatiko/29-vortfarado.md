@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Vortfarado
 slug: vortfarado
-niveloj: A2-C2
+niveloj: A2-C1
 etikedoj: [Vortprovizo]
 ---
 

@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Substantivoj
 slug: substantivoj
-niveloj: A1-C1
+niveloj: A1-B2
 etikedoj: [Substantivoj]
 ---
 

@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Numeraloj
 slug: numeraloj
-niveloj: A0-B2
+niveloj: A0-B1
 etikedoj: [Vortspecoj]
 ---
 

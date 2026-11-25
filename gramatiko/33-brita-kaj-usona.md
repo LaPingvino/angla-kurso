@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Brita kaj Usona Angla
 slug: brita-kaj-usona
-niveloj: A2-C1
+niveloj: A2-B2
 etikedoj: [Uzo]
 ---
 

@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Prepozicioj
 slug: prepozicioj
-niveloj: A1-C1
+niveloj: A1-B2
 etikedoj: [Prepozicioj]
 ---
 

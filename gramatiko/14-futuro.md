@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Verboj - Futuro
 slug: futuro
-niveloj: A1-C1
+niveloj: A1-B1
 etikedoj: [Verboj]
 aliasoj: [Gramatiko - Verboj - Simpla Futuro, Gramatiko - Verboj - Futuro Kontinua]
 ---

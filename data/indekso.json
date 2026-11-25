@@ -1,9 +1,244 @@
 {
  "temoj": [
   {
+   "temo": "sonsistemo",
+   "tiddler": "Gramatiko - Sonsistemo",
+   "titolo": "La sonoj de la angla",
+   "niveloj": "A0-B2",
+   "dosiero": "gramatiko/01-sonsistemo.md",
+   "punktoj": [
+    "sonsistemo/modeloj",
+    "sonsistemo/vokaloj",
+    "sonsistemo/mallongaj-vokaloj",
+    "sonsistemo/longaj-vokaloj",
+    "sonsistemo/diftongoj",
+    "sonsistemo/svao",
+    "sonsistemo/konsonantoj-samaj",
+    "sonsistemo/konsonantoj-novaj",
+    "sonsistemo/aspiracio",
+    "sonsistemo/akcento",
+    "sonsistemo/ritmo",
+    "sonsistemo/malfortaj-formoj",
+    "sonsistemo/kunligado",
+    "sonsistemo/intonacio",
+    "sonsistemo/lerni"
+   ]
+  },
+  {
+   "temo": "literoj-kaj-sonoj",
+   "tiddler": "Gramatiko - Literoj kaj Sonoj",
+   "titolo": "Literoj kaj sonoj",
+   "niveloj": "A0-B2",
+   "dosiero": "gramatiko/02-literoj-kaj-sonoj.md",
+   "punktoj": [
+    "literoj-kaj-sonoj/alfabeto",
+    "literoj-kaj-sonoj/muta-e",
+    "literoj-kaj-sonoj/vokalaj-kombinoj",
+    "literoj-kaj-sonoj/vokaloj-kun-r",
+    "literoj-kaj-sonoj/konsonantoj",
+    "literoj-kaj-sonoj/konsonantaj-grupoj",
+    "literoj-kaj-sonoj/mutaj-literoj",
+    "literoj-kaj-sonoj/homografoj",
+    "literoj-kaj-sonoj/internaciaj",
+    "literoj-kaj-sonoj/nomoj"
+   ]
+  },
+  {
+   "temo": "artikoloj",
+   "tiddler": "Gramatiko - Artikoloj",
+   "titolo": "Artikoloj (the, a/an)",
+   "niveloj": "A1-C1",
+   "dosiero": "gramatiko/03-artikoloj.md",
+   "punktoj": [
+    "artikoloj/a-an",
+    "artikoloj/nedifina",
+    "artikoloj/profesio",
+    "artikoloj/kvanto",
+    "artikoloj/the",
+    "artikoloj/generala",
+    "artikoloj/nekalkuleblaj",
+    "artikoloj/nomoj",
+    "artikoloj/institucioj",
+    "artikoloj/esprimoj",
+    "artikoloj/determinantoj",
+    "artikoloj/subtilaj",
+    "artikoloj/eraroj"
+   ]
+  },
+  {
+   "temo": "substantivoj",
+   "tiddler": "Gramatiko - Substantivoj",
+   "titolo": "Substantivoj",
+   "niveloj": "A1-B2",
+   "dosiero": "gramatiko/04-substantivoj.md",
+   "punktoj": [
+    "substantivoj/multenombro",
+    "substantivoj/neregulaj",
+    "substantivoj/fremdaj",
+    "substantivoj/kalkuleblaj",
+    "substantivoj/partoj",
+    "substantivoj/nur-multenombraj",
+    "substantivoj/kolektivaj",
+    "substantivoj/posedo",
+    "substantivoj/kunmetitaj",
+    "substantivoj/genro",
+    "substantivoj/sen-akuzativo"
+   ]
+  },
+  {
+   "temo": "pronomoj",
+   "tiddler": "Gramatiko - Pronomoj",
+   "titolo": "Pronomoj",
+   "niveloj": "A1-B1",
+   "dosiero": "gramatiko/05-pronomoj.md",
+   "punktoj": [
+    "pronomoj/subjekto-objekto",
+    "pronomoj/you",
+    "pronomoj/posedaj",
+    "pronomoj/refleksivo",
+    "pronomoj/mem",
+    "pronomoj/reciproko",
+    "pronomoj/it-there",
+    "pronomoj/it-genro",
+    "pronomoj/generalaj",
+    "pronomoj/one",
+    "pronomoj/singular-they",
+    "pronomoj/demonstrativoj",
+    "pronomoj/malfortaj"
+   ]
+  },
+  {
+   "temo": "determinantoj",
+   "tiddler": "Gramatiko - Determinantoj kaj Kvantoroj",
+   "titolo": "Determinantoj kaj kvantoroj",
+   "niveloj": "A1-B1",
+   "dosiero": "gramatiko/06-determinantoj.md",
+   "punktoj": [
+    "determinantoj/tabelvortoj",
+    "determinantoj/this-that",
+    "determinantoj/some-any",
+    "determinantoj/no-none",
+    "determinantoj/much-many",
+    "determinantoj/few-little",
+    "determinantoj/all-every",
+    "determinantoj/both-either",
+    "determinantoj/other",
+    "determinantoj/aliaj-kvantoroj",
+    "determinantoj/of"
+   ]
+  },
+  {
+   "temo": "adjektivoj",
+   "tiddler": "Gramatiko - Adjektivoj",
+   "titolo": "Adjektivoj",
+   "niveloj": "A1-C1",
+   "dosiero": "gramatiko/07-adjektivoj.md",
+   "punktoj": [
+    "adjektivoj/sen-akordo",
+    "adjektivoj/loko",
+    "adjektivoj/komparo",
+    "adjektivoj/neregulaj",
+    "adjektivoj/as-as",
+    "adjektivoj/ju-des",
+    "adjektivoj/ordo",
+    "adjektivoj/ed-ing",
+    "adjektivoj/substantivigo",
+    "adjektivoj/komplemento",
+    "adjektivoj/grado"
+   ]
+  },
+  {
+   "temo": "adverboj",
+   "tiddler": "Gramatiko - Adverboj",
+   "titolo": "Adverboj",
+   "niveloj": "A1-B2",
+   "dosiero": "gramatiko/08-adverboj.md",
+   "punktoj": [
+    "adverboj/ly",
+    "adverboj/adjektivo-adverbo",
+    "adverboj/sen-ly",
+    "adverboj/loko",
+    "adverboj/ofteco",
+    "adverboj/grado",
+    "adverboj/komparo",
+    "adverboj/frazaj",
+    "adverboj/loko-direkto"
+   ]
+  },
+  {
+   "temo": "numeraloj",
+   "tiddler": "Gramatiko - Numeraloj",
+   "titolo": "Numeraloj: nombroj, datoj, horoj",
+   "niveloj": "A0-B1",
+   "dosiero": "gramatiko/09-numeraloj.md",
+   "punktoj": [
+    "numeraloj/bazaj-nombroj",
+    "numeraloj/grandaj-nombroj",
+    "numeraloj/ordaj",
+    "numeraloj/frakcioj",
+    "numeraloj/datoj",
+    "numeraloj/jaroj",
+    "numeraloj/horoj",
+    "numeraloj/mono-mezuroj",
+    "numeraloj/nombroj-en-frazoj"
+   ]
+  },
+  {
+   "temo": "verboj",
+   "tiddler": "Gramatiko - Verboj",
+   "titolo": "La anglaj verboj: superrigardo",
+   "niveloj": "A0-B1",
+   "dosiero": "gramatiko/10-verboj.md",
+   "punktoj": [
+    "verboj/formoj",
+    "verboj/be",
+    "verboj/have-do",
+    "verboj/tempo-aspekto",
+    "verboj/helpverboj",
+    "verboj/imperativo",
+    "verboj/stato-ago",
+    "verboj/transitiveco"
+   ]
+  },
+  {
+   "temo": "prezenco",
+   "tiddler": "Gramatiko - Verboj - Prezenco",
+   "titolo": "La prezenco: I work kaj I am working",
+   "niveloj": "A1-B2",
+   "dosiero": "gramatiko/11-prezenco.md",
+   "punktoj": [
+    "prezenco/simpla-formo",
+    "prezenco/s-prononco",
+    "prezenco/simpla-uzo",
+    "prezenco/progresiva-formo",
+    "prezenco/progresiva-uzo",
+    "prezenco/simpla-aux-progresiva",
+    "prezenco/futuro",
+    "prezenco/tempaj-subfrazoj",
+    "prezenco/aliaj-uzoj"
+   ]
+  },
+  {
+   "temo": "pasinteco",
+   "tiddler": "Gramatiko - Verboj - Pasinteco",
+   "titolo": "La pasinteco: I worked kaj I was working",
+   "niveloj": "A1-B1",
+   "dosiero": "gramatiko/12-pasinteco.md",
+   "punktoj": [
+    "pasinteco/simpla-formo",
+    "pasinteco/ed-prononco",
+    "pasinteco/simpla-uzo",
+    "pasinteco/progresiva",
+    "pasinteco/used-to",
+    "pasinteco/would",
+    "pasinteco/futuro-en-pasinteco",
+    "pasinteco/nereala"
+   ]
+  },
+  {
    "temo": "perfekto",
    "tiddler": "Gramatiko - Verboj - Perfekto",
-   "titolo": "La perfekto (*have* + participo)",
+   "titolo": "La perfekto (have + participo)",
    "niveloj": "A2-C1",
    "dosiero": "gramatiko/13-perfekto.md",
    "punktoj": [
@@ -22,9 +257,1540 @@
     "perfekto/esperanto",
     "perfekto/eraroj"
    ]
+  },
+  {
+   "temo": "futuro",
+   "tiddler": "Gramatiko - Verboj - Futuro",
+   "titolo": "La futuro: will, going to kaj la aliaj",
+   "niveloj": "A1-B1",
+   "dosiero": "gramatiko/14-futuro.md",
+   "punktoj": [
+    "futuro/will-formo",
+    "futuro/will-uzo",
+    "futuro/going-to",
+    "futuro/prezenco",
+    "futuro/progresiva",
+    "futuro/perfekta",
+    "futuro/subfrazoj",
+    "futuro/about-to",
+    "futuro/shall",
+    "futuro/elekto"
+   ]
+  },
+  {
+   "temo": "modalaj-verboj",
+   "tiddler": "Gramatiko - Verboj - Modalaj Verboj",
+   "titolo": "La modalaj verboj (can, must, should...)",
+   "niveloj": "A1-B2",
+   "dosiero": "gramatiko/15-modalaj-verboj.md",
+   "punktoj": [
+    "modalaj-verboj/formo",
+    "modalaj-verboj/kapablo",
+    "modalaj-verboj/permeso",
+    "modalaj-verboj/devo",
+    "modalaj-verboj/mustnt",
+    "modalaj-verboj/konsilo",
+    "modalaj-verboj/ebleco",
+    "modalaj-verboj/konkludo",
+    "modalaj-verboj/modalo-have",
+    "modalaj-verboj/will-would",
+    "modalaj-verboj/need-dare",
+    "modalaj-verboj/superrigardo"
+   ]
+  },
+  {
+   "temo": "pasivo",
+   "tiddler": "Gramatiko - Pasiva Voĉo",
+   "titolo": "La pasivo (be + participo)",
+   "niveloj": "A2-B2",
+   "dosiero": "gramatiko/16-pasivo.md",
+   "punktoj": [
+    "pasivo/formo",
+    "pasivo/esperanto",
+    "pasivo/by",
+    "pasivo/uzo",
+    "pasivo/du-objektoj",
+    "pasivo/prepozicio",
+    "pasivo/is-said",
+    "pasivo/get",
+    "pasivo/have-done"
+   ]
+  },
+  {
+   "temo": "kondicionaloj",
+   "tiddler": "Gramatiko - Kondiĉaj Frazoj",
+   "titolo": "Kondiĉaj frazoj (if)",
+   "niveloj": "A2-C1",
+   "dosiero": "gramatiko/17-kondicionaloj.md",
+   "punktoj": [
+    "kondicionaloj/nula",
+    "kondicionaloj/unua",
+    "kondicionaloj/dua",
+    "kondicionaloj/were",
+    "kondicionaloj/tria",
+    "kondicionaloj/miksitaj",
+    "kondicionaloj/konjunkcioj",
+    "kondicionaloj/wish",
+    "kondicionaloj/inversio",
+    "kondicionaloj/gxentileco"
+   ]
+  },
+  {
+   "temo": "subjunktivo",
+   "tiddler": "Gramatiko - Subjunktivo",
+   "titolo": "La subjunktivo: restaĵoj de malnova modo",
+   "niveloj": "B1-C2",
+   "dosiero": "gramatiko/18-subjunktivo.md",
+   "punktoj": [
+    "subjunktivo/devig",
+    "subjunktivo/alternativoj",
+    "subjunktivo/were",
+    "subjunktivo/nereala-pasinteco",
+    "subjunktivo/fiksaj",
+    "subjunktivo/lest"
+   ]
+  },
+  {
+   "temo": "infinitivo-kaj-gerundio",
+   "tiddler": "Gramatiko - Gerundioj kaj Infinitivoj",
+   "titolo": "Infinitivo kaj gerundio (to do, doing)",
+   "niveloj": "A1-B2",
+   "dosiero": "gramatiko/19-infinitivo-kaj-gerundio.md",
+   "punktoj": [
+    "infinitivo-kaj-gerundio/to-infinitivo",
+    "infinitivo-kaj-gerundio/celo",
+    "infinitivo-kaj-gerundio/post-adjektivoj",
+    "infinitivo-kaj-gerundio/nuda",
+    "infinitivo-kaj-gerundio/make-let",
+    "infinitivo-kaj-gerundio/gerundio",
+    "infinitivo-kaj-gerundio/post-prepozicio",
+    "infinitivo-kaj-gerundio/to-prepozicio",
+    "infinitivo-kaj-gerundio/verboj-to",
+    "infinitivo-kaj-gerundio/verboj-ing",
+    "infinitivo-kaj-gerundio/ambaux-sama",
+    "infinitivo-kaj-gerundio/ambaux-alia",
+    "infinitivo-kaj-gerundio/percepto",
+    "infinitivo-kaj-gerundio/objekto-to",
+    "infinitivo-kaj-gerundio/demandvorto",
+    "infinitivo-kaj-gerundio/formoj",
+    "infinitivo-kaj-gerundio/esperanto"
+   ]
+  },
+  {
+   "temo": "participoj",
+   "tiddler": "Gramatiko - Participoj",
+   "titolo": "Participoj (-ing kaj -ed)",
+   "niveloj": "A2-C1",
+   "dosiero": "gramatiko/20-participoj.md",
+   "punktoj": [
+    "participoj/formoj",
+    "participoj/esperanto-tabelo",
+    "participoj/kunmetitaj",
+    "participoj/bored-boring",
+    "participoj/loko",
+    "participoj/participaj-frazoj",
+    "participoj/pendantaj",
+    "participoj/absoluta",
+    "participoj/having",
+    "participoj/post-objekto",
+    "participoj/eraroj"
+   ]
+  },
+  {
+   "temo": "frazverboj",
+   "tiddler": "Gramatiko - Frazverboj",
+   "titolo": "Frazverboj (phrasal verbs)",
+   "niveloj": "A2-B2",
+   "dosiero": "gramatiko/21-frazverboj.md",
+   "punktoj": [
+    "frazverboj/difino",
+    "frazverboj/vortetoj",
+    "frazverboj/esperanto",
+    "frazverboj/disigeblaj",
+    "frazverboj/pronomo",
+    "frazverboj/tripartaj",
+    "frazverboj/pasivo-substantivoj",
+    "frazverboj/registro",
+    "frazverboj/listo",
+    "frazverboj/idiomoj",
+    "frazverboj/eraroj"
+   ]
+  },
+  {
+   "temo": "neregulaj-verboj",
+   "tiddler": "Gramatiko - Neregulaj Verboj",
+   "titolo": "Neregulaj verboj",
+   "niveloj": "A1-B1",
+   "dosiero": "gramatiko/22-neregulaj-verboj.md",
+   "punktoj": [
+    "neregulaj-verboj/regulaj",
+    "neregulaj-verboj/uzo",
+    "neregulaj-verboj/grupoj",
+    "neregulaj-verboj/oftaj",
+    "neregulaj-verboj/paroj",
+    "neregulaj-verboj/variantoj",
+    "neregulaj-verboj/kunmetitaj",
+    "neregulaj-verboj/listo"
+   ]
+  },
+  {
+   "temo": "demandoj-kaj-neado",
+   "tiddler": "Gramatiko - Demandoj kaj Neado",
+   "titolo": "Demandoj kaj neado",
+   "niveloj": "A1-B2",
+   "dosiero": "gramatiko/23-demandoj-kaj-neado.md",
+   "punktoj": [
+    "demandoj-kaj-neado/do-subteno",
+    "demandoj-kaj-neado/be-have",
+    "demandoj-kaj-neado/mallongaj-respondoj",
+    "demandoj-kaj-neado/demandvortoj",
+    "demandoj-kaj-neado/subjekto",
+    "demandoj-kaj-neado/prepozicio-fine",
+    "demandoj-kaj-neado/neado",
+    "demandoj-kaj-neado/duobla",
+    "demandoj-kaj-neado/any",
+    "demandoj-kaj-neado/neaj-demandoj",
+    "demandoj-kaj-neado/vostoj",
+    "demandoj-kaj-neado/nerektaj",
+    "demandoj-kaj-neado/emfazo",
+    "demandoj-kaj-neado/imperativo"
+   ]
+  },
+  {
+   "temo": "vortordo",
+   "tiddler": "Gramatiko - Frazstrukturo",
+   "titolo": "Frazstrukturo kaj vortordo",
+   "niveloj": "A1-C1",
+   "dosiero": "gramatiko/24-vortordo.md",
+   "punktoj": [
+    "vortordo/svo",
+    "vortordo/subjekto",
+    "vortordo/there-it",
+    "vortordo/adverboj",
+    "vortordo/objektoj",
+    "vortordo/direkto",
+    "vortordo/pronomoj",
+    "vortordo/adjektivoj",
+    "vortordo/inversio",
+    "vortordo/fendaj",
+    "vortordo/emfazo",
+    "vortordo/frazoj",
+    "vortordo/eraroj"
+   ]
+  },
+  {
+   "temo": "rilativaj-subfrazoj",
+   "tiddler": "Gramatiko - Relativaj Subpropozicioj",
+   "titolo": "Rilativaj subfrazoj (who, which, that)",
+   "niveloj": "A2-C1",
+   "dosiero": "gramatiko/25-rilativaj-subfrazoj.md",
+   "punktoj": [
+    "rilativaj-subfrazoj/pronomoj",
+    "rilativaj-subfrazoj/whom",
+    "rilativaj-subfrazoj/komoj",
+    "rilativaj-subfrazoj/that",
+    "rilativaj-subfrazoj/forlaso",
+    "rilativaj-subfrazoj/prepozicioj",
+    "rilativaj-subfrazoj/whose",
+    "rilativaj-subfrazoj/what",
+    "rilativaj-subfrazoj/which-frazo",
+    "rilativaj-subfrazoj/where-when-why",
+    "rilativaj-subfrazoj/of-which",
+    "rilativaj-subfrazoj/mallongigitaj",
+    "rilativaj-subfrazoj/eraroj"
+   ]
+  },
+  {
+   "temo": "nerekta-parolo",
+   "tiddler": "Gramatiko - Nerekta Parolo",
+   "titolo": "Nerekta parolo (reported speech)",
+   "niveloj": "A2-C1",
+   "dosiero": "gramatiko/26-nerekta-parolo.md",
+   "punktoj": [
+    "nerekta-parolo/retroiro",
+    "nerekta-parolo/sen-retroiro",
+    "nerekta-parolo/vortoj",
+    "nerekta-parolo/say-tell",
+    "nerekta-parolo/verboj",
+    "nerekta-parolo/demandoj",
+    "nerekta-parolo/ordonoj",
+    "nerekta-parolo/subjunktivo",
+    "nerekta-parolo/resumo"
+   ]
+  },
+  {
+   "temo": "prepozicioj",
+   "tiddler": "Gramatiko - Prepozicioj",
+   "titolo": "Prepozicioj",
+   "niveloj": "A1-B2",
+   "dosiero": "gramatiko/27-prepozicioj.md",
+   "punktoj": [
+    "prepozicioj/loko",
+    "prepozicioj/aliaj-lokaj",
+    "prepozicioj/direkto",
+    "prepozicioj/movo",
+    "prepozicioj/tempo",
+    "prepozicioj/dauro",
+    "prepozicioj/aliaj-signifoj",
+    "prepozicioj/dependaj",
+    "prepozicioj/fine",
+    "prepozicioj/je",
+    "prepozicioj/partikuloj",
+    "prepozicioj/kunmetitaj"
+   ]
+  },
+  {
+   "temo": "konjunkcioj",
+   "tiddler": "Gramatiko - Konjunkcioj kaj Subfrazoj",
+   "titolo": "Konjunkcioj, subjunkcioj kaj subfrazoj",
+   "niveloj": "A1-C1",
+   "dosiero": "gramatiko/28-konjunkcioj.md",
+   "punktoj": [
+    "konjunkcioj/konjunkcioj",
+    "konjunkcioj/paraj",
+    "konjunkcioj/that",
+    "konjunkcioj/tempo",
+    "konjunkcioj/kialo-celo",
+    "konjunkcioj/kondico-koncedo",
+    "konjunkcioj/komparo-maniero",
+    "konjunkcioj/ligaj-adverboj",
+    "konjunkcioj/specoj",
+    "konjunkcioj/formalaj"
+   ]
+  },
+  {
+   "temo": "vortfarado",
+   "tiddler": "Gramatiko - Vortfarado",
+   "titolo": "Vortfarado",
+   "niveloj": "A2-C1",
+   "dosiero": "gramatiko/29-vortfarado.md",
+   "punktoj": [
+    "vortfarado/malo",
+    "vortfarado/prefiksoj",
+    "vortfarado/personoj",
+    "vortfarado/abstraktaj",
+    "vortfarado/adjektivaj",
+    "vortfarado/verbaj",
+    "vortfarado/konverto",
+    "vortfarado/kunmetado",
+    "vortfarado/mallongigoj",
+    "vortfarado/duobla",
+    "vortfarado/falsaj-amikoj",
+    "vortfarado/kial"
+   ]
+  },
+  {
+   "temo": "literumaj-reguloj",
+   "tiddler": "Gramatiko - Literumaj Reguloj",
+   "titolo": "Literumaj reguloj",
+   "niveloj": "A1-B1",
+   "dosiero": "gramatiko/30-literumaj-reguloj.md",
+   "punktoj": [
+    "literumaj-reguloj/s-finajo",
+    "literumaj-reguloj/ed-finajo",
+    "literumaj-reguloj/ing-finajo",
+    "literumaj-reguloj/duobligo",
+    "literumaj-reguloj/muta-e-forigo",
+    "literumaj-reguloj/y-i",
+    "literumaj-reguloj/komparado",
+    "literumaj-reguloj/ly",
+    "literumaj-reguloj/kaptiloj"
+   ]
+  },
+  {
+   "temo": "interpunkcio",
+   "tiddler": "Gramatiko - Interpunkcio kaj Majuskloj",
+   "titolo": "Interpunkcio kaj majuskloj",
+   "niveloj": "A1-B2",
+   "dosiero": "gramatiko/31-interpunkcio.md",
+   "punktoj": [
+    "interpunkcio/majuskloj",
+    "interpunkcio/punkto",
+    "interpunkcio/komo-subfrazoj",
+    "interpunkcio/komo-aliaj",
+    "interpunkcio/citiloj",
+    "interpunkcio/apostrofo",
+    "interpunkcio/dupunkto",
+    "interpunkcio/nombroj-skribo"
+   ]
+  },
+  {
+   "temo": "registro",
+   "tiddler": "Gramatiko - Formala kaj Neformala Lingvaĵo",
+   "titolo": "Registro: formala kaj neformala angla",
+   "niveloj": "A2-C1",
+   "dosiero": "gramatiko/32-registro.md",
+   "punktoj": [
+    "registro/niveloj",
+    "registro/mallongigoj",
+    "registro/vortoj",
+    "registro/gentileco",
+    "registro/alparolo",
+    "registro/akademia",
+    "registro/parola",
+    "registro/inkluziva"
+   ]
+  },
+  {
+   "temo": "brita-kaj-usona",
+   "tiddler": "Gramatiko - Brita kaj Usona Angla",
+   "titolo": "Brita kaj usona angla",
+   "niveloj": "A2-B2",
+   "dosiero": "gramatiko/33-brita-kaj-usona.md",
+   "punktoj": [
+    "brita-kaj-usona/literumo",
+    "brita-kaj-usona/prononco",
+    "brita-kaj-usona/vortoj",
+    "brita-kaj-usona/gramatiko",
+    "brita-kaj-usona/datoj",
+    "brita-kaj-usona/aliaj-variantoj"
+   ]
   }
  ],
  "punktoj": [
+  {
+   "id": "sonsistemo/modeloj",
+   "temo": "sonsistemo",
+   "tiddler": "Gramatiko - Sonsistemo - Du modelaj prononcoj: BA kaj UA",
+   "titolo": "Du modelaj prononcoj: BA kaj UA",
+   "nivelo": "A0",
+   "kontrasto": false,
+   "resumo": "La angla havas multajn naciajn kaj regionajn prononcojn (Britio, Usono, Irlando, Aŭstralio, Barato, Niĝerio...)."
+  },
+  {
+   "id": "sonsistemo/vokaloj",
+   "temo": "sonsistemo",
+   "tiddler": "Gramatiko - Sonsistemo - Vokaloj: la ĝenerala bildo",
+   "titolo": "Vokaloj: la ĝenerala bildo",
+   "nivelo": "A1",
+   "kontrasto": true,
+   "resumo": "La kvin esperantaj vokaloj a, e, i, o, u estas ĉiam samaj:"
+  },
+  {
+   "id": "sonsistemo/mallongaj-vokaloj",
+   "temo": "sonsistemo",
+   "tiddler": "Gramatiko - Sonsistemo - Mallongaj vokaloj",
+   "titolo": "Mallongaj vokaloj",
+   "nivelo": "A1",
+   "kontrasto": true,
+   "resumo": "La plej gravaj por esperantistoj:"
+  },
+  {
+   "id": "sonsistemo/longaj-vokaloj",
+   "temo": "sonsistemo",
+   "tiddler": "Gramatiko - Sonsistemo - Longaj vokaloj",
+   "titolo": "Longaj vokaloj",
+   "nivelo": "A1",
+   "kontrasto": true,
+   "resumo": "La plej malfacila estas /ɜː/:"
+  },
+  {
+   "id": "sonsistemo/diftongoj",
+   "temo": "sonsistemo",
+   "tiddler": "Gramatiko - Sonsistemo - Diftongoj",
+   "titolo": "Diftongoj",
+   "nivelo": "A1",
+   "kontrasto": true,
+   "resumo": "Diftongo estas vokalo, kiu glitas de unu pozicio al alia en sama silabo."
+  },
+  {
+   "id": "sonsistemo/svao",
+   "temo": "sonsistemo",
+   "tiddler": "Gramatiko - Sonsistemo - La ŝvao /ə/",
+   "titolo": "La ŝvao /ə/",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "La plej ofta vokalo de la angla estas /ə/, la \"ŝvao\":"
+  },
+  {
+   "id": "sonsistemo/konsonantoj-samaj",
+   "temo": "sonsistemo",
+   "tiddler": "Gramatiko - Sonsistemo - Konsonantoj, kiujn Esperanto havas",
+   "titolo": "Konsonantoj, kiujn Esperanto havas",
+   "nivelo": "A0",
+   "kontrasto": false,
+   "resumo": "Plej multaj anglaj konsonantoj estas tre proksimaj al la esperantaj:"
+  },
+  {
+   "id": "sonsistemo/konsonantoj-novaj",
+   "temo": "sonsistemo",
+   "tiddler": "Gramatiko - Sonsistemo - Konsonantoj, kiujn Esperanto ne havas",
+   "titolo": "Konsonantoj, kiujn Esperanto ne havas",
+   "nivelo": "A1",
+   "kontrasto": true,
+   "resumo": "/θ/ kaj /ð/ (th):"
+  },
+  {
+   "id": "sonsistemo/aspiracio",
+   "temo": "sonsistemo",
+   "tiddler": "Gramatiko - Sonsistemo - Aspiracio kaj senvoĉaj finoj",
+   "titolo": "Aspiracio kaj senvoĉaj finoj",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "Aspiracio."
+  },
+  {
+   "id": "sonsistemo/akcento",
+   "temo": "sonsistemo",
+   "tiddler": "Gramatiko - Sonsistemo - Akcento en vortoj",
+   "titolo": "Akcento en vortoj",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "En Esperanto la akcento ĉiam falas sur la antaŭlastan silabon."
+  },
+  {
+   "id": "sonsistemo/ritmo",
+   "temo": "sonsistemo",
+   "tiddler": "Gramatiko - Sonsistemo - Akcento kaj ritmo en frazoj",
+   "titolo": "Akcento kaj ritmo en frazoj",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "La angla havas akcentan ritmon:"
+  },
+  {
+   "id": "sonsistemo/malfortaj-formoj",
+   "temo": "sonsistemo",
+   "tiddler": "Gramatiko - Sonsistemo - Malfortaj formoj",
+   "titolo": "Malfortaj formoj",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "Ĉar funkciaj vortoj kutime ne estas akcentitaj, multaj el ili havas malfortan formon kun /ə/."
+  },
+  {
+   "id": "sonsistemo/kunligado",
+   "temo": "sonsistemo",
+   "tiddler": "Gramatiko - Sonsistemo - Kunligita parolo",
+   "titolo": "Kunligita parolo",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "En natura parolo la vortoj kunfluas."
+  },
+  {
+   "id": "sonsistemo/intonacio",
+   "temo": "sonsistemo",
+   "tiddler": "Gramatiko - Sonsistemo - Intonacio",
+   "titolo": "Intonacio",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "La melodio de la frazo portas signifon."
+  },
+  {
+   "id": "sonsistemo/lerni",
+   "temo": "sonsistemo",
+   "tiddler": "Gramatiko - Sonsistemo - Kiel lerni la prononcon",
+   "titolo": "Kiel lerni la prononcon",
+   "nivelo": "A0",
+   "kontrasto": false,
+   "resumo": "Kelkaj konsiloj:"
+  },
+  {
+   "id": "literoj-kaj-sonoj/alfabeto",
+   "temo": "literoj-kaj-sonoj",
+   "tiddler": "Gramatiko - Literoj kaj Sonoj - La alfabeto kaj la nomoj de la literoj",
+   "titolo": "La alfabeto kaj la nomoj de la literoj",
+   "nivelo": "A0",
+   "kontrasto": true,
+   "resumo": "La angla alfabeto havas 26 literojn:"
+  },
+  {
+   "id": "literoj-kaj-sonoj/muta-e",
+   "temo": "literoj-kaj-sonoj",
+   "tiddler": "Gramatiko - Literoj kaj Sonoj - Kurtaj kaj longaj vokaloj: la muta e",
+   "titolo": "Kurtaj kaj longaj vokaloj: la muta e",
+   "nivelo": "A1",
+   "kontrasto": false,
+   "resumo": "La plej utila regulo de la angla literumo:"
+  },
+  {
+   "id": "literoj-kaj-sonoj/vokalaj-kombinoj",
+   "temo": "literoj-kaj-sonoj",
+   "tiddler": "Gramatiko - Literoj kaj Sonoj - Vokalaj kombinoj",
+   "titolo": "Vokalaj kombinoj",
+   "nivelo": "A2",
+   "kontrasto": false,
+   "resumo": "Du vokalaj literoj kune kutime skribas unu longan vokalon aŭ diftongon."
+  },
+  {
+   "id": "literoj-kaj-sonoj/vokaloj-kun-r",
+   "temo": "literoj-kaj-sonoj",
+   "tiddler": "Gramatiko - Literoj kaj Sonoj - Vokaloj kun r",
+   "titolo": "Vokaloj kun r",
+   "nivelo": "A2",
+   "kontrasto": false,
+   "resumo": "Vokalo antaŭ r (en sama silabo) ŝanĝas sian sonon."
+  },
+  {
+   "id": "literoj-kaj-sonoj/konsonantoj",
+   "temo": "literoj-kaj-sonoj",
+   "tiddler": "Gramatiko - Literoj kaj Sonoj - Konsonantaj literoj kun pluraj sonoj",
+   "titolo": "Konsonantaj literoj kun pluraj sonoj",
+   "nivelo": "A1",
+   "kontrasto": true,
+   "resumo": "Plej multaj konsonantoj sonas kiel en Esperanto."
+  },
+  {
+   "id": "literoj-kaj-sonoj/konsonantaj-grupoj",
+   "temo": "literoj-kaj-sonoj",
+   "tiddler": "Gramatiko - Literoj kaj Sonoj - Literaj grupoj de konsonantoj",
+   "titolo": "Literaj grupoj de konsonantoj",
+   "nivelo": "A1",
+   "kontrasto": true,
+   "resumo": "th estas la plej ofta problemo:"
+  },
+  {
+   "id": "literoj-kaj-sonoj/mutaj-literoj",
+   "temo": "literoj-kaj-sonoj",
+   "tiddler": "Gramatiko - Literoj kaj Sonoj - Mutaj literoj",
+   "titolo": "Mutaj literoj",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "Multaj anglaj vortoj havas literojn, kiuj ne sonas."
+  },
+  {
+   "id": "literoj-kaj-sonoj/homografoj",
+   "temo": "literoj-kaj-sonoj",
+   "tiddler": "Gramatiko - Literoj kaj Sonoj - Unu literumo, pluraj prononcoj",
+   "titolo": "Unu literumo, pluraj prononcoj",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": "Iuj vortoj havas la saman literumon sed malsaman prononcon kaj signifon:"
+  },
+  {
+   "id": "literoj-kaj-sonoj/internaciaj",
+   "temo": "literoj-kaj-sonoj",
+   "tiddler": "Gramatiko - Literoj kaj Sonoj - Internaciaj vortoj: sama literumo, alia sono",
+   "titolo": "Internaciaj vortoj: sama literumo, alia sono",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "Multaj anglaj vortoj havas latinan aŭ grekan radikon, kiun Esperanto ankaŭ havas."
+  },
+  {
+   "id": "literoj-kaj-sonoj/nomoj",
+   "temo": "literoj-kaj-sonoj",
+   "tiddler": "Gramatiko - Literoj kaj Sonoj - Nomoj de lokoj kaj personoj",
+   "titolo": "Nomoj de lokoj kaj personoj",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Anglaj nomoj de lokoj ofte havas tre mallongigitan prononcon, kiun la literumo tute ne montras:"
+  },
+  {
+   "id": "artikoloj/a-an",
+   "temo": "artikoloj",
+   "tiddler": "Gramatiko - Artikoloj - A aŭ an: laŭ la sono",
+   "titolo": "A aŭ an: laŭ la sono",
+   "nivelo": "A1",
+   "kontrasto": false,
+   "resumo": "A kaj an estas la sama vorto."
+  },
+  {
+   "id": "artikoloj/nedifina",
+   "temo": "artikoloj",
+   "tiddler": "Gramatiko - Artikoloj - La nedifina artikolo: unu el multaj",
+   "titolo": "La nedifina artikolo: unu el multaj",
+   "nivelo": "A1",
+   "kontrasto": true,
+   "resumo": "A/an aperas antaŭ ununombra kalkulebla substantivo, kiam oni parolas pri unu afero, kiu ne estas jam konata, aŭ pri iu ajn ano de grupo."
+  },
+  {
+   "id": "artikoloj/profesio",
+   "temo": "artikoloj",
+   "tiddler": "Gramatiko - Artikoloj - Profesio, rolo kaj ano de grupo",
+   "titolo": "Profesio, rolo kaj ano de grupo",
+   "nivelo": "A1",
+   "kontrasto": true,
+   "resumo": "Post be kaj become, kiam oni diras, kio aŭ kiu iu estas, la angla bezonas a/an."
+  },
+  {
+   "id": "artikoloj/kvanto",
+   "temo": "artikoloj",
+   "tiddler": "Gramatiko - Artikoloj - A/an por kvanto kaj ofteco",
+   "titolo": "A/an por kvanto kaj ofteco",
+   "nivelo": "A2",
+   "kontrasto": false,
+   "resumo": "A/an ankaŭ signifas po aŭ en ĉiu ĉe prezoj, rapidoj kaj ofteco, kaj unu ĉe nombroj kaj kvantoj:"
+  },
+  {
+   "id": "artikoloj/the",
+   "temo": "artikoloj",
+   "tiddler": "Gramatiko - Artikoloj - La difina artikolo the",
+   "titolo": "La difina artikolo the",
+   "nivelo": "A1",
+   "kontrasto": false,
+   "resumo": "The funkcias tre simile al la:"
+  },
+  {
+   "id": "artikoloj/generala",
+   "temo": "artikoloj",
+   "tiddler": "Gramatiko - Artikoloj - Ĝenerala senco: neniu artikolo en la angla",
+   "titolo": "Ĝenerala senco: neniu artikolo en la angla",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "Kiam oni parolas ĝenerale pri ĉiuj aferoj de iu speco, la angla uzas multenombron sen artikolo, aŭ nekalkuleblan substantivon sen artikolo."
+  },
+  {
+   "id": "artikoloj/nekalkuleblaj",
+   "temo": "artikoloj",
+   "tiddler": "Gramatiko - Artikoloj - Nekalkuleblaj substantivoj kaj artikoloj",
+   "titolo": "Nekalkuleblaj substantivoj kaj artikoloj",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "Nekalkulebla substantivo (water, information, advice, furniture) neniam havas a/an."
+  },
+  {
+   "id": "artikoloj/nomoj",
+   "temo": "artikoloj",
+   "tiddler": "Gramatiko - Artikoloj - Nomoj de personoj kaj lokoj",
+   "titolo": "Nomoj de personoj kaj lokoj",
+   "nivelo": "A2",
+   "kontrasto": false,
+   "resumo": "Personaj nomoj ne havas artikolon, same kiel en Esperanto:"
+  },
+  {
+   "id": "artikoloj/institucioj",
+   "temo": "artikoloj",
+   "tiddler": "Gramatiko - Artikoloj - Lernejo, laboro, hejmo: institucioj sen artikolo",
+   "titolo": "Lernejo, laboro, hejmo: institucioj sen artikolo",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "Kelkaj substantivoj ne havas artikolon, kiam oni parolas pri la celo de la loko, ne pri la konstruaĵo:"
+  },
+  {
+   "id": "artikoloj/esprimoj",
+   "temo": "artikoloj",
+   "tiddler": "Gramatiko - Artikoloj - Fiksitaj esprimoj",
+   "titolo": "Fiksitaj esprimoj",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": "Multaj esprimoj havas fiksitan artikolon (aŭ neniun), kiun oni simple lernas:"
+  },
+  {
+   "id": "artikoloj/determinantoj",
+   "temo": "artikoloj",
+   "tiddler": "Gramatiko - Artikoloj - Artikolo kaj aliaj determinantoj",
+   "titolo": "Artikolo kaj aliaj determinantoj",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "La artikolo ne staras kune kun alia determinanto antaŭ la substantivo."
+  },
+  {
+   "id": "artikoloj/subtilaj",
+   "temo": "artikoloj",
+   "tiddler": "Gramatiko - Artikoloj - Pli subtilaj uzoj",
+   "titolo": "Pli subtilaj uzoj",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "En altnivela lingvo la artikolo portas nuancojn:"
+  },
+  {
+   "id": "artikoloj/eraroj",
+   "temo": "artikoloj",
+   "tiddler": "Gramatiko - Artikoloj - Resumo de la tipaj eraroj",
+   "titolo": "Resumo de la tipaj eraroj",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": ""
+  },
+  {
+   "id": "substantivoj/multenombro",
+   "temo": "substantivoj",
+   "tiddler": "Gramatiko - Substantivoj - La regula multenombro",
+   "titolo": "La regula multenombro",
+   "nivelo": "A1",
+   "kontrasto": false,
+   "resumo": "La multenombro de preskaŭ ĉiuj substantivoj finiĝas per -s:"
+  },
+  {
+   "id": "substantivoj/neregulaj",
+   "temo": "substantivoj",
+   "tiddler": "Gramatiko - Substantivoj - Neregulaj multenombroj",
+   "titolo": "Neregulaj multenombroj",
+   "nivelo": "A1",
+   "kontrasto": false,
+   "resumo": "Kelkaj tre oftaj vortoj havas malnovajn formojn."
+  },
+  {
+   "id": "substantivoj/fremdaj",
+   "temo": "substantivoj",
+   "tiddler": "Gramatiko - Substantivoj - Fremdaj multenombroj",
+   "titolo": "Fremdaj multenombroj",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Vortoj el la latina kaj la greka foje konservas sian originan multenombron, precipe en scienca kaj akademia lingvo."
+  },
+  {
+   "id": "substantivoj/kalkuleblaj",
+   "temo": "substantivoj",
+   "tiddler": "Gramatiko - Substantivoj - Kalkuleblaj kaj nekalkuleblaj substantivoj",
+   "titolo": "Kalkuleblaj kaj nekalkuleblaj substantivoj",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "Kalkuleblaj substantivoj nomas apartajn aferojn, kiujn oni povas nombri:"
+  },
+  {
+   "id": "substantivoj/partoj",
+   "temo": "substantivoj",
+   "tiddler": "Gramatiko - Substantivoj - Partoj de maso: a piece of, a cup of",
+   "titolo": "Partoj de maso: a piece of, a cup of",
+   "nivelo": "A2",
+   "kontrasto": false,
+   "resumo": "Por kalkuli nekalkuleblan substantivon, oni metas antaŭ ĝin kalkuleblan vorton kun of, kiel Esperanto per da:"
+  },
+  {
+   "id": "substantivoj/nur-multenombraj",
+   "temo": "substantivoj",
+   "tiddler": "Gramatiko - Substantivoj - Substantivoj nur en multenombro",
+   "titolo": "Substantivoj nur en multenombro",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "Kelkaj substantivoj ekzistas nur en la multenombro."
+  },
+  {
+   "id": "substantivoj/kolektivaj",
+   "temo": "substantivoj",
+   "tiddler": "Gramatiko - Substantivoj - Kolektivaj substantivoj",
+   "titolo": "Kolektivaj substantivoj",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": "Vortoj kiel team, family, government, company, staff, audience, class, committee nomas grupon."
+  },
+  {
+   "id": "substantivoj/posedo",
+   "temo": "substantivoj",
+   "tiddler": "Gramatiko - Substantivoj - La posedo: 's kaj of",
+   "titolo": "La posedo: 's kaj of",
+   "nivelo": "A1",
+   "kontrasto": true,
+   "resumo": "Esperanto montras posedon per de:"
+  },
+  {
+   "id": "substantivoj/kunmetitaj",
+   "temo": "substantivoj",
+   "tiddler": "Gramatiko - Substantivoj - Kunmetitaj substantivoj",
+   "titolo": "Kunmetitaj substantivoj",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "Esperanto kunmetas vortojn per ligita formo:"
+  },
+  {
+   "id": "substantivoj/genro",
+   "temo": "substantivoj",
+   "tiddler": "Gramatiko - Substantivoj - Genro",
+   "titolo": "Genro",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "Anglaj substantivoj ne havas gramatikan genron."
+  },
+  {
+   "id": "substantivoj/sen-akuzativo",
+   "temo": "substantivoj",
+   "tiddler": "Gramatiko - Substantivoj - Substantivo kiel adjektivo kaj la akuzativo",
+   "titolo": "Substantivo kiel adjektivo kaj la akuzativo",
+   "nivelo": "A1",
+   "kontrasto": true,
+   "resumo": "Ĉar la angla substantivo ne havas finaĵon, ĝi ne povas montri sian rolon en la frazo."
+  },
+  {
+   "id": "pronomoj/subjekto-objekto",
+   "temo": "pronomoj",
+   "tiddler": "Gramatiko - Pronomoj - Subjekto kaj objekto: la angla \"akuzativo\"",
+   "titolo": "Subjekto kaj objekto: la angla \"akuzativo\"",
+   "nivelo": "A1",
+   "kontrasto": true,
+   "resumo": "Kie Esperanto aldonas -n (min, lin, ilin), la angla havas apartan objektan formon:"
+  },
+  {
+   "id": "pronomoj/you",
+   "temo": "pronomoj",
+   "tiddler": "Gramatiko - Pronomoj - You: vi, ci kaj oni",
+   "titolo": "You: vi, ci kaj oni",
+   "nivelo": "A1",
+   "kontrasto": true,
+   "resumo": "You estas unu sola formo por:"
+  },
+  {
+   "id": "pronomoj/posedaj",
+   "temo": "pronomoj",
+   "tiddler": "Gramatiko - Pronomoj - Posedaj vortoj: my kaj mine",
+   "titolo": "Posedaj vortoj: my kaj mine",
+   "nivelo": "A1",
+   "kontrasto": true,
+   "resumo": "Esperanto havas unu posedan vorton:"
+  },
+  {
+   "id": "pronomoj/refleksivo",
+   "temo": "pronomoj",
+   "tiddler": "Gramatiko - Pronomoj - Refleksivo: myself, kaj kial la angla ne havas si",
+   "titolo": "Refleksivo: myself, kaj kial la angla ne havas si",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "Esperanto havas si (sin, sia) por la tria persono, kiam ĝi rilatas al la subjekto de la frazo."
+  },
+  {
+   "id": "pronomoj/mem",
+   "temo": "pronomoj",
+   "tiddler": "Gramatiko - Pronomoj - Emfazo: myself = mem",
+   "titolo": "Emfazo: myself = mem",
+   "nivelo": "A2",
+   "kontrasto": false,
+   "resumo": "La samaj formoj -self/-selves signifas ankaŭ mem:"
+  },
+  {
+   "id": "pronomoj/reciproko",
+   "temo": "pronomoj",
+   "tiddler": "Gramatiko - Pronomoj - Reciproko: each other",
+   "titolo": "Reciproko: each other",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "Esperanto diras unu la alian aŭ ofte simple sin (ili amas sin povas esti reciproka)."
+  },
+  {
+   "id": "pronomoj/it-there",
+   "temo": "pronomoj",
+   "tiddler": "Gramatiko - Pronomoj - La malplena subjekto: it kaj there",
+   "titolo": "La malplena subjekto: it kaj there",
+   "nivelo": "A1",
+   "kontrasto": true,
+   "resumo": "Angla frazo preskaŭ ĉiam bezonas subjekton."
+  },
+  {
+   "id": "pronomoj/it-genro",
+   "temo": "pronomoj",
+   "tiddler": "Gramatiko - Pronomoj - It, he, she por bestoj kaj aĵoj",
+   "titolo": "It, he, she por bestoj kaj aĵoj",
+   "nivelo": "A2",
+   "kontrasto": false,
+   "resumo": "It rilatas al aĵoj, plantoj kaj bestoj, kies sekson oni ne konas aŭ ne gravas."
+  },
+  {
+   "id": "pronomoj/generalaj",
+   "temo": "pronomoj",
+   "tiddler": "Gramatiko - Pronomoj - Ĝeneralaj pronomoj: you, they, one = oni",
+   "titolo": "Ĝeneralaj pronomoj: you, they, one = oni",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "Esperanto havas oni."
+  },
+  {
+   "id": "pronomoj/one",
+   "temo": "pronomoj",
+   "tiddler": "Gramatiko - Pronomoj - One kiel anstataŭa vorto",
+   "titolo": "One kiel anstataŭa vorto",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "One (multenombro ones) anstataŭas kalkuleblan substantivon, por ne ripeti ĝin."
+  },
+  {
+   "id": "pronomoj/singular-they",
+   "temo": "pronomoj",
+   "tiddler": "Gramatiko - Pronomoj - They por unu persono",
+   "titolo": "They por unu persono",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": "They (them, their) ofte rilatas al unu persono, kies sekson oni ne scias aŭ ne volas nomi, precipe post someone, anyone, everyone, nobody, a person, a student."
+  },
+  {
+   "id": "pronomoj/demonstrativoj",
+   "temo": "pronomoj",
+   "tiddler": "Gramatiko - Pronomoj - Demonstrativoj kaj demandaj pronomoj",
+   "titolo": "Demonstrativoj kaj demandaj pronomoj",
+   "nivelo": "A1",
+   "kontrasto": false,
+   "resumo": "This/these (ĉi tiu, ĉi tio, ĉi tiuj) kaj that/those (tiu, tio, tiuj) funkcias kaj kiel determinantoj kaj kiel pronomoj; vidu Determinantoj."
+  },
+  {
+   "id": "pronomoj/malfortaj",
+   "temo": "pronomoj",
+   "tiddler": "Gramatiko - Pronomoj - Malfortaj formoj en parolado",
+   "titolo": "Malfortaj formoj en parolado",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": "En ordinara parolado la pronomoj estas senakcentaj kaj tre mallongaj:"
+  },
+  {
+   "id": "determinantoj/tabelvortoj",
+   "temo": "determinantoj",
+   "tiddler": "Gramatiko - Determinantoj kaj Kvantoroj - La tabelvortoj kaj iliaj anglaj respondoj",
+   "titolo": "La tabelvortoj kaj iliaj anglaj respondoj",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "La tabelo montras la ĉefajn respondojn."
+  },
+  {
+   "id": "determinantoj/this-that",
+   "temo": "determinantoj",
+   "tiddler": "Gramatiko - Determinantoj kaj Kvantoroj - This, that, these, those",
+   "titolo": "This, that, these, those",
+   "nivelo": "A1",
+   "kontrasto": true,
+   "resumo": "Malkiel Esperanto, la anglaj demonstrativoj akordiĝas en nombro:"
+  },
+  {
+   "id": "determinantoj/some-any",
+   "temo": "determinantoj",
+   "tiddler": "Gramatiko - Determinantoj kaj Kvantoroj - Some kaj any",
+   "titolo": "Some kaj any",
+   "nivelo": "A1",
+   "kontrasto": true,
+   "resumo": "Some kaj any signifas nedifinitan kvanton (Esperanto:"
+  },
+  {
+   "id": "determinantoj/no-none",
+   "temo": "determinantoj",
+   "tiddler": "Gramatiko - Determinantoj kaj Kvantoroj - No, none, not any",
+   "titolo": "No, none, not any",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "No antaŭ substantivo signifas neniu aŭ neniom da."
+  },
+  {
+   "id": "determinantoj/much-many",
+   "temo": "determinantoj",
+   "tiddler": "Gramatiko - Determinantoj kaj Kvantoroj - Much, many, a lot of",
+   "titolo": "Much, many, a lot of",
+   "nivelo": "A1",
+   "kontrasto": true,
+   "resumo": "Esperanto havas unu vorton:"
+  },
+  {
+   "id": "determinantoj/few-little",
+   "temo": "determinantoj",
+   "tiddler": "Gramatiko - Determinantoj kaj Kvantoroj - Few, a few, little, a little",
+   "titolo": "Few, a few, little, a little",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "Few (kalkulebla) kaj little (nekalkulebla) signifas malmulte."
+  },
+  {
+   "id": "determinantoj/all-every",
+   "temo": "determinantoj",
+   "tiddler": "Gramatiko - Determinantoj kaj Kvantoroj - All, every, each, whole",
+   "titolo": "All, every, each, whole",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "Esperanto havas ĉiu (unuopa) kaj ĉiuj (tuta grupo)."
+  },
+  {
+   "id": "determinantoj/both-either",
+   "temo": "determinantoj",
+   "tiddler": "Gramatiko - Determinantoj kaj Kvantoroj - Both, either, neither",
+   "titolo": "Both, either, neither",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "Ĉe du aferoj la angla havas apartajn vortojn:"
+  },
+  {
+   "id": "determinantoj/other",
+   "temo": "determinantoj",
+   "tiddler": "Gramatiko - Determinantoj kaj Kvantoroj - Other, another, the other, others",
+   "titolo": "Other, another, the other, others",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "Another estas skribata kiel unu vorto (an + other), kaj ne havas multenombron."
+  },
+  {
+   "id": "determinantoj/aliaj-kvantoroj",
+   "temo": "determinantoj",
+   "tiddler": "Gramatiko - Determinantoj kaj Kvantoroj - Most, more, enough, several",
+   "titolo": "Most, more, enough, several",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": ""
+  },
+  {
+   "id": "determinantoj/of",
+   "temo": "determinantoj",
+   "tiddler": "Gramatiko - Determinantoj kaj Kvantoroj - Of post kvantoroj",
+   "titolo": "Of post kvantoroj",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": "Kvantoro + of + difinita grupo (the, my, these, pronomo)."
+  },
+  {
+   "id": "adjektivoj/sen-akordo",
+   "temo": "adjektivoj",
+   "tiddler": "Gramatiko - Adjektivoj - Neniu akordo",
+   "titolo": "Neniu akordo",
+   "nivelo": "A1",
+   "kontrasto": true,
+   "resumo": "La adjektivo restas sama en ununombro kaj multenombro, kiel subjekto kaj kiel objekto:"
+  },
+  {
+   "id": "adjektivoj/loko",
+   "temo": "adjektivoj",
+   "tiddler": "Gramatiko - Adjektivoj - La loko de la adjektivo",
+   "titolo": "La loko de la adjektivo",
+   "nivelo": "A1",
+   "kontrasto": true,
+   "resumo": "La adjektivo staras antaŭ la substantivo (a big house) aŭ post verbo kiel be, become, seem, look, feel, get (The house is big)."
+  },
+  {
+   "id": "adjektivoj/komparo",
+   "temo": "adjektivoj",
+   "tiddler": "Gramatiko - Adjektivoj - La komparo: -er, -est kaj more, most",
+   "titolo": "La komparo: -er, -est kaj more, most",
+   "nivelo": "A2",
+   "kontrasto": false,
+   "resumo": "Esperanto komparas per pli kaj plej:"
+  },
+  {
+   "id": "adjektivoj/neregulaj",
+   "temo": "adjektivoj",
+   "tiddler": "Gramatiko - Adjektivoj - Neregulaj komparoj",
+   "titolo": "Neregulaj komparoj",
+   "nivelo": "A2",
+   "kontrasto": false,
+   "resumo": "Further signifas ankaŭ plia, ekstra:"
+  },
+  {
+   "id": "adjektivoj/as-as",
+   "temo": "adjektivoj",
+   "tiddler": "Gramatiko - Adjektivoj - Egaleco: as... as",
+   "titolo": "Egaleco: as... as",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "Esperanto:"
+  },
+  {
+   "id": "adjektivoj/ju-des",
+   "temo": "adjektivoj",
+   "tiddler": "Gramatiko - Adjektivoj - The... the, kaj pli kaj pli",
+   "titolo": "The... the, kaj pli kaj pli",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "Esperanto:"
+  },
+  {
+   "id": "adjektivoj/ordo",
+   "temo": "adjektivoj",
+   "tiddler": "Gramatiko - Adjektivoj - La ordo de pluraj adjektivoj",
+   "titolo": "La ordo de pluraj adjektivoj",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "Kiam pluraj adjektivoj staras antaŭ substantivo, la angla havas fiksan ordon, kiun denaskaj parolantoj sentas sen pensi."
+  },
+  {
+   "id": "adjektivoj/ed-ing",
+   "temo": "adjektivoj",
+   "tiddler": "Gramatiko - Adjektivoj - -ed kaj -ing: bored kaj boring",
+   "titolo": "-ed kaj -ing: bored kaj boring",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "Multaj adjektivoj ekzistas en du formoj:"
+  },
+  {
+   "id": "adjektivoj/substantivigo",
+   "temo": "adjektivoj",
+   "tiddler": "Gramatiko - Adjektivoj - Adjektivoj kiel substantivoj",
+   "titolo": "Adjektivoj kiel substantivoj",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "Esperanto facile substantivigas:"
+  },
+  {
+   "id": "adjektivoj/komplemento",
+   "temo": "adjektivoj",
+   "tiddler": "Gramatiko - Adjektivoj - Adjektivo + prepozicio kaj + infinitivo",
+   "titolo": "Adjektivo + prepozicio kaj + infinitivo",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": "Multaj adjektivoj havas fiksitan prepozicion (vidu Prepozicioj):"
+  },
+  {
+   "id": "adjektivoj/grado",
+   "temo": "adjektivoj",
+   "tiddler": "Gramatiko - Adjektivoj - Gradigeblaj kaj negradigeblaj adjektivoj",
+   "titolo": "Gradigeblaj kaj negradigeblaj adjektivoj",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Ordinaraj adjektivoj (big, cold, good) estas gradigeblaj:"
+  },
+  {
+   "id": "adverboj/ly",
+   "temo": "adverboj",
+   "tiddler": "Gramatiko - Adverboj - Formado per -ly",
+   "titolo": "Formado per -ly",
+   "nivelo": "A2",
+   "kontrasto": false,
+   "resumo": "La plej multaj adverboj de maniero venas de adjektivo + -ly:"
+  },
+  {
+   "id": "adverboj/adjektivo-adverbo",
+   "temo": "adverboj",
+   "tiddler": "Gramatiko - Adverboj - Adjektivo aŭ adverbo?",
+   "titolo": "Adjektivo aŭ adverbo?",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "La adjektivo priskribas substantivon; la adverbo priskribas verbon, adjektivon, alian adverbon aŭ la tutan frazon:"
+  },
+  {
+   "id": "adverboj/sen-ly",
+   "temo": "adverboj",
+   "tiddler": "Gramatiko - Adverboj - Adverboj sen -ly",
+   "titolo": "Adverboj sen -ly",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "Kelkaj oftaj adverboj havas la saman formon kiel la adjektivo:"
+  },
+  {
+   "id": "adverboj/loko",
+   "temo": "adverboj",
+   "tiddler": "Gramatiko - Adverboj - La loko de la adverbo",
+   "titolo": "La loko de la adverbo",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "La plej grava regulo:"
+  },
+  {
+   "id": "adverboj/ofteco",
+   "temo": "adverboj",
+   "tiddler": "Gramatiko - Adverboj - Adverboj de ofteco",
+   "titolo": "Adverboj de ofteco",
+   "nivelo": "A1",
+   "kontrasto": false,
+   "resumo": "Ili staras en la meza loko (antaŭ la ĉefverbo, post be)."
+  },
+  {
+   "id": "adverboj/grado",
+   "temo": "adverboj",
+   "tiddler": "Gramatiko - Adverboj - Grado: very, too, enough, quite, rather",
+   "titolo": "Grado: very, too, enough, quite, rather",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "Too signifas tro (negativa), ne tre:"
+  },
+  {
+   "id": "adverboj/komparo",
+   "temo": "adverboj",
+   "tiddler": "Gramatiko - Adverboj - La komparo de adverboj",
+   "titolo": "La komparo de adverboj",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": "Adverboj je -ly komparas per more kaj most; la adverboj sen -ly per -er, -est:"
+  },
+  {
+   "id": "adverboj/frazaj",
+   "temo": "adverboj",
+   "tiddler": "Gramatiko - Adverboj - Frazaj adverboj kaj ligaj adverboj",
+   "titolo": "Frazaj adverboj kaj ligaj adverboj",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Kelkaj adverboj komentas la tutan frazon, ofte komence kun komo:"
+  },
+  {
+   "id": "adverboj/loko-direkto",
+   "temo": "adverboj",
+   "tiddler": "Gramatiko - Adverboj - Adverboj de loko kaj direkto",
+   "titolo": "Adverboj de loko kaj direkto",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "Esperanto montras direkton per -n ĉe adverboj:"
+  },
+  {
+   "id": "numeraloj/bazaj-nombroj",
+   "temo": "numeraloj",
+   "tiddler": "Gramatiko - Numeraloj - Bazaj nombroj 0–100",
+   "titolo": "Bazaj nombroj 0–100",
+   "nivelo": "A0",
+   "kontrasto": false,
+   "resumo": "Rimarku:"
+  },
+  {
+   "id": "numeraloj/grandaj-nombroj",
+   "temo": "numeraloj",
+   "tiddler": "Gramatiko - Numeraloj - Grandaj nombroj",
+   "titolo": "Grandaj nombroj",
+   "nivelo": "A1",
+   "kontrasto": true,
+   "resumo": "Tri gravaj reguloj:"
+  },
+  {
+   "id": "numeraloj/ordaj",
+   "temo": "numeraloj",
+   "tiddler": "Gramatiko - Numeraloj - Ordaj numeraloj",
+   "titolo": "Ordaj numeraloj",
+   "nivelo": "A1",
+   "kontrasto": false,
+   "resumo": "Esperanto simple aldonas -a:"
+  },
+  {
+   "id": "numeraloj/frakcioj",
+   "temo": "numeraloj",
+   "tiddler": "Gramatiko - Numeraloj - Frakcioj, decimaloj kaj procentoj",
+   "titolo": "Frakcioj, decimaloj kaj procentoj",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "Frakcioj:"
+  },
+  {
+   "id": "numeraloj/datoj",
+   "temo": "numeraloj",
+   "tiddler": "Gramatiko - Numeraloj - Datoj",
+   "titolo": "Datoj",
+   "nivelo": "A1",
+   "kontrasto": true,
+   "resumo": "Monatoj kaj tagoj estas skribataj per majusklo en la angla (vidu Majuskloj):"
+  },
+  {
+   "id": "numeraloj/jaroj",
+   "temo": "numeraloj",
+   "tiddler": "Gramatiko - Numeraloj - Jaroj kaj jardekoj",
+   "titolo": "Jaroj kaj jardekoj",
+   "nivelo": "A2",
+   "kontrasto": false,
+   "resumo": "Jarojn oni kutime legas en du partoj po du ciferoj:"
+  },
+  {
+   "id": "numeraloj/horoj",
+   "temo": "numeraloj",
+   "tiddler": "Gramatiko - Numeraloj - Horoj",
+   "titolo": "Horoj",
+   "nivelo": "A1",
+   "kontrasto": true,
+   "resumo": "Esperanto demandas Kioma horo estas?"
+  },
+  {
+   "id": "numeraloj/mono-mezuroj",
+   "temo": "numeraloj",
+   "tiddler": "Gramatiko - Numeraloj - Mono, mezuroj kaj telefonnumeroj",
+   "titolo": "Mono, mezuroj kaj telefonnumeroj",
+   "nivelo": "A2",
+   "kontrasto": false,
+   "resumo": "Mono:"
+  },
+  {
+   "id": "numeraloj/nombroj-en-frazoj",
+   "temo": "numeraloj",
+   "tiddler": "Gramatiko - Numeraloj - Nombroj en frazoj",
+   "titolo": "Nombroj en frazoj",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": "Ciferoj aŭ vortoj?"
+  },
+  {
+   "id": "verboj/formoj",
+   "temo": "verboj",
+   "tiddler": "Gramatiko - Verboj - La kvin formoj de la verbo",
+   "titolo": "La kvin formoj de la verbo",
+   "nivelo": "A1",
+   "kontrasto": false,
+   "resumo": "Ĉiu angla verbo (krom be kaj la modalaj verboj) havas ne pli ol kvin formojn:"
+  },
+  {
+   "id": "verboj/be",
+   "temo": "verboj",
+   "tiddler": "Gramatiko - Verboj - La verbo be",
+   "titolo": "La verbo be",
+   "nivelo": "A0",
+   "kontrasto": false,
+   "resumo": "Be (esti) estas la plej neregula verbo de la angla."
+  },
+  {
+   "id": "verboj/have-do",
+   "temo": "verboj",
+   "tiddler": "Gramatiko - Verboj - La verboj have kaj do",
+   "titolo": "La verboj have kaj do",
+   "nivelo": "A1",
+   "kontrasto": false,
+   "resumo": "Have (havi) havas la formojn have, has, had, having."
+  },
+  {
+   "id": "verboj/tempo-aspekto",
+   "temo": "verboj",
+   "tiddler": "Gramatiko - Verboj - Tempo kaj aspekto: la dek du formoj",
+   "titolo": "Tempo kaj aspekto: la dek du formoj",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "La angla kombinas tri tempojn kun du aspektoj (progresiva kaj perfekta), kiuj ankaŭ povas kuniĝi."
+  },
+  {
+   "id": "verboj/helpverboj",
+   "temo": "verboj",
+   "tiddler": "Gramatiko - Verboj - Helpverbo kaj ĉefverbo",
+   "titolo": "Helpverbo kaj ĉefverbo",
+   "nivelo": "A2",
+   "kontrasto": false,
+   "resumo": "En ĉiu angla verba grupo estas unu ĉefverbo kaj nul aŭ pluraj helpverboj."
+  },
+  {
+   "id": "verboj/imperativo",
+   "temo": "verboj",
+   "tiddler": "Gramatiko - Verboj - La imperativo kaj let's",
+   "titolo": "La imperativo kaj let's",
+   "nivelo": "A1",
+   "kontrasto": true,
+   "resumo": "La angla imperativo estas simple la baza formo, sen subjekto:"
+  },
+  {
+   "id": "verboj/stato-ago",
+   "temo": "verboj",
+   "tiddler": "Gramatiko - Verboj - Verboj de stato kaj verboj de ago",
+   "titolo": "Verboj de stato kaj verboj de ago",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "La angla distingas du grupojn de verboj:"
+  },
+  {
+   "id": "verboj/transitiveco",
+   "temo": "verboj",
+   "tiddler": "Gramatiko - Verboj - Transitivaj kaj netransitivaj verboj",
+   "titolo": "Transitivaj kaj netransitivaj verboj",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "Esperanto montras per sufiksoj, ĉu verbo havas objekton:"
+  },
+  {
+   "id": "prezenco/simpla-formo",
+   "temo": "prezenco",
+   "tiddler": "Gramatiko - Verboj - Prezenco - Formo de la simpla prezenco",
+   "titolo": "Formo de la simpla prezenco",
+   "nivelo": "A1",
+   "kontrasto": false,
+   "resumo": "La simpla prezenco estas la baza formo de la verbo."
+  },
+  {
+   "id": "prezenco/s-prononco",
+   "temo": "prezenco",
+   "tiddler": "Gramatiko - Verboj - Prezenco - Prononco de la -s",
+   "titolo": "Prononco de la -s",
+   "nivelo": "A2",
+   "kontrasto": false,
+   "resumo": "La finaĵo -s (kaj -es) havas tri prononcojn, laŭ la lasta sono de la verbo."
+  },
+  {
+   "id": "prezenco/simpla-uzo",
+   "temo": "prezenco",
+   "tiddler": "Gramatiko - Verboj - Prezenco - Kiam la simpla prezenco",
+   "titolo": "Kiam la simpla prezenco",
+   "nivelo": "A1",
+   "kontrasto": true,
+   "resumo": "La simpla prezenco parolas pri aferoj, kiuj validas ĝenerale, ne nur nun:"
+  },
+  {
+   "id": "prezenco/progresiva-formo",
+   "temo": "prezenco",
+   "tiddler": "Gramatiko - Verboj - Prezenco - Formo de la progresiva prezenco",
+   "titolo": "Formo de la progresiva prezenco",
+   "nivelo": "A1",
+   "kontrasto": false,
+   "resumo": "La progresiva prezenco konsistas el am / is / are kaj la -ing-formo:"
+  },
+  {
+   "id": "prezenco/progresiva-uzo",
+   "temo": "prezenco",
+   "tiddler": "Gramatiko - Verboj - Prezenco - Kiam la progresiva prezenco",
+   "titolo": "Kiam la progresiva prezenco",
+   "nivelo": "A1",
+   "kontrasto": true,
+   "resumo": "1."
+  },
+  {
+   "id": "prezenco/simpla-aux-progresiva",
+   "temo": "prezenco",
+   "tiddler": "Gramatiko - Verboj - Prezenco - Simpla aŭ progresiva?",
+   "titolo": "Simpla aŭ progresiva?",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "Esperanto diras mi laboras en ambaŭ kazoj; la angla devigas elekti."
+  },
+  {
+   "id": "prezenco/futuro",
+   "temo": "prezenco",
+   "tiddler": "Gramatiko - Verboj - Prezenco - La prezenco por la futuro",
+   "titolo": "La prezenco por la futuro",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "Ambaŭ prezencoj povas paroli pri la futuro, kun malsama nuanco:"
+  },
+  {
+   "id": "prezenco/tempaj-subfrazoj",
+   "temo": "prezenco",
+   "tiddler": "Gramatiko - Verboj - Prezenco - Prezenco post when, if, until",
+   "titolo": "Prezenco post when, if, until",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "En subfrazoj de tempo kaj kondiĉo pri la futuro (post when, if, as soon as, before, after, until, once, unless), la angla uzas la prezencon, ne will."
+  },
+  {
+   "id": "prezenco/aliaj-uzoj",
+   "temo": "prezenco",
+   "tiddler": "Gramatiko - Verboj - Prezenco - Aliaj uzoj de la simpla prezenco",
+   "titolo": "Aliaj uzoj de la simpla prezenco",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Rakonta prezenco."
+  },
+  {
+   "id": "pasinteco/simpla-formo",
+   "temo": "pasinteco",
+   "tiddler": "Gramatiko - Verboj - Pasinteco - Formo de la simpla pasinteco",
+   "titolo": "Formo de la simpla pasinteco",
+   "nivelo": "A1",
+   "kontrasto": false,
+   "resumo": "Regulaj verboj ricevas -ed:"
+  },
+  {
+   "id": "pasinteco/ed-prononco",
+   "temo": "pasinteco",
+   "tiddler": "Gramatiko - Verboj - Pasinteco - Prononco de -ed",
+   "titolo": "Prononco de -ed",
+   "nivelo": "A2",
+   "kontrasto": false,
+   "resumo": "La finaĵo -ed havas tri prononcojn."
+  },
+  {
+   "id": "pasinteco/simpla-uzo",
+   "temo": "pasinteco",
+   "tiddler": "Gramatiko - Verboj - Pasinteco - Kiam la simpla pasinteco",
+   "titolo": "Kiam la simpla pasinteco",
+   "nivelo": "A1",
+   "kontrasto": false,
+   "resumo": "La simpla pasinteco parolas pri finitaj agoj kaj statoj en finita tempo:"
+  },
+  {
+   "id": "pasinteco/progresiva",
+   "temo": "pasinteco",
+   "tiddler": "Gramatiko - Verboj - Pasinteco - Formo kaj uzo de la progresiva pasinteco",
+   "titolo": "Formo kaj uzo de la progresiva pasinteco",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "La progresiva pasinteco estas was / were + -ing:"
+  },
+  {
+   "id": "pasinteco/used-to",
+   "temo": "pasinteco",
+   "tiddler": "Gramatiko - Verboj - Pasinteco - Pasintaj kutimoj: used to",
+   "titolo": "Pasintaj kutimoj: used to",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "Used to + baza formo parolas pri kutimoj kaj statoj en la pasinteco, kiuj ne plu validas."
+  },
+  {
+   "id": "pasinteco/would",
+   "temo": "pasinteco",
+   "tiddler": "Gramatiko - Verboj - Pasinteco - Pasintaj kutimoj: would",
+   "titolo": "Pasintaj kutimoj: would",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": "Would + baza formo ankaŭ povas esprimi ripetatajn agojn en la pasinteco, precipe en rakontoj kaj memoroj."
+  },
+  {
+   "id": "pasinteco/futuro-en-pasinteco",
+   "temo": "pasinteco",
+   "tiddler": "Gramatiko - Verboj - Pasinteco - La futuro en la pasinteco: was going to",
+   "titolo": "La futuro en la pasinteco: was going to",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "Por paroli pri planoj aŭ atendoj, kiujn oni havis en la pasinteco, la angla uzas la pasintajn formojn de la futuraj esprimoj:"
+  },
+  {
+   "id": "pasinteco/nereala",
+   "temo": "pasinteco",
+   "tiddler": "Gramatiko - Verboj - Pasinteco - La pasinteco por nereala nuno",
+   "titolo": "La pasinteco por nereala nuno",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "La angla uzas pasintajn formojn ankaŭ por aferoj, kiuj ne estas veraj nun:"
+  },
   {
    "id": "perfekto/formo",
    "temo": "perfekto",
@@ -55,8 +1821,8 @@
   {
    "id": "perfekto/since-for",
    "temo": "perfekto",
-   "tiddler": "Gramatiko - Verboj - Perfekto - Daŭro ĝis nun: *since* kaj *for*",
-   "titolo": "Daŭro ĝis nun: *since* kaj *for*",
+   "tiddler": "Gramatiko - Verboj - Perfekto - Daŭro ĝis nun: since kaj for",
+   "titolo": "Daŭro ĝis nun: since kaj for",
    "nivelo": "A2",
    "kontrasto": true,
    "resumo": "Kiam io komenciĝis antaŭe kaj daŭras ĝis nun, Esperanto uzas la prezencon:"
@@ -64,8 +1830,8 @@
   {
    "id": "perfekto/adverboj",
    "temo": "perfekto",
-   "tiddler": "Gramatiko - Verboj - Perfekto - *Ever*, *never*, *already*, *yet*, *just*, *still*",
-   "titolo": "*Ever*, *never*, *already*, *yet*, *just*, *still*",
+   "tiddler": "Gramatiko - Verboj - Perfekto - Ever, never, already, yet, just, still",
+   "titolo": "Ever, never, already, yet, just, still",
    "nivelo": "A2",
    "kontrasto": false,
    "resumo": "Ĉi tiuj adverboj ofte akompanas la perfekton."
@@ -73,8 +1839,8 @@
   {
    "id": "perfekto/been-gone",
    "temo": "perfekto",
-   "tiddler": "Gramatiko - Verboj - Perfekto - *Been* kaj *gone*",
-   "titolo": "*Been* kaj *gone*",
+   "tiddler": "Gramatiko - Verboj - Perfekto - Been kaj gone",
+   "titolo": "Been kaj gone",
    "nivelo": "B1",
    "kontrasto": false,
    "resumo": "La verbo go havas du perfektajn formojn kun malsama signifo:"
@@ -82,8 +1848,8 @@
   {
    "id": "perfekto/progresiva",
    "temo": "perfekto",
-   "tiddler": "Gramatiko - Verboj - Perfekto - La perfekta progresiva prezenco (*have been* + *-ing*)",
-   "titolo": "La perfekta progresiva prezenco (*have been* + *-ing*)",
+   "tiddler": "Gramatiko - Verboj - Perfekto - La perfekta progresiva prezenco (have been + -ing)",
+   "titolo": "La perfekta progresiva prezenco (have been + -ing)",
    "nivelo": "B1",
    "kontrasto": true,
    "resumo": "Kombinu la perfekton kun la progresiva aspekto (vidu Prezenco) kaj vi ricevas have been working:"
@@ -91,8 +1857,8 @@
   {
    "id": "perfekto/pasinteco",
    "temo": "perfekto",
-   "tiddler": "Gramatiko - Verboj - Perfekto - La perfekta pasinteco (*had* + participo)",
-   "titolo": "La perfekta pasinteco (*had* + participo)",
+   "tiddler": "Gramatiko - Verboj - Perfekto - La perfekta pasinteco (had + participo)",
+   "titolo": "La perfekta pasinteco (had + participo)",
    "nivelo": "B1",
    "kontrasto": true,
    "resumo": "La perfekta pasinteco (past perfect) estas had + -ed-participo, por ĉiuj personoj:"
@@ -100,8 +1866,8 @@
   {
    "id": "perfekto/pasinteco-progresiva",
    "temo": "perfekto",
-   "tiddler": "Gramatiko - Verboj - Perfekto - La perfekta progresiva pasinteco (*had been* + *-ing*)",
-   "titolo": "La perfekta progresiva pasinteco (*had been* + *-ing*)",
+   "tiddler": "Gramatiko - Verboj - Perfekto - La perfekta progresiva pasinteco (had been + -ing)",
+   "titolo": "La perfekta progresiva pasinteco (had been + -ing)",
    "nivelo": "B2",
    "kontrasto": false,
    "resumo": "Same kiel la perfekta progresiva prezenco, sed el pasinta vidpunkto:"
@@ -109,8 +1875,8 @@
   {
    "id": "perfekto/futuro",
    "temo": "perfekto",
-   "tiddler": "Gramatiko - Verboj - Perfekto - La perfekta futuro (*will have* + participo)",
-   "titolo": "La perfekta futuro (*will have* + participo)",
+   "tiddler": "Gramatiko - Verboj - Perfekto - La perfekta futuro (will have + participo)",
+   "titolo": "La perfekta futuro (will have + participo)",
    "nivelo": "B1",
    "kontrasto": false,
    "resumo": "La perfekta futuro rigardas malantaŭen el momento en la futuro:"
@@ -118,8 +1884,8 @@
   {
    "id": "perfekto/infinitivo",
    "temo": "perfekto",
-   "tiddler": "Gramatiko - Verboj - Perfekto - Perfekta infinitivo kaj *-ing*-formo",
-   "titolo": "Perfekta infinitivo kaj *-ing*-formo",
+   "tiddler": "Gramatiko - Verboj - Perfekto - Perfekta infinitivo kaj -ing-formo",
+   "titolo": "Perfekta infinitivo kaj -ing-formo",
    "nivelo": "B2",
    "kontrasto": false,
    "resumo": "La perfekto ekzistas ankaŭ ekster la tempoj:"
@@ -127,8 +1893,8 @@
   {
    "id": "perfekto/unua-fojo",
    "temo": "perfekto",
-   "tiddler": "Gramatiko - Verboj - Perfekto - *It's the first time...*",
-   "titolo": "*It's the first time...*",
+   "tiddler": "Gramatiko - Verboj - Perfekto - It's the first time...",
+   "titolo": "It's the first time...",
    "nivelo": "B2",
    "kontrasto": true,
    "resumo": "Post It's the first (second, third...) time kaj It's the best/worst..."
@@ -150,6 +1916,1878 @@
    "nivelo": "B1",
    "kontrasto": true,
    "resumo": ""
+  },
+  {
+   "id": "futuro/will-formo",
+   "temo": "futuro",
+   "tiddler": "Gramatiko - Verboj - Futuro - Will: formo",
+   "titolo": "Will: formo",
+   "nivelo": "A1",
+   "kontrasto": false,
+   "resumo": "Will estas modala verbo:"
+  },
+  {
+   "id": "futuro/will-uzo",
+   "temo": "futuro",
+   "tiddler": "Gramatiko - Verboj - Futuro - Will: uzo",
+   "titolo": "Will: uzo",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "Will estas la plej neŭtrala futuro."
+  },
+  {
+   "id": "futuro/going-to",
+   "temo": "futuro",
+   "tiddler": "Gramatiko - Verboj - Futuro - Be going to",
+   "titolo": "Be going to",
+   "nivelo": "A1",
+   "kontrasto": true,
+   "resumo": "Am / is / are going to + baza formo esprimas:"
+  },
+  {
+   "id": "futuro/prezenco",
+   "temo": "futuro",
+   "tiddler": "Gramatiko - Verboj - Futuro - Progresiva kaj simpla prezenco por la futuro",
+   "titolo": "Progresiva kaj simpla prezenco por la futuro",
+   "nivelo": "A2",
+   "kontrasto": false,
+   "resumo": "La progresiva prezenco estas la normala formo por personaj aranĝoj:"
+  },
+  {
+   "id": "futuro/progresiva",
+   "temo": "futuro",
+   "tiddler": "Gramatiko - Verboj - Futuro - La progresiva futuro (will be + -ing)",
+   "titolo": "La progresiva futuro (will be + -ing)",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": "Will be + -ing esprimas:"
+  },
+  {
+   "id": "futuro/perfekta",
+   "temo": "futuro",
+   "tiddler": "Gramatiko - Verboj - Futuro - La perfekta futuro",
+   "titolo": "La perfekta futuro",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": "Will have + participo:"
+  },
+  {
+   "id": "futuro/subfrazoj",
+   "temo": "futuro",
+   "tiddler": "Gramatiko - Verboj - Futuro - Neniu will post if kaj when",
+   "titolo": "Neniu will post if kaj when",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "En subfrazoj de tempo kaj kondiĉo (post if, when, as soon as, before, after, until, unless, once, while, in case, by the time), la angla uzas la prezencon por la futuro."
+  },
+  {
+   "id": "futuro/about-to",
+   "temo": "futuro",
+   "tiddler": "Gramatiko - Verboj - Futuro - Be about to, be to, be due to",
+   "titolo": "Be about to, be to, be due to",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": "Be about to + baza formo:"
+  },
+  {
+   "id": "futuro/shall",
+   "temo": "futuro",
+   "tiddler": "Gramatiko - Verboj - Futuro - Shall",
+   "titolo": "Shall",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": "Shall estis en malnova brita gramatiko la futuro por I kaj we (I shall go)."
+  },
+  {
+   "id": "futuro/elekto",
+   "temo": "futuro",
+   "tiddler": "Gramatiko - Verboj - Futuro - Kiun formon elekti?",
+   "titolo": "Kiun formon elekti?",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "Resumo por la tradukado de -os:"
+  },
+  {
+   "id": "modalaj-verboj/formo",
+   "temo": "modalaj-verboj",
+   "tiddler": "Gramatiko - Verboj - Modalaj Verboj - Formo: la reguloj de ĉiuj modalaj verboj",
+   "titolo": "Formo: la reguloj de ĉiuj modalaj verboj",
+   "nivelo": "A1",
+   "kontrasto": true,
+   "resumo": "La modalaj verboj (can, could, may, might, must, shall, should, will, would) havas kvin komunajn ecojn:"
+  },
+  {
+   "id": "modalaj-verboj/kapablo",
+   "temo": "modalaj-verboj",
+   "tiddler": "Gramatiko - Verboj - Modalaj Verboj - Kapablo: can, could, be able to",
+   "titolo": "Kapablo: can, could, be able to",
+   "nivelo": "A1",
+   "kontrasto": false,
+   "resumo": "Can esprimas kapablon en la prezenco; could en la pasinteco (ĝenerala kapablo)."
+  },
+  {
+   "id": "modalaj-verboj/permeso",
+   "temo": "modalaj-verboj",
+   "tiddler": "Gramatiko - Verboj - Modalaj Verboj - Permeso: can, could, may, be allowed to",
+   "titolo": "Permeso: can, could, may, be allowed to",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "Por peti kaj doni permeson:"
+  },
+  {
+   "id": "modalaj-verboj/devo",
+   "temo": "modalaj-verboj",
+   "tiddler": "Gramatiko - Verboj - Modalaj Verboj - Devo: must kaj have to",
+   "titolo": "Devo: must kaj have to",
+   "nivelo": "A2",
+   "kontrasto": false,
+   "resumo": "Ambaŭ esprimas devon (devi), kun iom malsama nuanco, precipe en brita angla:"
+  },
+  {
+   "id": "modalaj-verboj/mustnt",
+   "temo": "modalaj-verboj",
+   "tiddler": "Gramatiko - Verboj - Modalaj Verboj - Mustn't kaj don't have to",
+   "titolo": "Mustn't kaj don't have to",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "Ĉi tio estas la plej grava kaptilo ĉe la modalaj verboj por esperantistoj."
+  },
+  {
+   "id": "modalaj-verboj/konsilo",
+   "temo": "modalaj-verboj",
+   "tiddler": "Gramatiko - Verboj - Modalaj Verboj - Konsilo: should, ought to, had better",
+   "titolo": "Konsilo: should, ought to, had better",
+   "nivelo": "A2",
+   "kontrasto": false,
+   "resumo": "Should + baza formo:"
+  },
+  {
+   "id": "modalaj-verboj/ebleco",
+   "temo": "modalaj-verboj",
+   "tiddler": "Gramatiko - Verboj - Modalaj Verboj - Ebleco: may, might, could",
+   "titolo": "Ebleco: may, might, could",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "Por diri, ke io eble estas vera aŭ okazos, la angla uzas modalan verbon, kie Esperanto uzas la adverbon eble:"
+  },
+  {
+   "id": "modalaj-verboj/konkludo",
+   "temo": "modalaj-verboj",
+   "tiddler": "Gramatiko - Verboj - Modalaj Verboj - Konkludo: must, can't, should",
+   "titolo": "Konkludo: must, can't, should",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "Kiam oni konkludas el pruvoj, ke io certe estas aŭ certe ne estas vera:"
+  },
+  {
+   "id": "modalaj-verboj/modalo-have",
+   "temo": "modalaj-verboj",
+   "tiddler": "Gramatiko - Verboj - Modalaj Verboj - Modalo + have + participo",
+   "titolo": "Modalo + have + participo",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "La modalaj verboj ne havas pasintecon (krom could en kelkaj sencoj)."
+  },
+  {
+   "id": "modalaj-verboj/will-would",
+   "temo": "modalaj-verboj",
+   "tiddler": "Gramatiko - Verboj - Modalaj Verboj - Will kaj would",
+   "titolo": "Will kaj would",
+   "nivelo": "A2",
+   "kontrasto": false,
+   "resumo": "Will estas la ĉefa futuro (vidu Futuro)."
+  },
+  {
+   "id": "modalaj-verboj/need-dare",
+   "temo": "modalaj-verboj",
+   "tiddler": "Gramatiko - Verboj - Modalaj Verboj - Need kaj dare",
+   "titolo": "Need kaj dare",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Need kaj dare povas esti aŭ ordinaraj verboj aŭ modalaj verboj."
+  },
+  {
+   "id": "modalaj-verboj/superrigardo",
+   "temo": "modalaj-verboj",
+   "tiddler": "Gramatiko - Verboj - Modalaj Verboj - Superrigardo de la modalaj verboj",
+   "titolo": "Superrigardo de la modalaj verboj",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": ""
+  },
+  {
+   "id": "pasivo/formo",
+   "temo": "pasivo",
+   "tiddler": "Gramatiko - Pasiva Voĉo - Formo de la pasivo",
+   "titolo": "Formo de la pasivo",
+   "nivelo": "A2",
+   "kontrasto": false,
+   "resumo": "Pasivo = la ĝusta formo de be + la -ed-participo de la ĉefverbo."
+  },
+  {
+   "id": "pasivo/esperanto",
+   "temo": "pasivo",
+   "tiddler": "Gramatiko - Pasiva Voĉo - Esperantaj participoj kaj la angla pasivo",
+   "titolo": "Esperantaj participoj kaj la angla pasivo",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "En Esperanto la participo mem montras, ĉu la ago daŭras (-ata), estas finita (-ita) aŭ venos (-ota)."
+  },
+  {
+   "id": "pasivo/by",
+   "temo": "pasivo",
+   "tiddler": "Gramatiko - Pasiva Voĉo - La aganto: by",
+   "titolo": "La aganto: by",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "Se oni volas nomi la aganton, oni uzas by."
+  },
+  {
+   "id": "pasivo/uzo",
+   "temo": "pasivo",
+   "tiddler": "Gramatiko - Pasiva Voĉo - Kiam uzi la pasivon",
+   "titolo": "Kiam uzi la pasivon",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "La angla uzas la pasivon:"
+  },
+  {
+   "id": "pasivo/du-objektoj",
+   "temo": "pasivo",
+   "tiddler": "Gramatiko - Pasiva Voĉo - Pasivo kun du objektoj",
+   "titolo": "Pasivo kun du objektoj",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "Verboj kiel give, send, show, tell, offer, teach, pay, promise havas du objektojn:"
+  },
+  {
+   "id": "pasivo/prepozicio",
+   "temo": "pasivo",
+   "tiddler": "Gramatiko - Pasiva Voĉo - Pasivo kun prepozicio",
+   "titolo": "Pasivo kun prepozicio",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "Kiam la verbo havas prepozician objekton (look after, talk about, laugh at, deal with, rely on), la prepozicio restas ĉe la verbo en la pasivo, kaj staras fine:"
+  },
+  {
+   "id": "pasivo/is-said",
+   "temo": "pasivo",
+   "tiddler": "Gramatiko - Pasiva Voĉo - It is said that... kaj He is said to...",
+   "titolo": "It is said that... kaj He is said to...",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Kun verboj de diro kaj penso (say, think, believe, know, expect, report, consider, suppose) la angla havas du pasivajn strukturojn, tre oftajn en novaĵoj kaj formala skribado:"
+  },
+  {
+   "id": "pasivo/get",
+   "temo": "pasivo",
+   "tiddler": "Gramatiko - Pasiva Voĉo - Get kiel pasiva helpverbo",
+   "titolo": "Get kiel pasiva helpverbo",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": "En neformala parolado get + participo ofte anstataŭas be, precipe por okazaĵoj (ofte neatenditaj aŭ malagrablaj) kaj por ŝanĝoj:"
+  },
+  {
+   "id": "pasivo/have-done",
+   "temo": "pasivo",
+   "tiddler": "Gramatiko - Pasiva Voĉo - Have something done",
+   "titolo": "Have something done",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "Have + objekto + participo signifas, ke oni lasas alian homon fari ion por si (ofte kontraŭ pago)."
+  },
+  {
+   "id": "kondicionaloj/nula",
+   "temo": "kondicionaloj",
+   "tiddler": "Gramatiko - Kondiĉaj Frazoj - La nula kondicionalo: ĝeneralaj veroj",
+   "titolo": "La nula kondicionalo: ĝeneralaj veroj",
+   "nivelo": "A2",
+   "kontrasto": false,
+   "resumo": "If + prezenco, prezenco."
+  },
+  {
+   "id": "kondicionaloj/unua",
+   "temo": "kondicionaloj",
+   "tiddler": "Gramatiko - Kondiĉaj Frazoj - La unua kondicionalo: reala futuro",
+   "titolo": "La unua kondicionalo: reala futuro",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "If + prezenco, will + baza formo."
+  },
+  {
+   "id": "kondicionaloj/dua",
+   "temo": "kondicionaloj",
+   "tiddler": "Gramatiko - Kondiĉaj Frazoj - La dua kondicionalo: nereala nun, malprobabla futuro",
+   "titolo": "La dua kondicionalo: nereala nun, malprobabla futuro",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "If + pasinteco, would + baza formo."
+  },
+  {
+   "id": "kondicionaloj/were",
+   "temo": "kondicionaloj",
+   "tiddler": "Gramatiko - Kondiĉaj Frazoj - If I were",
+   "titolo": "If I were",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": "En la dua kondicionalo oni povas uzi were por ĉiuj personoj, ankaŭ por I, he, she, it."
+  },
+  {
+   "id": "kondicionaloj/tria",
+   "temo": "kondicionaloj",
+   "tiddler": "Gramatiko - Kondiĉaj Frazoj - La tria kondicionalo: nereala pasinteco",
+   "titolo": "La tria kondicionalo: nereala pasinteco",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "If + perfekta pasinteco, would have + participo."
+  },
+  {
+   "id": "kondicionaloj/miksitaj",
+   "temo": "kondicionaloj",
+   "tiddler": "Gramatiko - Kondiĉaj Frazoj - Miksitaj kondicionaloj",
+   "titolo": "Miksitaj kondicionaloj",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Kiam la kondiĉo kaj la rezulto rilatas al malsamaj tempoj, oni kombinas la formojn:"
+  },
+  {
+   "id": "kondicionaloj/konjunkcioj",
+   "temo": "kondicionaloj",
+   "tiddler": "Gramatiko - Kondiĉaj Frazoj - Unless, provided, as long as, in case",
+   "titolo": "Unless, provided, as long as, in case",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "Krom if, aliaj konjunkcioj enkondukas kondiĉojn."
+  },
+  {
+   "id": "kondicionaloj/wish",
+   "temo": "kondicionaloj",
+   "tiddler": "Gramatiko - Kondiĉaj Frazoj - Wish kaj if only",
+   "titolo": "Wish kaj if only",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "Por deziri, ke io estu alia, la angla uzas wish aŭ if only kun la samaj pasintaj formoj kiel en la kondiĉaj frazoj."
+  },
+  {
+   "id": "kondicionaloj/inversio",
+   "temo": "kondicionaloj",
+   "tiddler": "Gramatiko - Kondiĉaj Frazoj - Inversio: Had I known...",
+   "titolo": "Inversio: Had I known...",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "En formala kaj literatura lingvo oni povas forlasi if kaj meti la helpverbon antaŭ la subjekton."
+  },
+  {
+   "id": "kondicionaloj/gxentileco",
+   "temo": "kondicionaloj",
+   "tiddler": "Gramatiko - Kondiĉaj Frazoj - Would kaj if en ĝentilaj frazoj",
+   "titolo": "Would kaj if en ĝentilaj frazoj",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "En ĝentilaj petoj la angla ja uzas would post if, kun la senco de voli:"
+  },
+  {
+   "id": "subjunktivo/devig",
+   "temo": "subjunktivo",
+   "tiddler": "Gramatiko - Subjunktivo - La devig-subjunktivo",
+   "titolo": "La devig-subjunktivo",
+   "nivelo": "B2",
+   "kontrasto": true,
+   "resumo": "Post verboj, adjektivoj kaj substantivoj de postulo, propono, rekomendo kaj graveco, la that-subfrazo povas havi la bazan formon de la verbo, sen -s, por ĉiuj personoj kaj en ĉiuj tempoj:"
+  },
+  {
+   "id": "subjunktivo/alternativoj",
+   "temo": "subjunktivo",
+   "tiddler": "Gramatiko - Subjunktivo - Brita should kaj aliaj alternativoj",
+   "titolo": "Brita should kaj aliaj alternativoj",
+   "nivelo": "B2",
+   "kontrasto": true,
+   "resumo": "Usona angla uzas la devig-subjunktivon ofte, ankaŭ en ordinara lingvo."
+  },
+  {
+   "id": "subjunktivo/were",
+   "temo": "subjunktivo",
+   "tiddler": "Gramatiko - Subjunktivo - La were-subjunktivo",
+   "titolo": "La were-subjunktivo",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": "En nerealaj kondiĉoj kaj deziroj, were povas anstataŭi was por ĉiuj personoj."
+  },
+  {
+   "id": "subjunktivo/nereala-pasinteco",
+   "temo": "subjunktivo",
+   "tiddler": "Gramatiko - Subjunktivo - As if, it's time, would rather",
+   "titolo": "As if, it's time, would rather",
+   "nivelo": "B2",
+   "kontrasto": true,
+   "resumo": "Post kelkaj esprimoj la angla uzas pasintecon por io nereala aŭ dezirata en la nuno."
+  },
+  {
+   "id": "subjunktivo/fiksaj",
+   "temo": "subjunktivo",
+   "tiddler": "Gramatiko - Subjunktivo - Fiksaj esprimoj kun subjunktivo",
+   "titolo": "Fiksaj esprimoj kun subjunktivo",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": "Kelkaj malnovaj formuloj konservas la bazan formon kiel deziron (kiel la Esperanta volitivo en Vivu!, Estu tiel!)."
+  },
+  {
+   "id": "subjunktivo/lest",
+   "temo": "subjunktivo",
+   "tiddler": "Gramatiko - Subjunktivo - Lest kaj aliaj formalaj restaĵoj",
+   "titolo": "Lest kaj aliaj formalaj restaĵoj",
+   "nivelo": "C2",
+   "kontrasto": false,
+   "resumo": "En tre formala aŭ literatura lingvo vi renkontos ankoraŭ kelkajn subjunktivojn:"
+  },
+  {
+   "id": "infinitivo-kaj-gerundio/to-infinitivo",
+   "temo": "infinitivo-kaj-gerundio",
+   "tiddler": "Gramatiko - Gerundioj kaj Infinitivoj - La infinitivo kun to",
+   "titolo": "La infinitivo kun to",
+   "nivelo": "A1",
+   "kontrasto": false,
+   "resumo": "La kutima formo de la angla infinitivo estas to + la baza formo:"
+  },
+  {
+   "id": "infinitivo-kaj-gerundio/celo",
+   "temo": "infinitivo-kaj-gerundio",
+   "tiddler": "Gramatiko - Gerundioj kaj Infinitivoj - La infinitivo por celo: por + -i",
+   "titolo": "La infinitivo por celo: por + -i",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "Esperanto diras Mi venis por helpi."
+  },
+  {
+   "id": "infinitivo-kaj-gerundio/post-adjektivoj",
+   "temo": "infinitivo-kaj-gerundio",
+   "tiddler": "Gramatiko - Gerundioj kaj Infinitivoj - La infinitivo post adjektivoj kaj substantivoj",
+   "titolo": "La infinitivo post adjektivoj kaj substantivoj",
+   "nivelo": "A2",
+   "kontrasto": false,
+   "resumo": "Post multaj adjektivoj venas la infinitivo kun to, kiel en Esperanto:"
+  },
+  {
+   "id": "infinitivo-kaj-gerundio/nuda",
+   "temo": "infinitivo-kaj-gerundio",
+   "tiddler": "Gramatiko - Gerundioj kaj Infinitivoj - La nuda infinitivo (sen to)",
+   "titolo": "La nuda infinitivo (sen to)",
+   "nivelo": "A2",
+   "kontrasto": false,
+   "resumo": "Sen to la infinitivo venas:"
+  },
+  {
+   "id": "infinitivo-kaj-gerundio/make-let",
+   "temo": "infinitivo-kaj-gerundio",
+   "tiddler": "Gramatiko - Gerundioj kaj Infinitivoj - Make, let, help, have + objekto + verbo",
+   "titolo": "Make, let, help, have + objekto + verbo",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "Esperanto esprimas igi iun fari ion per -igi aŭ per igi + infinitivo, kaj permesi per lasi."
+  },
+  {
+   "id": "infinitivo-kaj-gerundio/gerundio",
+   "temo": "infinitivo-kaj-gerundio",
+   "tiddler": "Gramatiko - Gerundioj kaj Infinitivoj - La gerundio: la -ing-formo kiel substantivo",
+   "titolo": "La gerundio: la -ing-formo kiel substantivo",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "La gerundio estas la -ing-formo de verbo, uzata kiel substantivo."
+  },
+  {
+   "id": "infinitivo-kaj-gerundio/post-prepozicio",
+   "temo": "infinitivo-kaj-gerundio",
+   "tiddler": "Gramatiko - Gerundioj kaj Infinitivoj - Post prepozicioj: ĉiam -ing",
+   "titolo": "Post prepozicioj: ĉiam -ing",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "En Esperanto post prepozicio povas veni infinitivo (anstataŭ labori, sen paroli, por helpi)."
+  },
+  {
+   "id": "infinitivo-kaj-gerundio/to-prepozicio",
+   "temo": "infinitivo-kaj-gerundio",
+   "tiddler": "Gramatiko - Gerundioj kaj Infinitivoj - To kiel prepozicio: look forward to doing",
+   "titolo": "To kiel prepozicio: look forward to doing",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "Kelkfoje to ne estas la signo de la infinitivo, sed vera prepozicio (al)."
+  },
+  {
+   "id": "infinitivo-kaj-gerundio/verboj-to",
+   "temo": "infinitivo-kaj-gerundio",
+   "tiddler": "Gramatiko - Gerundioj kaj Infinitivoj - Verboj kun to-infinitivo",
+   "titolo": "Verboj kun to-infinitivo",
+   "nivelo": "A2",
+   "kontrasto": false,
+   "resumo": "Ĉi tiuj verboj havas post si la infinitivon kun to."
+  },
+  {
+   "id": "infinitivo-kaj-gerundio/verboj-ing",
+   "temo": "infinitivo-kaj-gerundio",
+   "tiddler": "Gramatiko - Gerundioj kaj Infinitivoj - Verboj kun gerundio",
+   "titolo": "Verboj kun gerundio",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "Ĉi tiuj verboj havas post si la gerundion, ne la infinitivon."
+  },
+  {
+   "id": "infinitivo-kaj-gerundio/ambaux-sama",
+   "temo": "infinitivo-kaj-gerundio",
+   "tiddler": "Gramatiko - Gerundioj kaj Infinitivoj - Verboj kun ambaŭ formoj, sen granda diferenco",
+   "titolo": "Verboj kun ambaŭ formoj, sen granda diferenco",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": "Post begin, start, continue, like, love, hate, prefer ambaŭ formoj eblas, preskaŭ sen ŝanĝo de signifo:"
+  },
+  {
+   "id": "infinitivo-kaj-gerundio/ambaux-alia",
+   "temo": "infinitivo-kaj-gerundio",
+   "tiddler": "Gramatiko - Gerundioj kaj Infinitivoj - Verboj kun ambaŭ formoj kaj alia signifo",
+   "titolo": "Verboj kun ambaŭ formoj kaj alia signifo",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "Ĉe kelkaj verboj la elekto ŝanĝas la signifon."
+  },
+  {
+   "id": "infinitivo-kaj-gerundio/percepto",
+   "temo": "infinitivo-kaj-gerundio",
+   "tiddler": "Gramatiko - Gerundioj kaj Infinitivoj - Verboj de percepto: see him go kaj see him going",
+   "titolo": "Verboj de percepto: see him go kaj see him going",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Post see, watch, hear, feel, notice kun objekto venas aŭ la nuda infinitivo aŭ la -ing-formo:"
+  },
+  {
+   "id": "infinitivo-kaj-gerundio/objekto-to",
+   "temo": "infinitivo-kaj-gerundio",
+   "tiddler": "Gramatiko - Gerundioj kaj Infinitivoj - Objekto + to-infinitivo: I want you to come",
+   "titolo": "Objekto + to-infinitivo: I want you to come",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "Post want, would like, ask, tell, expect, allow, advise, encourage, invite, remind, teach, warn, force, persuade venas objekto kaj to-infinitivo."
+  },
+  {
+   "id": "infinitivo-kaj-gerundio/demandvorto",
+   "temo": "infinitivo-kaj-gerundio",
+   "tiddler": "Gramatiko - Gerundioj kaj Infinitivoj - Demandvorto + infinitivo: how to, what to",
+   "titolo": "Demandvorto + infinitivo: how to, what to",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": "Post demandvorto la angla uzas to-infinitivon, kiel Esperanto uzas la infinitivon post kiel, kion, kien:"
+  },
+  {
+   "id": "infinitivo-kaj-gerundio/formoj",
+   "temo": "infinitivo-kaj-gerundio",
+   "tiddler": "Gramatiko - Gerundioj kaj Infinitivoj - Perfektaj kaj pasivaj formoj",
+   "titolo": "Perfektaj kaj pasivaj formoj",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Ambaŭ, la infinitivo kaj la gerundio, havas perfektan kaj pasivan formon:"
+  },
+  {
+   "id": "infinitivo-kaj-gerundio/esperanto",
+   "temo": "infinitivo-kaj-gerundio",
+   "tiddler": "Gramatiko - Gerundioj kaj Infinitivoj - Infinitivo kaj -ado en Esperanto: resumo",
+   "titolo": "Infinitivo kaj -ado en Esperanto: resumo",
+   "nivelo": "B2",
+   "kontrasto": true,
+   "resumo": "Ĉe nova verbo, rigardu bonan vortaron:"
+  },
+  {
+   "id": "participoj/formoj",
+   "temo": "participoj",
+   "tiddler": "Gramatiko - Participoj - La du anglaj participoj",
+   "titolo": "La du anglaj participoj",
+   "nivelo": "A2",
+   "kontrasto": false,
+   "resumo": "Pri la literumo (making, running, stopped, studied) vidu Literumaj reguloj."
+  },
+  {
+   "id": "participoj/esperanto-tabelo",
+   "temo": "participoj",
+   "tiddler": "Gramatiko - Participoj - La ses Esperantaj participoj en la angla",
+   "titolo": "La ses Esperantaj participoj en la angla",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "Jen kiel la angla esprimas ĉiun Esperantan participon."
+  },
+  {
+   "id": "participoj/kunmetitaj",
+   "temo": "participoj",
+   "tiddler": "Gramatiko - Participoj - Kunmetitaj formoj de Esperanto",
+   "titolo": "Kunmetitaj formoj de Esperanto",
+   "nivelo": "B2",
+   "kontrasto": true,
+   "resumo": "La Esperantaj kunmetitaj formoj (esti + participo) ne havas rektan anglan ekvivalenton."
+  },
+  {
+   "id": "participoj/bored-boring",
+   "temo": "participoj",
+   "tiddler": "Gramatiko - Participoj - Bored aŭ boring: adjektivoj el participoj",
+   "titolo": "Bored aŭ boring: adjektivoj el participoj",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "Multaj anglaj adjektivoj de sento havas du formojn:"
+  },
+  {
+   "id": "participoj/loko",
+   "temo": "participoj",
+   "tiddler": "Gramatiko - Participoj - Participoj kiel adjektivoj: antaŭ aŭ post la substantivo",
+   "titolo": "Participoj kiel adjektivoj: antaŭ aŭ post la substantivo",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": "Unuopa participo staras, kiel ĉiu angla adjektivo, antaŭ la substantivo:"
+  },
+  {
+   "id": "participoj/participaj-frazoj",
+   "temo": "participoj",
+   "tiddler": "Gramatiko - Participoj - Participaj frazoj: -ante, -inte, -ite",
+   "titolo": "Participaj frazoj: -ante, -inte, -ite",
+   "nivelo": "B2",
+   "kontrasto": true,
+   "resumo": "Esperanto havas la adverbajn participojn:"
+  },
+  {
+   "id": "participoj/pendantaj",
+   "temo": "participoj",
+   "tiddler": "Gramatiko - Participoj - Pendantaj participoj",
+   "titolo": "Pendantaj participoj",
+   "nivelo": "C1",
+   "kontrasto": true,
+   "resumo": "La regulo estas la sama kiel en Esperanto:"
+  },
+  {
+   "id": "participoj/absoluta",
+   "temo": "participoj",
+   "tiddler": "Gramatiko - Participoj - Participa frazo kun propra subjekto",
+   "titolo": "Participa frazo kun propra subjekto",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "En formala aŭ literatura angla la participa frazo povas havi propran subjekton (absolute construction):"
+  },
+  {
+   "id": "participoj/having",
+   "temo": "participoj",
+   "tiddler": "Gramatiko - Participoj - Having + -ed: la perfekta participo",
+   "titolo": "Having + -ed: la perfekta participo",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Having done montras, ke la ago finiĝis antaŭ la ago de la ĉeffrazo; ĝi respondas al la Esperanta -inte."
+  },
+  {
+   "id": "participoj/post-objekto",
+   "temo": "participoj",
+   "tiddler": "Gramatiko - Participoj - Participo post objekto: I heard him singing, I had my hair cut",
+   "titolo": "Participo post objekto: I heard him singing, I had my hair cut",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": "Post verboj de percepto venas objekto kaj -ing-participo:"
+  },
+  {
+   "id": "participoj/eraroj",
+   "temo": "participoj",
+   "tiddler": "Gramatiko - Participoj - Resumo de la tipaj eraroj",
+   "titolo": "Resumo de la tipaj eraroj",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": ""
+  },
+  {
+   "id": "frazverboj/difino",
+   "temo": "frazverboj",
+   "tiddler": "Gramatiko - Frazverboj - Kio estas frazverbo",
+   "titolo": "Kio estas frazverbo",
+   "nivelo": "A2",
+   "kontrasto": false,
+   "resumo": "Komparu:"
+  },
+  {
+   "id": "frazverboj/vortetoj",
+   "temo": "frazverboj",
+   "tiddler": "Gramatiko - Frazverboj - La signifoj de la oftaj vortetoj",
+   "titolo": "La signifoj de la oftaj vortetoj",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": "La vortetoj ne havas fiksan signifon, sed kelkaj tendencoj helpas diveni:"
+  },
+  {
+   "id": "frazverboj/esperanto",
+   "temo": "frazverboj",
+   "tiddler": "Gramatiko - Frazverboj - Esperantaj prefiksoj kaj anglaj vortetoj",
+   "titolo": "Esperantaj prefiksoj kaj anglaj vortetoj",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "Esperanto metas la direkton antaŭ la verbon, kiel prefikson aŭ prepozicion; la angla metas ĝin post la verbon:"
+  },
+  {
+   "id": "frazverboj/disigeblaj",
+   "temo": "frazverboj",
+   "tiddler": "Gramatiko - Frazverboj - Disigeblaj kaj nedisigeblaj frazverboj",
+   "titolo": "Disigeblaj kaj nedisigeblaj frazverboj",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "Ĉe frazverboj kun objekto, la vorteto foje povas stari antaŭ aŭ post la objekto (disigeblaj), foje nur antaŭ ĝi (nedisigeblaj)."
+  },
+  {
+   "id": "frazverboj/pronomo",
+   "temo": "frazverboj",
+   "tiddler": "Gramatiko - Frazverboj - Pronomo kiel objekto: turn it off",
+   "titolo": "Pronomo kiel objekto: turn it off",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "Kiam la objekto de disigebla frazverbo estas pronomo (it, them, him, her, me), la pronomo devas stari inter la verbo kaj la vorteto:"
+  },
+  {
+   "id": "frazverboj/tripartaj",
+   "temo": "frazverboj",
+   "tiddler": "Gramatiko - Frazverboj - Tripartaj frazverboj",
+   "titolo": "Tripartaj frazverboj",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Kelkaj frazverboj havas du vortetojn:"
+  },
+  {
+   "id": "frazverboj/pasivo-substantivoj",
+   "temo": "frazverboj",
+   "tiddler": "Gramatiko - Frazverboj - Frazverboj en la pasivo kaj kiel substantivoj",
+   "titolo": "Frazverboj en la pasivo kaj kiel substantivoj",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Frazverboj kun objekto povas esti en la pasivo; la vorteto restas post la verbo:"
+  },
+  {
+   "id": "frazverboj/registro",
+   "temo": "frazverboj",
+   "tiddler": "Gramatiko - Frazverboj - Formala unuvorta verbo aŭ frazverbo?",
+   "titolo": "Formala unuvorta verbo aŭ frazverbo?",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Ofte ekzistas unuvorta verbo kun proksima signifo."
+  },
+  {
+   "id": "frazverboj/listo",
+   "temo": "frazverboj",
+   "tiddler": "Gramatiko - Frazverboj - Kerna listo de oftaj frazverboj",
+   "titolo": "Kerna listo de oftaj frazverboj",
+   "nivelo": "A2",
+   "kontrasto": false,
+   "resumo": "Ĉi tiuj frazverboj estas inter la plej oftaj."
+  },
+  {
+   "id": "frazverboj/idiomoj",
+   "temo": "frazverboj",
+   "tiddler": "Gramatiko - Frazverboj - Idiomoj kaj fiksaj esprimoj",
+   "titolo": "Idiomoj kaj fiksaj esprimoj",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Kiel frazverboj, idiomoj estas esprimoj, kies signifo ne sekvas el la vortoj."
+  },
+  {
+   "id": "frazverboj/eraroj",
+   "temo": "frazverboj",
+   "tiddler": "Gramatiko - Frazverboj - Resumo de la tipaj eraroj",
+   "titolo": "Resumo de la tipaj eraroj",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": ""
+  },
+  {
+   "id": "neregulaj-verboj/regulaj",
+   "temo": "neregulaj-verboj",
+   "tiddler": "Gramatiko - Neregulaj Verboj - Regulaj verboj: la formo -ed",
+   "titolo": "Regulaj verboj: la formo -ed",
+   "nivelo": "A1",
+   "kontrasto": false,
+   "resumo": "Regula verbo aldonas -ed por la pasinteco kaj la participo:"
+  },
+  {
+   "id": "neregulaj-verboj/uzo",
+   "temo": "neregulaj-verboj",
+   "tiddler": "Gramatiko - Neregulaj Verboj - Kie la formoj de neregulaj verboj aperas",
+   "titolo": "Kie la formoj de neregulaj verboj aperas",
+   "nivelo": "A1",
+   "kontrasto": false,
+   "resumo": "La pasinteco (dua formo) estas uzata nur sola, en la simpla pasinteco."
+  },
+  {
+   "id": "neregulaj-verboj/grupoj",
+   "temo": "neregulaj-verboj",
+   "tiddler": "Gramatiko - Neregulaj Verboj - Grupoj de neregulaj verboj",
+   "titolo": "Grupoj de neregulaj verboj",
+   "nivelo": "A2",
+   "kontrasto": false,
+   "resumo": "Ne lernu la verbojn alfabete:"
+  },
+  {
+   "id": "neregulaj-verboj/oftaj",
+   "temo": "neregulaj-verboj",
+   "tiddler": "Gramatiko - Neregulaj Verboj - La plej oftaj 50",
+   "titolo": "La plej oftaj 50",
+   "nivelo": "A1",
+   "kontrasto": false,
+   "resumo": "Se vi lernas nur ĉi tiujn, vi komprenos la plej grandan parton de ĉiutaga angla:"
+  },
+  {
+   "id": "neregulaj-verboj/paroj",
+   "temo": "neregulaj-verboj",
+   "tiddler": "Gramatiko - Neregulaj Verboj - Facile konfuzeblaj paroj",
+   "titolo": "Facile konfuzeblaj paroj",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "Kelkaj verboj aspektas similaj, sed havas malsamajn formojn kaj signifojn:"
+  },
+  {
+   "id": "neregulaj-verboj/variantoj",
+   "temo": "neregulaj-verboj",
+   "tiddler": "Gramatiko - Neregulaj Verboj - Neregulaj variantoj: brita kaj usona",
+   "titolo": "Neregulaj variantoj: brita kaj usona",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": "Kelkaj verboj havas du formojn."
+  },
+  {
+   "id": "neregulaj-verboj/kunmetitaj",
+   "temo": "neregulaj-verboj",
+   "tiddler": "Gramatiko - Neregulaj Verboj - Kunmetitaj verboj sekvas la bazan verbon",
+   "titolo": "Kunmetitaj verboj sekvas la bazan verbon",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": "Verbo kun prefikso havas la samajn formojn kiel la baza verbo:"
+  },
+  {
+   "id": "neregulaj-verboj/listo",
+   "temo": "neregulaj-verboj",
+   "tiddler": "Gramatiko - Neregulaj Verboj - La plena listo",
+   "titolo": "La plena listo",
+   "nivelo": "A1",
+   "kontrasto": false,
+   "resumo": "La listo enhavas ĉiujn oftajn neregulajn verbojn kaj ankaŭ malpli oftajn, kiujn vi renkontos en literaturo."
+  },
+  {
+   "id": "demandoj-kaj-neado/do-subteno",
+   "temo": "demandoj-kaj-neado",
+   "tiddler": "Gramatiko - Demandoj kaj Neado - Helpverboj kaj do-subteno",
+   "titolo": "Helpverboj kaj do-subteno",
+   "nivelo": "A1",
+   "kontrasto": true,
+   "resumo": "La regulo havas du paŝojn:"
+  },
+  {
+   "id": "demandoj-kaj-neado/be-have",
+   "temo": "demandoj-kaj-neado",
+   "tiddler": "Gramatiko - Demandoj kaj Neado - Be kaj have",
+   "titolo": "Be kaj have",
+   "nivelo": "A1",
+   "kontrasto": false,
+   "resumo": "Be ĉiam kondutas kiel helpverbo, eĉ kiam ĝi estas la ĉefverbo:"
+  },
+  {
+   "id": "demandoj-kaj-neado/mallongaj-respondoj",
+   "temo": "demandoj-kaj-neado",
+   "tiddler": "Gramatiko - Demandoj kaj Neado - Jes/ne-demandoj kaj mallongaj respondoj",
+   "titolo": "Jes/ne-demandoj kaj mallongaj respondoj",
+   "nivelo": "A1",
+   "kontrasto": true,
+   "resumo": "Al demando, kiun oni respondas per jes aŭ ne, anglalingvanoj malofte respondas nur Yes aŭ No:"
+  },
+  {
+   "id": "demandoj-kaj-neado/demandvortoj",
+   "temo": "demandoj-kaj-neado",
+   "tiddler": "Gramatiko - Demandoj kaj Neado - Demandoj per demandvortoj",
+   "titolo": "Demandoj per demandvortoj",
+   "nivelo": "A1",
+   "kontrasto": true,
+   "resumo": "La demandvortoj (wh-words) respondas al la Esperantaj ki-vortoj; vidu Tabelvortoj ĉe esperanto-kurso.net."
+  },
+  {
+   "id": "demandoj-kaj-neado/subjekto",
+   "temo": "demandoj-kaj-neado",
+   "tiddler": "Gramatiko - Demandoj kaj Neado - Demandoj pri la subjekto: sen do",
+   "titolo": "Demandoj pri la subjekto: sen do",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "Kiam la demandvorto mem estas la subjekto (who, what, which..."
+  },
+  {
+   "id": "demandoj-kaj-neado/prepozicio-fine",
+   "temo": "demandoj-kaj-neado",
+   "tiddler": "Gramatiko - Demandoj kaj Neado - Prepozicio fine de la demando",
+   "titolo": "Prepozicio fine de la demando",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "En Esperanto la prepozicio staras antaŭ la demandvorto:"
+  },
+  {
+   "id": "demandoj-kaj-neado/neado",
+   "temo": "demandoj-kaj-neado",
+   "tiddler": "Gramatiko - Demandoj kaj Neado - Negacio per not, no, never",
+   "titolo": "Negacio per not, no, never",
+   "nivelo": "A1",
+   "kontrasto": false,
+   "resumo": "La angla neas per:"
+  },
+  {
+   "id": "demandoj-kaj-neado/duobla",
+   "temo": "demandoj-kaj-neado",
+   "tiddler": "Gramatiko - Demandoj kaj Neado - Duobla neado",
+   "titolo": "Duobla neado",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "En normala angla (kaj en Esperanto) unu nea vorto sufiĉas en frazo."
+  },
+  {
+   "id": "demandoj-kaj-neado/any",
+   "temo": "demandoj-kaj-neado",
+   "tiddler": "Gramatiko - Demandoj kaj Neado - Any en neaj frazoj kaj demandoj",
+   "titolo": "Any en neaj frazoj kaj demandoj",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "Post not (aŭ never, without, hardly) la angla uzas la any-formojn, kie Esperanto uzas la neni-formojn sen ne, aŭ la i-formojn kun ne:"
+  },
+  {
+   "id": "demandoj-kaj-neado/neaj-demandoj",
+   "temo": "demandoj-kaj-neado",
+   "tiddler": "Gramatiko - Demandoj kaj Neado - Neaj demandoj",
+   "titolo": "Neaj demandoj",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "Nea demando (Don't you...?, Isn't it...?) atendas jesan respondon aŭ montras surprizon:"
+  },
+  {
+   "id": "demandoj-kaj-neado/vostoj",
+   "temo": "demandoj-kaj-neado",
+   "tiddler": "Gramatiko - Demandoj kaj Neado - Demandaj vostoj: ..., isn't it?",
+   "titolo": "Demandaj vostoj: ..., isn't it?",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "La angla ofte finas frazon per mallonga demando, la demanda vosto (angle question tag)."
+  },
+  {
+   "id": "demandoj-kaj-neado/nerektaj",
+   "temo": "demandoj-kaj-neado",
+   "tiddler": "Gramatiko - Demandoj kaj Neado - Nerektaj demandoj: sen inversio",
+   "titolo": "Nerektaj demandoj: sen inversio",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "Nerekta demando estas demando ene de alia frazo:"
+  },
+  {
+   "id": "demandoj-kaj-neado/emfazo",
+   "temo": "demandoj-kaj-neado",
+   "tiddler": "Gramatiko - Demandoj kaj Neado - Do por emfazo",
+   "titolo": "Do por emfazo",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "La helpverbo do aperas ankaŭ en jesaj frazoj, por emfazo aŭ kontrasto."
+  },
+  {
+   "id": "demandoj-kaj-neado/imperativo",
+   "temo": "demandoj-kaj-neado",
+   "tiddler": "Gramatiko - Demandoj kaj Neado - Imperativo: nea kaj ĝentila",
+   "titolo": "Imperativo: nea kaj ĝentila",
+   "nivelo": "A1",
+   "kontrasto": false,
+   "resumo": "La angla imperativo (Esperanta volitivo en ordono) estas la baza formo sen subjekto:"
+  },
+  {
+   "id": "vortordo/svo",
+   "temo": "vortordo",
+   "tiddler": "Gramatiko - Frazstrukturo - La baza ordo: subjekto – verbo – objekto",
+   "titolo": "La baza ordo: subjekto – verbo – objekto",
+   "nivelo": "A1",
+   "kontrasto": true,
+   "resumo": "La normala angla frazo havas la ordon S – V – O (subjekto, verbo, objekto), poste la cirkonstancojn:"
+  },
+  {
+   "id": "vortordo/subjekto",
+   "temo": "vortordo",
+   "tiddler": "Gramatiko - Frazstrukturo - La subjekto estas deviga",
+   "titolo": "La subjekto estas deviga",
+   "nivelo": "A1",
+   "kontrasto": true,
+   "resumo": "Ĉiu angla ĉeffrazo bezonas subjekton, ankaŭ kiam Esperanto havas neniun:"
+  },
+  {
+   "id": "vortordo/there-it",
+   "temo": "vortordo",
+   "tiddler": "Gramatiko - Frazstrukturo - There is kaj it is",
+   "titolo": "There is kaj it is",
+   "nivelo": "A1",
+   "kontrasto": true,
+   "resumo": "There is / there are diras, ke io ekzistas aŭ troviĝas ie (Esperanto:"
+  },
+  {
+   "id": "vortordo/adverboj",
+   "temo": "vortordo",
+   "tiddler": "Gramatiko - Frazstrukturo - Adverboj: neniam inter verbo kaj objekto",
+   "titolo": "Adverboj: neniam inter verbo kaj objekto",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "En Esperanto adverbo povas stari preskaŭ ie ajn."
+  },
+  {
+   "id": "vortordo/objektoj",
+   "temo": "vortordo",
+   "tiddler": "Gramatiko - Frazstrukturo - Rekta kaj nerekta objekto",
+   "titolo": "Rekta kaj nerekta objekto",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "Kun verboj kiel give, send, show, tell, buy, bring, teach, offer estas du objektoj:"
+  },
+  {
+   "id": "vortordo/direkto",
+   "temo": "vortordo",
+   "tiddler": "Gramatiko - Frazstrukturo - La akuzativo de direkto kaj la anglaj prepozicioj",
+   "titolo": "La akuzativo de direkto kaj la anglaj prepozicioj",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "Esperanto uzas la akuzativon ankaŭ por direkto (en la domon, sur la tablon), por mezuro (longa tri metrojn) kaj por tempo (lundon, la trian de majo)."
+  },
+  {
+   "id": "vortordo/pronomoj",
+   "temo": "vortordo",
+   "tiddler": "Gramatiko - Frazstrukturo - La pronomoj konservas kazon",
+   "titolo": "La pronomoj konservas kazon",
+   "nivelo": "A1",
+   "kontrasto": true,
+   "resumo": "Unu loko, kie la angla ankoraŭ havas ion kiel la akuzativo, estas la personaj pronomoj:"
+  },
+  {
+   "id": "vortordo/adjektivoj",
+   "temo": "vortordo",
+   "tiddler": "Gramatiko - Frazstrukturo - Adjektivoj antaŭ la substantivo",
+   "titolo": "Adjektivoj antaŭ la substantivo",
+   "nivelo": "A1",
+   "kontrasto": true,
+   "resumo": "En Esperanto adjektivo povas stari antaŭ aŭ post la substantivo (bela domo, domo bela)."
+  },
+  {
+   "id": "vortordo/inversio",
+   "temo": "vortordo",
+   "tiddler": "Gramatiko - Frazstrukturo - Inversio post neaj kaj limigaj adverboj",
+   "titolo": "Inversio post neaj kaj limigaj adverboj",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Kiam frazo komenciĝas per nea aŭ limiga adverbo (never, rarely, seldom, hardly, not only, no sooner, little, only then, under no circumstances), la angla inversigas la subjekton kaj la helpverbon, kiel en demando."
+  },
+  {
+   "id": "vortordo/fendaj",
+   "temo": "vortordo",
+   "tiddler": "Gramatiko - Frazstrukturo - Fendaj frazoj: It was John who...",
+   "titolo": "Fendaj frazoj: It was John who...",
+   "nivelo": "B2",
+   "kontrasto": true,
+   "resumo": "Esperanto emfazas parton de frazo simple per vortordo:"
+  },
+  {
+   "id": "vortordo/emfazo",
+   "temo": "vortordo",
+   "tiddler": "Gramatiko - Frazstrukturo - Antaŭenmeto kaj emfazo",
+   "titolo": "Antaŭenmeto kaj emfazo",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Ankaŭ la angla povas meti objekton komence, por kontrasto aŭ emfazo (angle fronting), sed multe pli malofte ol Esperanto, kaj nur kiam la kunteksto klarigas:"
+  },
+  {
+   "id": "vortordo/frazoj",
+   "temo": "vortordo",
+   "tiddler": "Gramatiko - Frazstrukturo - Kunordigitaj kaj subordigitaj frazoj",
+   "titolo": "Kunordigitaj kaj subordigitaj frazoj",
+   "nivelo": "A2",
+   "kontrasto": false,
+   "resumo": "Kiel en Esperanto, frazoj kuniĝas per konjunkcioj (and, but, or, so) kaj per subjunkcioj (because, when, if, although, that...)."
+  },
+  {
+   "id": "vortordo/eraroj",
+   "temo": "vortordo",
+   "tiddler": "Gramatiko - Frazstrukturo - Resumo de la tipaj eraroj",
+   "titolo": "Resumo de la tipaj eraroj",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": ""
+  },
+  {
+   "id": "rilativaj-subfrazoj/pronomoj",
+   "temo": "rilativaj-subfrazoj",
+   "tiddler": "Gramatiko - Relativaj Subpropozicioj - La rilativaj pronomoj",
+   "titolo": "La rilativaj pronomoj",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "La anglaj rilativaj pronomoj ne ŝanĝiĝas laŭ nombro:"
+  },
+  {
+   "id": "rilativaj-subfrazoj/whom",
+   "temo": "rilativaj-subfrazoj",
+   "tiddler": "Gramatiko - Relativaj Subpropozicioj - Who kaj whom",
+   "titolo": "Who kaj whom",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "Whom estas la objekta formo de who, kiel kiun de kiu."
+  },
+  {
+   "id": "rilativaj-subfrazoj/komoj",
+   "temo": "rilativaj-subfrazoj",
+   "tiddler": "Gramatiko - Relativaj Subpropozicioj - Identigaj kaj aldonaj subfrazoj: la komoj",
+   "titolo": "Identigaj kaj aldonaj subfrazoj: la komoj",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "La angla distingas du specojn de rilativaj subfrazoj:"
+  },
+  {
+   "id": "rilativaj-subfrazoj/that",
+   "temo": "rilativaj-subfrazoj",
+   "tiddler": "Gramatiko - Relativaj Subpropozicioj - That",
+   "titolo": "That",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": "That povas anstataŭi who kaj which en identigaj subfrazoj."
+  },
+  {
+   "id": "rilativaj-subfrazoj/forlaso",
+   "temo": "rilativaj-subfrazoj",
+   "tiddler": "Gramatiko - Relativaj Subpropozicioj - Forlaso de la rilativa pronomo",
+   "titolo": "Forlaso de la rilativa pronomo",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "En identiga subfrazo oni povas forlasi la pronomon, kiam ĝi estas la objekto (ne la subjekto) de la subfrazo."
+  },
+  {
+   "id": "rilativaj-subfrazoj/prepozicioj",
+   "temo": "rilativaj-subfrazoj",
+   "tiddler": "Gramatiko - Relativaj Subpropozicioj - Prepozicioj en rilativaj subfrazoj",
+   "titolo": "Prepozicioj en rilativaj subfrazoj",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "Esperanto metas la prepozicion antaŭ la rilativan pronomon:"
+  },
+  {
+   "id": "rilativaj-subfrazoj/whose",
+   "temo": "rilativaj-subfrazoj",
+   "tiddler": "Gramatiko - Relativaj Subpropozicioj - Whose",
+   "titolo": "Whose",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": "Whose (kies) montras posedon, por homoj kaj ankaŭ por aĵoj."
+  },
+  {
+   "id": "rilativaj-subfrazoj/what",
+   "temo": "rilativaj-subfrazoj",
+   "tiddler": "Gramatiko - Relativaj Subpropozicioj - What = tio, kio",
+   "titolo": "What = tio, kio",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "What en rilativa senco signifas tio, kio / tion, kion."
+  },
+  {
+   "id": "rilativaj-subfrazoj/which-frazo",
+   "temo": "rilativaj-subfrazoj",
+   "tiddler": "Gramatiko - Relativaj Subpropozicioj - Which pri tuta frazo",
+   "titolo": "Which pri tuta frazo",
+   "nivelo": "B2",
+   "kontrasto": true,
+   "resumo": "Which kun komo povas rilati al la tuta antaŭa frazo, kiel Esperanto kio:"
+  },
+  {
+   "id": "rilativaj-subfrazoj/where-when-why",
+   "temo": "rilativaj-subfrazoj",
+   "tiddler": "Gramatiko - Relativaj Subpropozicioj - Where, when, why",
+   "titolo": "Where, when, why",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": ""
+  },
+  {
+   "id": "rilativaj-subfrazoj/of-which",
+   "temo": "rilativaj-subfrazoj",
+   "tiddler": "Gramatiko - Relativaj Subpropozicioj - Kvantoroj kun of which, of whom",
+   "titolo": "Kvantoroj kun of which, of whom",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "En aldonaj subfrazoj, post kvantoroj (some, many, most, all, none, both, neither, nombroj) oni uzas of whom / of which:"
+  },
+  {
+   "id": "rilativaj-subfrazoj/mallongigitaj",
+   "temo": "rilativaj-subfrazoj",
+   "tiddler": "Gramatiko - Relativaj Subpropozicioj - Mallongigitaj rilativaj subfrazoj",
+   "titolo": "Mallongigitaj rilativaj subfrazoj",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Rilativa subfrazo kun be aŭ kun aktiva verbo ofte mallongiĝas al participo, infinitivo aŭ prepozicia frazparto:"
+  },
+  {
+   "id": "rilativaj-subfrazoj/eraroj",
+   "temo": "rilativaj-subfrazoj",
+   "tiddler": "Gramatiko - Relativaj Subpropozicioj - Resumo de la tipaj eraroj",
+   "titolo": "Resumo de la tipaj eraroj",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": ""
+  },
+  {
+   "id": "nerekta-parolo/retroiro",
+   "temo": "nerekta-parolo",
+   "tiddler": "Gramatiko - Nerekta Parolo - La tempa retroiro",
+   "titolo": "La tempa retroiro",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "Kiam la raporta verbo estas en la pasinteco, la tempoj de la rekta parolo ŝanĝiĝas jene:"
+  },
+  {
+   "id": "nerekta-parolo/sen-retroiro",
+   "temo": "nerekta-parolo",
+   "tiddler": "Gramatiko - Nerekta Parolo - Kiam la retroiro ne necesas",
+   "titolo": "Kiam la retroiro ne necesas",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "La retroiro ne estas deviga en ĉiuj kazoj."
+  },
+  {
+   "id": "nerekta-parolo/vortoj",
+   "temo": "nerekta-parolo",
+   "tiddler": "Gramatiko - Nerekta Parolo - Ŝanĝoj de pronomoj, tempo kaj loko",
+   "titolo": "Ŝanĝoj de pronomoj, tempo kaj loko",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": "Kiel en Esperanto, la pronomoj ŝanĝiĝas laŭ la vidpunkto de la raportanto:"
+  },
+  {
+   "id": "nerekta-parolo/say-tell",
+   "temo": "nerekta-parolo",
+   "tiddler": "Gramatiko - Nerekta Parolo - Say kaj tell",
+   "titolo": "Say kaj tell",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "Esperanto havas unu verbon, diri (kun al por la aŭskultanto)."
+  },
+  {
+   "id": "nerekta-parolo/verboj",
+   "temo": "nerekta-parolo",
+   "tiddler": "Gramatiko - Nerekta Parolo - Aliaj raportaj verboj",
+   "titolo": "Aliaj raportaj verboj",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Anstataŭ ĉiam said, la angla havas multajn raportajn verbojn, kiuj montras la intencon."
+  },
+  {
+   "id": "nerekta-parolo/demandoj",
+   "temo": "nerekta-parolo",
+   "tiddler": "Gramatiko - Nerekta Parolo - Raportitaj demandoj",
+   "titolo": "Raportitaj demandoj",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "Por raporti demandon oni uzas ask, wonder, want to know, kaj la demando iĝas nerekta demando:"
+  },
+  {
+   "id": "nerekta-parolo/ordonoj",
+   "temo": "nerekta-parolo",
+   "tiddler": "Gramatiko - Nerekta Parolo - Raportitaj ordonoj kaj petoj",
+   "titolo": "Raportitaj ordonoj kaj petoj",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "Ordonojn kaj petojn oni raportas per tell, ask, order, advise, beg + persono + to-infinitivo."
+  },
+  {
+   "id": "nerekta-parolo/subjunktivo",
+   "temo": "nerekta-parolo",
+   "tiddler": "Gramatiko - Nerekta Parolo - Postuloj kaj proponoj: should kaj la subjunktivo",
+   "titolo": "Postuloj kaj proponoj: should kaj la subjunktivo",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Post verboj de postulo kaj propono (suggest, insist, recommend, demand, propose) la angla ofte uzas la bazan formon de la verbo en la subfrazo, sen -s kaj sen retroiro (la subjunktivo, vidu Subjunktivo), aŭ, precipe en brita angla, should:"
+  },
+  {
+   "id": "nerekta-parolo/resumo",
+   "temo": "nerekta-parolo",
+   "tiddler": "Gramatiko - Nerekta Parolo - Resumo: el Esperanto al la angla",
+   "titolo": "Resumo: el Esperanto al la angla",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "Kiam vi tradukas nerektan parolon el Esperanto, demandu vin:"
+  },
+  {
+   "id": "prepozicioj/loko",
+   "temo": "prepozicioj",
+   "tiddler": "Gramatiko - Prepozicioj - Loko: in, on, at",
+   "titolo": "Loko: in, on, at",
+   "nivelo": "A1",
+   "kontrasto": true,
+   "resumo": "La tri bazaj prepozicioj de loko rigardas la lokon kiel spacon, surfacon aŭ punkton:"
+  },
+  {
+   "id": "prepozicioj/aliaj-lokaj",
+   "temo": "prepozicioj",
+   "tiddler": "Gramatiko - Prepozicioj - Aliaj prepozicioj de loko",
+   "titolo": "Aliaj prepozicioj de loko",
+   "nivelo": "A1",
+   "kontrasto": false,
+   "resumo": "Above/below montras pli altan aŭ pli malaltan nivelon; over/under ofte rektan superon aŭ kovron:"
+  },
+  {
+   "id": "prepozicioj/direkto",
+   "temo": "prepozicioj",
+   "tiddler": "Gramatiko - Prepozicioj - Direkto: la mankanta akuzativo",
+   "titolo": "Direkto: la mankanta akuzativo",
+   "nivelo": "A1",
+   "kontrasto": true,
+   "resumo": "En Esperanto en la domo (loko) kaj en la domon (direkto) diferencas nur per -n."
+  },
+  {
+   "id": "prepozicioj/movo",
+   "temo": "prepozicioj",
+   "tiddler": "Gramatiko - Prepozicioj - Movo: through, across, along, past, towards",
+   "titolo": "Movo: through, across, along, past, towards",
+   "nivelo": "A2",
+   "kontrasto": false,
+   "resumo": "Esperanto ofte uzas tra por ambaŭ through kaj across; la angla distingas:"
+  },
+  {
+   "id": "prepozicioj/tempo",
+   "temo": "prepozicioj",
+   "tiddler": "Gramatiko - Prepozicioj - Tempo: in, on, at",
+   "titolo": "Tempo: in, on, at",
+   "nivelo": "A1",
+   "kontrasto": true,
+   "resumo": "La tri prepozicioj por tempo sekvas la saman ideon kiel por loko:"
+  },
+  {
+   "id": "prepozicioj/dauro",
+   "temo": "prepozicioj",
+   "tiddler": "Gramatiko - Prepozicioj - For, since, during, while, until, by",
+   "titolo": "For, since, during, while, until, by",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "Esperanto dum havas tri anglajn tradukojn (for, during, while), kaj antaŭ + daŭro iĝas ago post la daŭro."
+  },
+  {
+   "id": "prepozicioj/aliaj-signifoj",
+   "temo": "prepozicioj",
+   "tiddler": "Gramatiko - Prepozicioj - Aliaj signifoj: with, by, for, of, about",
+   "titolo": "Aliaj signifoj: with, by, for, of, about",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "Esperanto per havas du anglajn tradukojn:"
+  },
+  {
+   "id": "prepozicioj/dependaj",
+   "temo": "prepozicioj",
+   "tiddler": "Gramatiko - Prepozicioj - Fiksitaj prepozicioj post verboj, adjektivoj kaj substantivoj",
+   "titolo": "Fiksitaj prepozicioj post verboj, adjektivoj kaj substantivoj",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "Multaj vortoj havas fiksitan prepozicion, kiu ofte ne respondas al la Esperanta."
+  },
+  {
+   "id": "prepozicioj/fine",
+   "temo": "prepozicioj",
+   "tiddler": "Gramatiko - Prepozicioj - Prepozicio fine de la frazo",
+   "titolo": "Prepozicio fine de la frazo",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "En Esperanto la prepozicio ĉiam staras antaŭ sia vorto:"
+  },
+  {
+   "id": "prepozicioj/je",
+   "temo": "prepozicioj",
+   "tiddler": "Gramatiko - Prepozicioj - Je kaj la angla",
+   "titolo": "Je kaj la angla",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "Esperanto havas je por kazoj, kie neniu alia prepozicio taŭgas:"
+  },
+  {
+   "id": "prepozicioj/partikuloj",
+   "temo": "prepozicioj",
+   "tiddler": "Gramatiko - Prepozicioj - Prepozicioj kiel partikuloj",
+   "titolo": "Prepozicioj kiel partikuloj",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": "Multaj vortoj, kiuj estas prepozicioj (in, on, up, off, over, through), staras ankaŭ sen substantivo post verbo kaj ŝanĝas ĝian signifon:"
+  },
+  {
+   "id": "prepozicioj/kunmetitaj",
+   "temo": "prepozicioj",
+   "tiddler": "Gramatiko - Prepozicioj - Kunmetitaj prepozicioj",
+   "titolo": "Kunmetitaj prepozicioj",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Multaj anglaj prepozicioj konsistas el pluraj vortoj, ofte en formala aŭ skriba lingvo:"
+  },
+  {
+   "id": "konjunkcioj/konjunkcioj",
+   "temo": "konjunkcioj",
+   "tiddler": "Gramatiko - Konjunkcioj kaj Subfrazoj - Konjunkcioj: and, but, or, so",
+   "titolo": "Konjunkcioj: and, but, or, so",
+   "nivelo": "A1",
+   "kontrasto": false,
+   "resumo": "Ripeto de la subjekto:"
+  },
+  {
+   "id": "konjunkcioj/paraj",
+   "temo": "konjunkcioj",
+   "tiddler": "Gramatiko - Konjunkcioj kaj Subfrazoj - Paraj konjunkcioj",
+   "titolo": "Paraj konjunkcioj",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "Atentu la duoblan neadon."
+  },
+  {
+   "id": "konjunkcioj/that",
+   "temo": "konjunkcioj",
+   "tiddler": "Gramatiko - Konjunkcioj kaj Subfrazoj - That: la subjunkcio ke",
+   "titolo": "That: la subjunkcio ke",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "That enkondukas subfrazon, kiu funkcias kiel objekto aŭ subjekto, kiel esperanta ke."
+  },
+  {
+   "id": "konjunkcioj/tempo",
+   "temo": "konjunkcioj",
+   "tiddler": "Gramatiko - Konjunkcioj kaj Subfrazoj - Subjunkcioj de tempo",
+   "titolo": "Subjunkcioj de tempo",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "La prezenco pri la futuro."
+  },
+  {
+   "id": "konjunkcioj/kialo-celo",
+   "temo": "konjunkcioj",
+   "tiddler": "Gramatiko - Konjunkcioj kaj Subfrazoj - Kialo, celo kaj sekvo",
+   "titolo": "Kialo, celo kaj sekvo",
+   "nivelo": "A2",
+   "kontrasto": false,
+   "resumo": "Kialo:"
+  },
+  {
+   "id": "konjunkcioj/kondico-koncedo",
+   "temo": "konjunkcioj",
+   "tiddler": "Gramatiko - Konjunkcioj kaj Subfrazoj - Kondiĉo kaj koncedo",
+   "titolo": "Kondiĉo kaj koncedo",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": "Kondiĉo:"
+  },
+  {
+   "id": "konjunkcioj/komparo-maniero",
+   "temo": "konjunkcioj",
+   "tiddler": "Gramatiko - Konjunkcioj kaj Subfrazoj - Komparo kaj maniero",
+   "titolo": "Komparo kaj maniero",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "As kaj like:"
+  },
+  {
+   "id": "konjunkcioj/ligaj-adverboj",
+   "temo": "konjunkcioj",
+   "tiddler": "Gramatiko - Konjunkcioj kaj Subfrazoj - Ligaj adverboj",
+   "titolo": "Ligaj adverboj",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "Ligaj adverboj montras la rilaton inter du frazoj, sed ne kunigas ilin gramatike."
+  },
+  {
+   "id": "konjunkcioj/specoj",
+   "temo": "konjunkcioj",
+   "tiddler": "Gramatiko - Konjunkcioj kaj Subfrazoj - Specoj de subfrazoj",
+   "titolo": "Specoj de subfrazoj",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Subfrazoj povas havi la rolojn de frazpartoj, kiel en Esperanto:"
+  },
+  {
+   "id": "konjunkcioj/formalaj",
+   "temo": "konjunkcioj",
+   "tiddler": "Gramatiko - Konjunkcioj kaj Subfrazoj - Formalaj kaj literaturaj subjunkcioj",
+   "titolo": "Formalaj kaj literaturaj subjunkcioj",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "En formala kaj skriba angla aperas aliaj subjunkcioj kaj strukturoj:"
+  },
+  {
+   "id": "vortfarado/malo",
+   "temo": "vortfarado",
+   "tiddler": "Gramatiko - Vortfarado - Prefiksoj de malo kaj neado: un-, in-, dis- kontraŭ mal-",
+   "titolo": "Prefiksoj de malo kaj neado: un-, in-, dis- kontraŭ mal-",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "Esperanto havas mal- por la kontraŭo kaj ne- por simpla neado."
+  },
+  {
+   "id": "vortfarado/prefiksoj",
+   "temo": "vortfarado",
+   "tiddler": "Gramatiko - Vortfarado - Aliaj prefiksoj",
+   "titolo": "Aliaj prefiksoj",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": "Esperanto kaj la angla dividas multajn el tiuj, ĉar ambaŭ prenis ilin el la latina:"
+  },
+  {
+   "id": "vortfarado/personoj",
+   "temo": "vortfarado",
+   "tiddler": "Gramatiko - Vortfarado - Sufiksoj por personoj: -er, -or, -ist, -ian, -ee",
+   "titolo": "Sufiksoj por personoj: -er, -or, -ist, -ian, -ee",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "Esperanto havas klaran sistemon:"
+  },
+  {
+   "id": "vortfarado/abstraktaj",
+   "temo": "vortfarado",
+   "tiddler": "Gramatiko - Vortfarado - Abstraktaj substantivoj: -ness, -ity, -ion, -ment",
+   "titolo": "Abstraktaj substantivoj: -ness, -ity, -ion, -ment",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "Esperanto faras abstraktaĵojn per -ec- (eco), -ad- (ago) kaj simple per la -o finaĵo (rapido, paroli → parolo)."
+  },
+  {
+   "id": "vortfarado/adjektivaj",
+   "temo": "vortfarado",
+   "tiddler": "Gramatiko - Vortfarado - Adjektivaj sufiksoj: -able, -ful, -less, -ous...",
+   "titolo": "Adjektivaj sufiksoj: -able, -ful, -less, -ous...",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "-Able estas la plej produktiva kaj la plej simila al Esperanto:"
+  },
+  {
+   "id": "vortfarado/verbaj",
+   "temo": "vortfarado",
+   "tiddler": "Gramatiko - Vortfarado - Verbaj sufiksoj: -ize, -en, -ify kontraŭ -ig-",
+   "titolo": "Verbaj sufiksoj: -ize, -en, -ify kontraŭ -ig-",
+   "nivelo": "B2",
+   "kontrasto": true,
+   "resumo": "Esperanto faras kaŭzan verbon el preskaŭ ĉio per -ig- (blanka → blankigi, pura → purigi) kaj la netransitivan paron per -iĝ- (blankiĝi, puriĝi)."
+  },
+  {
+   "id": "vortfarado/konverto",
+   "temo": "vortfarado",
+   "tiddler": "Gramatiko - Vortfarado - Konverto: la sama vorto en pluraj vortspecoj",
+   "titolo": "Konverto: la sama vorto en pluraj vortspecoj",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "En Esperanto la finaĵo montras la vortspecon:"
+  },
+  {
+   "id": "vortfarado/kunmetado",
+   "temo": "vortfarado",
+   "tiddler": "Gramatiko - Vortfarado - Kunmetado",
+   "titolo": "Kunmetado",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "Kiel Esperanto, la angla kunmetas vortojn, kaj la lasta parto estas la ĉefa:"
+  },
+  {
+   "id": "vortfarado/mallongigoj",
+   "temo": "vortfarado",
+   "tiddler": "Gramatiko - Vortfarado - Mallongigoj kaj aliaj manieroj",
+   "titolo": "Mallongigoj kaj aliaj manieroj",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "La angla ankaŭ faras vortojn per:"
+  },
+  {
+   "id": "vortfarado/duobla",
+   "temo": "vortfarado",
+   "tiddler": "Gramatiko - Vortfarado - Germanaj kaj latinaj vortoj: la duobla vortprovizo",
+   "titolo": "Germanaj kaj latinaj vortoj: la duobla vortprovizo",
+   "nivelo": "B2",
+   "kontrasto": true,
+   "resumo": "La angla havas du tavolojn de vortprovizo:"
+  },
+  {
+   "id": "vortfarado/falsaj-amikoj",
+   "temo": "vortfarado",
+   "tiddler": "Gramatiko - Vortfarado - Falsaj amikoj",
+   "titolo": "Falsaj amikoj",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "Ĉar Esperanto kaj la angla dividas multajn latinajn radikojn, ofte anglaj vortoj aspektas kiel Esperantaj, sed signifas ion alian."
+  },
+  {
+   "id": "vortfarado/kial",
+   "temo": "vortfarado",
+   "tiddler": "Gramatiko - Vortfarado - Kial la angla vortfarado estas malpli regula",
+   "titolo": "Kial la angla vortfarado estas malpli regula",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "La angla vortprovizo estas miksaĵo de pluraj lingvoj."
+  },
+  {
+   "id": "literumaj-reguloj/s-finajo",
+   "temo": "literumaj-reguloj",
+   "tiddler": "Gramatiko - Literumaj Reguloj - La finaĵo -s / -es",
+   "titolo": "La finaĵo -s / -es",
+   "nivelo": "A1",
+   "kontrasto": false,
+   "resumo": "La finaĵo -s havas tri uzojn:"
+  },
+  {
+   "id": "literumaj-reguloj/ed-finajo",
+   "temo": "literumaj-reguloj",
+   "tiddler": "Gramatiko - Literumaj Reguloj - La finaĵo -ed",
+   "titolo": "La finaĵo -ed",
+   "nivelo": "A2",
+   "kontrasto": false,
+   "resumo": "La finaĵo -ed formas la pasintecon kaj la -ed-participon de regulaj verboj."
+  },
+  {
+   "id": "literumaj-reguloj/ing-finajo",
+   "temo": "literumaj-reguloj",
+   "tiddler": "Gramatiko - Literumaj Reguloj - La finaĵo -ing",
+   "titolo": "La finaĵo -ing",
+   "nivelo": "A1",
+   "kontrasto": false,
+   "resumo": "Atentu la diferencon inter dying (mortanta, de die) kaj dyeing (tinkturanta, de dye)."
+  },
+  {
+   "id": "literumaj-reguloj/duobligo",
+   "temo": "literumaj-reguloj",
+   "tiddler": "Gramatiko - Literumaj Reguloj - Duobligo de la fina konsonanto",
+   "titolo": "Duobligo de la fina konsonanto",
+   "nivelo": "A2",
+   "kontrasto": false,
+   "resumo": "Antaŭ finaĵo, kiu komenciĝas per vokalo (-ed, -ing, -er, -est), oni duobligas la finan konsonanton, se ĉiuj tri kondiĉoj validas:"
+  },
+  {
+   "id": "literumaj-reguloj/muta-e-forigo",
+   "temo": "literumaj-reguloj",
+   "tiddler": "Gramatiko - Literumaj Reguloj - Forigo de la muta e",
+   "titolo": "Forigo de la muta e",
+   "nivelo": "A2",
+   "kontrasto": false,
+   "resumo": "Fina muta e malaperas antaŭ finaĵo, kiu komenciĝas per vokalo, kaj restas antaŭ finaĵo, kiu komenciĝas per konsonanto:"
+  },
+  {
+   "id": "literumaj-reguloj/y-i",
+   "temo": "literumaj-reguloj",
+   "tiddler": "Gramatiko - Literumaj Reguloj - y kaj i",
+   "titolo": "y kaj i",
+   "nivelo": "A2",
+   "kontrasto": false,
+   "resumo": "Fina y post konsonanto ŝanĝiĝas al i antaŭ ĉiu finaĵo, krom antaŭ -ing:"
+  },
+  {
+   "id": "literumaj-reguloj/komparado",
+   "temo": "literumaj-reguloj",
+   "tiddler": "Gramatiko - Literumaj Reguloj - Komparado: -er kaj -est",
+   "titolo": "Komparado: -er kaj -est",
+   "nivelo": "A2",
+   "kontrasto": false,
+   "resumo": "Por la komparativo kaj superlativo de mallongaj adjektivoj (vidu Adjektivoj) validas la samaj reguloj:"
+  },
+  {
+   "id": "literumaj-reguloj/ly",
+   "temo": "literumaj-reguloj",
+   "tiddler": "Gramatiko - Literumaj Reguloj - Adverboj je -ly",
+   "titolo": "Adverboj je -ly",
+   "nivelo": "A2",
+   "kontrasto": false,
+   "resumo": "La finaĵo -ly (vidu Adverboj) aldoniĝas al la adjektivo, kun ĉi tiuj ŝanĝoj:"
+  },
+  {
+   "id": "literumaj-reguloj/kaptiloj",
+   "temo": "literumaj-reguloj",
+   "tiddler": "Gramatiko - Literumaj Reguloj - Aliaj oftaj literumaj kaptiloj",
+   "titolo": "Aliaj oftaj literumaj kaptiloj",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": "i antaŭ e, krom post c:"
+  },
+  {
+   "id": "interpunkcio/majuskloj",
+   "temo": "interpunkcio",
+   "tiddler": "Gramatiko - Interpunkcio kaj Majuskloj - Majuskloj",
+   "titolo": "Majuskloj",
+   "nivelo": "A1",
+   "kontrasto": true,
+   "resumo": "La angla uzas majusklon (grandan literon) en ĉi tiuj kazoj:"
+  },
+  {
+   "id": "interpunkcio/punkto",
+   "temo": "interpunkcio",
+   "tiddler": "Gramatiko - Interpunkcio kaj Majuskloj - La punkto, la demandosigno kaj la krisigno",
+   "titolo": "La punkto, la demandosigno kaj la krisigno",
+   "nivelo": "A1",
+   "kontrasto": false,
+   "resumo": "Kiel en Esperanto, punkto (BA full stop, UA period) finas frazon; demandosigno finas demandon; krisigno finas krion aŭ fortan emocion."
+  },
+  {
+   "id": "interpunkcio/komo-subfrazoj",
+   "temo": "interpunkcio",
+   "tiddler": "Gramatiko - Interpunkcio kaj Majuskloj - La komo antaŭ subfrazoj",
+   "titolo": "La komo antaŭ subfrazoj",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "Ĉi tio estas la plej grava diferenco."
+  },
+  {
+   "id": "interpunkcio/komo-aliaj",
+   "temo": "interpunkcio",
+   "tiddler": "Gramatiko - Interpunkcio kaj Majuskloj - Aliaj uzoj de la komo",
+   "titolo": "Aliaj uzoj de la komo",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": "Listoj."
+  },
+  {
+   "id": "interpunkcio/citiloj",
+   "temo": "interpunkcio",
+   "tiddler": "Gramatiko - Interpunkcio kaj Majuskloj - Citiloj",
+   "titolo": "Citiloj",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": "La angla uzas \"duoblajn\" aŭ 'unuoblajn' supre-starantajn citilojn, ne „malsupre\" nek «angulajn»."
+  },
+  {
+   "id": "interpunkcio/apostrofo",
+   "temo": "interpunkcio",
+   "tiddler": "Gramatiko - Interpunkcio kaj Majuskloj - La apostrofo",
+   "titolo": "La apostrofo",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "En Esperanto la apostrofo nur anstataŭas la finan -o de substantivo aŭ la a de la (l'), kaj ĝi estas malofta."
+  },
+  {
+   "id": "interpunkcio/dupunkto",
+   "temo": "interpunkcio",
+   "tiddler": "Gramatiko - Interpunkcio kaj Majuskloj - Dupunkto, punktokomo kaj streketoj",
+   "titolo": "Dupunkto, punktokomo kaj streketoj",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Dupunkto (colon) antaŭ listo, klarigo aŭ ekzemplo, post kompleta frazo:"
+  },
+  {
+   "id": "interpunkcio/nombroj-skribo",
+   "temo": "interpunkcio",
+   "tiddler": "Gramatiko - Interpunkcio kaj Majuskloj - Nombroj, datoj kaj horoj en skribo",
+   "titolo": "Nombroj, datoj kaj horoj en skribo",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "La angla uzas punkton kiel decimalan signon kaj komon por apartigi milojn, inverse ol multaj eŭropaj lingvoj kaj Esperanto en multaj landoj:"
+  },
+  {
+   "id": "registro/niveloj",
+   "temo": "registro",
+   "tiddler": "Gramatiko - Formala kaj Neformala Lingvaĵo - Tri niveloj",
+   "titolo": "Tri niveloj",
+   "nivelo": "A2",
+   "kontrasto": false,
+   "resumo": "Simpligite oni povas distingi tri nivelojn:"
+  },
+  {
+   "id": "registro/mallongigoj",
+   "temo": "registro",
+   "tiddler": "Gramatiko - Formala kaj Neformala Lingvaĵo - Mallongigoj",
+   "titolo": "Mallongigoj",
+   "nivelo": "A2",
+   "kontrasto": false,
+   "resumo": "En parolo kaj neformala skribo la angla preskaŭ ĉiam uzas mallongigojn:"
+  },
+  {
+   "id": "registro/vortoj",
+   "temo": "registro",
+   "tiddler": "Gramatiko - Formala kaj Neformala Lingvaĵo - Vortoj: ĝermanaj kaj latinaj",
+   "titolo": "Vortoj: ĝermanaj kaj latinaj",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "La angla havas du grandajn fontojn de vortoj:"
+  },
+  {
+   "id": "registro/gentileco",
+   "temo": "registro",
+   "tiddler": "Gramatiko - Formala kaj Neformala Lingvaĵo - Ĝentileco: petoj kaj demandoj",
+   "titolo": "Ĝentileco: petoj kaj demandoj",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "Ĉi tio estas la plej grava punkto de la ĉapitro."
+  },
+  {
+   "id": "registro/alparolo",
+   "temo": "registro",
+   "tiddler": "Gramatiko - Formala kaj Neformala Lingvaĵo - Alparolo, salutoj kaj leteroj",
+   "titolo": "Alparolo, salutoj kaj leteroj",
+   "nivelo": "A2",
+   "kontrasto": false,
+   "resumo": "Titoloj:"
+  },
+  {
+   "id": "registro/akademia",
+   "temo": "registro",
+   "tiddler": "Gramatiko - Formala kaj Neformala Lingvaĵo - Akademia kaj skriba stilo",
+   "titolo": "Akademia kaj skriba stilo",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "En sciencaj kaj profesiaj tekstoj validas aliaj kutimoj ol en parolo:"
+  },
+  {
+   "id": "registro/parola",
+   "temo": "registro",
+   "tiddler": "Gramatiko - Formala kaj Neformala Lingvaĵo - Neformala parola angla",
+   "titolo": "Neformala parola angla",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Parola angla havas trajtojn, kiujn skribaj gramatikoj ofte ne montras:"
+  },
+  {
+   "id": "registro/inkluziva",
+   "temo": "registro",
+   "tiddler": "Gramatiko - Formala kaj Neformala Lingvaĵo - Neŭtrala kaj inkluziva lingvaĵo",
+   "titolo": "Neŭtrala kaj inkluziva lingvaĵo",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Moderna angla evitas formojn, kiuj nenecese montras sekson:"
+  },
+  {
+   "id": "brita-kaj-usona/literumo",
+   "temo": "brita-kaj-usona",
+   "tiddler": "Gramatiko - Brita kaj Usona Angla - Literumo",
+   "titolo": "Literumo",
+   "nivelo": "A2",
+   "kontrasto": false,
+   "resumo": "La usona literumo devenas plejparte de la reformoj de Noah Webster (ĉirkaŭ 1800), kiu volis pli simplan, pli fonetikan skribon."
+  },
+  {
+   "id": "brita-kaj-usona/prononco",
+   "temo": "brita-kaj-usona",
+   "tiddler": "Gramatiko - Brita kaj Usona Angla - Prononco",
+   "titolo": "Prononco",
+   "nivelo": "A2",
+   "kontrasto": false,
+   "resumo": "La plej aŭdeblaj diferencoj (pli pri la sonoj en La sonoj de la angla):"
+  },
+  {
+   "id": "brita-kaj-usona/vortoj",
+   "temo": "brita-kaj-usona",
+   "tiddler": "Gramatiko - Brita kaj Usona Angla - Vortoj",
+   "titolo": "Vortoj",
+   "nivelo": "A2",
+   "kontrasto": false,
+   "resumo": "Kelkaj ĉiutagaj vortoj diferencas."
+  },
+  {
+   "id": "brita-kaj-usona/gramatiko",
+   "temo": "brita-kaj-usona",
+   "tiddler": "Gramatiko - Brita kaj Usona Angla - Gramatiko",
+   "titolo": "Gramatiko",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": "La gramatiko estas preskaŭ sama."
+  },
+  {
+   "id": "brita-kaj-usona/datoj",
+   "temo": "brita-kaj-usona",
+   "tiddler": "Gramatiko - Brita kaj Usona Angla - Datoj, nombroj kaj horoj",
+   "titolo": "Datoj, nombroj kaj horoj",
+   "nivelo": "A2",
+   "kontrasto": false,
+   "resumo": "Datoj:"
+  },
+  {
+   "id": "brita-kaj-usona/aliaj-variantoj",
+   "temo": "brita-kaj-usona",
+   "tiddler": "Gramatiko - Brita kaj Usona Angla - Aliaj variantoj",
+   "titolo": "Aliaj variantoj",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Krom BA kaj UA vi renkontos multajn aliajn variantojn:"
   }
  ]
 }

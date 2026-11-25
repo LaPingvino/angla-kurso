@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Pronomoj
 slug: pronomoj
-niveloj: A1-C1
+niveloj: A1-B1
 etikedoj: [Substantivoj]
 ---
 

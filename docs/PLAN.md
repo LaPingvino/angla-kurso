@@ -165,7 +165,7 @@ The vocabulary targets are rough working numbers, not a standard.
 Readings: public-domain English texts (Project Gutenberg) for B2 upwards,
 with Esperanto glosses; for A1–B1 graded texts have to be written. Where an
 Esperanto classic exists in both languages (Andersen, Grimm),
-is not public domain), parallel reading is a natural exercise for this
+parallel reading is a natural exercise for this
 audience.
 
 ## 4. Exercise kinds

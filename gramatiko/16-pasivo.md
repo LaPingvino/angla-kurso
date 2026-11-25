@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Pasiva Voĉo
 slug: pasivo
-niveloj: A2-C1
+niveloj: A2-B2
 etikedoj: [Verboj]
 ---
 

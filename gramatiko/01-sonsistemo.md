@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Sonsistemo
 slug: sonsistemo
-niveloj: A0-C1
+niveloj: A0-B2
 etikedoj: [Prononco]
 ---
 

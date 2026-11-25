@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Gerundioj kaj Infinitivoj
 slug: infinitivo-kaj-gerundio
-niveloj: A2-C1
+niveloj: A1-B2
 etikedoj: [Verboj]
 ---
 

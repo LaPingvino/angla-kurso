@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Verboj - Pasinteco
 slug: pasinteco
-niveloj: A1-B2
+niveloj: A1-B1
 etikedoj: [Verboj]
 aliasoj: [Gramatiko - Verboj - Simpla Pasinteco, Gramatiko - Verboj - Pasinteco Kontinua]
 ---

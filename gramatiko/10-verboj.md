@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Verboj
 slug: verboj
-niveloj: A0-B2
+niveloj: A0-B1
 etikedoj: [Verboj]
 ---
 

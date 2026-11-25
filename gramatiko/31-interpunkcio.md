@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Interpunkcio kaj Majuskloj
 slug: interpunkcio
-niveloj: A1-C1
+niveloj: A1-B2
 etikedoj: [Skribado]
 ---
 

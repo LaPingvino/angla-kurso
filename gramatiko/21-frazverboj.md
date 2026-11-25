@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Frazverboj
 slug: frazverboj
-niveloj: A2-C1
+niveloj: A2-B2
 etikedoj: [Verboj]
 aliasoj: [Gramatiko - Pri Esprimoj]
 ---

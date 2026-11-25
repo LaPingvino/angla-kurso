@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Neregulaj Verboj
 slug: neregulaj-verboj
-niveloj: A1-C2
+niveloj: A1-B1
 etikedoj: [Verboj]
 ---
 

@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Verboj - Modalaj Verboj
 slug: modalaj-verboj
-niveloj: A1-C1
+niveloj: A1-B2
 etikedoj: [Verboj]
 ---
 
