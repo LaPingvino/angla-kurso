@@ -1,0 +1,250 @@
+---
+titolo: Gramatiko - Formala kaj Neformala Lingvaĵo
+slug: registro
+niveloj: A2-C2
+etikedoj: [Uzo]
+---
+
+# Registro: formala kaj neformala angla
+
+*Registro* estas la stilo, kiun oni elektas laŭ la situacio: al amiko oni parolas alie
+ol en laborpeto aŭ en scienca artikolo. Ĉiu lingvo havas registrojn, ankaŭ Esperanto,
+sed en Esperanto la diferencoj estas relative malgrandaj: la sama gramatiko kaj
+preskaŭ la samaj vortoj servas ĉie, kaj ĝentileco venas ĉefe de *bonvolu*, *ĉu vi
+povus* kaj de afabla tono.
+
+En la angla la registro tuŝas pli da niveloj:
+
+- **la vortojn**: ofte ekzistas paro de ĝermana (ĉiutaga) kaj latina (formala) vorto
+  por la sama afero: *ask* kaj *enquire*, *buy* kaj *purchase*, *help* kaj *assist*;
+- **la gramatikon**: mallongigoj (*don't*), frazverboj (*find out*), la pasivo, la loko de
+  prepozicioj;
+- **la ĝentilecon**: rektaj ordonoj kaj demandoj sonas en la angla multe pli malĝentile
+  ol en Esperanto aŭ en multaj aliaj lingvoj.
+
+La angla ne havas apartan ĝentilan pronomon kiel germana *Sie* aŭ franca *vous*: ĉiu
+estas *you*. Ĝentilecon oni esprimas per aliaj rimedoj, kiujn ĉi tiu ĉapitro klarigas.
+
+## Tri niveloj {#niveloj nivelo=A2}
+
+Simpligite oni povas distingi tri nivelojn:
+
+| Nivelo | Kie | Trajtoj |
+|--------|-----|---------|
+| **Neformala** | amikoj, familio, babilejoj | mallongigoj, frazverboj, slango, mallongaj frazoj, forlasitaj vortoj |
+| **Neŭtrala** | plej multaj laboraj situacioj, novaĵoj, lernolibroj | normalaj vortoj, mallongigoj en parolo, klaraj frazoj |
+| **Formala** | oficialaj leteroj, juraj tekstoj, sciencaj artikoloj, paroladoj | latinaj vortoj, plenaj formoj, pasivo, longaj frazoj |
+
+- *Wanna grab a coffee?* — Ĉu ni iru trinki kafon? (tre neformala)
+- *Would you like to get a coffee?* — Ĉu vi ŝatus trinki kafon? (neŭtrala)
+- *We would be delighted if you could join us for coffee.* — Ni tre ĝojus, se vi povus aliĝi al ni por kafo. (formala)
+
+Por lernanto la plej sekura elekto estas **la neŭtrala nivelo**: ĝi taŭgas preskaŭ
+ĉie. Tro formala lingvo en ĉiutaga situacio sonas same strange kiel tro neformala en
+oficiala letero.
+
+## Mallongigoj {#mallongigoj nivelo=A2}
+
+En parolo kaj neformala skribo la angla preskaŭ ĉiam uzas mallongigojn: *I'm*,
+*you're*, *don't*, *can't*, *it's*, *we'll*, *they've*, *he'd*. En formala skribo
+(oficialaj leteroj, sciencaj tekstoj) oni uzas la plenajn formojn.
+
+- *I'm sorry, I can't come.* — Mi bedaŭras, mi ne povas veni. (parola, neformala skribo)
+- *I regret that I am unable to attend.* — Mi bedaŭras, ke mi ne povas ĉeesti. (formala)
+
+**Ne mallongigu en ĉi tiuj kazoj**, ankaŭ en parolo:
+
+- fine de frazo: *Yes, I am.* (ne ✗ *Yes, I'm.*), *I know who she is.*
+- kiam la helpverbo estas akcentita: *I DO like it.*
+
+- ✗ *Yes, I'm.* → ✓ *Yes, I am.* — Jes, mi estas.
+
+Tre neformalaj formoj kiel *gonna* (*going to*), *wanna* (*want to*), *gotta* (*got
+to*), *ain't* (*isn't*, *aren't*) estas normalaj en parolo kaj kantoj, sed ne skribu ilin
+en serioza teksto. *Ain't* estas eĉ socie markita.
+
+## Vortoj: ĝermanaj kaj latinaj {#vortoj nivelo=B1 kontrasto}
+
+La angla havas du grandajn fontojn de vortoj: la malnova ĝermana (anglosaksa) kaj la
+latina-franca. Ofte ekzistas paro: la ĝermana vorto estas pli ĉiutaga, la latina pli
+formala.
+
+| Neformala / neŭtrala | Formala | Esperanto |
+|----------------------|---------|-----------|
+| *ask* | *enquire, request* | demandi, peti |
+| *buy* | *purchase* | aĉeti |
+| *get* | *obtain, receive* | ricevi, akiri |
+| *help* | *assist* | helpi |
+| *start, begin* | *commence* | komenci |
+| *end* | *terminate* | fini |
+| *need* | *require* | bezoni |
+| *try* | *attempt* | provi |
+| *tell* | *inform* | sciigi, informi |
+| *enough* | *sufficient* | sufiĉa |
+| *about* | *approximately* | ĉirkaŭ |
+| *find out* | *discover, ascertain* | ekscii |
+| *put off* | *postpone* | prokrasti |
+| *go up* | *increase* | kreski |
+
+**Avantaĝo kaj danĝero por esperantistoj.** La latinaj vortoj similas al Esperanto, do
+esperantistoj trovas ilin facilaj kaj emas uzi ilin ĉie. Rezulto: ilia angla sonas tro
+formala, rigida, eĉ ridinda en ĉiutaga parolo.
+
+- ✗ *I will commence my meal.* (ĉe tablo kun amikoj) → ✓ *I'm going to start eating.* — Mi komencos manĝi.
+- ✗ *Can you assist me to obtain a ticket?* (al amiko) → ✓ *Can you help me get a ticket?* — Ĉu vi povas helpi min akiri bileton?
+- ✗ *I must inform you that I'm hungry.* → ✓ *I'm hungry.* — Mi malsatas.
+
+Lernu la ĉiutagajn ĝermanajn vortojn kaj frazverbojn (vidu [Frazverboj](21-frazverboj.md)):
+ili estas la kerno de la parola angla.
+
+**Falsaj amikoj.** Kelkaj latinaj vortoj havas en la angla alian signifon ol en
+Esperanto:
+
+| Angla | Signifas | Ne |
+|-------|----------|----|
+| *actual, actually* | vera, fakte | aktuala (= *current*) |
+| *eventually* | fine, finfine | eventuale (= *possibly*) |
+| *sympathetic* | kompatema, kompreneme | simpatia (= *nice, likeable*) |
+| *sensible* | prudenta | sentema (= *sensitive*) |
+| *gymnasium* | sportejo | gimnazio (= *grammar school*) |
+| *control* | regi, estri | kontroli (= *check*) |
+| *eventual* | fina | eventuala (= *possible*) |
+| *novel* | romano | novelo (= *short story*) |
+| *preservative* | konservilo (en manĝaĵo) | prezervativo (= *condom*) |
+
+- ✗ *Actually the president is Smith.* (= nuntempe) → ✓ *Currently the president is Smith.* — Aktuale la prezidanto estas Smith.
+- ✗ *I'll eventually come.* (= eble) → ✓ *I might come.* — Eventuale mi venos.
+- ✗ *Please control the text.* → ✓ *Please check the text.* — Bonvolu kontroli la tekston.
+
+## Ĝentileco: petoj kaj demandoj {#gentileco nivelo=A2 kontrasto}
+
+Ĉi tio estas la plej grava punkto de la ĉapitro. En la angla rekta imperativo (*Give me
+the salt.*) aŭ rekta demando (*I want a coffee.*) sonas tre malĝentile, eĉ kun
+*please*. Anglalingvanoj, precipe britoj, esprimas petojn **nerekte**, per demandoj kaj
+modalaj verboj.
+
+Esperanta *bonvolu* ne havas rektan ekvivalenton. *Please* helpas, sed ne sufiĉas.
+
+| Malĝentila | Ĝentila | Tre ĝentila |
+|------------|---------|-------------|
+| *Give me the salt.* | *Can you pass the salt, please?* | *Could you pass the salt, please?* |
+| *I want a coffee.* | *Can I have a coffee, please?* | *Could I have a coffee, please?* / *I'd like a coffee, please.* |
+| *Open the window.* | *Could you open the window?* | *Would you mind opening the window?* |
+| *Where is the station?* | *Can you tell me where the station is?* | *Excuse me, could you tell me where the station is?* |
+
+- *Could you help me, please?* — Bonvolu helpi min. / Ĉu vi povus helpi min?
+- *Would you mind waiting a moment?* — Ĉu ĝenus vin atendi momenton?
+- *I was wondering if you could help me.* — Mi scivolis, ĉu vi povus helpi min. (tre ĝentila)
+- ✗ *Please give me a beer.* → ✓ *Can I have a beer, please?* — Bonvolu doni al mi bieron.
+- ✗ *I want the bill.* → ✓ *Could we have the bill, please?* — Bonvolu doni al ni la kalkulon.
+
+Vidu ankaŭ [Modalaj verboj](15-modalaj-verboj.md). La pasintaj formoj *could* kaj *would*
+estas pli ĝentilaj ol *can* kaj *will*, ĉar ili estas malpli rektaj.
+
+**Respondoj:** al demando *Would you like...?* oni ne respondas simple *Yes.* aŭ
+*No.*, sed *Yes, please.* / *No, thank you.* / *Yes, that would be lovely.* Kaj ĉiu
+servo ricevas *Thank you* aŭ *Thanks*. En Britio oni dankas tre ofte: al la buskondukisto,
+al la kasisto, eĉ al tiu, kiu tenis la pordon.
+
+**Malkonsenti kaj rifuzi** ankaŭ okazas nerekte: *I'm not sure that's quite right.*
+(= Tio estas malĝusta.) *I'm afraid I can't.* (= Mi ne volas / ne povas.) *That's an
+interesting idea.* (foje = Mi ne konsentas.)
+
+- *I'm afraid I can't come on Friday.* — Bedaŭrinde mi ne povas veni vendrede.
+
+## Alparolo, salutoj kaj leteroj {#alparolo nivelo=A2}
+
+**Titoloj:** *Mr* (sinjoro), *Mrs* (sinjorino, edziniĝinta), *Ms* /mɪz/ (sinjorino, neŭtrale
+pri edzeco; nun la normala formo), *Miss* (fraŭlino), *Dr* (doktoro). Ili staras antaŭ la
+**familia** nomo, ne antaŭ la persona: *Mr Smith*, ne ✗ *Mr John*. En UA kun punkto:
+*Mr.*, *Mrs.*, *Ms.*, *Dr.*
+
+- ✗ *Hello, Mr John!* → ✓ *Hello, Mr Smith! / Hello, John!* — Saluton, sinjoro Smith! / Saluton, Johano!
+
+En anglalingvaj landoj oni rapide transiras al personaj nomoj, ankaŭ en laboro. Se iu
+diras *Call me John*, faru tion.
+
+**Salutoj:**
+
+| Neformala | Neŭtrala | Formala |
+|-----------|----------|---------|
+| *Hi! Hey!* | *Hello!* | *Good morning / afternoon / evening.* |
+| *How's it going? What's up?* | *How are you?* | *How do you do?* (malnova, nur ĉe prezentiĝo) |
+| *Bye! See you! Cheers!* (BA) | *Goodbye!* | *Good day.* (malnova) |
+
+*How are you?* estas parto de la saluto, ne vera demando; la atendata respondo estas
+mallonga: *Fine, thanks, and you?* *Good night* estas nur adiaŭo vespere aŭ antaŭ
+dormo, ne saluto.
+
+**Leteroj kaj retleteroj:**
+
+| | Formala | Neŭtrala | Neformala |
+|--|---------|----------|-----------|
+| Komenco | *Dear Sir or Madam,* | *Dear Ms Brown,* | *Hi Anna,* |
+| Fino | *Yours faithfully,* (BA, se vi ne konas la nomon) | *Yours sincerely, / Kind regards,* | *Best, / Cheers, / Love,* |
+
+UA uzas *Sincerely,* aŭ *Sincerely yours,* en ambaŭ formalaj kazoj.
+
+## Akademia kaj skriba stilo {#akademia nivelo=B2}
+
+En sciencaj kaj profesiaj tekstoj validas aliaj kutimoj ol en parolo:
+
+- **Plenaj formoj**: *do not*, *it is*, ne *don't*, *it's*.
+- **Malpli da frazverboj**: *investigate* anstataŭ *look into*, *increase* anstataŭ *go up*.
+- **Pasivo kaj senpersonaj strukturoj**, kiam la aganto ne gravas: *The samples were
+  analysed*, *It has been shown that...* (vidu [Pasiva voĉo](16-pasivo.md)). Moderna
+  scienca stilo tamen ankaŭ uzas *we*: *We analysed the samples.*
+- **Substantivigo**: *The increase in prices led to...* anstataŭ *Prices went up, so...*
+- **Singardaj esprimoj** (*hedging*): *This suggests that...*, *It appears that...*,
+  *may*, *might*, *tend to*. Absolutaj asertoj (*This proves...*) sonas naive.
+- **Neniu alparolo per *you*** kaj neniu slango.
+
+- *The results suggest that the method may be effective.* — La rezultoj montras, ke la metodo eble estas efika.
+- ✗ *The results prove the method is super good.* → ✓ *The results indicate that the method is highly effective.* — La rezultoj montras, ke la metodo estas tre efika.
+
+**Prepozicio fine de frazo.** En parolo la angla tute normale metas prepozicion fine:
+*Who are you talking to? This is the house I grew up in.* En tre formala skribo oni foje
+metas ĝin antaŭen: *To whom are you speaking? the house in which I grew up*. La
+malnova "regulo", ke prepozicio neniam staru fine, ne estas vera regulo de la angla.
+
+## Neformala parola angla {#parola nivelo=B2}
+
+Parola angla havas trajtojn, kiujn skribaj gramatikoj ofte ne montras:
+
+- **Forlaso** (*ellipsis*) de subjekto kaj helpverbo: *(Have you) Got a minute?* *(Do
+  you) Want some tea?* *(I'll) See you later.*
+- **Vortetoj de plenigo**: *well*, *you know*, *I mean*, *like*, *kind of*, *sort of*.
+  Ili donas tempon por pensi kaj mildigas la diron. Ne troigu ilin.
+- **Demandaj vostoj** por konfirmo kaj kontakto: *Nice day, isn't it?* (vidu
+  [Demandoj kaj neado](23-demandoj-kaj-neado.md)).
+- ***They* por unu persono** de nekonata aŭ ne grava sekso: *Someone called, but they
+  didn't leave a message.* Ĉi tio estas norma ankaŭ en skribo.
+- **Fortigo kaj mildigo** per *really*, *so*, *pretty*, *quite*: *It was pretty good.* (BA *quite
+  good* povas signifi nur "sufiĉe bona"!)
+
+- *Got a minute?* — Ĉu vi havas minuton?
+- *It was, like, really weird.* — Ĝi estis, nu, vere stranga.
+- *Someone left their umbrella.* — Iu lasis sian ombrelon.
+
+**Slango** ŝanĝiĝas rapide kaj diferencas laŭ lando, regiono kaj aĝo. Lernu ĝin por
+kompreni filmojn kaj interretajn tekstojn, sed uzu ĝin singarde: slango el la buŝo de
+eksterlandano ofte sonas strange.
+
+## Neŭtrala kaj inkluziva lingvaĵo {#inkluziva nivelo=C1}
+
+Moderna angla evitas formojn, kiuj nenecese montras sekson:
+
+- profesioj: *chairperson* aŭ *chair* anstataŭ *chairman*, *firefighter* anstataŭ
+  *fireman*, *police officer* anstataŭ *policeman*, *flight attendant* anstataŭ
+  *stewardess*;
+- *they/them/their* por unu persono, kies sekso ne estas konata aŭ grava, aŭ kiu
+  preferas ĝin;
+- *Ms* anstataŭ *Mrs/Miss*;
+- *humanity*, *people* anstataŭ *mankind*, *man* (homaro).
+
+Esperanto havas similan diskuton (*-in-*, *ŝi/li*, *ri*), sed la angla tradicie ne
+havas gramatikan sekson ĉe substantivoj, do la plej multaj profesiaj vortoj (*teacher*,
+*doctor*, *student*, *writer*) jam estas neŭtralaj.
+
+- ✗ *Every student must bring his book.* (malnova) → ✓ *Every student must bring their book.* — Ĉiu studento devas kunporti sian libron.
+- *My teacher is a woman.* — Mia instruisto estas virino. (ne necesas *instruistino*-formo: *teacher* jam estas neŭtrala)
