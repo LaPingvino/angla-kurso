@@ -1,0 +1,376 @@
+---
+titolo: Gramatiko - Sonsistemo
+slug: sonsistemo
+niveloj: A0-C1
+etikedoj: [Prononco]
+---
+
+# La sonoj de la angla
+
+En Esperanto ĉiu litero havas unu sonon, kaj ĉiu sono unu literon. En la angla tio
+tute ne veras: la angla havas ĉirkaŭ 44 sonojn (fonemojn), sed nur 26 literojn, kaj la
+literumo sekvas malnovan prononcon, ne la nunan. Tial ĉi tiu ĉapitro parolas pri la
+**sonoj**, kaj la sekva ([Literoj kaj sonoj](02-literoj-kaj-sonoj.md)) pri la ligo
+inter sonoj kaj literoj.
+
+Por skribi la sonojn ni uzas la Internacian Fonetikan Alfabeton (IFA, angle *IPA*),
+kiun ankaŭ ĉiu bona angla vortaro uzas. Sono (fonemo) staras inter oblikvaj strekoj:
+/θ/. La signo ˈ staras antaŭ la akcentita silabo: *water* /ˈwɔːtə/.
+
+Esperanto havas 5 vokalojn; la angla havas ĉirkaŭ 12 simplajn vokalojn kaj 8
+diftongojn. Ĉi tie estas la ĉefa laboro por esperantistoj: aŭdi kaj fari diferencojn,
+kiujn Esperanto ne konas (*ship* kaj *sheep*, *bad* kaj *bed*, *full* kaj *fool*). La
+konsonantoj estas multe pli facilaj: plej multaj ekzistas ankaŭ en Esperanto.
+
+Vidu ankaŭ [La alfabeto de Esperanto ĉe esperanto-kurso.net](https://esperanto-kurso.net/ekzerco/ekc-la-alfabeto-de-esperanto)
+por komparo kun la sonoj, kiujn vi jam konas.
+
+## Du modelaj prononcoj: BA kaj UA {#modeloj nivelo=A0}
+
+La angla havas multajn naciajn kaj regionajn prononcojn (Britio, Usono, Irlando,
+Aŭstralio, Barato, Niĝerio...). Ĉi tiu kurso donas du modelojn:
+
+- **BA** (brita angla): la moderna norma prononco de suda Anglio, kiun oni aŭdas ĉe
+  BBC kaj en plej multaj britaj lerniloj.
+- **UA** (usona angla): la ĝenerala usona prononco (*General American*), kiun oni aŭdas
+  en plej multaj usonaj filmoj kaj novaĵoj.
+
+Ambaŭ estas same ĝustaj kaj same bone komprenataj en la tuta mondo. Elektu unu kaj
+restu ĉe ĝi; miksi ne estas grava eraro, sed konsekvenca prononco sonas pli klare. Kie
+ili diferencas, ni donas ambaŭ: *car* BA /kɑː/, UA /kɑr/.
+
+La ĉefaj diferencoj (pli en [Brita kaj usona angla](33-brita-kaj-usona.md#prononco)):
+
+- UA prononcas ĉiun *r*; BA prononcas *r* nur antaŭ vokalo (*car* BA /kɑː/, UA /kɑr/).
+- La vokalo de *hot*, *stop*: BA /ɒ/ (rondigita), UA /ɑ/ (malferma, kiel longa
+  esperanta *a*).
+- La vokalo de *go*, *home*: BA /əʊ/, UA /oʊ/.
+- En UA *t* inter vokaloj sonas kiel rapida *d*: *water* UA [ˈwɑɾɚ].
+
+## Vokaloj: la ĝenerala bildo {#vokaloj nivelo=A1 kontrasto}
+
+La kvin esperantaj vokaloj *a, e, i, o, u* estas ĉiam samaj: ne longaj, ne mallongaj,
+ĉiam klaraj. La angla vokala sistemo funkcias alie:
+
+1. **Ekzistas paroj de "streĉa" kaj "malstreĉa" vokalo**, kiuj por esperantista orelo
+   sonas preskaŭ same: /iː/ kaj /ɪ/ (*sheep*, *ship*), /uː/ kaj /ʊ/ (*fool*, *full*).
+   La diferenco estas ne nur la longo: la malstreĉa vokalo estas pli malfermita kaj
+   pli "mola". Tiuj paroj distingas vortojn, do ili gravas.
+2. **Ekzistas vokaloj, kiujn Esperanto tute ne havas**: /æ/ (*cat*), /ʌ/ (*cup*), /ɜː/
+   (*bird*), /ə/ (*about*), /ɒ/ (*hot*, BA).
+3. **Neakcentitaj vokaloj malfortiĝas**, plej ofte al /ə/ (vidu
+   [Ŝvao](#svao)). En Esperanto ĉiu vokalo restas klara.
+
+La signo ː montras longan vokalon. En UA oni kutime ne skribas ĝin, ĉar la usonaj
+vortaroj uzas alian tradicion: BA /iː/ = UA /i/.
+
+- *ship* /ʃɪp/ — ŝipo; *sheep* /ʃiːp/ — ŝafo
+- *full* /fʊl/ — plena; *fool* /fuːl/ — malsaĝulo
+- *bed* /bed/ — lito; *bad* /bæd/ — malbona
+
+Ĉi tiuj vortoparoj (kiuj diferencas nur per unu sono) nomiĝas *minimumaj paroj*. Ili
+estas la plej bona ekzerco: aŭskultu ilin, diru ilin, kaj petu iun kontroli, ĉu li aŭ ŝi
+aŭdas la diferencon.
+
+## Mallongaj vokaloj {#mallongaj-vokaloj nivelo=A1 kontrasto}
+
+| Sono | Ekzemploj | Kiel fari ĝin el Esperanto |
+|------|-----------|----------------------------|
+| /ɪ/ | *sit, big, ship, women* | Inter esperanta *i* kaj *e*; la lango iom pli malalta kaj malstreĉa ol por *i*. Mallonga. |
+| /e/ (UA /ɛ/) | *bed, red, head, said* | Proksima al esperanta *e*, iom pli malfermita. La plej facila. |
+| /æ/ | *cat, bad, man, apple* | Ne ekzistas en Esperanto. Malfermu la buŝon kiel por *a*, sed diru *e*. Ne diru simple *e* nek *a*! |
+| /ʌ/ | *cup, love, money, blood* | Mallonga, malstreĉa *a*, kun la lango iom pli malantaŭe. Ne rondigu la lipojn. |
+| /ɒ/ (nur BA) | *hot, stop, want, watch* | Mallonga *o* kun tre malfermita buŝo. UA havas /ɑ/ ĉi tie. |
+| /ʊ/ | *book, put, good, could* | Inter esperanta *u* kaj *o*; malpli rondigitaj lipoj ol por *u*. Mallonga. |
+| /ə/ | *about, sofa, the, teacher* | La "neŭtrala" vokalo: la buŝo tute malstreĉa. Vidu [Ŝvao](#svao). |
+
+La plej gravaj por esperantistoj:
+
+- /æ/ kontraŭ /e/: *bad*, *bed*; *man*, *men*; *sat*, *set*. Se vi diras *e* en ambaŭ,
+  oni ne scias, ĉu vi parolas pri unu viro aŭ pluraj.
+- /ʌ/ kontraŭ /æ/: *cup*, *cap*; *much*, *match*; *hut*, *hat*.
+- /ɪ/ kontraŭ /iː/: *live* /lɪv/ (vivi) kaj *leave* /liːv/ (foriri).
+
+- *I live here.* — Mi loĝas ĉi tie.
+- *I leave here.* — Mi foriras de ĉi tie.
+- *Can I have a cap?* — Ĉu mi povas havi ĉapon?
+- *Can I have a cup?* — Ĉu mi povas havi tason?
+
+**La litero *u* ne estas la sono *u*.** En *cup*, *but*, *sun*, *much* la litero *u*
+sonas /ʌ/, ne /u/. Esperantistoj ofte legas ĝin laŭ Esperanto.
+
+- ✗ *[kup], [but]* → ✓ *cup /kʌp/, but /bʌt/* — taso, sed
+
+## Longaj vokaloj {#longaj-vokaloj nivelo=A1 kontrasto}
+
+| BA | UA | Ekzemploj | Kiel fari ĝin |
+|----|----|-----------|----------------|
+| /iː/ | /i/ | *see, eat, people, key* | Longa, streĉa esperanta *i*, kun iom ridetantaj lipoj. |
+| /ɑː/ | /ɑ/, /ær/ | *car, father, start; BA ankaŭ: bath, ask* | Longa esperanta *a*, iom pli malantaŭe. |
+| /ɔː/ | /ɔ/, /ɑ/ | *saw, law, talk; BA ankaŭ: more, door* | Longa *o* kun bone rondigitaj lipoj. |
+| /uː/ | /u/ | *food, blue, two, you* | Longa esperanta *u*. |
+| /ɜː/ | /ɝ/ | *bird, word, work, learn* | Ne en Esperanto: diru *e*, sed kun rondigitaj lipoj kaj sen movi la langon; en UA kun *r*-koloro. |
+
+La plej malfacila estas /ɜː/: *bird*, *word*, *work*, *girl*, *first*, *turn*. La
+literumo (*ir*, *or*, *ur*, *ear*) neniam montras ĝin klare, kaj Esperanto ne havas
+similan sonon. Ne diru *[vork]* por *work*: tio sonas kiel *walk* /wɔːk/ (piediri).
+
+- *I work every day.* — Mi laboras ĉiutage.
+- *I walk every day.* — Mi piediras ĉiutage.
+
+**BA kaj UA ĉe *bath*, *ask*, *dance*:** en BA ĉi tiuj vortoj havas /ɑː/ (/bɑːθ/), en UA
+/æ/ (/bæθ/). Same *can't*: BA /kɑːnt/, UA /kænt/.
+
+## Diftongoj {#diftongoj nivelo=A1 kontrasto}
+
+Diftongo estas vokalo, kiu glitas de unu pozicio al alia en sama silabo. Esperanto
+havas *aj*, *ej*, *oj*, *uj*, *aŭ*, *eŭ*: ili estas tre helpaj por la angla.
+
+| BA | UA | Ekzemploj | Esperanta proksimumo |
+|----|----|-----------|----------------------|
+| /eɪ/ | /eɪ/ | *day, name, rain, they* | *ej* |
+| /aɪ/ | /aɪ/ | *my, time, high, buy* | *aj* |
+| /ɔɪ/ | /ɔɪ/ | *boy, coin, noise* | *oj* |
+| /aʊ/ | /aʊ/ | *now, house, town* | *aŭ* |
+| /əʊ/ | /oʊ/ | *go, home, no, road* | *oŭ*; en BA la komenco estas /ə/, ne *o* |
+| /ɪə/ | /ɪr/ | *here, near, beer* | *ia* (BA); *ir* (UA) |
+| /eə/ | /ɛr/ | *there, hair, care* | longa *e* (BA); *er* (UA) |
+| /ʊə/ | /ʊr/ | *tour, pure* | *ua*; multaj britoj diras /ɔː/: *sure* /ʃɔː/ |
+
+La plej grava eraro: legi la literon *o* kiel puran *o*. En *go*, *home*, *no*, *phone*
+la angla havas diftongon. Pura *o* sonas fremde kaj, en kelkaj vortoj, kiel alia vorto.
+
+- ✗ *[no], [hom]* → ✓ *no /nəʊ/, home /həʊm/* — ne, hejmo
+- *Don't go home.* — Ne iru hejmen.
+
+Kaj la litero *a* en *name*, *make*, *table* estas /eɪ/, ne *a*:
+
+- ✗ *[name]* → ✓ *name /neɪm/* — nomo
+
+## La ŝvao /ə/ {#svao nivelo=A2 kontrasto}
+
+La plej ofta vokalo de la angla estas /ə/, la "ŝvao": mallonga, malstreĉa,
+neakcentita sono, kiel la vokalo en germana *bitte* aŭ franca *le*. Ĝi aperas en
+preskaŭ ĉiu neakcentita silabo, kaj ĉiu litero povas skribi ĝin:
+
+- *a*: *about* /əˈbaʊt/, *sofa* /ˈsəʊfə/
+- *e*: *taken* /ˈteɪkən/, *problem* /ˈprɒbləm/
+- *o*: *today* /təˈdeɪ/, *police* /pəˈliːs/
+- *u*: *support* /səˈpɔːt/
+- *er*, *or*, *ar* fine (BA): *teacher* /ˈtiːtʃə/, *doctor* /ˈdɒktə/, *sugar* /ˈʃʊɡə/
+
+Esperantistoj kutimas prononci ĉiun vokalon klare, kiel ĝi estas skribita. Tio estas
+la ĉefa kialo, kial esperantista angla sonas "fremda", eĉ kiam ĉiu unuopa sono estas
+bona. La angla ritmo bezonas, ke la neakcentitaj silaboj estu mallongaj kaj malfortaj.
+
+- ✗ *[ˈbanana]* → ✓ *banana /bəˈnɑːnə/* — banano
+- ✗ *[ˈfotograf]* → ✓ *photograph /ˈfəʊtəɡrɑːf/* — foto
+
+Ekzerco: diru *banana* kun forta meza silabo kaj tre malforta unua kaj lasta: *bə-NAA-nə*.
+
+## Konsonantoj, kiujn Esperanto havas {#konsonantoj-samaj nivelo=A0}
+
+Plej multaj anglaj konsonantoj estas tre proksimaj al la esperantaj:
+
+| IFA | Angla ekzemplo | Esperanto |
+|-----|----------------|-----------|
+| /p b t d k ɡ/ | *pen, bad, top, dog, cat, go* | *p b t d k g* |
+| /f v s z/ | *fish, very, sun, zoo* | *f v s z* |
+| /ʃ ʒ/ | *she, vision* | *ŝ ĵ* |
+| /tʃ dʒ/ | *church, judge* | *ĉ ĝ* |
+| /h/ | *hat* | *h* |
+| /m n/ | *man, no* | *m n* |
+| /l/ | *leg* | *l* |
+| /j/ | *yes* | *j* |
+| /w/ | *we* | *ŭ* (antaŭ vokalo) |
+
+Kelkaj notoj:
+
+- La angla *w* /w/ estas kiel esperanta *ŭ*, sed ankaŭ komence de vorto: *we* = *ŭi*.
+  Ne diru *v*: *wine* /waɪn/ (vino) kaj *vine* /vaɪn/ (vinberujo) estas malsamaj vortoj.
+- La angla *y* /j/ estas la esperanta *j*: *yes* = *jes*. La angla *j* /dʒ/ estas
+  esperanta *ĝ*: *job* = *ĝob*.
+- /ʒ/ (esperanta *ĵ*) estas malofta kaj neniam havas propran literon: *measure*,
+  *television*, *usual*.
+
+- ✗ *[vi]* (por *we*) → ✓ *we /wiː/* — ni
+- *We want wine.* — Ni volas vinon.
+
+## Konsonantoj, kiujn Esperanto ne havas {#konsonantoj-novaj nivelo=A1 kontrasto}
+
+**/θ/ kaj /ð/ (*th*)**: la lango tuŝas la suprajn dentojn (aŭ iomete eliras inter la
+dentoj), kaj aero pasas. /θ/ estas senvoĉa (*think*, *three*, *bath*), /ð/ voĉa
+(*the*, *this*, *mother*). Ne anstataŭigu per *s*, *z*, *t*, *d* aŭ *f*: *think*
+kaj *sink*, *three* kaj *tree*, *they* kaj *day* estas malsamaj vortoj.
+
+- *I think so.* — Mi pensas, ke jes.
+- *Three trees.* — Tri arboj.
+- *This is my mother.* — Ĉi tiu estas mia patrino.
+
+**/ŋ/ (*ng*)**: la sono de *n* en esperanta *banko*, sed sen sekva *g*. En la angla ĝi
+povas stari fine de vorto: *sing* /sɪŋ/, *long* /lɒŋ/, *thing* /θɪŋ/. Ne aldonu *g*
+aŭ *k*: ✗ *[sing-k]*.
+
+- ✗ *[ˈsiŋɡiŋɡ]* → ✓ *singing /ˈsɪŋɪŋ/* — kantado
+
+**La angla *r***: ne vibranta kiel la esperanta. La lango ne tuŝas la palaton; ĝi
+kurbiĝas iom malantaŭen, kaj la lipoj iom rondiĝas. Ankaŭ en BA, kie *r* sonas nur antaŭ
+vokalo (*red*, *very*), ĝi estas tiu mola sono. Vibrata *r* estas komprenata, sed
+sonas tre fremde.
+
+**Malhela *l***: fine de silabo (*feel*, *milk*, *all*) la angla *l* estas "malhela"
+[ɫ], kun la malantaŭo de la lango levita, iom kiel *ŭ*. Komence (*leg*, *look*) ĝi
+estas hela kiel en Esperanto.
+
+**Esperanta *ĥ* ne ekzistas** en la angla (krom en kelkaj skotaj vortoj kiel *loch*).
+Kaj la angla *h* ĉiam estas mola kiel esperanta *h*, neniam *ĥ*.
+
+## Aspiracio kaj senvoĉaj finoj {#aspiracio nivelo=B1 kontrasto}
+
+**Aspiracio.** Komence de akcentita silabo la anglaj /p t k/ havas fortan aerblovon
+[pʰ tʰ kʰ]: *pen* [pʰen], *time* [tʰaɪm], *come* [kʰʌm]. Tenu la manon antaŭ la buŝo:
+vi sentu la aeron. En Esperanto (kaj en multaj lingvoj) oni ne blovas, kaj tiam la
+angla orelo povas aŭdi *b d g*: *pin* sonas kiel *bin*.
+
+**Voĉaj finoj.** Multaj lingvoj (germana, rusa, pola, nederlanda...) senvoĉigas
+konsonanton fine de vorto. Esperanto ne faru tion, kaj la angla tute ne: la fina
+konsonanto distingas vortojn.
+
+- *bag* /bæɡ/ — sako; *back* /bæk/ — dorso
+- *eyes* /aɪz/ — okuloj; *ice* /aɪs/ — glacio
+- *prize* /praɪz/ — premio; *price* /praɪs/ — prezo
+
+Antaŭ voĉa konsonanto la vokalo estas iom pli longa (*bag* pli longa ol *back*); tio
+helpas la orelon.
+
+- ✗ *[aɪs]* (por *eyes*) → ✓ *eyes /aɪz/* — okuloj
+
+## Akcento en vortoj {#akcento nivelo=A2 kontrasto}
+
+En Esperanto la akcento ĉiam falas sur la antaŭlastan silabon. En la angla ĝi povas
+fali sur ajnan silabon, kaj oni devas lerni ĝin kun ĉiu vorto (bona vortaro montras ĝin
+per ˈ):
+
+- *ˈphotograph*, *phoˈtographer*, *photoˈgraphic*
+- *ˈfamily*, *toˈmato*, *underˈstand*
+
+Kelkaj tendencoj helpas:
+
+- Plej multaj du-silabaj **substantivoj kaj adjektivoj** havas la akcenton sur la unua
+  silabo: *ˈtable*, *ˈhappy*, *ˈwindow*.
+- Plej multaj du-silabaj **verboj** havas ĝin sur la dua: *beˈgin*, *forˈget*,
+  *deˈcide*.
+- Iuj vortoj ŝanĝas la akcenton laŭ la vortspeco: *a ˈrecord* (registraĵo), *to
+  reˈcord* (registri); *a ˈpresent* (donaco), *to preˈsent* (prezenti); *an ˈobject*,
+  *to obˈject*.
+- Vortoj je *-tion*, *-sion*, *-ic*, *-ical*, *-ity* akcentas la silabon antaŭ la
+  sufikso: *inforˈmation*, *ecoˈnomic*, *uniˈversity*.
+
+Internaciaj vortoj estas danĝeraj: ili aspektas kiel Esperanto, sed havas alian
+akcenton kaj aliajn vokalojn.
+
+- ✗ *[informaˈcion]* → ✓ *information /ˌɪnfəˈmeɪʃən/* — informo(j)
+- ✗ *[komˈfortable]* → ✓ *comfortable /ˈkʌmftəbəl/* — komforta
+- ✗ *[interˈesting]* → ✓ *interesting /ˈɪntrəstɪŋ/* — interesa
+
+## Akcento kaj ritmo en frazoj {#ritmo nivelo=B1 kontrasto}
+
+La angla havas **akcentan ritmon**: la akcentitaj silaboj venas je proksimume regulaj
+intervaloj, kaj la neakcentitaj silaboj inter ili estas kunpremitaj, kiom ajn da ili
+estas. Esperanto (kiel la itala aŭ la hispana) havas pli **silaban ritmon**: ĉiu
+silabo havas proksimume la saman longon.
+
+En frazo oni akcentas la **enhavajn vortojn** (substantivojn, ĉefverbojn, adjektivojn,
+adverbojn, neajn vortojn) kaj ne akcentas la **funkciajn vortojn** (artikolojn,
+prepoziciojn, pronomojn, helpverbojn, konjunkciojn):
+
+- *I ˈwant to ˈgo to the ˈshop.* — Mi volas iri al la vendejo.
+- *She ˈcan't ˈcome on ˈFriday.* — Ŝi ne povas veni vendrede.
+
+Kaj per akcento oni montras, kio estas nova aŭ grava:
+
+- *I didn't say SHE took it.* — Mi ne diris, ke ŜI prenis ĝin (sed iu alia).
+- *I didn't say she TOOK it.* — Mi ne diris, ke ŝi PRENIS ĝin (eble ŝi pruntis ĝin).
+
+## Malfortaj formoj {#malfortaj-formoj nivelo=B1 kontrasto}
+
+Ĉar funkciaj vortoj kutime ne estas akcentitaj, multaj el ili havas **malfortan
+formon** kun /ə/. La forta formo aperas nur kiam la vorto estas akcentita aŭ staras
+fine.
+
+| Vorto | Forta | Malforta | Ekzemplo |
+|-------|-------|----------|----------|
+| *a* | /eɪ/ | /ə/ | *a cup of tea* /ə ˈkʌp əv ˈtiː/ |
+| *the* | /ðiː/ | /ðə/, /ði/ antaŭ vokalo | *the end* /ði ˈend/ |
+| *and* | /ænd/ | /ən/, /n/ | *fish and chips* /ˌfɪʃ n ˈtʃɪps/ |
+| *of* | /ɒv/ | /əv/ | *a lot of people* |
+| *to* | /tuː/ | /tə/ | *I want to go* |
+| *for* | /fɔː/ | /fə/ | *for you* |
+| *can* | /kæn/ | /kən/ | *I can swim* /aɪ kən ˈswɪm/ |
+| *was* | /wɒz/ | /wəz/ | *It was late* |
+| *them* | /ðem/ | /ðəm/ | *Tell them* |
+
+Atentu *can* kaj *can't*: *I can swim* /kən/ kun malforta vokalo; *I can't swim*
+/kɑːnt/ (BA) aŭ /kænt/ (UA) kun plena vokalo kaj akcento. Ofte la plena vokalo, ne la
+*t*, montras la neadon.
+
+- *Yes, I can.* — Jes, mi povas. (fine: forta formo /kæn/)
+- *What are you looking at?* — Kion vi rigardas? (fine: forta /æt/)
+
+Vi ne devas mem uzi ĉiujn malfortajn formojn, sed vi devas **rekoni** ilin: sen ili vi
+ne komprenos rapidan parolon.
+
+## Kunligita parolo {#kunligado nivelo=B2}
+
+En natura parolo la vortoj kunfluas. La ĉefaj fenomenoj:
+
+- **Ligado:** fina konsonanto ligiĝas al sekva vokalo: *an apple* [ə ˈnæpəl], *turn
+  off* [tɜː ˈnɒf].
+- **Ligiga *r*** (BA): la fina *r*, kiu ne sonas sola, sonas antaŭ vokalo: *far*
+  /fɑː/, sed *far away* [ˌfɑːr əˈweɪ].
+- **Asimilado:** sonoj similiĝas: *don't you* [ˈdəʊntʃu], *would you* [ˈwʊdʒu],
+  *ten boys* [tem ˈbɔɪz].
+- **Elizio:** sonoj malaperas: *next day* [ˈneks ˈdeɪ], *and* [n], *probably*
+  [ˈprɒbli].
+- **Usona *t*:** inter vokaloj [ɾ], rapida *d*: *better* [ˈbɛɾɚ], *a lot of* [ə ˈlɑɾ əv].
+- **Glota halto** (BA, parola): *t* fine aŭ antaŭ konsonanto foje fariĝas [ʔ]: *not
+  now* [nɒʔ ˈnaʊ].
+
+- *What do you want?* — Kion vi volas? (rapide: [ˈwɒdʒə ˈwɒnt])
+- *Did you eat yet?* — Ĉu vi jam manĝis? (UA rapide: [ˈdʒiːt ˈjɛt])
+
+Ankaŭ ĉi tie: rekoni gravas pli ol imiti.
+
+## Intonacio {#intonacio nivelo=B1 kontrasto}
+
+La melodio de la frazo portas signifon. La bazaj reguloj:
+
+- **Falanta tono** ↘ fine de konstataj frazoj, ordonoj kaj demandoj kun demandvorto
+  (*what, where, why*...): *Where do you ↘live?*
+- **Altiĝanta tono** ↗ ĉe jes/ne-demandoj kaj ĉe nefinitaj listoj: *Do you ↗live here?*
+- **Fal-altiĝanta tono** ↘↗ montras ĝentilecon, dubon aŭ "sed...": *It's ↘↗nice...*
+  (sed mi ne aĉetos ĝin).
+- Ĉe **demandaj vostoj** (vidu [Demandoj kaj neado](23-demandoj-kaj-neado.md)):
+  falanta tono, se vi atendas konsenton (*It's cold, ↘isn't it?*); altiĝanta, se vi
+  vere demandas (*You're coming, ↗aren't you?*).
+
+Esperanto ne havas fiksajn intonaciajn regulojn; parolantoj uzas tiujn de sia gepatra
+lingvo. Atentu precipe, ke tro plata melodio en la angla povas soni malĝentila aŭ
+enuiĝinta, ne neŭtrala.
+
+- *Could you help me?* — Ĉu vi povus helpi min? (altiĝanta fine: ĝentila peto)
+- *Thank you.* — Dankon. (falanta: vera danko; plata: sonas devige)
+
+## Kiel lerni la prononcon {#lerni nivelo=A0}
+
+Kelkaj konsiloj:
+
+- **Lernu la prononcon kun ĉiu nova vorto**, ne nur la literumon. Bona reta vortaro
+  donas la IFA-skribon kaj sonregistraĵon en BA kaj UA.
+- **Aŭskultu kaj imitu**, eĉ troigante: tio, kio sonas al vi kiel karikaturo de angla
+  parolanto, ofte estas ĝuste la trajto, kiu mankas al via prononco.
+- **Komencu per la vokaloj** /æ ʌ ɜː ə/ kaj la paroj /ɪ–iː/, /ʊ–uː/, poste *th*, *w*,
+  *ŋ* kaj la akcento.
+- **Registru vin mem** kaj komparu kun modelo.
+- **Ne timu fremdan akcenton.** La celo estas esti klare komprenata, ne soni kiel denaska
+  parolanto. Klara akcento kaj bonaj vokaloj gravas pli ol perfekta *r*.
