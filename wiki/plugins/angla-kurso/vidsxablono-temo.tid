@@ -2,7 +2,7 @@ title: $:/plugins/angla-kurso/ekzercoj/ViewTemplate/temo
 tags: $:/tags/ViewTemplate
 list-after: $:/core/ui/ViewTemplate/body
 
-<$list filter="[all[current]has[angla-temo]!has[angla-punkto]]" variable="ignore">
+<$list filter="[all[current]tag[Gramatiko]has[angla-temo]]" variable="ignore">
 <div class="ak-punktokapo">Niveloj: {{!!angla-niveloj}}</div>
 <$list filter="[list<currentTiddler>]">
 <div class="ak-subpunkto">

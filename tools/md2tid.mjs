@@ -20,6 +20,9 @@ function safeName(title) {
   return title.replace(/[^\p{L}\p{N}-]+/gu, "_").slice(0, 120);
 }
 
+// plain drops Markdown emphasis, for captions shown in lists and links.
+const plain = (s) => s.replace(/[*_`]/g, "");
+
 function tid(fields, text) {
   const head = Object.entries(fields)
     .filter(([, v]) => v !== undefined && v !== "")
@@ -79,7 +82,7 @@ export function build() {
     write(
       t.title,
       {
-        caption: t.caption,
+        caption: plain(t.caption),
         tags: tagList(["Gramatiko", ...t.tags]),
         list: tagList(t.points.map((p) => p.title)),
         "angla-temo": t.slug,
@@ -95,7 +98,7 @@ export function build() {
       write(
         p.title,
         {
-          caption: p.heading,
+          caption: plain(p.heading),
           tags: tagList(tags),
           "angla-temo": t.slug,
           "angla-punkto": p.id,
@@ -109,7 +112,7 @@ export function build() {
         id: `${t.slug}/${p.id}`,
         temo: t.slug,
         tiddler: p.title,
-        titolo: p.heading,
+        titolo: plain(p.heading),
         nivelo: p.level,
         kontrasto: p.contrast,
         resumo: summary(p.text),
@@ -150,7 +153,7 @@ export function build() {
   const topicIndex = topics.map((t) => ({
     temo: t.slug,
     tiddler: t.title,
-    titolo: t.caption,
+    titolo: plain(t.caption),
     niveloj: t.levels,
     dosiero: `gramatiko/${t.file}`,
     punktoj: t.points.map((p) => `${t.slug}/${p.id}`),

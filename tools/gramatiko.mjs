@@ -91,7 +91,7 @@ export function parseTopic(file) {
       level: p.nivelo,
       contrast: p.kontrasto,
       line: p.line,
-      title: `${fm.titolo} - ${p.text}`,
+      title: `${fm.titolo} - ${p.text.replace(/[*_`]/g, "")}`,
       text: trim(p.lines),
     })),
   };
