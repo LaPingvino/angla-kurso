@@ -152,6 +152,13 @@ no translation.
 | affix, prefix, suffix, root | afikso, prefikso, sufikso, radiko |
 | question tag | demanda vosto |
 | do-support | *do*-subteno |
+| stative / dynamic verb | verbo de stato / verbo de ago |
+| mandative subjunctive | devig-subjunktivo |
+| backshift (reported speech) | retroiro |
+| reporting verb | raporta verbo |
+| defining / non-defining relative clause | identiga / aldona rilativa subfrazo |
+| cleft sentence | fenda frazo |
+| fronting | antaŭenmeto |
 
 - Give the English term once in parentheses where learners will meet it
   (*present perfect*, *phrasal verb*), since that is what other English materials
