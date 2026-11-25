@@ -1,0 +1,382 @@
+---
+titolo: Gramatiko - Frazverboj
+slug: frazverboj
+niveloj: A2-C1
+etikedoj: [Verboj]
+aliasoj: [Gramatiko - Pri Esprimoj]
+---
+
+# Frazverboj (*phrasal verbs*)
+
+**Frazverbo** (angle *phrasal verb*) estas verbo kun unu aŭ du vortetoj, kiuj kune
+havas propran signifon: *get up* (ellitiĝi), *give up* (rezigni), *look after*
+(prizorgi), *run out of* (elĉerpi). La vortetoj (angle *particles*) estas kutime
+adverboj aŭ prepozicioj: *up*, *down*, *in*, *out*, *on*, *off*, *away*, *back*,
+*over*, *through*...
+
+Esperanto faras ion similan per prefiksoj kaj prepozicioj kunigitaj al la verbo:
+*eliri*, *eniri*, *forkuri*, *reveni*, *suprenrigardi*. La ideo estas la sama: la
+vorteto donas direkton aŭ aspekton al la ago. La diferencoj:
+
+- en la angla la vorteto staras **post** la verbo, ofte eĉ post la objekto
+  (*take the bag out*, *take it out*);
+- multaj frazverboj havas signifon, kiun oni ne povas diveni el la partoj (*put up
+  with* = toleri, *make up* = elpensi aŭ repaciĝi);
+- la sama frazverbo ofte havas plurajn signifojn (*take off* = demeti, ekflugi,
+  forte sukcesi).
+
+Frazverboj estas tre oftaj en parolata angla. Ofte ekzistas pli formala unuvorta
+verbo kun la sama signifo (*find out* / *discover*, *put off* / *postpone*), kaj ĝi
+plej ofte devenas el la latina, do ĝi estas pli facila por esperantistoj. Sed por
+kompreni ĉiutagan anglan, frazverboj estas nepre lernendaj.
+
+## Kio estas frazverbo {#difino nivelo=A2}
+
+Komparu:
+
+- *He looked up.* — Li suprenrigardis. (laŭvorta: direkto)
+- *He looked up the word.* — Li serĉis la vorton (en vortaro). (frazverbo kun nova signifo)
+- *She ran into the room.* — Ŝi enkuris en la ĉambron. (verbo + prepozicio)
+- *She ran into an old friend.* — Ŝi hazarde renkontis malnovan amikon. (frazverbo)
+
+Do frazverboj estas de tri specoj laŭ signifo:
+
+1. **Laŭvortaj**: la vorteto donas direkton: *go out* (eliri), *come back* (reveni),
+   *sit down* (sidiĝi), *stand up* (stariĝi).
+2. **Aspektaj**: la vorteto donas aspekton al la ago, kiel Esperantaj prefiksoj
+   *ek-*, *el-*, *for-*: *eat up* (formanĝi ĉion), *drink up* (eltrinki), *dry out*
+   (elsekiĝi), *burn down* (forbruli).
+3. **Idiomaj**: la signifo estas nova: *give up* (rezigni), *put up with* (toleri),
+   *turn down* (rifuzi).
+
+- *Come in and sit down.* — Eniru kaj sidiĝu.
+- *Finish up your vegetables.* — Formanĝu viajn legomojn.
+- *He finally gave up.* — Li fine rezignis.
+
+## La signifoj de la oftaj vortetoj {#vortetoj nivelo=B1}
+
+La vortetoj ne havas fiksan signifon, sed kelkaj tendencoj helpas diveni:
+
+| Vorteto | Tendencoj | Ekzemploj |
+|---------|-----------|-----------|
+| *up* | supren; ĝis la fino, tute (*for-*, *el-*); pliiĝo; aperi | *stand up*, *eat up*, *use up*, *turn up the volume*, *show up* |
+| *down* | malsupren; malpliiĝo; skribi; haltigi | *sit down*, *slow down*, *write down*, *break down* |
+| *out* | el; ĝis la fino; malaperi; trovi, montriĝi | *go out*, *sell out*, *run out*, *find out*, *work out* |
+| *in* | en; enlasi | *come in*, *fill in a form*, *give in* (cedi) |
+| *off* | for, de; malŝalti; komenco de vojaĝo | *take off*, *turn off*, *set off*, *put off* |
+| *on* | sur; ŝalti; daŭrigi | *put on*, *turn on*, *go on*, *carry on*, *hold on* |
+| *away* | for, malproksimen | *go away*, *run away*, *throw away*, *give away* |
+| *back* | re-, reen | *come back*, *call back*, *give back*, *pay back* |
+| *over* | trans; denove; ekzameni | *come over*, *think over*, *do over* (UA), *take over* |
+| *through* | tra, ĝis la fino | *go through*, *get through*, *read through* |
+| *around*, *about* | ĉirkaŭ, sencele | *look around*, *mess about* |
+
+- *Turn the music down, please.* — Bonvolu mallaŭtigi la muzikon.
+- *We've run out of milk.* — Ni ne plu havas lakton. / La lakto elĉerpiĝis.
+- *Hold on a minute.* — Atendu momenton.
+- *Throw those old shoes away.* — Forĵetu tiujn malnovajn ŝuojn.
+- *Can you call me back later?* — Ĉu vi povas retelefoni al mi poste?
+
+## Esperantaj prefiksoj kaj anglaj vortetoj {#esperanto nivelo=B1 kontrasto}
+
+Esperanto metas la direkton antaŭ la verbon, kiel prefikson aŭ prepozicion; la angla
+metas ĝin post la verbon:
+
+| Esperanto | Angla |
+|-----------|-------|
+| *eliri* | *go out* |
+| *eniri* | *go in*, *come in* |
+| *reveni* | *come back* |
+| *forkuri* | *run away* |
+| *elpreni* | *take out* |
+| *demeti* | *take off* |
+| *surmeti* | *put on* |
+| *suprenlevi* | *pick up*, *lift up* |
+| *ellitiĝi* | *get up* |
+| *eltrinki* | *drink up* |
+| *ekbruli* | *catch fire*, *burn up* |
+| *redoni* | *give back* |
+| *forĵeti* | *throw away* |
+| *transpreni* | *take over* |
+| *ŝalti*, *malŝalti* | *turn on*, *turn off* |
+
+- *She took out her phone.* — Ŝi elprenis sian telefonon.
+- *Take off your shoes, please.* — Bonvolu demeti viajn ŝuojn.
+- *Put your coat on.* — Surmetu vian mantelon.
+- *Give me my book back!* — Redonu al mi mian libron!
+
+Atentu du erarojn, kiuj venas el la Esperanta kutimo:
+
+- Oni ne povas meti la vorteton antaŭ la verbon: ✗ *He out went*, ✗ *She back came*.
+  (Nur en kelkaj substantivoj kaj adjektivoj: *outcome*, *input*, *upcoming*, *income*.)
+- Ofte unu Esperanta verbo havas plurajn anglajn tradukojn, kaj inverse; *eliri* estas
+  *go out*, sed *elĉerpiĝi* estas *run out*, *eltrovi* estas *find out*.
+
+- ✗ *He out went.* → ✓ *He went out.* — Li eliris.
+
+## Disigeblaj kaj nedisigeblaj frazverboj {#disigeblaj nivelo=B1 kontrasto}
+
+Ĉe frazverboj kun objekto, la vorteto foje povas stari antaŭ aŭ post la objekto
+(**disigeblaj**), foje nur antaŭ ĝi (**nedisigeblaj**).
+
+**Disigeblaj** (la vorteto estas adverbo): *turn on*, *take off*, *put on*, *pick up*,
+*throw away*, *give back*, *fill in*, *look up*, *turn down*, *write down*:
+
+- *Turn on the light. / Turn the light on.* — Ŝaltu la lumon.
+- *She picked up the baby. / She picked the baby up.* — Ŝi prenis la bebon en la brakojn.
+
+**Nedisigeblaj** (la vorteto estas prepozicio): *look after*, *look for*, *get over*,
+*come across*, *run into*, *go through*, *deal with*:
+
+- *I'm looking for my keys.* — Mi serĉas miajn ŝlosilojn.
+- ✗ *I'm looking my keys for.* → ✓ *I'm looking for my keys.* — Mi serĉas miajn ŝlosilojn.
+- *She looks after her grandmother.* — Ŝi prizorgas sian avinon.
+- *It took him months to get over the illness.* — Daŭris monatojn, ĝis li resaniĝis post la malsano.
+
+Ĉe longa objekto oni preferas meti la vorteton tuj post la verbo: *Turn off all the
+lights in the house* (ne *Turn all the lights in the house off*).
+
+Vortaroj montras la diferencon: *turn sth on* (disigebla), *look after sb*
+(nedisigebla). Lernu ĉiun frazverbon kun tiu informo.
+
+## Pronomo kiel objekto: *turn it off* {#pronomo nivelo=B1 kontrasto}
+
+Kiam la objekto de disigebla frazverbo estas **pronomo** (*it*, *them*, *him*, *her*,
+*me*), la pronomo **devas** stari inter la verbo kaj la vorteto:
+
+- ✗ *Turn off it.* → ✓ *Turn it off.* — Malŝaltu ĝin.
+- ✗ *Can you pick up me at six?* → ✓ *Can you pick me up at six?* — Ĉu vi povas preni min je la sesa?
+- ✗ *I wrote down them.* → ✓ *I wrote them down.* — Mi notis ilin.
+- *If you don't know the word, look it up.* — Se vi ne konas la vorton, serĉu ĝin en vortaro.
+
+Ĉe nedisigeblaj frazverboj la pronomo staras post la vorteto, kiel post ĉiu
+prepozicio:
+
+- *She looks after them.* — Ŝi prizorgas ilin.
+- *I ran into him yesterday.* — Mi hazarde renkontis lin hieraŭ.
+
+## Tripartaj frazverboj {#tripartaj nivelo=B2}
+
+Kelkaj frazverboj havas du vortetojn: adverbon kaj prepozicion. Ili estas
+nedisigeblaj: la objekto venas fine.
+
+| Frazverbo | Signifo |
+|-----------|---------|
+| *put up with* | toleri |
+| *look forward to* | ĝoje atendi |
+| *run out of* | elĉerpi, ne plu havi |
+| *get on with* | bone rilati kun; daŭrigi |
+| *catch up with* | atingi, egaliĝi kun |
+| *come up with* | elpensi |
+| *look down on* | malestimi |
+| *look up to* | admiri |
+| *get away with* | eviti punon por |
+| *cut down on* | malpliigi |
+| *keep up with* | resti samnivela kun |
+| *go along with* | konsenti kun |
+| *stand up for* | defendi |
+| *get rid of* | liberiĝi de, forigi |
+
+- *I can't put up with this noise any longer.* — Mi ne plu povas toleri ĉi tiun bruon.
+- *We've run out of sugar.* — Ni ne plu havas sukeron.
+- *She came up with a great idea.* — Ŝi elpensis bonegan ideon.
+- *He gets on well with his colleagues.* — Li bone rilatas kun siaj kolegoj.
+- *You should cut down on sugar.* — Vi devus manĝi malpli da sukero.
+
+Post *look forward to* venas *-ing*: *I look forward to seeing you*; vidu
+[Infinitivo kaj gerundio](19-infinitivo-kaj-gerundio.md#to-prepozicio).
+
+## Frazverboj en la pasivo kaj kiel substantivoj {#pasivo-substantivoj nivelo=B2}
+
+Frazverboj kun objekto povas esti en la pasivo; la vorteto restas post la verbo:
+
+- *The meeting has been put off.* — La kunveno estas prokrastita.
+- *The children are well looked after.* — Oni bone prizorgas la infanojn.
+- *The fire was put out quickly.* — La fajro estis rapide estingita.
+
+El multaj frazverboj venas substantivoj, kutime skribataj kiel unu vorto aŭ kun
+streketo. La akcento estas sur la unua parto:
+
+| Frazverbo | Substantivo |
+|-----------|-------------|
+| *break down* (paneo) | *a breakdown* |
+| *take off* (ekflugi) | *take-off* |
+| *check in* | *check-in* |
+| *set up* (aranĝi) | *a set-up* |
+| *work out* (sporti) | *a workout* |
+| *log in* | *a login* |
+| *put in* | *input* |
+| *come out* | *outcome* (inversa ordo) |
+
+- *The car had a breakdown on the motorway.* — La aŭto paneis sur la aŭtovojo.
+- *Check-in closes at ten.* — La registriĝo fermiĝas je la deka.
+
+## Formala unuvorta verbo aŭ frazverbo? {#registro nivelo=B2}
+
+Ofte ekzistas unuvorta verbo kun proksima signifo. La unuvorta estas pli formala, la
+frazverbo pli ĉiutaga. Por esperantistoj la unuvorta ofte estas pli facile komprenebla,
+sed en parolado ĝi povas soni rigida.
+
+| Frazverbo | Formala verbo | Esperanto |
+|-----------|---------------|-----------|
+| *find out* | *discover* | eltrovi |
+| *put off* | *postpone* | prokrasti |
+| *give up* | *abandon*, *quit* | rezigni |
+| *go on* | *continue* | daŭri |
+| *look into* | *investigate* | esplori |
+| *put out* | *extinguish* | estingi |
+| *turn down* | *refuse*, *reject* | rifuzi |
+| *set up* | *establish* | fondi |
+| *get in touch* | *contact* | kontakti |
+| *come back* | *return* | reveni |
+| *leave out* | *omit* | ellasi |
+| *make up* | *invent* | elpensi |
+
+- *We need to find out what happened.* — Ni devas eltrovi, kio okazis.
+- *The police are investigating the case.* — La polico esploras la aferon.
+
+En skribita formala angla (leteroj, raportoj) preferu la unuvortan verbon; en
+konversacio la frazverbo estas pli natura. Vidu [Registro](32-registro.md).
+
+## Kerna listo de oftaj frazverboj {#listo nivelo=A2}
+
+Ĉi tiuj frazverboj estas inter la plej oftaj. *sth* = io (*something*), *sb* = iu
+(*somebody*); la loko de *sth*/*sb* montras, ĉu la frazverbo estas disigebla.
+
+| Frazverbo | Signifo |
+|-----------|---------|
+| *ask sb out* | inviti al rendevuo |
+| *be over* | finiĝi |
+| *blow up* | eksplodi; eksplodigi |
+| *break down* | panei; ekplori |
+| *break up* | rompi rilaton, disiĝi |
+| *bring sth up* | mencii (temon); eduki (infanojn) |
+| *call sb back* | retelefoni |
+| *call sth off* | nuligi |
+| *calm down* | trankviliĝi |
+| *carry on* | daŭrigi |
+| *check in* | registriĝi (hotelo, flughaveno) |
+| *cheer up* | gajiĝi |
+| *come across sth* | hazarde trovi |
+| *come back* | reveni |
+| *come in* | eniri |
+| *come on* | Ek!, Nu! |
+| *count on sb* | fidi je |
+| *cut sth down* | faligi (arbon); malpliigi |
+| *deal with sth* | trakti, okupiĝi pri |
+| *drop by* / *drop in* | viziti mallonge |
+| *eat out* | manĝi en restoracio |
+| *fall out (with sb)* | malpaciĝi |
+| *figure sth out* | kompreni, solvi |
+| *fill sth in* | plenigi (formularon) |
+| *find sth out* | eltrovi, ekscii |
+| *get along* / *get on* | bone rilati |
+| *get back* | reveni |
+| *get in* / *get into* | eniri (aŭton) |
+| *get off* | eliri (el buso, trajno) |
+| *get on* | eniri (en buson, trajnon) |
+| *get over sth* | resaniĝi post, forgesi |
+| *get up* | ellitiĝi, stariĝi |
+| *give sth away* | fordoni; perfidi (sekreton) |
+| *give sth back* | redoni |
+| *give in* | cedi |
+| *give up (sth)* | rezigni, ĉesi |
+| *go ahead* | komenci, daŭrigi |
+| *go away* | foriri |
+| *go back* | reiri |
+| *go off* | eksoni (alarmo); eksplodi; malboniĝi (manĝaĵo) |
+| *go on* | daŭri; okazi |
+| *go out* | eliri; estingiĝi |
+| *go through sth* | travivi; trarigardi |
+| *grow up* | kreski, plenkreskiĝi |
+| *hang on* | atendi momenton |
+| *hang up* | fini telefonvokon |
+| *hold on* | atendi; teni forte |
+| *keep on doing* | daŭre fari |
+| *let sb down* | seniluziigi |
+| *look after sb* | prizorgi |
+| *look for sth* | serĉi |
+| *look forward to sth* | ĝoje atendi |
+| *look out* | atenti! |
+| *look sth up* | serĉi (en vortaro, interreto) |
+| *make sth up* | elpensi |
+| *make up (with sb)* | repaciĝi |
+| *pass away* | morti (ĝentile) |
+| *pay sb back* | repagi |
+| *pick sb/sth up* | levi; preni (iun per aŭto); lerni facile |
+| *point sth out* | atentigi pri |
+| *put sth off* | prokrasti |
+| *put sth on* | surmeti; ŝalti |
+| *put sth out* | estingi |
+| *put up with sth* | toleri |
+| *run away* | forkuri |
+| *run into sb* | hazarde renkonti |
+| *run out (of sth)* | elĉerpiĝi |
+| *set off* | ekvojaĝi |
+| *set sth up* | aranĝi, fondi |
+| *settle down* | trankviliĝi; ekloĝi |
+| *show off* | fanfaroni |
+| *show up* | aperi, alveni |
+| *shut up* | silenti (malĝentile) |
+| *sit down* | sidiĝi |
+| *sort sth out* | ordigi, solvi |
+| *stand up* | stariĝi |
+| *take after sb* | simili al (parenco) |
+| *take off* | ekflugi; sukcesegi |
+| *take sth off* | demeti |
+| *take up sth* | komenci (ŝatokupon); okupi (lokon) |
+| *throw sth away* | forĵeti |
+| *try sth on* | provi (veston) |
+| *turn sth down* | mallaŭtigi; rifuzi |
+| *turn sth off* | malŝalti |
+| *turn sth on* | ŝalti |
+| *turn out* | montriĝi |
+| *turn up* | aperi; plilaŭtigi |
+| *wake up* | vekiĝi |
+| *wake sb up* | veki |
+| *work out* | sporti; bone finiĝi |
+| *work sth out* | solvi, kalkuli |
+
+- *Can I try this jacket on?* — Ĉu mi povas provi ĉi tiun jakon?
+- *The party was called off because of the rain.* — La festo estis nuligita pro la pluvo.
+- *She takes after her father.* — Ŝi similas al sia patro.
+- *It turned out that he was right.* — Montriĝis, ke li pravis.
+- *Get off the bus at the next stop.* — Eliru el la buso ĉe la sekva haltejo.
+- *My grandfather passed away last year.* — Mia avo forpasis pasintjare.
+
+## Idiomoj kaj fiksaj esprimoj {#idiomoj nivelo=B2}
+
+Kiel frazverboj, **idiomoj** estas esprimoj, kies signifo ne sekvas el la vortoj.
+Ankaŭ Esperanto havas tiajn (*havi la nazon supren*, *trafi la najlon sur la kapon*),
+sed la anglaj idiomoj estas tre multaj kaj ofte uzataj en ĉiutaga parolado:
+
+| Idiomo | Signifo |
+|--------|---------|
+| *break the ice* | rompi la glacion (komenci konversacion) |
+| *a piece of cake* | tre facila afero |
+| *it's raining cats and dogs* | pluvegas |
+| *once in a blue moon* | tre malofte |
+| *cost an arm and a leg* | kosti tre multe |
+| *the ball is in your court* | nun estas via vico agi |
+| *hit the nail on the head* | trafi la najlon sur la kapon |
+| *under the weather* | iom malsana |
+| *on the same page* | samopinia, same informita |
+| *call it a day* | ĉesi labori por hodiaŭ |
+| *when pigs fly* | neniam |
+| *let the cat out of the bag* | malkaŝi sekreton |
+
+- *The exam was a piece of cake.* — La ekzameno estis tre facila.
+- *I'm feeling a bit under the weather.* — Mi sentas min iom malsana.
+- *Let's call it a day.* — Ni ĉesu por hodiaŭ.
+
+Ne traduku idiomojn vorton post vorto, nek en la angla, nek el ĝi. Kaj ne tro uzu
+ilin mem: idiomo en malĝusta momento sonas pli strange ol simpla frazo. Por pliaj
+ekzemploj vidu [Oftaj Esprimoj](#Oftaj%20Esprimoj) en la retejo.
+
+## Resumo de la tipaj eraroj {#eraroj nivelo=B1 kontrasto}
+
+- ✗ *Turn off it, please.* → ✓ *Turn it off, please.* — Bonvolu malŝalti ĝin.
+- ✗ *I'm looking my glasses for.* → ✓ *I'm looking for my glasses.* — Mi serĉas miajn okulvitrojn.
+- ✗ *He out ran of the house.* → ✓ *He ran out of the house.* — Li elkuris el la domo.
+- ✗ *We have finished the milk out.* → ✓ *We have run out of milk.* — Ni ne plu havas lakton.
+- ✗ *Please fill this form.* → ✓ *Please fill in this form.* — Bonvolu plenigi ĉi tiun formularon.
