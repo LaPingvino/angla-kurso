@@ -18,7 +18,7 @@ Status: November 2026. Local repository only; nothing pushed or deployed.
 
 | Group | Tiddlers | Notes |
 |-------|----------|-------|
-| Grammar | `Gramatiko` + 15 topics + 12 verb-tense pages | Short (100–250 words each), correct but thin. |
+| Grammar | `Gramatiko` + 15 topics + `Verboj` with 11 sub-pages | Short (100–250 words each), correct but thin. |
 | Exercises | 9 sets, `Ekzerco - …`, 31 questions | Checkbox/reveal widgets, exact-match answers. |
 | Alphabet | `Lerni la alfabeton` + 26 letter pages | Letter names in Esperanto spelling, one-line notes per letter. |
 | Vocabulary | `Vortprovizo` + 5 lists, `Baza Vortaro por Tidme` (from Ogden's Basic English) | Short lists. |
@@ -109,10 +109,11 @@ repo does. An honest account of the fit:
   (`$:/state/angla-kurso/progreso/*`, saved by the browser-storage plugin): it
   survives reloads but not a change of device or browser. Options: export /
   import of a progress file (cheap, do first); later a small sync API.
-- **The game.** The `/ludo/` GameViber game (esperanto-kurso-gae, branch
-  `game`, not yet merged) reads its course over HTTP in a tab-separated text
-  format (`/ludo-api/kurso`, `/ludo-api/leciono/{slug}`). It does not care
-  what serves those files.
+- **The game.** The `/ludo/` GameViber game is live on esperanto-kurso.net
+  (deployed from the `game` branch, not yet merged into `main`). It reads its
+  course over HTTP in a tab-separated text format (`/ludo-api/kurso`,
+  `/ludo-api/leciono/{slug}`) and syncs progress to the site's account
+  (`/ludo-progreso`). It does not care what serves the course files.
 
 ### How esperanto-kurso's pieces still connect
 
@@ -121,8 +122,9 @@ repo does. An honest account of the fit:
   `output/ludo-api/…`), and the game, given a base URL, plays the English
   course from angla.org. Progress sync from the game would need the API below.
 - **Glicko, accounts, sync:** one small JSON API on esperanto-kurso's App
-  Engine (it already has accounts, magic links, passkeys and the
-  `/ludo-progreso` endpoint): `GET/PUT /api/progreso?kurso=angla` for the
+  Engine (it already has accounts, magic links, passkeys and the game's
+  `/ludo-progreso` sync, which the new endpoint should extend with a course
+  key rather than duplicate): `GET/PUT /api/progreso?kurso=angla` for the
   wiki's progress tiddlers, and `POST /api/provo` to log answers for item
   calibration. The wiki stays static; signing in is optional. That is also
   the "later sync to an account" for the widget.
@@ -179,8 +181,9 @@ and listening (`auskulti`, via the browser's speech synthesis for now).
 
 English-specific kinds worth adding: minimal pairs (ship/sheep,
 think/sink), the irregular-verb drill (from `data/neregulaj-verboj.json`),
-stress marking, dictation, error correction (the ✗/✓ lines of the grammar
-are ready-made items: `data/indekso.json` points at them).
+stress marking, dictation, error correction (the grammar's ~520 ✗/✓ lines
+are ready-made items; `data/indekso.json` gives each one's sub-point, and a
+small extractor can turn them into fill-in and multiple-choice items).
 
 ## 5. Keeping angla.org's URLs
 
@@ -264,8 +267,10 @@ vocabulary where possible. `tools/kursvortoj.mjs` lists the Esperanto words
 whose roots the course's seed (`esperanto-kurso-gae/seed`, the readings and
 vocabulary cards) does not show; the ones the grammar really needs are in
 `PREREQS.md` with where they are used and the level expected. Caveat: the
-seed in the repo is not all of production, so some listed words may already
-be taught on the live site.
+seed in the repo is not all of production (the builder API is adding
+content, C1/C2 included), so some listed words may already be taught on the
+live site. PREREQS.md is meant to feed esperanto-kurso's gap list
+(`docs/GAPS.md` on its `builder-api` branch).
 
 Links back to the course use real slugs, checked against the live site
 (`/ekzerco/pmeg-participoj` etc.). One seed slug,
