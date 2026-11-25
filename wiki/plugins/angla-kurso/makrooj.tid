@@ -1,0 +1,36 @@
+title: $:/plugins/angla-kurso/ekzercoj/makrooj
+tags: $:/tags/Macro
+
+\define ak-insignoj()
+<$link to={{!!angla-nivelo}} class="ak-insigno">{{!!angla-nivelo}}</$link><$list filter="[all[current]tag[Kontrasto kun Esperanto]]" variable="ignore"><$link to="Kontrasto kun Esperanto" class="ak-insigno ak-insigno-kontrasto">kontrasto kun Esperanto</$link></$list>
+\end
+
+\define ak-nivelo(nivelo)
+<$list filter="[tag[Gramatiko]]" variable="temo">
+<$list filter="[tag<temo>tag[$nivelo$]limit[1]]" variable="ignore">
+
+!!! <$link to=<<temo>>><$transclude tiddler=<<temo>> field="caption"/></$link>
+
+<ul>
+<$list filter="[tag<temo>tag[$nivelo$]]">
+<li><$link><$transclude field="caption"/></$link></li>
+</$list>
+</ul>
+</$list>
+</$list>
+\end
+
+\define ak-kontrastoj()
+<$list filter="[tag[Gramatiko]]" variable="temo">
+<$list filter="[tag<temo>tag[Kontrasto kun Esperanto]limit[1]]" variable="ignore">
+
+!!! <$link to=<<temo>>><$transclude tiddler=<<temo>> field="caption"/></$link>
+
+<ul>
+<$list filter="[tag<temo>tag[Kontrasto kun Esperanto]]">
+<li><$link><$transclude field="caption"/></$link> <span class="ak-insigno">{{!!angla-nivelo}}</span></li>
+</$list>
+</ul>
+</$list>
+</$list>
+\end

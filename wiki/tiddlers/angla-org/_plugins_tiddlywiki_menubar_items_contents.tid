@@ -1,0 +1,13 @@
+created: 20241217003617783
+title: $:/plugins/tiddlywiki/menubar/items/contents
+caption: Enhavo
+description: Enhavtabelo
+is-dropdown: yes
+tags: $:/tags/MenuBar
+modified: 20241217014931093
+
+<div class="tc-table-of-contents">
+
+<$macrocall $name="toc-selective-expandable" tag={{$:/config/plugins/menubar/TableOfContents/Tag}}/>
+
+</div>

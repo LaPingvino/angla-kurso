@@ -1,0 +1,10 @@
+title: Ekzerco - Nerektaj Demandoj
+tags: Ekzercoj B1
+angla-temo: nerekta-parolo
+caption: Nerekta parolo
+
+Ŝanĝu la rektan parolon al nerekta parolo (//reported speech//). Vidu [[Gramatiko - Nerekta Parolo]].
+
+<$ekzerco id="nerp-01" speco="plenigi" demando='"I am happy." → She said that ___.' respondoj="she was happy" traduko="Ŝi diris, ke ŝi estas feliĉa." klarigo="La angla movas la tempon reen (am → was); Esperanto konservas la originan tempon."/>
+<$ekzerco id="nerp-02" speco="plenigi" demando='"I went to the shop." → He said that ___.' respondoj="he had gone to the shop / he went to the shop" traduko="Li diris, ke li iris al la vendejo."/>
+<$ekzerco id="nerp-03" speco="plenigi" demando='"I will help you." → He said that ___.' respondoj="he would help me / he'd help me" traduko="Li diris, ke li helpos min."/>

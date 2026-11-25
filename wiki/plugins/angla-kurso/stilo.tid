@@ -1,0 +1,26 @@
+title: $:/plugins/angla-kurso/ekzercoj/stilo
+tags: $:/tags/Stylesheet
+type: text/css
+
+/* The whole look of the course lives here, so a shared design can replace it in one place. */
+.ak-insigno { display: inline-block; padding: 0 .5em; margin-right: .4em; border-radius: .6em; font-size: .85em; background: #e8eef7; color: #234; }
+.ak-insigno-kontrasto { background: #fdeccc; color: #5a3b00; }
+.ak-punktokapo { font-size: .9em; margin-bottom: .6em; }
+.ak-subpunkto { border-top: 1px solid #ddd; margin-top: 1.2em; padding-top: .4em; }
+.ak-subpunkto > h2 { margin-bottom: .2em; }
+.ak-ekzerco { border: 1px solid #ccd; border-radius: 6px; padding: .7em 1em; margin: 1em 0; }
+.ak-demando { margin-bottom: .5em; font-size: 1.05em; }
+.ak-truo { width: 9em; margin: 0 .3em; font-size: 1em; }
+.ak-longa { width: 90%; display: block; margin: .5em 0; }
+.ak-opcio, .ak-kahelo, .ak-kontroli, .ak-malfari, .ak-ludi { margin: .2em .3em .2em 0; padding: .25em .8em; font-size: 1em; cursor: pointer; }
+.ak-opcio-gusta { background: #d6f5d6; }
+.ak-opcio-malgusta { background: #f8d4d4; }
+.ak-kahelo[disabled] { opacity: .35; }
+.ak-frazo { min-height: 1.6em; padding: .3em; margin-bottom: .4em; border-bottom: 1px dashed #99a; font-style: italic; }
+.ak-rezulto { margin-top: .5em; }
+.ak-gusta strong { color: #17731b; }
+.ak-malgusta strong { color: #a11; }
+.ak-traduko, .ak-klarigo { margin-top: .3em; color: #444; }
+.ak-jam { float: right; font-size: .8em; color: #17731b; }
+.ak-eraro { color: #a11; }
+.ak-tabelo td, .ak-tabelo th { padding: .2em .6em; vertical-align: top; }

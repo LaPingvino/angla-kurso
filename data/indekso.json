@@ -1,0 +1,155 @@
+{
+ "temoj": [
+  {
+   "temo": "perfekto",
+   "tiddler": "Gramatiko - Verboj - Perfekto",
+   "titolo": "La perfekto (*have* + participo)",
+   "niveloj": "A2-C1",
+   "dosiero": "gramatiko/13-perfekto.md",
+   "punktoj": [
+    "perfekto/formo",
+    "perfekto/signifo",
+    "perfekto/aux-pasinteco",
+    "perfekto/since-for",
+    "perfekto/adverboj",
+    "perfekto/been-gone",
+    "perfekto/progresiva",
+    "perfekto/pasinteco",
+    "perfekto/pasinteco-progresiva",
+    "perfekto/futuro",
+    "perfekto/infinitivo",
+    "perfekto/unua-fojo",
+    "perfekto/esperanto",
+    "perfekto/eraroj"
+   ]
+  }
+ ],
+ "punktoj": [
+  {
+   "id": "perfekto/formo",
+   "temo": "perfekto",
+   "tiddler": "Gramatiko - Verboj - Perfekto - Formo de la perfekta prezenco",
+   "titolo": "Formo de la perfekta prezenco",
+   "nivelo": "A2",
+   "kontrasto": false,
+   "resumo": "La perfekta prezenco konsistas el have (por he, she, it:"
+  },
+  {
+   "id": "perfekto/signifo",
+   "temo": "perfekto",
+   "tiddler": "Gramatiko - Verboj - Perfekto - Kion la perfekta prezenco esprimas",
+   "titolo": "Kion la perfekta prezenco esprimas",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "La perfekta prezenco ĉiam ligas la pasintecon al la nuno."
+  },
+  {
+   "id": "perfekto/aux-pasinteco",
+   "temo": "perfekto",
+   "tiddler": "Gramatiko - Verboj - Perfekto - Perfekta prezenco aŭ simpla pasinteco?",
+   "titolo": "Perfekta prezenco aŭ simpla pasinteco?",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "Ĉi tio estas la ĉefa demando."
+  },
+  {
+   "id": "perfekto/since-for",
+   "temo": "perfekto",
+   "tiddler": "Gramatiko - Verboj - Perfekto - Daŭro ĝis nun: *since* kaj *for*",
+   "titolo": "Daŭro ĝis nun: *since* kaj *for*",
+   "nivelo": "A2",
+   "kontrasto": true,
+   "resumo": "Kiam io komenciĝis antaŭe kaj daŭras ĝis nun, Esperanto uzas la prezencon:"
+  },
+  {
+   "id": "perfekto/adverboj",
+   "temo": "perfekto",
+   "tiddler": "Gramatiko - Verboj - Perfekto - *Ever*, *never*, *already*, *yet*, *just*, *still*",
+   "titolo": "*Ever*, *never*, *already*, *yet*, *just*, *still*",
+   "nivelo": "A2",
+   "kontrasto": false,
+   "resumo": "Ĉi tiuj adverboj ofte akompanas la perfekton."
+  },
+  {
+   "id": "perfekto/been-gone",
+   "temo": "perfekto",
+   "tiddler": "Gramatiko - Verboj - Perfekto - *Been* kaj *gone*",
+   "titolo": "*Been* kaj *gone*",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": "La verbo go havas du perfektajn formojn kun malsama signifo:"
+  },
+  {
+   "id": "perfekto/progresiva",
+   "temo": "perfekto",
+   "tiddler": "Gramatiko - Verboj - Perfekto - La perfekta progresiva prezenco (*have been* + *-ing*)",
+   "titolo": "La perfekta progresiva prezenco (*have been* + *-ing*)",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "Kombinu la perfekton kun la progresiva aspekto (vidu Prezenco) kaj vi ricevas have been working:"
+  },
+  {
+   "id": "perfekto/pasinteco",
+   "temo": "perfekto",
+   "tiddler": "Gramatiko - Verboj - Perfekto - La perfekta pasinteco (*had* + participo)",
+   "titolo": "La perfekta pasinteco (*had* + participo)",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": "La perfekta pasinteco (past perfect) estas had + -ed-participo, por ĉiuj personoj:"
+  },
+  {
+   "id": "perfekto/pasinteco-progresiva",
+   "temo": "perfekto",
+   "tiddler": "Gramatiko - Verboj - Perfekto - La perfekta progresiva pasinteco (*had been* + *-ing*)",
+   "titolo": "La perfekta progresiva pasinteco (*had been* + *-ing*)",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Same kiel la perfekta progresiva prezenco, sed el pasinta vidpunkto:"
+  },
+  {
+   "id": "perfekto/futuro",
+   "temo": "perfekto",
+   "tiddler": "Gramatiko - Verboj - Perfekto - La perfekta futuro (*will have* + participo)",
+   "titolo": "La perfekta futuro (*will have* + participo)",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": "La perfekta futuro rigardas malantaŭen el momento en la futuro:"
+  },
+  {
+   "id": "perfekto/infinitivo",
+   "temo": "perfekto",
+   "tiddler": "Gramatiko - Verboj - Perfekto - Perfekta infinitivo kaj *-ing*-formo",
+   "titolo": "Perfekta infinitivo kaj *-ing*-formo",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "La perfekto ekzistas ankaŭ ekster la tempoj:"
+  },
+  {
+   "id": "perfekto/unua-fojo",
+   "temo": "perfekto",
+   "tiddler": "Gramatiko - Verboj - Perfekto - *It's the first time...*",
+   "titolo": "*It's the first time...*",
+   "nivelo": "B2",
+   "kontrasto": true,
+   "resumo": "Post It's the first (second, third...) time kaj It's the best/worst..."
+  },
+  {
+   "id": "perfekto/esperanto",
+   "temo": "perfekto",
+   "tiddler": "Gramatiko - Verboj - Perfekto - La perfekto kaj la kunmetitaj formoj de Esperanto",
+   "titolo": "La perfekto kaj la kunmetitaj formoj de Esperanto",
+   "nivelo": "C1",
+   "kontrasto": true,
+   "resumo": "Esperanto ja havas kunmetitajn verboformojn:"
+  },
+  {
+   "id": "perfekto/eraroj",
+   "temo": "perfekto",
+   "tiddler": "Gramatiko - Verboj - Perfekto - Resumo de la tipaj eraroj",
+   "titolo": "Resumo de la tipaj eraroj",
+   "nivelo": "B1",
+   "kontrasto": true,
+   "resumo": ""
+  }
+ ]
+}

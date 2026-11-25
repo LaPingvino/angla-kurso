@@ -1,0 +1,9 @@
+title: $:/plugins/angla-kurso/ekzercoj/readme
+
+La kromprogramo de la angla kurso:
+
+* la fenestraĵo `<$ekzerco>` (vidu la komenton en `$:/plugins/angla-kurso/ekzercoj/ekzerco.js`): plenigi, elekto, ordigi, aŭskulti;
+* la vidŝablonoj de la gramatiko (nivelo, kontrasto, subpunktoj);
+* la stilfolio `$:/plugins/angla-kurso/ekzercoj/stilo` — la tuta aspekto en unu loko, facile anstataŭigebla.
+
+Progreso restas en la retumilo: `$:/state/angla-kurso/progreso/<id>`, konservata de la kromprogramo browser-storage.

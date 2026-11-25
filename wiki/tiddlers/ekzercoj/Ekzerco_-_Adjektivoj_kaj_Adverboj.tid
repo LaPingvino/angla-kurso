@@ -1,0 +1,12 @@
+title: Ekzerco - Adjektivoj kaj Adverboj
+tags: Ekzercoj A2
+angla-temo: adjektivoj
+caption: Adjektivoj kaj adverboj
+
+Elektu la ĝustan vorton (adjektivo aŭ adverbo) kaj la ĝustan formon. Vidu [[Gramatiko - Adjektivoj]] kaj [[Gramatiko - Adverboj]].
+
+<$ekzerco id="adj-01" speco="plenigi" demando="The car is ___. (rapida)" respondoj="fast" traduko="La aŭto estas rapida."/>
+<$ekzerco id="adj-02" speco="plenigi" demando="He walks ___. (malrapide)" respondoj="slowly" traduko="Li iras malrapide."/>
+<$ekzerco id="adj-03" speco="plenigi" demando="This car is ___ than that one. (pli rapida)" respondoj="faster" traduko="Ĉi tiu aŭto estas pli rapida ol tiu."/>
+<$ekzerco id="adj-04" speco="plenigi" demando="This is the ___ beautiful flower in the garden. (plej)" respondoj="most" traduko="Ĉi tiu estas la plej bela floro en la ĝardeno."/>
+<$ekzerco id="adj-05" speco="elekto" demando="She sings very ___." opcioj="good|well" gusta="1" traduko="Ŝi kantas tre bone." klarigo="La adverbo de good estas well."/>

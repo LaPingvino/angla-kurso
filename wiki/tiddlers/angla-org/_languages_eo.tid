@@ -1,0 +1,3770 @@
+created: 20241216221727520
+title: $:/languages/eo
+name: eo
+plugin-type: language
+description: Esperanto
+author: Joop Kiefte
+core-version: >=5.0.8
+version: 5.3.6
+dependents: 
+type: application/json
+modified: 20241219011834760
+
+{
+  "tiddlers": {
+    "$:/language/Buttons/AdvancedSearch/Caption": {
+      "title": "$:/language/Buttons/AdvancedSearch/Caption",
+      "text": "progresinta serĉo"
+    },
+    "$:/language/Buttons/AdvancedSearch/Hint": {
+      "title": "$:/language/Buttons/AdvancedSearch/Hint",
+      "text": "Progresinta serĉo"
+    },
+    "$:/language/Buttons/Bold/Caption": {
+      "title": "$:/language/Buttons/Bold/Caption",
+      "text": "grasa"
+    },
+    "$:/language/Buttons/Bold/Hint": {
+      "title": "$:/language/Buttons/Bold/Hint",
+      "text": "Apliki grasan formatadon al la elektaĵo"
+    },
+    "$:/language/Buttons/Cancel/Caption": {
+      "title": "$:/language/Buttons/Cancel/Caption",
+      "text": "nuligi"
+    },
+    "$:/language/Buttons/Cancel/Hint": {
+      "title": "$:/language/Buttons/Cancel/Hint",
+      "text": "Nuligi la redaktadon de ĉi tiu tiddler"
+    },
+    "$:/language/Buttons/Clear/Caption": {
+      "title": "$:/language/Buttons/Clear/Caption",
+      "text": "forviŝi"
+    },
+    "$:/language/Buttons/Clear/Hint": {
+      "title": "$:/language/Buttons/Clear/Hint",
+      "text": "Forviŝi bildon per solida koloro"
+    },
+    "$:/language/Buttons/Clone/Caption": {
+      "title": "$:/language/Buttons/Clone/Caption",
+      "text": "kloni"
+    },
+    "$:/language/Buttons/Clone/Hint": {
+      "title": "$:/language/Buttons/Clone/Hint",
+      "text": "Kloni ĉi tiun tiddler"
+    },
+    "$:/language/Buttons/Close/Caption": {
+      "title": "$:/language/Buttons/Close/Caption",
+      "text": "fermi"
+    },
+    "$:/language/Buttons/Close/Hint": {
+      "title": "$:/language/Buttons/Close/Hint",
+      "text": "Fermi ĉi tiun tiddler"
+    },
+    "$:/language/Buttons/CloseAll/Caption": {
+      "title": "$:/language/Buttons/CloseAll/Caption",
+      "text": "fermi ĉiujn"
+    },
+    "$:/language/Buttons/CloseAll/Hint": {
+      "title": "$:/language/Buttons/CloseAll/Hint",
+      "text": "Fermi ĉiujn tiddler-ojn"
+    },
+    "$:/language/Buttons/CloseOthers/Caption": {
+      "title": "$:/language/Buttons/CloseOthers/Caption",
+      "text": "Fermi aliajn"
+    },
+    "$:/language/Buttons/CloseOthers/Hint": {
+      "title": "$:/language/Buttons/CloseOthers/Hint",
+      "text": "Fermi la aliajn tiddler-ojn"
+    },
+    "$:/language/Buttons/ControlPanel/Caption": {
+      "title": "$:/language/Buttons/ControlPanel/Caption",
+      "text": "stirpanelo"
+    },
+    "$:/language/Buttons/ControlPanel/Hint": {
+      "title": "$:/language/Buttons/ControlPanel/Hint",
+      "text": "Malfermi la stirpanelon"
+    },
+    "$:/language/Buttons/CopyToClipboard/Caption": {
+      "title": "$:/language/Buttons/CopyToClipboard/Caption",
+      "text": "kopii al tondejo"
+    },
+    "$:/language/Buttons/CopyToClipboard/Hint": {
+      "title": "$:/language/Buttons/CopyToClipboard/Hint",
+      "text": "Kopii ĉi tiun tekston al la tondejo"
+    },
+    "$:/language/Buttons/Delete/Caption": {
+      "title": "$:/language/Buttons/Delete/Caption",
+      "text": "forigi"
+    },
+    "$:/language/Buttons/Delete/Hint": {
+      "title": "$:/language/Buttons/Delete/Hint",
+      "text": "forigi ĉi tiun tiddler"
+    },
+    "$:/language/Buttons/Edit/Caption": {
+      "title": "$:/language/Buttons/Edit/Caption",
+      "text": "redakti"
+    },
+    "$:/language/Buttons/Edit/Hint": {
+      "title": "$:/language/Buttons/Edit/Hint",
+      "text": "Redakti ĉi tiun tiddler"
+    },
+    "$:/language/Buttons/EditorHeight/Caption": {
+      "title": "$:/language/Buttons/EditorHeight/Caption",
+      "text": "alteco de la redaktilo"
+    },
+    "$:/language/Buttons/EditorHeight/Caption/Auto": {
+      "title": "$:/language/Buttons/EditorHeight/Caption/Auto",
+      "text": "Aŭtomate agordi al alteco laŭ la enhavo"
+    },
+    "$:/language/Buttons/EditorHeight/Caption/Fixed": {
+      "title": "$:/language/Buttons/EditorHeight/Caption/Fixed",
+      "text": "Fiksa alteco:"
+    },
+    "$:/language/Buttons/EditorHeight/Hint": {
+      "title": "$:/language/Buttons/EditorHeight/Hint",
+      "text": "Elekti la altecon de la tekstoredaktilo"
+    },
+    "$:/language/Buttons/Encryption/Caption": {
+      "title": "$:/language/Buttons/Encryption/Caption",
+      "text": "ĉifrado"
+    },
+    "$:/language/Buttons/Encryption/ClearPassword/Caption": {
+      "title": "$:/language/Buttons/Encryption/ClearPassword/Caption",
+      "text": "forviŝi pasvorton"
+    },
+    "$:/language/Buttons/Encryption/ClearPassword/Hint": {
+      "title": "$:/language/Buttons/Encryption/ClearPassword/Hint",
+      "text": "Forviŝi la pasvorton kaj konservi ĉi tiun vikion sen ĉifrado"
+    },
+    "$:/language/Buttons/Encryption/Hint": {
+      "title": "$:/language/Buttons/Encryption/Hint",
+      "text": "Difini aŭ forviŝi la pasvorton por konservi ĉi tiun vikion"
+    },
+    "$:/language/Buttons/Encryption/SetPassword/Caption": {
+      "title": "$:/language/Buttons/Encryption/SetPassword/Caption",
+      "text": "difini pasvorton"
+    },
+    "$:/language/Buttons/Encryption/SetPassword/Hint": {
+      "title": "$:/language/Buttons/Encryption/SetPassword/Hint",
+      "text": "Difini la pasvorton por konservi ĉi tiun vikion kun ĉifrado"
+    },
+    "$:/language/Buttons/Excise/Caption": {
+      "title": "$:/language/Buttons/Excise/Caption",
+      "text": "eltranĉi"
+    },
+    "$:/language/Buttons/Excise/Caption/Excise": {
+      "title": "$:/language/Buttons/Excise/Caption/Excise",
+      "text": "Plenumi eltranĉon"
+    },
+    "$:/language/Buttons/Excise/Caption/MacroName": {
+      "title": "$:/language/Buttons/Excise/Caption/MacroName",
+      "text": "Nomo de la makro:"
+    },
+    "$:/language/Buttons/Excise/Caption/NewTitle": {
+      "title": "$:/language/Buttons/Excise/Caption/NewTitle",
+      "text": "Titolo de la nova tiddler:"
+    },
+    "$:/language/Buttons/Excise/Caption/Replace": {
+      "title": "$:/language/Buttons/Excise/Caption/Replace",
+      "text": "Anstataŭigi eltranĉitan tekston per:"
+    },
+    "$:/language/Buttons/Excise/Caption/Replace/Link": {
+      "title": "$:/language/Buttons/Excise/Caption/Replace/Link",
+      "text": "ligilo"
+    },
+    "$:/language/Buttons/Excise/Caption/Replace/Macro": {
+      "title": "$:/language/Buttons/Excise/Caption/Replace/Macro",
+      "text": "makro"
+    },
+    "$:/language/Buttons/Excise/Caption/Replace/Transclusion": {
+      "title": "$:/language/Buttons/Excise/Caption/Replace/Transclusion",
+      "text": "transkludo"
+    },
+    "$:/language/Buttons/Excise/Caption/Tag": {
+      "title": "$:/language/Buttons/Excise/Caption/Tag",
+      "text": "Etikedi novan tiddler per la titolo de ĉi tiu tiddler"
+    },
+    "$:/language/Buttons/Excise/Caption/TiddlerExists": {
+      "title": "$:/language/Buttons/Excise/Caption/TiddlerExists",
+      "text": "Atentu: tiddler jam ekzistas"
+    },
+    "$:/language/Buttons/Excise/Hint": {
+      "title": "$:/language/Buttons/Excise/Hint",
+      "text": "Eltranĉi la elektitan tekston al nova tiddler"
+    },
+    "$:/language/Buttons/ExportPage/Caption": {
+      "title": "$:/language/Buttons/ExportPage/Caption",
+      "text": "eksporti ĉion"
+    },
+    "$:/language/Buttons/ExportPage/Hint": {
+      "title": "$:/language/Buttons/ExportPage/Hint",
+      "text": "Eksporti ĉiujn tiddler-ojn"
+    },
+    "$:/language/Buttons/ExportTiddler/Caption": {
+      "title": "$:/language/Buttons/ExportTiddler/Caption",
+      "text": "eksporti tiddler"
+    },
+    "$:/language/Buttons/ExportTiddler/Hint": {
+      "title": "$:/language/Buttons/ExportTiddler/Hint",
+      "text": "Eksporti tiddler"
+    },
+    "$:/language/Buttons/ExportTiddlers/Caption": {
+      "title": "$:/language/Buttons/ExportTiddlers/Caption",
+      "text": "eksporti tiddler-ojn"
+    },
+    "$:/language/Buttons/ExportTiddlers/Hint": {
+      "title": "$:/language/Buttons/ExportTiddlers/Hint",
+      "text": "Eksporti tiddler-ojn"
+    },
+    "$:/language/Buttons/Fold/Caption": {
+      "title": "$:/language/Buttons/Fold/Caption",
+      "text": "faldi tiddler"
+    },
+    "$:/language/Buttons/Fold/FoldBar/Caption": {
+      "title": "$:/language/Buttons/Fold/FoldBar/Caption",
+      "text": "faldobreo"
+    },
+    "$:/language/Buttons/Fold/FoldBar/Hint": {
+      "title": "$:/language/Buttons/Fold/FoldBar/Hint",
+      "text": "Laŭvola flanka breo por faldi kaj malfaldi tiddler-ojn"
+    },
+    "$:/language/Buttons/Fold/Hint": {
+      "title": "$:/language/Buttons/Fold/Hint",
+      "text": "Faldi la korpon de ĉi tiu tiddler"
+    },
+    "$:/language/Buttons/FoldAll/Caption": {
+      "title": "$:/language/Buttons/FoldAll/Caption",
+      "text": "faldi ĉiujn tiddler-ojn"
+    },
+    "$:/language/Buttons/FoldAll/Hint": {
+      "title": "$:/language/Buttons/FoldAll/Hint",
+      "text": "Faldi la korpon de ĉiuj malfermitaj tiddler-oj"
+    },
+    "$:/language/Buttons/FoldOthers/Caption": {
+      "title": "$:/language/Buttons/FoldOthers/Caption",
+      "text": "faldi aliajn tiddler-ojn"
+    },
+    "$:/language/Buttons/FoldOthers/Hint": {
+      "title": "$:/language/Buttons/FoldOthers/Hint",
+      "text": "Faldi la korpon de la aliaj malfermitaj tiddler-oj"
+    },
+    "$:/language/Buttons/FullScreen/Caption": {
+      "title": "$:/language/Buttons/FullScreen/Caption",
+      "text": "Plena ekrano"
+    },
+    "$:/language/Buttons/FullScreen/Hint": {
+      "title": "$:/language/Buttons/FullScreen/Hint",
+      "text": "Eniri aŭ eliri plenekranan reĝimon"
+    },
+    "$:/language/Buttons/Heading1/Caption": {
+      "title": "$:/language/Buttons/Heading1/Caption",
+      "text": "titolo 1"
+    },
+    "$:/language/Buttons/Heading1/Hint": {
+      "title": "$:/language/Buttons/Heading1/Hint",
+      "text": "Apliki formatadon de titolo nivelo 1 al ĉiuj linioj enhavantaj selektaĵon"
+    },
+    "$:/language/Buttons/Heading2/Caption": {
+      "title": "$:/language/Buttons/Heading2/Caption",
+      "text": "titolo 2"
+    },
+    "$:/language/Buttons/Heading2/Hint": {
+      "title": "$:/language/Buttons/Heading2/Hint",
+      "text": "Apliki formatadon de titolo nivelo 2 al ĉiuj linioj enhavantaj selektaĵon"
+    },
+    "$:/language/Buttons/Heading3/Caption": {
+      "title": "$:/language/Buttons/Heading3/Caption",
+      "text": "titolo 3"
+    },
+    "$:/language/Buttons/Heading3/Hint": {
+      "title": "$:/language/Buttons/Heading3/Hint",
+      "text": "Apliki formatadon de titolo nivelo 3 al ĉiuj linioj enhavantaj selektaĵon"
+    },
+    "$:/language/Buttons/Heading4/Caption": {
+      "title": "$:/language/Buttons/Heading4/Caption",
+      "text": "titolo 4"
+    },
+    "$:/language/Buttons/Heading4/Hint": {
+      "title": "$:/language/Buttons/Heading4/Hint",
+      "text": "Apliki formatadon de titolo nivelo 4 al ĉiuj linioj enhavantaj selektaĵon"
+    },
+    "$:/language/Buttons/Heading5/Caption": {
+      "title": "$:/language/Buttons/Heading5/Caption",
+      "text": "titolo 5"
+    },
+    "$:/language/Buttons/Heading5/Hint": {
+      "title": "$:/language/Buttons/Heading5/Hint",
+      "text": "Apliki formatadon de titolo nivelo 5 al ĉiuj linioj enhavantaj selektaĵon"
+    },
+    "$:/language/Buttons/Heading6/Caption": {
+      "title": "$:/language/Buttons/Heading6/Caption",
+      "text": "titolo 6"
+    },
+    "$:/language/Buttons/Heading6/Hint": {
+      "title": "$:/language/Buttons/Heading6/Hint",
+      "text": "Apliki formatadon de titolo nivelo 6 al ĉiuj linioj enhavantaj selektaĵon"
+    },
+    "$:/language/Buttons/Help/Caption": {
+      "title": "$:/language/Buttons/Help/Caption",
+      "text": "helpo"
+    },
+    "$:/language/Buttons/Help/Hint": {
+      "title": "$:/language/Buttons/Help/Hint",
+      "text": "Montri helpan panelon"
+    },
+    "$:/language/Buttons/HideSideBar/Caption": {
+      "title": "$:/language/Buttons/HideSideBar/Caption",
+      "text": "kaŝi flankan breon"
+    },
+    "$:/language/Buttons/HideSideBar/Hint": {
+      "title": "$:/language/Buttons/HideSideBar/Hint",
+      "text": "Kaŝi la flankan breon"
+    },
+    "$:/language/Buttons/Home/Caption": {
+      "title": "$:/language/Buttons/Home/Caption",
+      "text": "Hejmo"
+    },
+    "$:/language/Buttons/Home/Hint": {
+      "title": "$:/language/Buttons/Home/Hint",
+      "text": "Malfermi la defaŭlte difinitajn tiddler-ojn"
+    },
+    "$:/language/Buttons/Import/Caption": {
+      "title": "$:/language/Buttons/Import/Caption",
+      "text": "importi"
+    },
+    "$:/language/Buttons/Import/Hint": {
+      "title": "$:/language/Buttons/Import/Hint",
+      "text": "Importi dosierojn"
+    },
+    "$:/language/Buttons/Info/Caption": {
+      "title": "$:/language/Buttons/Info/Caption",
+      "text": "informo"
+    },
+    "$:/language/Buttons/Info/Hint": {
+      "title": "$:/language/Buttons/Info/Hint",
+      "text": "Montri informon pri ĉi tiu tiddler"
+    },
+    "$:/language/Buttons/Italic/Caption": {
+      "title": "$:/language/Buttons/Italic/Caption",
+      "text": "kursiva"
+    },
+    "$:/language/Buttons/Italic/Hint": {
+      "title": "$:/language/Buttons/Italic/Hint",
+      "text": "Apliki kursivan formatadon al la selektaĵo"
+    },
+    "$:/language/Buttons/Language/Caption": {
+      "title": "$:/language/Buttons/Language/Caption",
+      "text": "lingvo"
+    },
+    "$:/language/Buttons/Language/Hint": {
+      "title": "$:/language/Buttons/Language/Hint",
+      "text": "Elekti la lingvon de la uzantinterfaco"
+    },
+    "$:/language/Buttons/LineWidth/Caption": {
+      "title": "$:/language/Buttons/LineWidth/Caption",
+      "text": "linidikeco"
+    },
+    "$:/language/Buttons/LineWidth/Hint": {
+      "title": "$:/language/Buttons/LineWidth/Hint",
+      "text": "Difini linidikecon por desegni"
+    },
+    "$:/language/Buttons/Link/Caption": {
+      "title": "$:/language/Buttons/Link/Caption",
+      "text": "ligilo"
+    },
+    "$:/language/Buttons/Link/Hint": {
+      "title": "$:/language/Buttons/Link/Hint",
+      "text": "Krei ligilon en vikiteksto"
+    },
+    "$:/language/Buttons/Linkify/Caption": {
+      "title": "$:/language/Buttons/Linkify/Caption",
+      "text": "vikiligilo"
+    },
+    "$:/language/Buttons/Linkify/Hint": {
+      "title": "$:/language/Buttons/Linkify/Hint",
+      "text": "Enmeti selektaĵon en rektajn krampojn"
+    },
+    "$:/language/Buttons/ListBullet/Caption": {
+      "title": "$:/language/Buttons/ListBullet/Caption",
+      "text": "punktlisto"
+    },
+    "$:/language/Buttons/ListBullet/Hint": {
+      "title": "$:/language/Buttons/ListBullet/Hint",
+      "text": "Apliki formatadon de punktlisto al la linioj enhavantaj selektaĵon"
+    },
+    "$:/language/Buttons/ListNumber/Caption": {
+      "title": "$:/language/Buttons/ListNumber/Caption",
+      "text": "numera listo"
+    },
+    "$:/language/Buttons/ListNumber/Hint": {
+      "title": "$:/language/Buttons/ListNumber/Hint",
+      "text": "Apliki formatadon de numera listo al la linioj enhavantaj selektaĵon"
+    },
+    "$:/language/Buttons/Manager/Caption": {
+      "title": "$:/language/Buttons/Manager/Caption",
+      "text": "tiddler-administrilo"
+    },
+    "$:/language/Buttons/Manager/Hint": {
+      "title": "$:/language/Buttons/Manager/Hint",
+      "text": "Malfermi tiddler-administrilon"
+    },
+    "$:/language/Buttons/MonoBlock/Caption": {
+      "title": "$:/language/Buttons/MonoBlock/Caption",
+      "text": "monospace-bloko"
+    },
+    "$:/language/Buttons/MonoBlock/Hint": {
+      "title": "$:/language/Buttons/MonoBlock/Hint",
+      "text": "Apliki formatadon de monospace-bloko al la linioj enhavantaj selektaĵon"
+    },
+    "$:/language/Buttons/MonoLine/Caption": {
+      "title": "$:/language/Buttons/MonoLine/Caption",
+      "text": "monospace"
+    },
+    "$:/language/Buttons/MonoLine/Hint": {
+      "title": "$:/language/Buttons/MonoLine/Hint",
+      "text": "Apliki monospace-formatadon al la selektaĵo"
+    },
+    "$:/language/Buttons/More/Caption": {
+      "title": "$:/language/Buttons/More/Caption",
+      "text": "pli"
+    },
+    "$:/language/Buttons/More/Hint": {
+      "title": "$:/language/Buttons/More/Hint",
+      "text": "Pli da agoj"
+    },
+    "$:/language/Buttons/NewHere/Caption": {
+      "title": "$:/language/Buttons/NewHere/Caption",
+      "text": "derivi"
+    },
+    "$:/language/Buttons/NewHere/Hint": {
+      "title": "$:/language/Buttons/NewHere/Hint",
+      "text": "Krei novan tiddler-on etikeditan per la aktuala"
+    },
+    "$:/language/Buttons/NewImage/Caption": {
+      "title": "$:/language/Buttons/NewImage/Caption",
+      "text": "nova bildo"
+    },
+    "$:/language/Buttons/NewImage/Hint": {
+      "title": "$:/language/Buttons/NewImage/Hint",
+      "text": "Krei novan bildan tiddler-on"
+    },
+    "$:/language/Buttons/NewJournal/Caption": {
+      "title": "$:/language/Buttons/NewJournal/Caption",
+      "text": "nova taglibro"
+    },
+    "$:/language/Buttons/NewJournal/Hint": {
+      "title": "$:/language/Buttons/NewJournal/Hint",
+      "text": "Krei novan taglibran tiddler-on"
+    },
+    "$:/language/Buttons/NewJournalHere/Caption": {
+      "title": "$:/language/Buttons/NewJournalHere/Caption",
+      "text": "nova derivita taglibro"
+    },
+    "$:/language/Buttons/NewJournalHere/Hint": {
+      "title": "$:/language/Buttons/NewJournalHere/Hint",
+      "text": "Krei novan taglibran tiddler-on etikeditan per la aktuala"
+    },
+    "$:/language/Buttons/NewMarkdown/Caption": {
+      "title": "$:/language/Buttons/NewMarkdown/Caption",
+      "text": "nova Markdown-tiddler"
+    },
+    "$:/language/Buttons/NewMarkdown/Hint": {
+      "title": "$:/language/Buttons/NewMarkdown/Hint",
+      "text": "Krei novan Markdown-tiddler-on"
+    },
+    "$:/language/Buttons/NewTiddler/Caption": {
+      "title": "$:/language/Buttons/NewTiddler/Caption",
+      "text": "nova tiddler"
+    },
+    "$:/language/Buttons/NewTiddler/Hint": {
+      "title": "$:/language/Buttons/NewTiddler/Hint",
+      "text": "Krei novan tiddler-on"
+    },
+    "$:/language/Buttons/Opacity/Caption": {
+      "title": "$:/language/Buttons/Opacity/Caption",
+      "text": "opakeco"
+    },
+    "$:/language/Buttons/Opacity/Hint": {
+      "title": "$:/language/Buttons/Opacity/Hint",
+      "text": "Difini opakeco de desegno"
+    },
+    "$:/language/Buttons/OpenWindow/Caption": {
+      "title": "$:/language/Buttons/OpenWindow/Caption",
+      "text": "malfermi en nova fenestro"
+    },
+    "$:/language/Buttons/OpenWindow/Hint": {
+      "title": "$:/language/Buttons/OpenWindow/Hint",
+      "text": "Malfermi tiddler-on en nova fenestro"
+    },
+    "$:/language/Buttons/Paint/Caption": {
+      "title": "$:/language/Buttons/Paint/Caption",
+      "text": "desegnokoloro"
+    },
+    "$:/language/Buttons/Paint/Hint": {
+      "title": "$:/language/Buttons/Paint/Hint",
+      "text": "Difini la desegnokoloron"
+    },
+    "$:/language/Buttons/Palette/Caption": {
+      "title": "$:/language/Buttons/Palette/Caption",
+      "text": "paletro"
+    },
+    "$:/language/Buttons/Palette/Hint": {
+      "title": "$:/language/Buttons/Palette/Hint",
+      "text": "Elekti la kolorpaletron"
+    },
+    "$:/language/Buttons/Permalink/Caption": {
+      "title": "$:/language/Buttons/Permalink/Caption",
+      "text": "konstanta ligilo"
+    },
+    "$:/language/Buttons/Permalink/Hint": {
+      "title": "$:/language/Buttons/Permalink/Hint",
+      "text": "Agordi la retumilan adreson por montri rekte al ĉi tiu tiddler"
+    },
+    "$:/language/Buttons/Permaview/Caption": {
+      "title": "$:/language/Buttons/Permaview/Caption",
+      "text": "konstanta vido"
+    },
+    "$:/language/Buttons/Permaview/Hint": {
+      "title": "$:/language/Buttons/Permaview/Hint",
+      "text": "Agordi la retumilan adreson por montri rekte al ĉiuj nun montrataj tiddler-oj"
+    },
+    "$:/language/Buttons/Picture/Caption": {
+      "title": "$:/language/Buttons/Picture/Caption",
+      "text": "bildo"
+    },
+    "$:/language/Buttons/Picture/Hint": {
+      "title": "$:/language/Buttons/Picture/Hint",
+      "text": "Enmeti bildon"
+    },
+    "$:/language/Buttons/Preview/Caption": {
+      "title": "$:/language/Buttons/Preview/Caption",
+      "text": "antaŭrigardi"
+    },
+    "$:/language/Buttons/Preview/Hint": {
+      "title": "$:/language/Buttons/Preview/Hint",
+      "text": "Montri la antaŭrigardan panelon"
+    },
+    "$:/language/Buttons/PreviewType/Caption": {
+      "title": "$:/language/Buttons/PreviewType/Caption",
+      "text": "antaŭrigarda tipo"
+    },
+    "$:/language/Buttons/PreviewType/Hint": {
+      "title": "$:/language/Buttons/PreviewType/Hint",
+      "text": "Elekti la antaŭrigardan tipon"
+    },
+    "$:/language/Buttons/Print/Caption": {
+      "title": "$:/language/Buttons/Print/Caption",
+      "text": "presi paĝon"
+    },
+    "$:/language/Buttons/Print/Hint": {
+      "title": "$:/language/Buttons/Print/Hint",
+      "text": "Presi la nunan paĝon"
+    },
+    "$:/language/Buttons/Quote/Caption": {
+      "title": "$:/language/Buttons/Quote/Caption",
+      "text": "citaĵo"
+    },
+    "$:/language/Buttons/Quote/Hint": {
+      "title": "$:/language/Buttons/Quote/Hint",
+      "text": "Apliki citaĵan formatadon al la linioj enhavantaj selektaĵon"
+    },
+    "$:/language/Buttons/Refresh/Caption": {
+      "title": "$:/language/Buttons/Refresh/Caption",
+      "text": "refreŝigi"
+    },
+    "$:/language/Buttons/Refresh/Hint": {
+      "title": "$:/language/Buttons/Refresh/Hint",
+      "text": "Tute reŝargi la nunan vikion"
+    },
+    "$:/language/Buttons/RotateLeft/Caption": {
+      "title": "$:/language/Buttons/RotateLeft/Caption",
+      "text": "rotacii maldekstren"
+    },
+    "$:/language/Buttons/RotateLeft/Hint": {
+      "title": "$:/language/Buttons/RotateLeft/Hint",
+      "text": "Rotacii bildojn maldekstren je 90 gradoj"
+    },
+    "$:/language/Buttons/Save/Caption": {
+      "title": "$:/language/Buttons/Save/Caption",
+      "text": "konservi"
+    },
+    "$:/language/Buttons/Save/Hint": {
+      "title": "$:/language/Buttons/Save/Hint",
+      "text": "Konservi ĉi tiun tiddler"
+    },
+    "$:/language/Buttons/SaveWiki/Caption": {
+      "title": "$:/language/Buttons/SaveWiki/Caption",
+      "text": "konservi ŝanĝojn"
+    },
+    "$:/language/Buttons/SaveWiki/Hint": {
+      "title": "$:/language/Buttons/SaveWiki/Hint",
+      "text": "Konservi la ŝanĝojn"
+    },
+    "$:/language/Buttons/ShowSideBar/Caption": {
+      "title": "$:/language/Buttons/ShowSideBar/Caption",
+      "text": "Montri flankan breon"
+    },
+    "$:/language/Buttons/ShowSideBar/Hint": {
+      "title": "$:/language/Buttons/ShowSideBar/Hint",
+      "text": "Montri la flankan breon"
+    },
+    "$:/language/Buttons/SidebarSearch/Hint": {
+      "title": "$:/language/Buttons/SidebarSearch/Hint",
+      "text": "Elekti la serĉkampon de la flanka breo"
+    },
+    "$:/language/Buttons/Size/Caption": {
+      "title": "$:/language/Buttons/Size/Caption",
+      "text": "bildogrando"
+    },
+    "$:/language/Buttons/Size/Caption/Height": {
+      "title": "$:/language/Buttons/Size/Caption/Height",
+      "text": "Alto:"
+    },
+    "$:/language/Buttons/Size/Caption/Resize": {
+      "title": "$:/language/Buttons/Size/Caption/Resize",
+      "text": "Regrandigi bildon"
+    },
+    "$:/language/Buttons/Size/Caption/Width": {
+      "title": "$:/language/Buttons/Size/Caption/Width",
+      "text": "Larĝo:"
+    },
+    "$:/language/Buttons/Size/Hint": {
+      "title": "$:/language/Buttons/Size/Hint",
+      "text": "Agordi bildograndon"
+    },
+    "$:/language/Buttons/Stamp/Caption": {
+      "title": "$:/language/Buttons/Stamp/Caption",
+      "text": "ŝablono"
+    },
+    "$:/language/Buttons/Stamp/Caption/New": {
+      "title": "$:/language/Buttons/Stamp/Caption/New",
+      "text": "Aldoni vian"
+    },
+    "$:/language/Buttons/Stamp/Hint": {
+      "title": "$:/language/Buttons/Stamp/Hint",
+      "text": "Enmeti antaŭdifinitan teksteron"
+    },
+    "$:/language/Buttons/Stamp/New/Text": {
+      "title": "$:/language/Buttons/Stamp/New/Text",
+      "text": "Tekstero (memoru aldoni priskriban titolon en la priskriba kampo)."
+    },
+    "$:/language/Buttons/Stamp/New/Title": {
+      "title": "$:/language/Buttons/Stamp/New/Title",
+      "text": "Nomo montrata en la menuo"
+    },
+    "$:/language/Buttons/StoryView/Caption": {
+      "title": "$:/language/Buttons/StoryView/Caption",
+      "text": "Rakonta Vido"
+    },
+    "$:/language/Buttons/StoryView/Hint": {
+      "title": "$:/language/Buttons/StoryView/Hint",
+      "text": "Elekti la ĉefan vidon"
+    },
+    "$:/language/Buttons/Strikethrough/Caption": {
+      "title": "$:/language/Buttons/Strikethrough/Caption",
+      "text": "trastrekita"
+    },
+    "$:/language/Buttons/Strikethrough/Hint": {
+      "title": "$:/language/Buttons/Strikethrough/Hint",
+      "text": "Apliki trastrekitan formatadon al la selektaĵo"
+    },
+    "$:/language/Buttons/Subscript/Caption": {
+      "title": "$:/language/Buttons/Subscript/Caption",
+      "text": "subskribo"
+    },
+    "$:/language/Buttons/Subscript/Hint": {
+      "title": "$:/language/Buttons/Subscript/Hint",
+      "text": "Apliki subskriban formatadon al la selektaĵo"
+    },
+    "$:/language/Buttons/Superscript/Caption": {
+      "title": "$:/language/Buttons/Superscript/Caption",
+      "text": "supraskribo"
+    },
+    "$:/language/Buttons/Superscript/Hint": {
+      "title": "$:/language/Buttons/Superscript/Hint",
+      "text": "Apliki supraskriban formatadon al la selektaĵo"
+    },
+    "$:/language/Buttons/TagManager/Caption": {
+      "title": "$:/language/Buttons/TagManager/Caption",
+      "text": "etikedadministrilo"
+    },
+    "$:/language/Buttons/TagManager/Hint": {
+      "title": "$:/language/Buttons/TagManager/Hint",
+      "text": "Malfermi la etikedadministrilon"
+    },
+    "$:/language/Buttons/Theme/Caption": {
+      "title": "$:/language/Buttons/Theme/Caption",
+      "text": "temo"
+    },
+    "$:/language/Buttons/Theme/Hint": {
+      "title": "$:/language/Buttons/Theme/Hint",
+      "text": "Elekti la vidigan temon"
+    },
+    "$:/language/Buttons/Timestamp/Caption": {
+      "title": "$:/language/Buttons/Timestamp/Caption",
+      "text": "dato/hor-markoj"
+    },
+    "$:/language/Buttons/Timestamp/Hint": {
+      "title": "$:/language/Buttons/Timestamp/Hint",
+      "text": "Elekti ĉu la modifoj ĝisdatigu la dato/hor-markojn"
+    },
+    "$:/language/Buttons/Timestamp/Off/Caption": {
+      "title": "$:/language/Buttons/Timestamp/Off/Caption",
+      "text": "Dato/hor-markoj estas malŝaltitaj"
+    },
+    "$:/language/Buttons/Timestamp/Off/Hint": {
+      "title": "$:/language/Buttons/Timestamp/Off/Hint",
+      "text": "Ne ĝisdatigu la dato/hor-markojn kiam tiddler-oj estas modifitaj"
+    },
+    "$:/language/Buttons/Timestamp/On/Caption": {
+      "title": "$:/language/Buttons/Timestamp/On/Caption",
+      "text": "Dato/hor-markoj estas ŝaltitaj"
+    },
+    "$:/language/Buttons/Timestamp/On/Hint": {
+      "title": "$:/language/Buttons/Timestamp/On/Hint",
+      "text": "Ĝisdatigu la dato/hor-markojn kiam tiddler-oj estas modifitaj"
+    },
+    "$:/language/Buttons/ToggleSidebar/Hint": {
+      "title": "$:/language/Buttons/ToggleSidebar/Hint",
+      "text": "Baskuli videblecon de la flanka breo"
+    },
+    "$:/language/Buttons/Transcludify/Caption": {
+      "title": "$:/language/Buttons/Transcludify/Caption",
+      "text": "transkludi"
+    },
+    "$:/language/Buttons/Transcludify/Hint": {
+      "title": "$:/language/Buttons/Transcludify/Hint",
+      "text": "Enmeti selektaĵon en kunigajn krampojn"
+    },
+    "$:/language/Buttons/Underline/Caption": {
+      "title": "$:/language/Buttons/Underline/Caption",
+      "text": "substreki"
+    },
+    "$:/language/Buttons/Underline/Hint": {
+      "title": "$:/language/Buttons/Underline/Hint",
+      "text": "Apliki substrekitan formatadon al la selektaĵo"
+    },
+    "$:/language/Buttons/Unfold/Caption": {
+      "title": "$:/language/Buttons/Unfold/Caption",
+      "text": "malfaldi tiddler"
+    },
+    "$:/language/Buttons/Unfold/Hint": {
+      "title": "$:/language/Buttons/Unfold/Hint",
+      "text": "Malfaldi la korpon de ĉi tiu tiddler"
+    },
+    "$:/language/Buttons/UnfoldAll/Caption": {
+      "title": "$:/language/Buttons/UnfoldAll/Caption",
+      "text": "malfaldi ĉiujn tiddler-ojn"
+    },
+    "$:/language/Buttons/UnfoldAll/Hint": {
+      "title": "$:/language/Buttons/UnfoldAll/Hint",
+      "text": "Malfaldi la korpon de ĉiuj tiddler-oj"
+    },
+    "$:/language/ControlPanel/Advanced/Caption": {
+      "title": "$:/language/ControlPanel/Advanced/Caption",
+      "text": "Progresinta"
+    },
+    "$:/language/ControlPanel/Advanced/Hint": {
+      "title": "$:/language/ControlPanel/Advanced/Hint",
+      "text": "Interna informo pri ĉi tiu TiddlyWiki"
+    },
+    "$:/language/ControlPanel/Appearance/Caption": {
+      "title": "$:/language/ControlPanel/Appearance/Caption",
+      "text": "Aspekto"
+    },
+    "$:/language/ControlPanel/Appearance/Hint": {
+      "title": "$:/language/ControlPanel/Appearance/Hint",
+      "text": "Manieroj por personecigi la aspekton de via TiddlyWiki."
+    },
+    "$:/language/ControlPanel/Basics/AnimDuration/Prompt": {
+      "title": "$:/language/ControlPanel/Basics/AnimDuration/Prompt",
+      "text": "Daŭro de animacio:"
+    },
+    "$:/language/ControlPanel/Basics/Caption": {
+      "title": "$:/language/ControlPanel/Basics/Caption",
+      "text": "Bazaĵoj"
+    },
+    "$:/language/ControlPanel/Basics/DefaultTiddlers/BottomHint": {
+      "title": "$:/language/ControlPanel/Basics/DefaultTiddlers/BottomHint",
+      "text": "Uzu &#91;&#91;duoblajn kvadratajn krampojn&#93;&#93; por titoloj kun spacoj. Aŭ vi povas elekti {{konservi la listordon||$:/snippets/retain-story-ordering-button}}"
+    },
+    "$:/language/ControlPanel/Basics/DefaultTiddlers/Prompt": {
+      "title": "$:/language/ControlPanel/Basics/DefaultTiddlers/Prompt",
+      "text": "Antaŭdifinitaj tiddler-oj:"
+    },
+    "$:/language/ControlPanel/Basics/DefaultTiddlers/TopHint": {
+      "title": "$:/language/ControlPanel/Basics/DefaultTiddlers/TopHint",
+      "text": "Elektu kiujn tiddler-ojn montri je starto:"
+    },
+    "$:/language/ControlPanel/Basics/Language/Prompt": {
+      "title": "$:/language/ControlPanel/Basics/Language/Prompt",
+      "text": "Saluton! Nuna lingvo:"
+    },
+    "$:/language/ControlPanel/Basics/NewJournal/Tags/Prompt": {
+      "title": "$:/language/ControlPanel/Basics/NewJournal/Tags/Prompt",
+      "text": "Etikedoj por novaj taglibro-tiddler-oj"
+    },
+    "$:/language/ControlPanel/Basics/NewJournal/Text/Prompt": {
+      "title": "$:/language/ControlPanel/Basics/NewJournal/Text/Prompt",
+      "text": "Teksto por novaj taglibro-tiddler-oj"
+    },
+    "$:/language/ControlPanel/Basics/NewJournal/Title/Prompt": {
+      "title": "$:/language/ControlPanel/Basics/NewJournal/Title/Prompt",
+      "text": "Titolo de novaj taglibro-tiddler-oj"
+    },
+    "$:/language/ControlPanel/Basics/NewTiddler/Title/Prompt": {
+      "title": "$:/language/ControlPanel/Basics/NewTiddler/Title/Prompt",
+      "text": "Titolo de novaj tiddler-oj"
+    },
+    "$:/language/ControlPanel/Basics/OverriddenShadowTiddlers/Prompt": {
+      "title": "$:/language/ControlPanel/Basics/OverriddenShadowTiddlers/Prompt",
+      "text": "Nombro de superregitaj ombraj tiddler-oj:"
+    },
+    "$:/language/ControlPanel/Basics/ShadowTiddlers/Prompt": {
+      "title": "$:/language/ControlPanel/Basics/ShadowTiddlers/Prompt",
+      "text": "Nombro de ombraj tiddler-oj:"
+    },
+    "$:/language/ControlPanel/Basics/Subtitle/Prompt": {
+      "title": "$:/language/ControlPanel/Basics/Subtitle/Prompt",
+      "text": "Subtitolo:"
+    },
+    "$:/language/ControlPanel/Basics/SystemTiddlers/Prompt": {
+      "title": "$:/language/ControlPanel/Basics/SystemTiddlers/Prompt",
+      "text": "Nombro de sistemaj tiddler-oj:"
+    },
+    "$:/language/ControlPanel/Basics/Tags/Prompt": {
+      "title": "$:/language/ControlPanel/Basics/Tags/Prompt",
+      "text": "Nombro de etikedoj:"
+    },
+    "$:/language/ControlPanel/Basics/Tiddlers/Prompt": {
+      "title": "$:/language/ControlPanel/Basics/Tiddlers/Prompt",
+      "text": "Nombro de tiddler-oj:"
+    },
+    "$:/language/ControlPanel/Basics/Title/Prompt": {
+      "title": "$:/language/ControlPanel/Basics/Title/Prompt",
+      "text": "Titolo de ĉi tiu TiddlyWiki:"
+    },
+    "$:/language/ControlPanel/Basics/Username/Prompt": {
+      "title": "$:/language/ControlPanel/Basics/Username/Prompt",
+      "text": "Uzantnomo por subskribi redaktojn:"
+    },
+    "$:/language/ControlPanel/Basics/Version/Prompt": {
+      "title": "$:/language/ControlPanel/Basics/Version/Prompt",
+      "text": "Versio de TiddlyWiki:"
+    },
+    "$:/language/ControlPanel/EditorTypes/Caption": {
+      "title": "$:/language/ControlPanel/EditorTypes/Caption",
+      "text": "Redaktilaj tipoj"
+    },
+    "$:/language/ControlPanel/EditorTypes/Editor/Caption": {
+      "title": "$:/language/ControlPanel/EditorTypes/Editor/Caption",
+      "text": "Redaktilo"
+    },
+    "$:/language/ControlPanel/EditorTypes/Hint": {
+      "title": "$:/language/ControlPanel/EditorTypes/Hint",
+      "text": "Ĉi tiuj tiddler-oj difinas kiun redaktilon uzi por redakti specifajn specojn de tiddler-oj."
+    },
+    "$:/language/ControlPanel/EditorTypes/Type/Caption": {
+      "title": "$:/language/ControlPanel/EditorTypes/Type/Caption",
+      "text": "Tipo"
+    },
+    "$:/language/ControlPanel/Info/Caption": {
+      "title": "$:/language/ControlPanel/Info/Caption",
+      "text": "Informo"
+    },
+    "$:/language/ControlPanel/Info/Hint": {
+      "title": "$:/language/ControlPanel/Info/Hint",
+      "text": "Informo pri ĉi tiu TiddlyWiki"
+    },
+    "$:/language/ControlPanel/KeyboardShortcuts/Add/Caption": {
+      "title": "$:/language/ControlPanel/KeyboardShortcuts/Add/Caption",
+      "text": "aldoni fulmoklavo"
+    },
+    "$:/language/ControlPanel/KeyboardShortcuts/Add/Prompt": {
+      "title": "$:/language/ControlPanel/KeyboardShortcuts/Add/Prompt",
+      "text": "Tajpu la fulmoklavo ĉi tien"
+    },
+    "$:/language/ControlPanel/KeyboardShortcuts/Caption": {
+      "title": "$:/language/ControlPanel/KeyboardShortcuts/Caption",
+      "text": "Fulmoklavoj"
+    },
+    "$:/language/ControlPanel/KeyboardShortcuts/Hint": {
+      "title": "$:/language/ControlPanel/KeyboardShortcuts/Hint",
+      "text": "Administri fulmoklavajn asignaĵojn"
+    },
+    "$:/language/ControlPanel/KeyboardShortcuts/NoShortcuts/Caption": {
+      "title": "$:/language/ControlPanel/KeyboardShortcuts/NoShortcuts/Caption",
+      "text": "Neniuj fulmoklavoj difinitaj"
+    },
+    "$:/language/ControlPanel/KeyboardShortcuts/Platform/All": {
+      "title": "$:/language/ControlPanel/KeyboardShortcuts/Platform/All",
+      "text": "Ĉiuj platformoj"
+    },
+    "$:/language/ControlPanel/KeyboardShortcuts/Platform/Linux": {
+      "title": "$:/language/ControlPanel/KeyboardShortcuts/Platform/Linux",
+      "text": "Nur Linuksa platformo"
+    },
+    "$:/language/ControlPanel/KeyboardShortcuts/Platform/Mac": {
+      "title": "$:/language/ControlPanel/KeyboardShortcuts/Platform/Mac",
+      "text": "Nur Makintoŝa platformo"
+    },
+    "$:/language/ControlPanel/KeyboardShortcuts/Platform/NonLinux": {
+      "title": "$:/language/ControlPanel/KeyboardShortcuts/Platform/NonLinux",
+      "text": "Nur ne-Linuksaj platformoj"
+    },
+    "$:/language/ControlPanel/KeyboardShortcuts/Platform/NonMac": {
+      "title": "$:/language/ControlPanel/KeyboardShortcuts/Platform/NonMac",
+      "text": "Nur ne-Makintoŝaj platformoj"
+    },
+    "$:/language/ControlPanel/KeyboardShortcuts/Platform/NonWindows": {
+      "title": "$:/language/ControlPanel/KeyboardShortcuts/Platform/NonWindows",
+      "text": "Nur ne-Vindoza platformo"
+    },
+    "$:/language/ControlPanel/KeyboardShortcuts/Platform/Windows": {
+      "title": "$:/language/ControlPanel/KeyboardShortcuts/Platform/Windows",
+      "text": "Nur Vindoza platformo"
+    },
+    "$:/language/ControlPanel/KeyboardShortcuts/Remove/Hint": {
+      "title": "$:/language/ControlPanel/KeyboardShortcuts/Remove/Hint",
+      "text": "forigi fulmoklavo"
+    },
+    "$:/language/ControlPanel/LoadedModules/Caption": {
+      "title": "$:/language/ControlPanel/LoadedModules/Caption",
+      "text": "Ŝargitaj moduloj"
+    },
+    "$:/language/ControlPanel/LoadedModules/Hint": {
+      "title": "$:/language/ControlPanel/LoadedModules/Hint",
+      "text": "Jen la nun ŝargitaj moduloj konektitaj kun iliaj fontaj tiddler-oj. Kursivaj moduloj ne havas fontan tiddler-on, kutime ĉar ili estas ŝargitaj dum la starta periodo."
+    },
+    "$:/language/ControlPanel/Palette/Caption": {
+      "title": "$:/language/ControlPanel/Palette/Caption",
+      "text": "Paletro"
+    },
+    "$:/language/ControlPanel/Palette/Editor/Clone/Caption": {
+      "title": "$:/language/ControlPanel/Palette/Editor/Clone/Caption",
+      "text": "kloni"
+    },
+    "$:/language/ControlPanel/Palette/Editor/Clone/Prompt": {
+      "title": "$:/language/ControlPanel/Palette/Editor/Clone/Prompt",
+      "text": "Rekomendatas ke vi klonu ĉi tiun ombran paletron antaŭ ol redakti ĝin"
+    },
+    "$:/language/ControlPanel/Palette/Editor/Delete/Hint": {
+      "title": "$:/language/ControlPanel/Palette/Editor/Delete/Hint",
+      "text": "forigi ĉi tiun elementon el la nuna paletro"
+    },
+    "$:/language/ControlPanel/Palette/Editor/Names/External/Show": {
+      "title": "$:/language/ControlPanel/Palette/Editor/Names/External/Show",
+      "text": "Montri kolornomojn kiuj ne estas parto de la nuna paletro"
+    },
+    "$:/language/ControlPanel/Palette/Editor/Prompt": {
+      "title": "$:/language/ControlPanel/Palette/Editor/Prompt",
+      "text": "Redaktado"
+    },
+    "$:/language/ControlPanel/Palette/Editor/Prompt/Modified": {
+      "title": "$:/language/ControlPanel/Palette/Editor/Prompt/Modified",
+      "text": "Ĉi tiu ombra paletro estis modifita"
+    },
+    "$:/language/ControlPanel/Palette/Editor/Reset/Caption": {
+      "title": "$:/language/ControlPanel/Palette/Editor/Reset/Caption",
+      "text": "restarigi"
+    },
+    "$:/language/ControlPanel/Palette/HideEditor/Caption": {
+      "title": "$:/language/ControlPanel/Palette/HideEditor/Caption",
+      "text": "kaŝi redaktilon"
+    },
+    "$:/language/ControlPanel/Palette/Prompt": {
+      "title": "$:/language/ControlPanel/Palette/Prompt",
+      "text": "Nuna paletro:"
+    },
+    "$:/language/ControlPanel/Palette/ShowEditor/Caption": {
+      "title": "$:/language/ControlPanel/Palette/ShowEditor/Caption",
+      "text": "montri redaktilon"
+    },
+    "$:/language/ControlPanel/Parsing/Block/Caption": {
+      "title": "$:/language/ControlPanel/Parsing/Block/Caption",
+      "text": "Blokaj sintaksaj reguloj"
+    },
+    "$:/language/ControlPanel/Parsing/Caption": {
+      "title": "$:/language/ControlPanel/Parsing/Caption",
+      "text": "Sintaksa analizo"
+    },
+    "$:/language/ControlPanel/Parsing/Hint": {
+      "title": "$:/language/ControlPanel/Parsing/Hint",
+      "text": "Ĉi tie vi povas tutmonde malŝalti/ŝalti individuajn regulojn de la vikia sintaksa analizilo. Por ke la ŝanĝoj efiku, vi devas reŝargi la vikion. Malŝalti iujn sintaksajn regulojn povas malebligi ke TiddlyWiki funkciu ĝuste. Uzu la [[sekuran reĝimon|https://tiddlywiki.com/#SafeMode]]"
+    },
+    "$:/language/ControlPanel/Parsing/Inline/Caption": {
+      "title": "$:/language/ControlPanel/Parsing/Inline/Caption",
+      "text": "Enliniaj sintaksaj reguloj"
+    },
+    "$:/language/ControlPanel/Parsing/Pragma/Caption": {
+      "title": "$:/language/ControlPanel/Parsing/Pragma/Caption",
+      "text": "Pragmaj sintaksaj reguloj"
+    },
+    "$:/language/ControlPanel/Plugins/Add/Caption": {
+      "title": "$:/language/ControlPanel/Plugins/Add/Caption",
+      "text": "Akiri pli da etendaĵoj"
+    },
+    "$:/language/ControlPanel/Plugins/Add/Hint": {
+      "title": "$:/language/ControlPanel/Plugins/Add/Hint",
+      "text": "Instali etendaĵojn el la oficiala etendaĵa biblioteko"
+    },
+    "$:/language/ControlPanel/Plugins/AlreadyInstalled/Hint": {
+      "title": "$:/language/ControlPanel/Plugins/AlreadyInstalled/Hint",
+      "text": "Ĉi tiu kromaĵo jam estas instalita kun versio <$text text=<<installedVersion>>/>"
+    },
+    "$:/language/ControlPanel/Plugins/Caption": {
+      "title": "$:/language/ControlPanel/Plugins/Caption",
+      "text": "Kromaĵoj"
+    },
+    "$:/language/ControlPanel/Plugins/ClosePluginLibrary": {
+      "title": "$:/language/ControlPanel/Plugins/ClosePluginLibrary",
+      "text": "fermi kromaĵbibliotekon"
+    },
+    "$:/language/ControlPanel/Plugins/Disable/Caption": {
+      "title": "$:/language/ControlPanel/Plugins/Disable/Caption",
+      "text": "malŝalti"
+    },
+    "$:/language/ControlPanel/Plugins/Disable/Hint": {
+      "title": "$:/language/ControlPanel/Plugins/Disable/Hint",
+      "text": "Malŝalti ĉi tiun kromaĵon kiam reŝargi la paĝon"
+    },
+    "$:/language/ControlPanel/Plugins/Disabled/Status": {
+      "title": "$:/language/ControlPanel/Plugins/Disabled/Status",
+      "text": "(malaktiva)"
+    },
+    "$:/language/ControlPanel/Plugins/Empty/Hint": {
+      "title": "$:/language/ControlPanel/Plugins/Empty/Hint",
+      "text": "Neniu"
+    },
+    "$:/language/ControlPanel/Plugins/Enable/Caption": {
+      "title": "$:/language/ControlPanel/Plugins/Enable/Caption",
+      "text": "ŝalti"
+    },
+    "$:/language/ControlPanel/Plugins/Enable/Hint": {
+      "title": "$:/language/ControlPanel/Plugins/Enable/Hint",
+      "text": "Ŝalti ĉi tiun kromaĵon kiam reŝargi la paĝon"
+    },
+    "$:/language/ControlPanel/Plugins/Install/Caption": {
+      "title": "$:/language/ControlPanel/Plugins/Install/Caption",
+      "text": "instali"
+    },
+    "$:/language/ControlPanel/Plugins/Installed/Hint": {
+      "title": "$:/language/ControlPanel/Plugins/Installed/Hint",
+      "text": "Nun instalitaj kromaĵoj:"
+    },
+    "$:/language/ControlPanel/Plugins/Language/Prompt": {
+      "title": "$:/language/ControlPanel/Plugins/Language/Prompt",
+      "text": "Lingvoj"
+    },
+    "$:/language/ControlPanel/Plugins/Languages/Caption": {
+      "title": "$:/language/ControlPanel/Plugins/Languages/Caption",
+      "text": "Lingvoj"
+    },
+    "$:/language/ControlPanel/Plugins/Languages/Hint": {
+      "title": "$:/language/ControlPanel/Plugins/Languages/Hint",
+      "text": "Lingvo-pakaĵaj kromaĵoj"
+    },
+    "$:/language/ControlPanel/Plugins/NoInfoFound/Hint": {
+      "title": "$:/language/ControlPanel/Plugins/NoInfoFound/Hint",
+      "text": "''\"<$text text=<<currentTab>>/>\"'' ne trovita"
+    },
+    "$:/language/ControlPanel/Plugins/NotInstalled/Hint": {
+      "title": "$:/language/ControlPanel/Plugins/NotInstalled/Hint",
+      "text": "Ĉi tiu kromaĵo nun ne estas instalita"
+    },
+    "$:/language/ControlPanel/Plugins/OpenPluginLibrary": {
+      "title": "$:/language/ControlPanel/Plugins/OpenPluginLibrary",
+      "text": "malfermi kromaĵbibliotekon"
+    },
+    "$:/language/ControlPanel/Plugins/Plugin/Prompt": {
+      "title": "$:/language/ControlPanel/Plugins/Plugin/Prompt",
+      "text": "Kromaĵoj"
+    },
+    "$:/language/ControlPanel/Plugins/Plugins/Caption": {
+      "title": "$:/language/ControlPanel/Plugins/Plugins/Caption",
+      "text": "Kromaĵoj"
+    },
+    "$:/language/ControlPanel/Plugins/Plugins/Hint": {
+      "title": "$:/language/ControlPanel/Plugins/Plugins/Hint",
+      "text": "Kromaĵoj"
+    },
+    "$:/language/ControlPanel/Plugins/Reinstall/Caption": {
+      "title": "$:/language/ControlPanel/Plugins/Reinstall/Caption",
+      "text": "reinstali"
+    },
+    "$:/language/ControlPanel/Plugins/Theme/Prompt": {
+      "title": "$:/language/ControlPanel/Plugins/Theme/Prompt",
+      "text": "Temoj"
+    },
+    "$:/language/ControlPanel/Plugins/Themes/Caption": {
+      "title": "$:/language/ControlPanel/Plugins/Themes/Caption",
+      "text": "Temoj"
+    },
+    "$:/language/ControlPanel/Plugins/Themes/Hint": {
+      "title": "$:/language/ControlPanel/Plugins/Themes/Hint",
+      "text": "Temo-kromaĵoj"
+    },
+    "$:/language/ControlPanel/Saving/Caption": {
+      "title": "$:/language/ControlPanel/Saving/Caption",
+      "text": "Konservado"
+    },
+    "$:/language/ControlPanel/Saving/DownloadSaver/AutoSave/Description": {
+      "title": "$:/language/ControlPanel/Saving/DownloadSaver/AutoSave/Description",
+      "text": "Permesi aŭtomatan konservadon por la elŝuta konserva modulo"
+    },
+    "$:/language/ControlPanel/Saving/DownloadSaver/AutoSave/Hint": {
+      "title": "$:/language/ControlPanel/Saving/DownloadSaver/AutoSave/Hint",
+      "text": "Ŝalti aŭtomatan konservadon por la elŝuta konserva modulo"
+    },
+    "$:/language/ControlPanel/Saving/DownloadSaver/Caption": {
+      "title": "$:/language/ControlPanel/Saving/DownloadSaver/Caption",
+      "text": "Elŝuta konserva modulo"
+    },
+    "$:/language/ControlPanel/Saving/DownloadSaver/Hint": {
+      "title": "$:/language/ControlPanel/Saving/DownloadSaver/Hint",
+      "text": "Ĉi tiuj agordoj aplikiĝas al la HTML5-kongrua elŝuta konserva modulo"
+    },
+    "$:/language/ControlPanel/Saving/General/Caption": {
+      "title": "$:/language/ControlPanel/Saving/General/Caption",
+      "text": "Ĝenerala"
+    },
+    "$:/language/ControlPanel/Saving/General/Hint": {
+      "title": "$:/language/ControlPanel/Saving/General/Hint",
+      "text": "Ĉi tiuj agordoj aplikiĝas al ĉiuj ŝargitaj konservaj moduloj"
+    },
+    "$:/language/ControlPanel/Saving/GitService/Branch": {
+      "title": "$:/language/ControlPanel/Saving/GitService/Branch",
+      "text": "Cela branĉo por konservado"
+    },
+    "$:/language/ControlPanel/Saving/GitService/CommitMessage": {
+      "title": "$:/language/ControlPanel/Saving/GitService/CommitMessage",
+      "text": "Konservita de TiddlyWiki"
+    },
+    "$:/language/ControlPanel/Saving/GitService/Description": {
+      "title": "$:/language/ControlPanel/Saving/GitService/Description",
+      "text": "Ĉi tiuj agordoj estos uzataj nur kiam konservi al <<service-name>>"
+    },
+    "$:/language/ControlPanel/Saving/GitService/Filename": {
+      "title": "$:/language/ControlPanel/Saving/GitService/Filename",
+      "text": "Dosiernomo de la cela dosiero (ekz. `index.html`)"
+    },
+    "$:/language/ControlPanel/Saving/GitService/GitHub/Caption": {
+      "title": "$:/language/ControlPanel/Saving/GitService/GitHub/Caption",
+      "text": "~GitHub konserva modulo"
+    },
+    "$:/language/ControlPanel/Saving/GitService/GitHub/Password": {
+      "title": "$:/language/ControlPanel/Saving/GitService/GitHub/Password",
+      "text": "Pasvorto, OAUTH-ĵetono, aŭ persona alirĵetono (vidu [[GitHub help page|https://help.github.com/en/articles/creating-a-personal-access-token-for-the-command-line]] por pli da detaloj)"
+    },
+    "$:/language/ControlPanel/Saving/GitService/GitLab/Caption": {
+      "title": "$:/language/ControlPanel/Saving/GitService/GitLab/Caption",
+      "text": "~GitLab konserva modulo"
+    },
+    "$:/language/ControlPanel/Saving/GitService/GitLab/Password": {
+      "title": "$:/language/ControlPanel/Saving/GitService/GitLab/Password",
+      "text": "Persona alirĵetono por la API (vidu [[GitLab help page|https://docs.gitlab.com/ee/user/profile/personal_access_tokens.html]] por pli da detaloj)"
+    },
+    "$:/language/ControlPanel/Saving/GitService/Path": {
+      "title": "$:/language/ControlPanel/Saving/GitService/Path",
+      "text": "Vojo al la cela dosiero (ekz. `/wiki/`)"
+    },
+    "$:/language/ControlPanel/Saving/GitService/Repo": {
+      "title": "$:/language/ControlPanel/Saving/GitService/Repo",
+      "text": "Cela deponejo (ekz. `Jermolene/TiddlyWiki5`)"
+    },
+    "$:/language/ControlPanel/Saving/GitService/ServerURL": {
+      "title": "$:/language/ControlPanel/Saving/GitService/ServerURL",
+      "text": "URL de la servila API"
+    },
+    "$:/language/ControlPanel/Saving/GitService/UserName": {
+      "title": "$:/language/ControlPanel/Saving/GitService/UserName",
+      "text": "Uzantnomo"
+    },
+    "$:/language/ControlPanel/Saving/Heading": {
+      "title": "$:/language/ControlPanel/Saving/Heading",
+      "text": "Konservado"
+    },
+    "$:/language/ControlPanel/Saving/Hint": {
+      "title": "$:/language/ControlPanel/Saving/Hint",
+      "text": "Agordoj uzataj por konservi la tutan TiddlyWiki kiel unuopan dosieron per konserva modulo"
+    },
+    "$:/language/ControlPanel/Saving/TiddlySpot/Advanced/Heading": {
+      "title": "$:/language/ControlPanel/Saving/TiddlySpot/Advanced/Heading",
+      "text": "Progresintaj agordoj"
+    },
+    "$:/language/ControlPanel/Saving/TiddlySpot/BackupDir": {
+      "title": "$:/language/ControlPanel/Saving/TiddlySpot/BackupDir",
+      "text": "Rezerva dosierujo"
+    },
+    "$:/language/ControlPanel/Saving/TiddlySpot/Backups": {
+      "title": "$:/language/ControlPanel/Saving/TiddlySpot/Backups",
+      "text": "Rezervaj kopioj"
+    },
+    "$:/language/ControlPanel/Saving/TiddlySpot/Caption": {
+      "title": "$:/language/ControlPanel/Saving/TiddlySpot/Caption",
+      "text": "~TiddlySpot konserva modulo"
+    },
+    "$:/language/ControlPanel/Saving/TiddlySpot/Description": {
+      "title": "$:/language/ControlPanel/Saving/TiddlySpot/Description",
+      "text": "Ĉi tiuj agordoj estos uzataj nur kiam konservi al http://tiddlyspot.com aŭ kongrua fora servilo"
+    },
+    "$:/language/ControlPanel/Saving/TiddlySpot/Filename": {
+      "title": "$:/language/ControlPanel/Saving/TiddlySpot/Filename",
+      "text": "Dosiernomo por sendi"
+    },
+    "$:/language/ControlPanel/Saving/TiddlySpot/Heading": {
+      "title": "$:/language/ControlPanel/Saving/TiddlySpot/Heading",
+      "text": "~TiddlySpot"
+    },
+    "$:/language/ControlPanel/Saving/TiddlySpot/Hint": {
+      "title": "$:/language/ControlPanel/Saving/TiddlySpot/Hint",
+      "text": "//La defaŭlta URL estos `http://<wikiname>.tiddlyspot.com/store.cgi` kaj povas esti ŝanĝita por uzi personecigitan servilan adreson//"
+    },
+    "$:/language/ControlPanel/Saving/TiddlySpot/Password": {
+      "title": "$:/language/ControlPanel/Saving/TiddlySpot/Password",
+      "text": "Pasvorto"
+    },
+    "$:/language/ControlPanel/Saving/TiddlySpot/ServerURL": {
+      "title": "$:/language/ControlPanel/Saving/TiddlySpot/ServerURL",
+      "text": "URL de la servilo"
+    },
+    "$:/language/ControlPanel/Saving/TiddlySpot/UploadDir": {
+      "title": "$:/language/ControlPanel/Saving/TiddlySpot/UploadDir",
+      "text": "Alŝuta dosierujo"
+    },
+    "$:/language/ControlPanel/Saving/TiddlySpot/UserName": {
+      "title": "$:/language/ControlPanel/Saving/TiddlySpot/UserName",
+      "text": "Vikia nomo"
+    },
+    "$:/language/ControlPanel/Settings/AutoSave/Caption": {
+      "title": "$:/language/ControlPanel/Settings/AutoSave/Caption",
+      "text": "Aŭtomata Konservado"
+    },
+    "$:/language/ControlPanel/Settings/AutoSave/Disabled/Description": {
+      "title": "$:/language/ControlPanel/Settings/AutoSave/Disabled/Description",
+      "text": "Ne aŭtomate konservi"
+    },
+    "$:/language/ControlPanel/Settings/AutoSave/Enabled/Description": {
+      "title": "$:/language/ControlPanel/Settings/AutoSave/Enabled/Description",
+      "text": "Aŭtomate konservi"
+    },
+    "$:/language/ControlPanel/Settings/AutoSave/Hint": {
+      "title": "$:/language/ControlPanel/Settings/AutoSave/Hint",
+      "text": "Aŭtomate konservi ŝanĝojn dum redaktado"
+    },
+    "$:/language/ControlPanel/Settings/CamelCase/Caption": {
+      "title": "$:/language/ControlPanel/Settings/CamelCase/Caption",
+      "text": "KamelKavaj vikiligoj"
+    },
+    "$:/language/ControlPanel/Settings/CamelCase/Description": {
+      "title": "$:/language/ControlPanel/Settings/CamelCase/Description",
+      "text": "Aŭtomate ebligi ligojn en kamelKavaj frazoj"
+    },
+    "$:/language/ControlPanel/Settings/CamelCase/Hint": {
+      "title": "$:/language/ControlPanel/Settings/CamelCase/Hint",
+      "text": "Vi povas malŝalti la aŭtomatan kreadon de ligoj en kamelKavaj frazoj. Postulas tekstreŝargon por ekvalidi"
+    },
+    "$:/language/ControlPanel/Settings/Caption": {
+      "title": "$:/language/ControlPanel/Settings/Caption",
+      "text": "Agordoj"
+    },
+    "$:/language/ControlPanel/Settings/DefaultMoreSidebarTab/Caption": {
+      "title": "$:/language/ControlPanel/Settings/DefaultMoreSidebarTab/Caption",
+      "text": "Defaŭlta pli-langeta de flanka breo"
+    },
+    "$:/language/ControlPanel/Settings/DefaultMoreSidebarTab/Hint": {
+      "title": "$:/language/ControlPanel/Settings/DefaultMoreSidebarTab/Hint",
+      "text": "Specifi kiu pli-langeto estas montrata defaŭlte"
+    },
+    "$:/language/ControlPanel/Settings/DefaultSidebarTab/Caption": {
+      "title": "$:/language/ControlPanel/Settings/DefaultSidebarTab/Caption",
+      "text": "Defaŭlta langeto de flanka breo"
+    },
+    "$:/language/ControlPanel/Settings/DefaultSidebarTab/Hint": {
+      "title": "$:/language/ControlPanel/Settings/DefaultSidebarTab/Hint",
+      "text": "Agordi kiun langeton de flanka breo montri defaŭlte"
+    },
+    "$:/language/ControlPanel/Settings/EditorToolbar/Caption": {
+      "title": "$:/language/ControlPanel/Settings/EditorToolbar/Caption",
+      "text": "Ilobreto de redaktilo"
+    },
+    "$:/language/ControlPanel/Settings/EditorToolbar/Description": {
+      "title": "$:/language/ControlPanel/Settings/EditorToolbar/Description",
+      "text": "Montri ilobreto de redaktilo"
+    },
+    "$:/language/ControlPanel/Settings/EditorToolbar/Hint": {
+      "title": "$:/language/ControlPanel/Settings/EditorToolbar/Hint",
+      "text": "Ŝalti aŭ malŝalti la ilobreto de redaktilo"
+    },
+    "$:/language/ControlPanel/Settings/Hint": {
+      "title": "$:/language/ControlPanel/Settings/Hint",
+      "text": "Ĉi tiuj agordoj ebligas al vi personecigi la konduton de TiddlyWiki."
+    },
+    "$:/language/ControlPanel/Settings/InfoPanelMode/Caption": {
+      "title": "$:/language/ControlPanel/Settings/InfoPanelMode/Caption",
+      "text": "Reĝimo de informpanelo de tiddler"
+    },
+    "$:/language/ControlPanel/Settings/InfoPanelMode/Hint": {
+      "title": "$:/language/ControlPanel/Settings/InfoPanelMode/Hint",
+      "text": "Kontroli kiam la informpanelo de tiddler fermiĝas:"
+    },
+    "$:/language/ControlPanel/Settings/InfoPanelMode/Popup/Description": {
+      "title": "$:/language/ControlPanel/Settings/InfoPanelMode/Popup/Description",
+      "text": "Informpanelo de tiddler aŭtomate fermiĝas"
+    },
+    "$:/language/ControlPanel/Settings/InfoPanelMode/Sticky/Description": {
+      "title": "$:/language/ControlPanel/Settings/InfoPanelMode/Sticky/Description",
+      "text": "Informpanelo de tiddler restas malfermita ĝis fermita"
+    },
+    "$:/language/ControlPanel/Settings/LinkToBehaviour/Caption": {
+      "title": "$:/language/ControlPanel/Settings/LinkToBehaviour/Caption",
+      "text": "Konduto de malfermado de tiddler-oj"
+    },
+    "$:/language/ControlPanel/Settings/LinkToBehaviour/InsideRiver/Hint": {
+      "title": "$:/language/ControlPanel/Settings/LinkToBehaviour/InsideRiver/Hint",
+      "text": "Navigado //ene// de la tiddler-fluo"
+    },
+    "$:/language/ControlPanel/Settings/LinkToBehaviour/OpenAbove": {
+      "title": "$:/language/ControlPanel/Settings/LinkToBehaviour/OpenAbove",
+      "text": "Malfermi super la nuna tiddler"
+    },
+    "$:/language/ControlPanel/Settings/LinkToBehaviour/OpenAtBottom": {
+      "title": "$:/language/ControlPanel/Settings/LinkToBehaviour/OpenAtBottom",
+      "text": "Malfermi ĉe la fino de la tiddler-fluo"
+    },
+    "$:/language/ControlPanel/Settings/LinkToBehaviour/OpenAtTop": {
+      "title": "$:/language/ControlPanel/Settings/LinkToBehaviour/OpenAtTop",
+      "text": "Malfermi ĉe la komenco de la tiddler-fluo"
+    },
+    "$:/language/ControlPanel/Settings/LinkToBehaviour/OpenBelow": {
+      "title": "$:/language/ControlPanel/Settings/LinkToBehaviour/OpenBelow",
+      "text": "Malfermi sub la nuna tiddler"
+    },
+    "$:/language/ControlPanel/Settings/LinkToBehaviour/OutsideRiver/Hint": {
+      "title": "$:/language/ControlPanel/Settings/LinkToBehaviour/OutsideRiver/Hint",
+      "text": "Navigado //ekstere// de la tiddler-fluo"
+    },
+    "$:/language/ControlPanel/Settings/MissingLinks/Caption": {
+      "title": "$:/language/ControlPanel/Settings/MissingLinks/Caption",
+      "text": "Vikiligoj"
+    },
+    "$:/language/ControlPanel/Settings/MissingLinks/Description": {
+      "title": "$:/language/ControlPanel/Settings/MissingLinks/Description",
+      "text": "Ebligi ligojn al mankantaj tiddler-oj"
+    },
+    "$:/language/ControlPanel/Settings/MissingLinks/Hint": {
+      "title": "$:/language/ControlPanel/Settings/MissingLinks/Hint",
+      "text": "Agordi ĉu krei ligojn al tiddler-oj kiuj ankoraŭ ne ekzistas"
+    },
+    "$:/language/ControlPanel/Settings/NavigationAddressBar/Caption": {
+      "title": "$:/language/ControlPanel/Settings/NavigationAddressBar/Caption",
+      "text": "Navigada adresbreto"
+    },
+    "$:/language/ControlPanel/Settings/NavigationAddressBar/Hint": {
+      "title": "$:/language/ControlPanel/Settings/NavigationAddressBar/Hint",
+      "text": "Konduto de la navigada adresbreto kiam malfermi tiddler-on:"
+    },
+    "$:/language/ControlPanel/Settings/NavigationAddressBar/No/Description": {
+      "title": "$:/language/ControlPanel/Settings/NavigationAddressBar/No/Description",
+      "text": "Ne ĝisdatigi la adresbreton"
+    },
+    "$:/language/ControlPanel/Settings/NavigationAddressBar/Permalink/Description": {
+      "title": "$:/language/ControlPanel/Settings/NavigationAddressBar/Permalink/Description",
+      "text": "Inkluzivi la celan tiddler-on"
+    },
+    "$:/language/ControlPanel/Settings/NavigationAddressBar/Permaview/Description": {
+      "title": "$:/language/ControlPanel/Settings/NavigationAddressBar/Permaview/Description",
+      "text": "Inkluzivi la celan tiddler-on kaj la tutan montratan sekvencon"
+    },
+    "$:/language/ControlPanel/Settings/NavigationHistory/Caption": {
+      "title": "$:/language/ControlPanel/Settings/NavigationHistory/Caption",
+      "text": "Navigada historio"
+    },
+    "$:/language/ControlPanel/Settings/NavigationHistory/Hint": {
+      "title": "$:/language/ControlPanel/Settings/NavigationHistory/Hint",
+      "text": "Ĝisdatigi la retumilan historion kiam navigi al tiddler"
+    },
+    "$:/language/ControlPanel/Settings/NavigationHistory/No/Description": {
+      "title": "$:/language/ControlPanel/Settings/NavigationHistory/No/Description",
+      "text": "Ne ĝisdatigi la historion"
+    },
+    "$:/language/ControlPanel/Settings/NavigationHistory/Yes/Description": {
+      "title": "$:/language/ControlPanel/Settings/NavigationHistory/Yes/Description",
+      "text": "Ĝisdatigi la historion"
+    },
+    "$:/language/ControlPanel/Settings/NavigationPermalinkviewMode/Caption": {
+      "title": "$:/language/ControlPanel/Settings/NavigationPermalinkviewMode/Caption",
+      "text": "Permalink/permaview reĝimo"
+    },
+    "$:/language/ControlPanel/Settings/NavigationPermalinkviewMode/CopyToClipboard/Description": {
+      "title": "$:/language/ControlPanel/Settings/NavigationPermalinkviewMode/CopyToClipboard/Description",
+      "text": "Kopii permalink/permaview URL-on al la tondejo"
+    },
+    "$:/language/ControlPanel/Settings/NavigationPermalinkviewMode/Hint": {
+      "title": "$:/language/ControlPanel/Settings/NavigationPermalinkviewMode/Hint",
+      "text": "Elekti kiel trakti permalink/permaview:"
+    },
+    "$:/language/ControlPanel/Settings/NavigationPermalinkviewMode/UpdateAddressBar/Description": {
+      "title": "$:/language/ControlPanel/Settings/NavigationPermalinkviewMode/UpdateAddressBar/Description",
+      "text": "Ĝisdatigi la adresbreton per permalink/permaview URL"
+    },
+    "$:/language/ControlPanel/Settings/PerformanceInstrumentation/Caption": {
+      "title": "$:/language/ControlPanel/Settings/PerformanceInstrumentation/Caption",
+      "text": "Rendimento-mezurado"
+    },
+    "$:/language/ControlPanel/Settings/PerformanceInstrumentation/Description": {
+      "title": "$:/language/ControlPanel/Settings/PerformanceInstrumentation/Description",
+      "text": "Ebligi rendimento-mezuradon"
+    },
+    "$:/language/ControlPanel/Settings/PerformanceInstrumentation/Hint": {
+      "title": "$:/language/ControlPanel/Settings/PerformanceInstrumentation/Hint",
+      "text": "Montras rendimento-statistikojn en la disvolva konzolo de la retumilo. Postulas reŝargon por ekvalidi."
+    },
+    "$:/language/ControlPanel/Settings/TitleLinks/Caption": {
+      "title": "$:/language/ControlPanel/Settings/TitleLinks/Caption",
+      "text": "Tiddler-titoloj"
+    },
+    "$:/language/ControlPanel/Settings/TitleLinks/Hint": {
+      "title": "$:/language/ControlPanel/Settings/TitleLinks/Hint",
+      "text": "Laŭvole montri tiddler-titolojn kiel ligojn"
+    },
+    "$:/language/ControlPanel/Settings/TitleLinks/No/Description": {
+      "title": "$:/language/ControlPanel/Settings/TitleLinks/No/Description",
+      "text": "Ne montri tiddler-titolojn kiel ligojn"
+    },
+    "$:/language/ControlPanel/Settings/TitleLinks/Yes/Description": {
+      "title": "$:/language/ControlPanel/Settings/TitleLinks/Yes/Description",
+      "text": "Montri tiddler-titolojn kiel ligojn"
+    },
+    "$:/language/ControlPanel/Settings/ToolbarButtons/Caption": {
+      "title": "$:/language/ControlPanel/Settings/ToolbarButtons/Caption",
+      "text": "Butonoj de ilobreto"
+    },
+    "$:/language/ControlPanel/Settings/ToolbarButtons/Hint": {
+      "title": "$:/language/ControlPanel/Settings/ToolbarButtons/Hint",
+      "text": "Defaŭlta aspekto de butonoj de ilobreto:"
+    },
+    "$:/language/ControlPanel/Settings/ToolbarButtons/Icons/Description": {
+      "title": "$:/language/ControlPanel/Settings/ToolbarButtons/Icons/Description",
+      "text": "Inkluzivi piktogramon"
+    },
+    "$:/language/ControlPanel/Settings/ToolbarButtons/Text/Description": {
+      "title": "$:/language/ControlPanel/Settings/ToolbarButtons/Text/Description",
+      "text": "Inkluzivi tekston"
+    },
+    "$:/language/ControlPanel/Settings/ToolbarButtonStyle/Caption": {
+      "title": "$:/language/ControlPanel/Settings/ToolbarButtonStyle/Caption",
+      "text": "Stilo de butonoj de ilobreto"
+    },
+    "$:/language/ControlPanel/Settings/ToolbarButtonStyle/Hint": {
+      "title": "$:/language/ControlPanel/Settings/ToolbarButtonStyle/Hint",
+      "text": "Elekti la stilon de butonoj de ilobreto:"
+    },
+    "$:/language/ControlPanel/Settings/ToolbarButtonStyle/Styles/Borderless": {
+      "title": "$:/language/ControlPanel/Settings/ToolbarButtonStyle/Styles/Borderless",
+      "text": "Senranda"
+    },
+    "$:/language/ControlPanel/Settings/ToolbarButtonStyle/Styles/Boxed": {
+      "title": "$:/language/ControlPanel/Settings/ToolbarButtonStyle/Styles/Boxed",
+      "text": "Enkadrigita"
+    },
+    "$:/language/ControlPanel/Settings/ToolbarButtonStyle/Styles/Rounded": {
+      "title": "$:/language/ControlPanel/Settings/ToolbarButtonStyle/Styles/Rounded",
+      "text": "Rondigita"
+    },
+    "$:/language/ControlPanel/StoryView/Caption": {
+      "title": "$:/language/ControlPanel/StoryView/Caption",
+      "text": "Ĉefa vido"
+    },
+    "$:/language/ControlPanel/StoryView/Prompt": {
+      "title": "$:/language/ControlPanel/StoryView/Prompt",
+      "text": "Nuna vido:"
+    },
+    "$:/language/ControlPanel/Stylesheets/Caption": {
+      "title": "$:/language/ControlPanel/Stylesheets/Caption",
+      "text": "Stilfolioj"
+    },
+    "$:/language/ControlPanel/Stylesheets/Expand/Caption": {
+      "title": "$:/language/ControlPanel/Stylesheets/Expand/Caption",
+      "text": "Malfermi ĉion"
+    },
+    "$:/language/ControlPanel/Stylesheets/Hint": {
+      "title": "$:/language/ControlPanel/Stylesheets/Hint",
+      "text": "Jen la bildigita CSS de la nunaj stilfoliaj tiddler-oj etikeditaj per <<tag \"$:/tags/Stylesheet\">>"
+    },
+    "$:/language/ControlPanel/Stylesheets/Restore/Caption": {
+      "title": "$:/language/ControlPanel/Stylesheets/Restore/Caption",
+      "text": "Restaŭri"
+    },
+    "$:/language/ControlPanel/Theme/Caption": {
+      "title": "$:/language/ControlPanel/Theme/Caption",
+      "text": "Temo"
+    },
+    "$:/language/ControlPanel/Theme/Prompt": {
+      "title": "$:/language/ControlPanel/Theme/Prompt",
+      "text": "Nuna temo"
+    },
+    "$:/language/ControlPanel/TiddlerFields/Caption": {
+      "title": "$:/language/ControlPanel/TiddlerFields/Caption",
+      "text": "Kampoj de tiddler-oj"
+    },
+    "$:/language/ControlPanel/TiddlerFields/Hint": {
+      "title": "$:/language/ControlPanel/TiddlerFields/Hint",
+      "text": "Jen kompleta listo de la kampoj de la tiddler-oj uzataj en ĉi tiu vikio (inkluzive de sistemaj tiddler-oj sed ekskludante ombraj tiddler-oj)."
+    },
+    "$:/language/ControlPanel/Toolbars/Caption": {
+      "title": "$:/language/ControlPanel/Toolbars/Caption",
+      "text": "Ilobretoj"
+    },
+    "$:/language/ControlPanel/Toolbars/EditorToolbar/Caption": {
+      "title": "$:/language/ControlPanel/Toolbars/EditorToolbar/Caption",
+      "text": "Ilobreto de la redaktilo"
+    },
+    "$:/language/ControlPanel/Toolbars/EditorToolbar/Hint": {
+      "title": "$:/language/ControlPanel/Toolbars/EditorToolbar/Hint",
+      "text": "Elektu kiujn butonojn montri en la ilobreto de la redaktilo. Iuj butonoj nur montriĝos dum redaktado de tiddler-oj de specifa tipo. Trenu por ŝanĝi la ordon."
+    },
+    "$:/language/ControlPanel/Toolbars/EditToolbar/Caption": {
+      "title": "$:/language/ControlPanel/Toolbars/EditToolbar/Caption",
+      "text": "Redakta ilobreto"
+    },
+    "$:/language/ControlPanel/Toolbars/EditToolbar/Hint": {
+      "title": "$:/language/ControlPanel/Toolbars/EditToolbar/Hint",
+      "text": "Elekti kiujn butonojn montri por tiddler-oj en redakta reĝimo"
+    },
+    "$:/language/ControlPanel/Toolbars/Hint": {
+      "title": "$:/language/ControlPanel/Toolbars/Hint",
+      "text": "Elekti kiujn butonojn de la ilobreto montri"
+    },
+    "$:/language/ControlPanel/Toolbars/PageControls/Caption": {
+      "title": "$:/language/ControlPanel/Toolbars/PageControls/Caption",
+      "text": "Paĝa ilobreto"
+    },
+    "$:/language/ControlPanel/Toolbars/PageControls/Hint": {
+      "title": "$:/language/ControlPanel/Toolbars/PageControls/Hint",
+      "text": "Elekti kiujn butonojn montri en la ĉefa paĝa ilobreto"
+    },
+    "$:/language/ControlPanel/Toolbars/ViewToolbar/Caption": {
+      "title": "$:/language/ControlPanel/Toolbars/ViewToolbar/Caption",
+      "text": "Vidiga ilobreto"
+    },
+    "$:/language/ControlPanel/Toolbars/ViewToolbar/Hint": {
+      "title": "$:/language/ControlPanel/Toolbars/ViewToolbar/Hint",
+      "text": "Elekti kiujn butonojn montri por tiddler-oj en vidiga reĝimo"
+    },
+    "$:/language/ControlPanel/Tools/Download/Full/Caption": {
+      "title": "$:/language/ControlPanel/Tools/Download/Full/Caption",
+      "text": "Elŝuti la tutan vikion"
+    },
+    "$:/core/readme": {
+      "title": "$:/core/readme",
+      "text": "Ĉi tiu kromaĵo enhavas la ĉefajn komponantojn de TiddlyWiki, konsistantaj el:\n\n* JavaScript-kodmoduloj\n* Piktogramoj\n* Ŝablonoj necesaj por krei la uzantinterfacon de TiddlyWiki\n* Britanglaj (en-GB) tradukoj de la tradukeblaj tekstoj uzataj de la kerno\n"
+    },
+    "$:/language/Date/DaySuffix/1": {
+      "title": "$:/language/Date/DaySuffix/1",
+      "text": "a"
+    },
+    "$:/language/Date/DaySuffix/10": {
+      "title": "$:/language/Date/DaySuffix/10",
+      "text": "a"
+    },
+    "$:/language/Date/DaySuffix/11": {
+      "title": "$:/language/Date/DaySuffix/11",
+      "text": "a"
+    },
+    "$:/language/Date/DaySuffix/12": {
+      "title": "$:/language/Date/DaySuffix/12",
+      "text": "a"
+    },
+    "$:/language/Date/DaySuffix/13": {
+      "title": "$:/language/Date/DaySuffix/13",
+      "text": "a"
+    },
+    "$:/language/Date/DaySuffix/14": {
+      "title": "$:/language/Date/DaySuffix/14",
+      "text": "a"
+    },
+    "$:/language/Date/DaySuffix/15": {
+      "title": "$:/language/Date/DaySuffix/15",
+      "text": "a"
+    },
+    "$:/language/Date/DaySuffix/16": {
+      "title": "$:/language/Date/DaySuffix/16",
+      "text": "a"
+    },
+    "$:/language/Date/DaySuffix/17": {
+      "title": "$:/language/Date/DaySuffix/17",
+      "text": "a"
+    },
+    "$:/language/Date/DaySuffix/18": {
+      "title": "$:/language/Date/DaySuffix/18",
+      "text": "a"
+    },
+    "$:/language/Date/DaySuffix/19": {
+      "title": "$:/language/Date/DaySuffix/19",
+      "text": "a"
+    },
+    "$:/language/Date/DaySuffix/2": {
+      "title": "$:/language/Date/DaySuffix/2",
+      "text": "a"
+    },
+    "$:/language/Date/DaySuffix/20": {
+      "title": "$:/language/Date/DaySuffix/20",
+      "text": "a"
+    },
+    "$:/language/Date/DaySuffix/21": {
+      "title": "$:/language/Date/DaySuffix/21",
+      "text": "a"
+    },
+    "$:/language/Date/DaySuffix/22": {
+      "title": "$:/language/Date/DaySuffix/22",
+      "text": "a"
+    },
+    "$:/language/Date/DaySuffix/23": {
+      "title": "$:/language/Date/DaySuffix/23",
+      "text": "a"
+    },
+    "$:/language/Date/DaySuffix/24": {
+      "title": "$:/language/Date/DaySuffix/24",
+      "text": "a"
+    },
+    "$:/language/Date/DaySuffix/25": {
+      "title": "$:/language/Date/DaySuffix/25",
+      "text": "a"
+    },
+    "$:/language/Date/DaySuffix/26": {
+      "title": "$:/language/Date/DaySuffix/26",
+      "text": "a"
+    },
+    "$:/language/Date/DaySuffix/27": {
+      "title": "$:/language/Date/DaySuffix/27",
+      "text": "a"
+    },
+    "$:/language/Date/DaySuffix/28": {
+      "title": "$:/language/Date/DaySuffix/28",
+      "text": "a"
+    },
+    "$:/language/Date/DaySuffix/29": {
+      "title": "$:/language/Date/DaySuffix/29",
+      "text": "a"
+    },
+    "$:/language/Date/DaySuffix/3": {
+      "title": "$:/language/Date/DaySuffix/3",
+      "text": "a"
+    },
+    "$:/language/Date/DaySuffix/30": {
+      "title": "$:/language/Date/DaySuffix/30",
+      "text": "a"
+    },
+    "$:/language/Date/DaySuffix/31": {
+      "title": "$:/language/Date/DaySuffix/31",
+      "text": "a"
+    },
+    "$:/language/Date/DaySuffix/4": {
+      "title": "$:/language/Date/DaySuffix/4",
+      "text": "a"
+    },
+    "$:/language/Date/DaySuffix/5": {
+      "title": "$:/language/Date/DaySuffix/5",
+      "text": "a"
+    },
+    "$:/language/Date/DaySuffix/6": {
+      "title": "$:/language/Date/DaySuffix/6",
+      "text": "a"
+    },
+    "$:/language/Date/DaySuffix/7": {
+      "title": "$:/language/Date/DaySuffix/7",
+      "text": "a"
+    },
+    "$:/language/Date/DaySuffix/8": {
+      "title": "$:/language/Date/DaySuffix/8",
+      "text": "a"
+    },
+    "$:/language/Date/DaySuffix/9": {
+      "title": "$:/language/Date/DaySuffix/9",
+      "text": "a"
+    },
+    "$:/language/Date/Long/Day/0": {
+      "title": "$:/language/Date/Long/Day/0",
+      "text": "dimanĉo"
+    },
+    "$:/language/Date/Long/Day/1": {
+      "title": "$:/language/Date/Long/Day/1",
+      "text": "lundo"
+    },
+    "$:/language/Date/Long/Day/2": {
+      "title": "$:/language/Date/Long/Day/2",
+      "text": "mardo"
+    },
+    "$:/language/Date/Long/Day/3": {
+      "title": "$:/language/Date/Long/Day/3",
+      "text": "merkredo"
+    },
+    "$:/language/Date/Long/Day/4": {
+      "title": "$:/language/Date/Long/Day/4",
+      "text": "ĵaŭdo"
+    },
+    "$:/language/Date/Long/Day/5": {
+      "title": "$:/language/Date/Long/Day/5",
+      "text": "vendredo"
+    },
+    "$:/language/Date/Long/Day/6": {
+      "title": "$:/language/Date/Long/Day/6",
+      "text": "sabato"
+    },
+    "$:/language/Date/Long/Month/1": {
+      "title": "$:/language/Date/Long/Month/1",
+      "text": "januaro"
+    },
+    "$:/language/Date/Long/Month/10": {
+      "title": "$:/language/Date/Long/Month/10",
+      "text": "oktobro"
+    },
+    "$:/language/Date/Long/Month/11": {
+      "title": "$:/language/Date/Long/Month/11",
+      "text": "novembro"
+    },
+    "$:/language/Date/Long/Month/12": {
+      "title": "$:/language/Date/Long/Month/12",
+      "text": "decembro"
+    },
+    "$:/language/Date/Long/Month/2": {
+      "title": "$:/language/Date/Long/Month/2",
+      "text": "februaro"
+    },
+    "$:/language/Date/Long/Month/3": {
+      "title": "$:/language/Date/Long/Month/3",
+      "text": "marto"
+    },
+    "$:/language/Date/Long/Month/4": {
+      "title": "$:/language/Date/Long/Month/4",
+      "text": "aprilo"
+    },
+    "$:/language/Date/Long/Month/5": {
+      "title": "$:/language/Date/Long/Month/5",
+      "text": "majo"
+    },
+    "$:/language/Date/Long/Month/6": {
+      "title": "$:/language/Date/Long/Month/6",
+      "text": "junio"
+    },
+    "$:/language/Date/Long/Month/7": {
+      "title": "$:/language/Date/Long/Month/7",
+      "text": "julio"
+    },
+    "$:/language/Date/Long/Month/8": {
+      "title": "$:/language/Date/Long/Month/8",
+      "text": "aŭgusto"
+    },
+    "$:/language/Date/Long/Month/9": {
+      "title": "$:/language/Date/Long/Month/9",
+      "text": "septembro"
+    },
+    "$:/language/Date/Short/Day/0": {
+      "title": "$:/language/Date/Short/Day/0",
+      "text": "Dim"
+    },
+    "$:/language/Date/Short/Day/1": {
+      "title": "$:/language/Date/Short/Day/1",
+      "text": "Lun"
+    },
+    "$:/language/Date/Short/Day/2": {
+      "title": "$:/language/Date/Short/Day/2",
+      "text": "Mar"
+    },
+    "$:/language/Date/Short/Day/3": {
+      "title": "$:/language/Date/Short/Day/3",
+      "text": "Mer"
+    },
+    "$:/language/Date/Short/Day/4": {
+      "title": "$:/language/Date/Short/Day/4",
+      "text": "Ĵaŭ"
+    },
+    "$:/language/Date/Short/Day/5": {
+      "title": "$:/language/Date/Short/Day/5",
+      "text": "Ven"
+    },
+    "$:/language/Date/Short/Day/6": {
+      "title": "$:/language/Date/Short/Day/6",
+      "text": "Sab"
+    },
+    "$:/language/Date/Short/Month/1": {
+      "title": "$:/language/Date/Short/Month/1",
+      "text": "Jan"
+    },
+    "$:/language/Date/Short/Month/10": {
+      "title": "$:/language/Date/Short/Month/10",
+      "text": "Okt"
+    },
+    "$:/language/Date/Short/Month/11": {
+      "title": "$:/language/Date/Short/Month/11",
+      "text": "Nov"
+    },
+    "$:/language/Date/Short/Month/12": {
+      "title": "$:/language/Date/Short/Month/12",
+      "text": "Dec"
+    },
+    "$:/language/Date/Short/Month/2": {
+      "title": "$:/language/Date/Short/Month/2",
+      "text": "Feb"
+    },
+    "$:/language/Date/Short/Month/3": {
+      "title": "$:/language/Date/Short/Month/3",
+      "text": "Mar"
+    },
+    "$:/language/Date/Short/Month/4": {
+      "title": "$:/language/Date/Short/Month/4",
+      "text": "Apr"
+    },
+    "$:/language/Date/Short/Month/5": {
+      "title": "$:/language/Date/Short/Month/5",
+      "text": "Maj"
+    },
+    "$:/language/Date/Short/Month/6": {
+      "title": "$:/language/Date/Short/Month/6",
+      "text": "Jun"
+    },
+    "$:/language/Date/Short/Month/7": {
+      "title": "$:/language/Date/Short/Month/7",
+      "text": "Jul"
+    },
+    "$:/language/Date/Short/Month/8": {
+      "title": "$:/language/Date/Short/Month/8",
+      "text": "Aŭg"
+    },
+    "$:/language/Date/Short/Month/9": {
+      "title": "$:/language/Date/Short/Month/9",
+      "text": "Sep"
+    },
+    "$:/language/Date/Period/am": {
+      "title": "$:/language/Date/Period/am",
+      "text": "atm"
+    },
+    "$:/language/Date/Period/pm": {
+      "title": "$:/language/Date/Period/pm",
+      "text": "ptm"
+    },
+    "$:/language/RelativeDate/Future/Days": {
+      "title": "$:/language/RelativeDate/Future/Days",
+      "text": "Post <<period>> tagoj"
+    },
+    "$:/language/RelativeDate/Future/Hours": {
+      "title": "$:/language/RelativeDate/Future/Hours",
+      "text": "Post <<period>> horoj"
+    },
+    "$:/language/RelativeDate/Future/Minutes": {
+      "title": "$:/language/RelativeDate/Future/Minutes",
+      "text": "Post <<period>> minutoj"
+    },
+    "$:/language/RelativeDate/Future/Months": {
+      "title": "$:/language/RelativeDate/Future/Months",
+      "text": "Post <<period>> monatoj"
+    },
+    "$:/language/RelativeDate/Future/Second": {
+      "title": "$:/language/RelativeDate/Future/Second",
+      "text": "Post 1 sekundo"
+    },
+    "$:/language/RelativeDate/Future/Seconds": {
+      "title": "$:/language/RelativeDate/Future/Seconds",
+      "text": "Post <<period>> sekundoj"
+    },
+    "$:/language/RelativeDate/Future/Years": {
+      "title": "$:/language/RelativeDate/Future/Years",
+      "text": "Post <<period>> jaroj"
+    },
+    "$:/language/RelativeDate/Past/Days": {
+      "title": "$:/language/RelativeDate/Past/Days",
+      "text": "Antaŭ <<period>> tagoj"
+    },
+    "$:/language/RelativeDate/Past/Hours": {
+      "title": "$:/language/RelativeDate/Past/Hours",
+      "text": "Antaŭ <<period>> horoj"
+    },
+    "$:/language/RelativeDate/Past/Minutes": {
+      "title": "$:/language/RelativeDate/Past/Minutes",
+      "text": "Antaŭ <<period>> minutoj"
+    },
+    "$:/language/RelativeDate/Past/Months": {
+      "title": "$:/language/RelativeDate/Past/Months",
+      "text": "Antaŭ <<period>> monatoj"
+    },
+    "$:/language/RelativeDate/Past/Second": {
+      "title": "$:/language/RelativeDate/Past/Second",
+      "text": "Antaŭ 1 sekundo"
+    },
+    "$:/language/RelativeDate/Past/Seconds": {
+      "title": "$:/language/RelativeDate/Past/Seconds",
+      "text": "Antaŭ <<period>> sekundoj"
+    },
+    "$:/language/RelativeDate/Past/Years": {
+      "title": "$:/language/RelativeDate/Past/Years",
+      "text": "Antaŭ <<period>> jaroj"
+    },
+    "$:/language/Docs/ModuleTypes/allfilteroperator": {
+      "title": "$:/language/Docs/ModuleTypes/allfilteroperator",
+      "text": "Sub-operacianto por la filtr-operacianto \"Ĉiuj\"."
+    },
+    "$:/language/Docs/ModuleTypes/animation": {
+      "title": "$:/language/Docs/ModuleTypes/animation",
+      "text": "Animacioj uzeblaj kun RevealWidget."
+    },
+    "$:/language/Docs/ModuleTypes/authenticator": {
+      "title": "$:/language/Docs/ModuleTypes/authenticator",
+      "text": "Difinas kiel petoj estas aŭtentikigataj de la enigita HTTP-servilo."
+    },
+    "$:/language/Docs/ModuleTypes/bitmapeditoroperation": {
+      "title": "$:/language/Docs/ModuleTypes/bitmapeditoroperation",
+      "text": "Operacio de la ilobreto de rastruma redaktilo."
+    },
+    "$:/language/Docs/ModuleTypes/command": {
+      "title": "$:/language/Docs/ModuleTypes/command",
+      "text": "Komandoj kiuj povas esti plenumitaj en Node.js."
+    },
+    "$:/language/Docs/ModuleTypes/config": {
+      "title": "$:/language/Docs/ModuleTypes/config",
+      "text": "Informoj enigotaj en `$tw.config`."
+    },
+    "$:/language/Docs/ModuleTypes/filteroperator": {
+      "title": "$:/language/Docs/ModuleTypes/filteroperator",
+      "text": "Individuaj filtraj metodoj."
+    },
+    "$:/language/Docs/ModuleTypes/global": {
+      "title": "$:/language/Docs/ModuleTypes/global",
+      "text": "Ĝeneralaj informoj enigotaj en `$tw`."
+    },
+    "$:/language/Docs/ModuleTypes/info": {
+      "title": "$:/language/Docs/ModuleTypes/info",
+      "text": "Publikigas sistemajn informojn per la pseŭdo-kromaĵo [[$:/temp/info-plugin]]."
+    },
+    "$:/language/Docs/ModuleTypes/isfilteroperator": {
+      "title": "$:/language/Docs/ModuleTypes/isfilteroperator",
+      "text": "Operandoj por la filtr-operacianto ''estas''."
+    },
+    "$:/language/Docs/ModuleTypes/library": {
+      "title": "$:/language/Docs/ModuleTypes/library",
+      "text": "Ĝenerala modulotipo por ĝeneraluzeblaj JavaScript-moduloj."
+    },
+    "$:/language/Docs/ModuleTypes/macro": {
+      "title": "$:/language/Docs/ModuleTypes/macro",
+      "text": "Difinoj de JavaScript-makroj."
+    },
+    "$:/language/Docs/ModuleTypes/parser": {
+      "title": "$:/language/Docs/ModuleTypes/parser",
+      "text": "Analiziloj por diversaj enhavtipoj.«"
+    },
+    "$:/language/Docs/ModuleTypes/route": {
+      "title": "$:/language/Docs/ModuleTypes/route",
+      "text": "Difinas kiel individuaj URL-ŝablonoj estas traktataj de la enigita servilo."
+    },
+    "$:/language/Docs/ModuleTypes/saver": {
+      "title": "$:/language/Docs/ModuleTypes/saver",
+      "text": "La konservaĵoj kontrolas diversajn metodojn por konservi dosierojn el la retumilo."
+    },
+    "$:/language/Docs/ModuleTypes/startup": {
+      "title": "$:/language/Docs/ModuleTypes/startup",
+      "text": "Startaj funkcioj."
+    },
+    "$:/language/Docs/ModuleTypes/storyview": {
+      "title": "$:/language/Docs/ModuleTypes/storyview",
+      "text": "La rakontvidoj personecigas la animaciojn kaj konduton de la listaj iloj."
+    },
+    "$:/language/Docs/ModuleTypes/texteditoroperation": {
+      "title": "$:/language/Docs/ModuleTypes/texteditoroperation",
+      "text": "Operacio de la tekstoredaktila ilobreto."
+    },
+    "$:/language/Docs/ModuleTypes/tiddlerdeserializer": {
+      "title": "$:/language/Docs/ModuleTypes/tiddlerdeserializer",
+      "text": "Konvertas diversajn enhavtipojn al tiddler-oj."
+    },
+    "$:/language/Docs/ModuleTypes/tiddlerfield": {
+      "title": "$:/language/Docs/ModuleTypes/tiddlerfield",
+      "text": "Difinas la individuan konduton de tiddler-kampo."
+    },
+    "$:/language/Docs/ModuleTypes/tiddlermethod": {
+      "title": "$:/language/Docs/ModuleTypes/tiddlermethod",
+      "text": "Aldonas metodon al la prototipo `$tw.Tiddler`."
+    },
+    "$:/language/Docs/ModuleTypes/upgrader": {
+      "title": "$:/language/Docs/ModuleTypes/upgrader",
+      "text": "Aplikas ĝisdatigan traktadon dum la importado/versia ĝisdatiga procezo."
+    },
+    "$:/language/Docs/ModuleTypes/utils": {
+      "title": "$:/language/Docs/ModuleTypes/utils",
+      "text": "Aldonas metodojn al `$tw.utils`."
+    },
+    "$:/language/Docs/ModuleTypes/utils-node": {
+      "title": "$:/language/Docs/ModuleTypes/utils-node",
+      "text": "Aldonas Node.js-specifajn metodojn al `$tw.utils`."
+    },
+    "$:/language/Docs/ModuleTypes/widget": {
+      "title": "$:/language/Docs/ModuleTypes/widget",
+      "text": "La ilo-fenestraĵoj enhavas DOM-reprezenton kaj ĝisdatigon."
+    },
+    "$:/language/Docs/ModuleTypes/wikimethod": {
+      "title": "$:/language/Docs/ModuleTypes/wikimethod",
+      "text": "Aldonas metodojn al `$tw.Wiki`."
+    },
+    "$:/language/Docs/ModuleTypes/wikirule": {
+      "title": "$:/language/Docs/ModuleTypes/wikirule",
+      "text": "Individuaj analizreguloj por la ĉefa WikiText-analizilo."
+    },
+    "$:/language/Docs/PaletteColours/alert-background": {
+      "title": "$:/language/Docs/PaletteColours/alert-background",
+      "text": "Fono de atentigoj"
+    },
+    "$:/language/Docs/PaletteColours/alert-border": {
+      "title": "$:/language/Docs/PaletteColours/alert-border",
+      "text": "Rando de atentigoj"
+    },
+    "$:/language/Docs/PaletteColours/alert-highlight": {
+      "title": "$:/language/Docs/PaletteColours/alert-highlight",
+      "text": "Emfazo de atentigoj"
+    },
+    "$:/language/Docs/PaletteColours/alert-muted-foreground": {
+      "title": "$:/language/Docs/PaletteColours/alert-muted-foreground",
+      "text": "Malemfazita fono de atentigoj"
+    },
+    "$:/language/Docs/PaletteColours/background": {
+      "title": "$:/language/Docs/PaletteColours/background",
+      "text": "Ĝenerala fono"
+    },
+    "$:/language/Docs/PaletteColours/blockquote-bar": {
+      "title": "$:/language/Docs/PaletteColours/blockquote-bar",
+      "text": "Strio de citaĵo"
+    },
+    "$:/language/Docs/PaletteColours/button-background": {
+      "title": "$:/language/Docs/PaletteColours/button-background",
+      "text": "Fono de butono defaŭlte difinita"
+    },
+    "$:/language/Docs/PaletteColours/button-border": {
+      "title": "$:/language/Docs/PaletteColours/button-border",
+      "text": "Kadraĵo de butono defaŭlte difinita"
+    },
+    "$:/language/Docs/PaletteColours/button-foreground": {
+      "title": "$:/language/Docs/PaletteColours/button-foreground",
+      "text": "Malfono de butono defaŭlte difinita"
+    },
+    "$:/language/Docs/PaletteColours/code-background": {
+      "title": "$:/language/Docs/PaletteColours/code-background",
+      "text": "Fono de kodo"
+    },
+    "$:/language/Docs/PaletteColours/code-border": {
+      "title": "$:/language/Docs/PaletteColours/code-border",
+      "text": "Rando de kodo"
+    },
+    "$:/language/Docs/PaletteColours/code-foreground": {
+      "title": "$:/language/Docs/PaletteColours/code-foreground",
+      "text": "Malfono de kodo"
+    },
+    "$:/language/Docs/PaletteColours/dirty-indicator": {
+      "title": "$:/language/Docs/PaletteColours/dirty-indicator",
+      "text": "Indikilo pri nekonservitaj ŝanĝoj"
+    },
+    "$:/language/Docs/PaletteColours/download-background": {
+      "title": "$:/language/Docs/PaletteColours/download-background",
+      "text": "Fono de la elŝuta butono"
+    },
+    "$:/language/Docs/PaletteColours/download-foreground": {
+      "title": "$:/language/Docs/PaletteColours/download-foreground",
+      "text": "Malfono de la elŝuta butono"
+    },
+    "$:/language/Docs/PaletteColours/dragger-background": {
+      "title": "$:/language/Docs/PaletteColours/dragger-background",
+      "text": "Fono de la trena zono"
+    },
+    "$:/language/Docs/PaletteColours/dragger-foreground": {
+      "title": "$:/language/Docs/PaletteColours/dragger-foreground",
+      "text": "Malfono de la trena zono"
+    },
+    "$:/language/Docs/PaletteColours/dropdown-background": {
+      "title": "$:/language/Docs/PaletteColours/dropdown-background",
+      "text": "Fono de falmenuo"
+    },
+    "$:/language/Docs/PaletteColours/dropdown-border": {
+      "title": "$:/language/Docs/PaletteColours/dropdown-border",
+      "text": "Rando de falmenuo"
+    },
+    "$:/language/Docs/PaletteColours/dropdown-tab-background": {
+      "title": "$:/language/Docs/PaletteColours/dropdown-tab-background",
+      "text": "Fono de falmenua langeto"
+    },
+    "$:/language/Docs/PaletteColours/dropdown-tab-background-selected": {
+      "title": "$:/language/Docs/PaletteColours/dropdown-tab-background-selected",
+      "text": "Fono de elektita falmenua langeto"
+    },
+    "$:/language/Docs/PaletteColours/dropzone-background": {
+      "title": "$:/language/Docs/PaletteColours/dropzone-background",
+      "text": "Fono de demeto-zono"
+    },
+    "$:/language/Docs/PaletteColours/external-link-background": {
+      "title": "$:/language/Docs/PaletteColours/external-link-background",
+      "text": "Fono de ekstera ligilo"
+    },
+    "$:/language/Docs/PaletteColours/external-link-background-hover": {
+      "title": "$:/language/Docs/PaletteColours/external-link-background-hover",
+      "text": "Fono de ekstera ligilo sub la kursoro"
+    },
+    "$:/language/Docs/PaletteColours/external-link-background-visited": {
+      "title": "$:/language/Docs/PaletteColours/external-link-background-visited",
+      "text": "Fono de vizitita ekstera ligilo"
+    },
+    "$:/language/Docs/PaletteColours/external-link-foreground": {
+      "title": "$:/language/Docs/PaletteColours/external-link-foreground",
+      "text": "Malfono de ekstera ligilo"
+    },
+    "$:/language/Docs/PaletteColours/external-link-foreground-hover": {
+      "title": "$:/language/Docs/PaletteColours/external-link-foreground-hover",
+      "text": "Malfono de ekstera ligilo sub la kursoro"
+    },
+    "$:/language/Docs/PaletteColours/external-link-foreground-visited": {
+      "title": "$:/language/Docs/PaletteColours/external-link-foreground-visited",
+      "text": "Malfono de vizitita ekstera ligilo"
+    },
+    "$:/language/Docs/PaletteColours/foreground": {
+      "title": "$:/language/Docs/PaletteColours/foreground",
+      "text": "Ĝenerala malfono"
+    },
+    "$:/language/Docs/PaletteColours/message-background": {
+      "title": "$:/language/Docs/PaletteColours/message-background",
+      "text": "Fono de mesaĝujo"
+    },
+    "$:/language/Docs/PaletteColours/message-border": {
+      "title": "$:/language/Docs/PaletteColours/message-border",
+      "text": "Rando de mesaĝujo"
+    },
+    "$:/language/Docs/PaletteColours/message-foreground": {
+      "title": "$:/language/Docs/PaletteColours/message-foreground",
+      "text": "Malfono de mesaĝujo"
+    },
+    "$:/language/Docs/PaletteColours/modal-backdrop": {
+      "title": "$:/language/Docs/PaletteColours/modal-backdrop",
+      "text": "Fono de modala fenestro"
+    },
+    "$:/language/Docs/PaletteColours/modal-background": {
+      "title": "$:/language/Docs/PaletteColours/modal-background",
+      "text": "Fono de modala fenestro"
+    },
+    "$:/language/Docs/PaletteColours/modal-border": {
+      "title": "$:/language/Docs/PaletteColours/modal-border",
+      "text": "Rando de modala fenestro"
+    },
+    "$:/language/Docs/PaletteColours/modal-footer-background": {
+      "title": "$:/language/Docs/PaletteColours/modal-footer-background",
+      "text": "Fono de la modala piedlinio"
+    },
+    "$:/language/Docs/PaletteColours/modal-footer-border": {
+      "title": "$:/language/Docs/PaletteColours/modal-footer-border",
+      "text": "Rando de la modala piedlinio"
+    },
+    "$:/language/Docs/PaletteColours/modal-header-border": {
+      "title": "$:/language/Docs/PaletteColours/modal-header-border",
+      "text": "Rando de la modala kaplinio"
+    },
+    "$:/language/Docs/PaletteColours/muted-foreground": {
+      "title": "$:/language/Docs/PaletteColours/muted-foreground",
+      "text": "Ĝenerala malemfazita malfono"
+    },
+    "$:/language/Docs/PaletteColours/notification-background": {
+      "title": "$:/language/Docs/PaletteColours/notification-background",
+      "text": "Fono de sciigo"
+    },
+    "$:/language/Docs/PaletteColours/notification-border": {
+      "title": "$:/language/Docs/PaletteColours/notification-border",
+      "text": "Rando de sciigo"
+    },
+    "$:/language/Docs/PaletteColours/page-background": {
+      "title": "$:/language/Docs/PaletteColours/page-background",
+      "text": "Fono de paĝo"
+    },
+    "$:/language/Docs/PaletteColours/pre-background": {
+      "title": "$:/language/Docs/PaletteColours/pre-background",
+      "text": "Fono de antaŭformatita kodo"
+    },
+    "$:/language/Docs/PaletteColours/pre-border": {
+      "title": "$:/language/Docs/PaletteColours/pre-border",
+      "text": "Rando de antaŭformatita kodo"
+    },
+    "$:/language/Docs/PaletteColours/primary": {
+      "title": "$:/language/Docs/PaletteColours/primary",
+      "text": "Unua ĝenerala"
+    },
+    "$:/language/Docs/PaletteColours/select-tag-background": {
+      "title": "$:/language/Docs/PaletteColours/select-tag-background",
+      "text": "Fono de la `<select>` elemento"
+    },
+    "$:/language/Docs/PaletteColours/select-tag-foreground": {
+      "title": "$:/language/Docs/PaletteColours/select-tag-foreground",
+      "text": "Teksto de la `<select>` elemento"
+    },
+    "$:/language/Docs/PaletteColours/sidebar-button-foreground": {
+      "title": "$:/language/Docs/PaletteColours/sidebar-button-foreground",
+      "text": "Fono de flankaj butonoj"
+    },
+    "$:/language/Docs/PaletteColours/sidebar-controls-foreground": {
+      "title": "$:/language/Docs/PaletteColours/sidebar-controls-foreground",
+      "text": "Malfono de flankaj kontrolaĵoj"
+    },
+    "$:/language/Docs/PaletteColours/sidebar-controls-foreground-hover": {
+      "title": "$:/language/Docs/PaletteColours/sidebar-controls-foreground-hover",
+      "text": "Malfono de flankaj kontrolaĵoj sub kursoro"
+    },
+    "$:/language/Docs/PaletteColours/sidebar-foreground": {
+      "title": "$:/language/Docs/PaletteColours/sidebar-foreground",
+      "text": "Malfono de la flanka breto"
+    },
+    "$:/language/Docs/PaletteColours/sidebar-foreground-shadow": {
+      "title": "$:/language/Docs/PaletteColours/sidebar-foreground-shadow",
+      "text": "Ombro de la malfono de flanka breto"
+    },
+    "$:/language/Docs/PaletteColours/sidebar-muted-foreground": {
+      "title": "$:/language/Docs/PaletteColours/sidebar-muted-foreground",
+      "text": "Malemfazita malfono de flanka breto"
+    },
+    "$:/language/Docs/PaletteColours/sidebar-muted-foreground-hover": {
+      "title": "$:/language/Docs/PaletteColours/sidebar-muted-foreground-hover",
+      "text": "Malemfazita malfono de flanka breto sub kursoro"
+    },
+    "$:/language/Docs/PaletteColours/sidebar-tab-background": {
+      "title": "$:/language/Docs/PaletteColours/sidebar-tab-background",
+      "text": "Fono de langeto en flanka breto"
+    },
+    "$:/language/Docs/PaletteColours/sidebar-tab-background-selected": {
+      "title": "$:/language/Docs/PaletteColours/sidebar-tab-background-selected",
+      "text": "Fono de elektita langeto en flanka breto"
+    },
+    "$:/language/Docs/PaletteColours/sidebar-tab-border": {
+      "title": "$:/language/Docs/PaletteColours/sidebar-tab-border",
+      "text": "Rando de langeto en flanka breto"
+    },
+    "$:/language/Docs/PaletteColours/sidebar-tab-border-selected": {
+      "title": "$:/language/Docs/PaletteColours/sidebar-tab-border-selected",
+      "text": "Rando de elektita langeto en flanka breto"
+    },
+    "$:/language/Docs/PaletteColours/sidebar-tab-divider": {
+      "title": "$:/language/Docs/PaletteColours/sidebar-tab-divider",
+      "text": "Disigilo de langeto en flanka breto"
+    },
+    "$:/language/Docs/PaletteColours/sidebar-tab-foreground": {
+      "title": "$:/language/Docs/PaletteColours/sidebar-tab-foreground",
+      "text": "Malfono de langeto en flanka breto"
+    },
+    "$:/language/Docs/PaletteColours/sidebar-tab-foreground-selected": {
+      "title": "$:/language/Docs/PaletteColours/sidebar-tab-foreground-selected",
+      "text": "Malfono de elektita langeto en flanka breto"
+    },
+    "$:/language/Docs/PaletteColours/sidebar-tiddler-link-foreground": {
+      "title": "$:/language/Docs/PaletteColours/sidebar-tiddler-link-foreground",
+      "text": "Malfono de ligilo al tiddler en flanka breto"
+    },
+    "$:/language/Docs/PaletteColours/sidebar-tiddler-link-foreground-hover": {
+      "title": "$:/language/Docs/PaletteColours/sidebar-tiddler-link-foreground-hover",
+      "text": "Malfono de ligilo al tiddler en flanka breto sub la kursoro"
+    },
+    "$:/language/Docs/PaletteColours/site-title-foreground": {
+      "title": "$:/language/Docs/PaletteColours/site-title-foreground",
+      "text": "Malfono de la reteja titolo"
+    },
+    "$:/language/Docs/PaletteColours/static-alert-foreground": {
+      "title": "$:/language/Docs/PaletteColours/static-alert-foreground",
+      "text": "Malfono de statika atentigo"
+    },
+    "$:/language/Docs/PaletteColours/tab-background": {
+      "title": "$:/language/Docs/PaletteColours/tab-background",
+      "text": "Fono de langeto"
+    },
+    "$:/language/Docs/PaletteColours/tab-background-selected": {
+      "title": "$:/language/Docs/PaletteColours/tab-background-selected",
+      "text": "Fono de elektita langeto"
+    },
+    "$:/language/Docs/PaletteColours/tab-border": {
+      "title": "$:/language/Docs/PaletteColours/tab-border",
+      "text": "Rando de langeto"
+    },
+    "$:/language/Docs/PaletteColours/tab-border-selected": {
+      "title": "$:/language/Docs/PaletteColours/tab-border-selected",
+      "text": "Rando de elektita langeto"
+    },
+    "$:/language/Docs/PaletteColours/tab-divider": {
+      "title": "$:/language/Docs/PaletteColours/tab-divider",
+      "text": "Langeta disigilo"
+    },
+    "$:/language/Docs/PaletteColours/tab-foreground": {
+      "title": "$:/language/Docs/PaletteColours/tab-foreground",
+      "text": "Malfono de langeto"
+    },
+    "$:/language/Docs/PaletteColours/tab-foreground-selected": {
+      "title": "$:/language/Docs/PaletteColours/tab-foreground-selected",
+      "text": "Malfono de elektitaj langetoj"
+    },
+    "$:/language/Docs/PaletteColours/table-border": {
+      "title": "$:/language/Docs/PaletteColours/table-border",
+      "text": "Rando de tabelo"
+    },
+    "$:/language/Docs/PaletteColours/table-footer-background": {
+      "title": "$:/language/Docs/PaletteColours/table-footer-background",
+      "text": "Fono de tabela piedlinio"
+    },
+    "$:/language/Docs/PaletteColours/table-header-background": {
+      "title": "$:/language/Docs/PaletteColours/table-header-background",
+      "text": "Fono de tabela kaplinio"
+    },
+    "$:/language/Docs/PaletteColours/tag-background": {
+      "title": "$:/language/Docs/PaletteColours/tag-background",
+      "text": "Fono de etikedo"
+    },
+    "$:/language/Docs/PaletteColours/tag-foreground": {
+      "title": "$:/language/Docs/PaletteColours/tag-foreground",
+      "text": "Malfono de etikedo"
+    },
+    "$:/language/Docs/PaletteColours/tiddler-background": {
+      "title": "$:/language/Docs/PaletteColours/tiddler-background",
+      "text": "Fono de tiddler"
+    },
+    "$:/language/Docs/PaletteColours/tiddler-border": {
+      "title": "$:/language/Docs/PaletteColours/tiddler-border",
+      "text": "Rando de tiddler"
+    },
+    "$:/language/Docs/PaletteColours/tiddler-controls-foreground": {
+      "title": "$:/language/Docs/PaletteColours/tiddler-controls-foreground",
+      "text": "Malfono de tiddler-kontrolaĵoj"
+    },
+    "$:/language/Docs/PaletteColours/tiddler-controls-foreground-hover": {
+      "title": "$:/language/Docs/PaletteColours/tiddler-controls-foreground-hover",
+      "text": "Malfono de tiddler-kontrolaĵoj sub la kursoro"
+    },
+    "$:/language/Docs/PaletteColours/tiddler-controls-foreground-selected": {
+      "title": "$:/language/Docs/PaletteColours/tiddler-controls-foreground-selected",
+      "text": "Malfono de elektitaj tiddler-kontrolaĵoj"
+    },
+    "$:/language/Docs/PaletteColours/tiddler-editor-background": {
+      "title": "$:/language/Docs/PaletteColours/tiddler-editor-background",
+      "text": "Fono de la tiddler-redaktilo"
+    },
+    "$:/language/Docs/PaletteColours/tiddler-editor-border": {
+      "title": "$:/language/Docs/PaletteColours/tiddler-editor-border",
+      "text": "Rando de la tiddler-redaktilo"
+    },
+    "$:/language/Docs/PaletteColours/tiddler-editor-border-image": {
+      "title": "$:/language/Docs/PaletteColours/tiddler-editor-border-image",
+      "text": "Randa bildo de la tiddler-redaktilo"
+    },
+    "$:/language/Docs/PaletteColours/tiddler-editor-fields-even": {
+      "title": "$:/language/Docs/PaletteColours/tiddler-editor-fields-even",
+      "text": "Fono de paraj kampoj en la tiddler-redaktilo"
+    },
+    "$:/language/Docs/PaletteColours/tiddler-editor-fields-odd": {
+      "title": "$:/language/Docs/PaletteColours/tiddler-editor-fields-odd",
+      "text": "Fono de neparaj kampoj en la tiddler-redaktilo"
+    },
+    "$:/language/Docs/PaletteColours/tiddler-info-background": {
+      "title": "$:/language/Docs/PaletteColours/tiddler-info-background",
+      "text": "Fono de la informpanelo pri tiddler-oj"
+    },
+    "$:/language/Docs/PaletteColours/tiddler-info-border": {
+      "title": "$:/language/Docs/PaletteColours/tiddler-info-border",
+      "text": "Rando de la informpanelo pri tiddler-oj"
+    },
+    "$:/language/Docs/PaletteColours/tiddler-info-tab-background": {
+      "title": "$:/language/Docs/PaletteColours/tiddler-info-tab-background",
+      "text": "Fono de langetoj en la informpanelo pri tiddler-oj"
+    },
+    "$:/language/Docs/PaletteColours/tiddler-link-background": {
+      "title": "$:/language/Docs/PaletteColours/tiddler-link-background",
+      "text": "Fono de ligilo al tiddler-oj"
+    },
+    "$:/language/Docs/PaletteColours/tiddler-link-foreground": {
+      "title": "$:/language/Docs/PaletteColours/tiddler-link-foreground",
+      "text": "Malfono de ligilo al tiddler-oj"
+    },
+    "$:/language/Docs/PaletteColours/tiddler-subtitle-foreground": {
+      "title": "$:/language/Docs/PaletteColours/tiddler-subtitle-foreground",
+      "text": "Malfono de la subtitolo de tiddler"
+    },
+    "$:/language/Docs/PaletteColours/tiddler-title-foreground": {
+      "title": "$:/language/Docs/PaletteColours/tiddler-title-foreground",
+      "text": "Malfono de la titolo de tiddler"
+    },
+    "$:/language/Docs/PaletteColours/toolbar-cancel-button": {
+      "title": "$:/language/Docs/PaletteColours/toolbar-cancel-button",
+      "text": "Butono 'nuligi' en la ilobreto"
+    },
+    "$:/language/Docs/PaletteColours/toolbar-close-button": {
+      "title": "$:/language/Docs/PaletteColours/toolbar-close-button",
+      "text": "Butono 'fermi' en la ilobreto"
+    },
+    "$:/language/Docs/PaletteColours/toolbar-delete-button": {
+      "title": "$:/language/Docs/PaletteColours/toolbar-delete-button",
+      "text": "Butono 'forigi' en la ilobreto"
+    },
+    "$:/language/Docs/PaletteColours/toolbar-done-button": {
+      "title": "$:/language/Docs/PaletteColours/toolbar-done-button",
+      "text": "Butono 'fini' en la ilobreto"
+    },
+    "$:/language/Docs/PaletteColours/toolbar-edit-button": {
+      "title": "$:/language/Docs/PaletteColours/toolbar-edit-button",
+      "text": "Butono 'redakti' en la ilobreto"
+    },
+    "$:/language/Docs/PaletteColours/toolbar-info-button": {
+      "title": "$:/language/Docs/PaletteColours/toolbar-info-button",
+      "text": "Butono 'informo' en la ilobreto"
+    },
+    "$:/language/Docs/PaletteColours/toolbar-new-button": {
+      "title": "$:/language/Docs/PaletteColours/toolbar-new-button",
+      "text": "Butono 'nova tiddler' en la ilobreto"
+    },
+    "$:/language/Docs/PaletteColours/toolbar-options-button": {
+      "title": "$:/language/Docs/PaletteColours/toolbar-options-button",
+      "text": "Butono 'opcioj' en la ilobreto"
+    },
+    "$:/language/Docs/PaletteColours/toolbar-save-button": {
+      "title": "$:/language/Docs/PaletteColours/toolbar-save-button",
+      "text": "Butono 'konservi' en la ilobreto"
+    },
+    "$:/language/Docs/PaletteColours/untagged-background": {
+      "title": "$:/language/Docs/PaletteColours/untagged-background",
+      "text": "Fono de sen-etikeda kapsulo"
+    },
+    "$:/language/Docs/PaletteColours/very-muted-foreground": {
+      "title": "$:/language/Docs/PaletteColours/very-muted-foreground",
+      "text": "Tre malemfazita malfono"
+    },
+    "$:/language/EditTemplate/Body/External/Hint": {
+      "title": "$:/language/EditTemplate/Body/External/Hint",
+      "text": "Ĉi tiu tiddler estas konservita ekster la ĉefa dosiero de TiddlyWiki. Vi povas ŝanĝi la etikedojn, sed vi ne povas redakti ĝian enhavon."
+    },
+    "$:/language/EditTemplate/Body/Placeholder": {
+      "title": "$:/language/EditTemplate/Body/Placeholder",
+      "text": "Skribu la tekston por ĉi tiu tiddler"
+    },
+    "$:/language/EditTemplate/Body/Preview/Type/Output": {
+      "title": "$:/language/EditTemplate/Body/Preview/Type/Output",
+      "text": "rezulto"
+    },
+    "$:/language/EditTemplate/Field/Dropdown/Caption": {
+      "title": "$:/language/EditTemplate/Field/Dropdown/Caption",
+      "text": "Listo de kampoj"
+    },
+    "$:/language/EditTemplate/Field/Dropdown/Hint": {
+      "title": "$:/language/EditTemplate/Field/Dropdown/Hint",
+      "text": "Montri liston de kampoj"
+    },
+    "$:/language/EditTemplate/Field/Remove/Caption": {
+      "title": "$:/language/EditTemplate/Field/Remove/Caption",
+      "text": "forigi kampon"
+    },
+    "$:/language/EditTemplate/Field/Remove/Hint": {
+      "title": "$:/language/EditTemplate/Field/Remove/Hint",
+      "text": "Forigi kampon"
+    },
+    "$:/language/EditTemplate/Fields/Add/Button": {
+      "title": "$:/language/EditTemplate/Fields/Add/Button",
+      "text": "aldoni"
+    },
+    "$:/language/EditTemplate/Fields/Add/Dropdown/System": {
+      "title": "$:/language/EditTemplate/Fields/Add/Dropdown/System",
+      "text": "Sistemaj kampoj"
+    },
+    "$:/language/EditTemplate/Fields/Add/Dropdown/User": {
+      "title": "$:/language/EditTemplate/Fields/Add/Dropdown/User",
+      "text": "Uzanto-kampoj"
+    },
+    "$:/language/EditTemplate/Fields/Add/Name/Placeholder": {
+      "title": "$:/language/EditTemplate/Fields/Add/Name/Placeholder",
+      "text": "kampo-nomo"
+    },
+    "$:/language/EditTemplate/Fields/Add/Prompt": {
+      "title": "$:/language/EditTemplate/Fields/Add/Prompt",
+      "text": "Aldoni novan kampon"
+    },
+    "$:/language/EditTemplate/Fields/Add/Value/Placeholder": {
+      "title": "$:/language/EditTemplate/Fields/Add/Value/Placeholder",
+      "text": "kampo-valoro"
+    },
+    "$:/language/EditTemplate/Shadow/OverriddenWarning": {
+      "title": "$:/language/EditTemplate/Shadow/OverriddenWarning",
+      "text": "Ĉi tiu estas modifita ombra tiddler. Vi povas reakiri la defaŭltan agordon forigante ĉi tiun tiddler."
+    },
+    "$:/language/EditTemplate/Shadow/Warning": {
+      "title": "$:/language/EditTemplate/Shadow/Warning",
+      "text": "Ĉi tiu estas ombra tiddler. Ĉiuj ŝanĝoj anstataŭigos la defaŭltan version."
+    },
+    "$:/language/EditTemplate/Tags/Add/Button": {
+      "title": "$:/language/EditTemplate/Tags/Add/Button",
+      "text": "aldoni"
+    },
+    "$:/language/EditTemplate/Tags/Add/Placeholder": {
+      "title": "$:/language/EditTemplate/Tags/Add/Placeholder",
+      "text": "etikedo-nomo"
+    },
+    "$:/language/EditTemplate/Tags/Dropdown/Caption": {
+      "title": "$:/language/EditTemplate/Tags/Dropdown/Caption",
+      "text": "Listo de etikedoj"
+    },
+    "$:/language/EditTemplate/Tags/Dropdown/Hint": {
+      "title": "$:/language/EditTemplate/Tags/Dropdown/Hint",
+      "text": "Montri la liston de etikedoj"
+    },
+    "$:/language/EditTemplate/Title/BadCharacterWarning": {
+      "title": "$:/language/EditTemplate/Title/BadCharacterWarning",
+      "text": "Atentu: Evitu uzi la signojn <<bad-chars>> en la titolo de tiddler-oj."
+    },
+    "$:/language/EditTemplate/Title/Exists/Prompt": {
+      "title": "$:/language/EditTemplate/Title/Exists/Prompt",
+      "text": "Tiddler jam ekzistas"
+    },
+    "$:/language/EditTemplate/Title/References/Prompt": {
+      "title": "$:/language/EditTemplate/Title/References/Prompt",
+      "text": "La jenaj referencoj al tiu ĉi tiddler ne estos aŭtomate ĝisdatigitaj:"
+    },
+    "$:/language/EditTemplate/Title/Relink/Prompt": {
+      "title": "$:/language/EditTemplate/Title/Relink/Prompt",
+      "text": "Ĝisdatigi ''<$text text=<<fromTitle>>/>'' al ''<$text text=<<toTitle>>/>'' en la //etikedoj// kaj //list//-kampoj de aliaj tiddler-oj"
+    },
+    "$:/language/EditTemplate/Type/Delete/Caption": {
+      "title": "$:/language/EditTemplate/Type/Delete/Caption",
+      "text": "forigi enhavtipon"
+    },
+    "$:/language/EditTemplate/Type/Delete/Hint": {
+      "title": "$:/language/EditTemplate/Type/Delete/Hint",
+      "text": "Forigi enhavtipon"
+    },
+    "$:/language/EditTemplate/Type/Dropdown/Caption": {
+      "title": "$:/language/EditTemplate/Type/Dropdown/Caption",
+      "text": "Listo de enhavtipoj"
+    },
+    "$:/language/EditTemplate/Type/Dropdown/Hint": {
+      "title": "$:/language/EditTemplate/Type/Dropdown/Hint",
+      "text": "Montri la liston de enhavtipoj"
+    },
+    "$:/language/EditTemplate/Type/Placeholder": {
+      "title": "$:/language/EditTemplate/Type/Placeholder",
+      "text": "enhavotipo"
+    },
+    "$:/language/EditTemplate/Type/Prompt": {
+      "title": "$:/language/EditTemplate/Type/Prompt",
+      "text": "Tipo:"
+    },
+    "$:/language/Exporters/CsvFile": {
+      "title": "$:/language/Exporters/CsvFile",
+      "text": "CSV-dosieroj de la tiddler-oj"
+    },
+    "$:/language/Exporters/JsonFile": {
+      "title": "$:/language/Exporters/JsonFile",
+      "text": "JSON-dosieroj de la tiddler-oj"
+    },
+    "$:/language/Exporters/StaticRiver": {
+      "title": "$:/language/Exporters/StaticRiver",
+      "text": "Sekvenco de tiddler-oj kiel statika HTML-dosiero"
+    },
+    "$:/language/Exporters/TidFile": {
+      "title": "$:/language/Exporters/TidFile",
+      "text": "Unuopa tiddler en \".tid\"-dosiero"
+    },
+    "$:/language/Docs/Fields/_canonical_uri": {
+      "title": "$:/language/Docs/Fields/_canonical_uri",
+      "text": "La plena URI de ekstera bilda tiddler"
+    },
+    "$:/language/Docs/Fields/bag": {
+      "title": "$:/language/Docs/Fields/bag",
+      "text": "La nomo de la saketo el kiu la tiddler venis"
+    },
+    "$:/language/Docs/Fields/caption": {
+      "title": "$:/language/Docs/Fields/caption",
+      "text": "La teksto montrebla en langeto aŭ butono"
+    },
+    "$:/language/Docs/Fields/color": {
+      "title": "$:/language/Docs/Fields/color",
+      "text": "La CSS-valoro de la koloro asociita kun la tiddler"
+    },
+    "$:/language/Docs/Fields/component": {
+      "title": "$:/language/Docs/Fields/component",
+      "text": "La nomo de la komponanto respondeca pri [[alerta tiddler|AlertMechanism]]"
+    },
+    "$:/language/Docs/Fields/created": {
+      "title": "$:/language/Docs/Fields/created",
+      "text": "La kreodato de la tiddler"
+    },
+    "$:/language/Docs/Fields/creator": {
+      "title": "$:/language/Docs/Fields/creator",
+      "text": "La nomo de la persono kiu kreis la tiddler-on"
+    },
+    "$:/language/Docs/Fields/current-tiddler": {
+      "title": "$:/language/Docs/Fields/current-tiddler",
+      "text": "Uzata por konservi la unuan tiddler-on en [[historia listo|HistoryMechanism]]"
+    },
+    "$:/language/Docs/Fields/dependents": {
+      "title": "$:/language/Docs/Fields/dependents",
+      "text": "Por kromaĵo, listigas la titolojn de dependaj kromaĵoj"
+    },
+    "$:/language/Docs/Fields/description": {
+      "title": "$:/language/Docs/Fields/description",
+      "text": "La priskriba teksto de kromaĵo, aŭ modala dialogo"
+    },
+    "$:/language/Docs/Fields/draft.of": {
+      "title": "$:/language/Docs/Fields/draft.of",
+      "text": "Por skizaj tiddler-oj, enhavas la titolon de la tiddler por kiu ĉi tiu estas skizo"
+    },
+    "$:/language/Docs/Fields/draft.title": {
+      "title": "$:/language/Docs/Fields/draft.title",
+      "text": "Por skizaj tiddler-oj, enhavas la proponitan titolon por la nova tiddler"
+    },
+    "$:/language/Docs/Fields/footer": {
+      "title": "$:/language/Docs/Fields/footer",
+      "text": "La piednota teksto por asistanto"
+    },
+    "$:/language/Docs/Fields/hack-to-give-us-something-to-compare-against": {
+      "title": "$:/language/Docs/Fields/hack-to-give-us-something-to-compare-against",
+      "text": "Provizora kampo uzata en [[$:/core/templates/static.content]]"
+    },
+    "$:/language/Docs/Fields/hide-body": {
+      "title": "$:/language/Docs/Fields/hide-body",
+      "text": "La vidiga ŝablono kaŝos la korpon de la tiddler-oj se difinite al: ''yes''"
+    },
+    "$:/language/Docs/Fields/icon": {
+      "title": "$:/language/Docs/Fields/icon",
+      "text": "La titolo de la tiddler kiu enhavas la piktogramon asociitan kun specifa tiddler"
+    },
+    "$:/language/Docs/Fields/library": {
+      "title": "$:/language/Docs/Fields/library",
+      "text": "Se difinite al \"yes\" indikas ke la tiddler estu konservita kiel JavaScript-biblioteko"
+    },
+    "$:/language/Docs/Fields/list": {
+      "title": "$:/language/Docs/Fields/list",
+      "text": "Ordigita listo de tiddler-titoloj asociitaj kun specifa tiddler"
+    },
+    "$:/language/Docs/Fields/list-after": {
+      "title": "$:/language/Docs/Fields/list-after",
+      "text": "Se difinite, la titolo de la tiddler post kiu ĉi tiu tiddler estu aldonita en ordigita listo de tiddler-titoloj"
+    },
+    "$:/language/Docs/Fields/list-before": {
+      "title": "$:/language/Docs/Fields/list-before",
+      "text": "Se difinite, la titolo de la tiddler antaŭ kiu ĉi tiu tiddler estu aldonita en ordigita listo de tiddler-titoloj, aŭ ĉe la komenco de la listo se ĉi tiu kampo ĉeestas sed malplenas"
+    },
+    "$:/language/Docs/Fields/modified": {
+      "title": "$:/language/Docs/Fields/modified",
+      "text": "La dato kaj horo de la lasta modifo de tiddler"
+    },
+    "$:/language/Docs/Fields/modifier": {
+      "title": "$:/language/Docs/Fields/modifier",
+      "text": "Titolo de la tiddler asociita kun la lasta persono kiu modifis la tiddler-on"
+    },
+    "$:/language/Docs/Fields/name": {
+      "title": "$:/language/Docs/Fields/name",
+      "text": "La homlegebla nomo asociita kun kromaĵa tiddler"
+    },
+    "$:/language/Docs/Fields/plugin-priority": {
+      "title": "$:/language/Docs/Fields/plugin-priority",
+      "text": "Nombro indikanta la prioritaton de kromaĵa tiddler"
+    },
+    "$:/language/Docs/Fields/plugin-type": {
+      "title": "$:/language/Docs/Fields/plugin-type",
+      "text": "La kromaĵtipo de kromaĵa tiddler"
+    },
+    "$:/language/Docs/Fields/released": {
+      "title": "$:/language/Docs/Fields/released",
+      "text": "Eldondato de versio de TiddlyWiki"
+    },
+    "$:/language/Docs/Fields/revision": {
+      "title": "$:/language/Docs/Fields/revision",
+      "text": "La revizio de la tiddler konservita ĉe la servilo"
+    },
+    "$:/language/Docs/Fields/source": {
+      "title": "$:/language/Docs/Fields/source",
+      "text": "La fonta URL asociita kun tiddler"
+    },
+    "$:/language/Docs/Fields/subtitle": {
+      "title": "$:/language/Docs/Fields/subtitle",
+      "text": "La subtitola teksto de asistanto"
+    },
+    "$:/language/Docs/Fields/tags": {
+      "title": "$:/language/Docs/Fields/tags",
+      "text": "Listo de etikedoj asociitaj kun tiddler"
+    },
+    "$:/language/Docs/Fields/text": {
+      "title": "$:/language/Docs/Fields/text",
+      "text": "La korpa teksto de tiddler"
+    },
+    "$:/language/Docs/Fields/title": {
+      "title": "$:/language/Docs/Fields/title",
+      "text": "La unika nomo de tiddler"
+    },
+    "$:/language/Docs/Fields/toc-link": {
+      "title": "$:/language/Docs/Fields/toc-link",
+      "text": "Subpremas la ligilon de la tiddler en Enhavtabela arbo se difinite al: ''no''"
+    },
+    "$:/language/Docs/Fields/type": {
+      "title": "$:/language/Docs/Fields/type",
+      "text": "La enhavtipo de tiddler"
+    },
+    "$:/language/Docs/Fields/version": {
+      "title": "$:/language/Docs/Fields/version",
+      "text": "Versia informo de kromaĵo"
+    },
+    "$:/language/Filters/AllTags": {
+      "title": "$:/language/Filters/AllTags",
+      "text": "Ĉiuj etikedoj krom sistemaj etikedoj"
+    },
+    "$:/language/Filters/AllTiddlers": {
+      "title": "$:/language/Filters/AllTiddlers",
+      "text": "Ĉiuj tiddler-oj krom la sistemaj tiddler-oj"
+    },
+    "$:/language/Filters/Drafts": {
+      "title": "$:/language/Filters/Drafts",
+      "text": "Skizaj tiddler-oj"
+    },
+    "$:/language/Filters/Missing": {
+      "title": "$:/language/Filters/Missing",
+      "text": "Mankantaj tiddler-oj"
+    },
+    "$:/language/Filters/Orphans": {
+      "title": "$:/language/Filters/Orphans",
+      "text": "Orfaj tiddler-oj"
+    },
+    "$:/language/Filters/OverriddenShadowTiddlers": {
+      "title": "$:/language/Filters/OverriddenShadowTiddlers",
+      "text": "Anstataŭigitaj ombraj tiddler-oj"
+    },
+    "$:/language/Filters/RecentSystemTiddlers": {
+      "title": "$:/language/Filters/RecentSystemTiddlers",
+      "text": "Lastatempe modifitaj tiddler-oj, inkluzive de sistemaj tiddler-oj"
+    },
+    "$:/language/Filters/RecentTiddlers": {
+      "title": "$:/language/Filters/RecentTiddlers",
+      "text": "Lastatempe modifitaj tiddler-oj"
+    },
+    "$:/language/Filters/SessionTiddlers": {
+      "title": "$:/language/Filters/SessionTiddlers",
+      "text": "Tiddler-oj modifitaj de kiam la vikio estis ŝargita"
+    },
+    "$:/language/Filters/ShadowTiddlers": {
+      "title": "$:/language/Filters/ShadowTiddlers",
+      "text": "Ombraj tiddler-oj"
+    },
+    "$:/language/Filters/StoryList": {
+      "title": "$:/language/Filters/StoryList",
+      "text": "Tiddler-oj en la rakonto, ekskludante <$text text=\"$:/AdvancedSearch\"/>"
+    },
+    "$:/language/Filters/SystemTags": {
+      "title": "$:/language/Filters/SystemTags",
+      "text": "Sistemaj etikedoj"
+    },
+    "$:/language/Filters/SystemTiddlers": {
+      "title": "$:/language/Filters/SystemTiddlers",
+      "text": "Sistemaj tiddler-oj"
+    },
+    "$:/language/Filters/TypedTiddlers": {
+      "title": "$:/language/Filters/TypedTiddlers",
+      "text": "Tiddler-oj sen vikiteksto"
+    },
+    "GettingStarted": {
+      "title": "GettingStarted",
+      "text": "\\define lingo-base() $:/language/ControlPanel/Basics/\nBonvenon al TiddlyWiki kaj la TiddlyWiki-komunumo\n\nAntaŭ ol konservi gravajn informojn en via TiddlyWiki gravas certigi, ke vi povas konservi ŝanĝojn fidinde. Por pliaj detaloj vidu https://tiddlywiki.com/#GettingStarted\n\n!! Agordi ĉi tiun TiddlyWiki\n\n<div class=\"tc-control-panel\">\n\n|<$link to=\"$:/SiteTitle\"><<lingo Title/Prompt>></$link> |<$edit-text tiddler=\"$:/SiteTitle\" default=\"\" tag=\"input\"/> |\n|<$link to=\"$:/SiteSubtitle\"><<lingo Subtitle/Prompt>></$link> |<$edit-text tiddler=\"$:/SiteSubtitle\" default=\"\" tag=\"input\"/> |\n|<$link to=\"$:/DefaultTiddlers\"><<lingo DefaultTiddlers/Prompt>></$link> |<<lingo DefaultTiddlers/TopHint>><br> <$edit-text tag=\"textarea\" tiddler=\"$:/DefaultTiddlers\"/><br>//<<lingo DefaultTiddlers/BottomHint>>// |\n</div>\n\nVidu la [[agordpanelo|$:/ControlPanel]] por pliaj opcioj."
+    },
+    "$:/language/Help/build": {
+      "title": "$:/language/Help/build",
+      "description": "Aŭtomate ruli agorditajn komandojn",
+      "text": "Konstrui la specifitajn konstrucelojn por la nuna vikio. Se neniu celo estas specifita, ĉiuj disponeblaj celoj estos konstruitaj.\n\n```\n--build <celo> [<celo> ...]\n```\n\nLa konstruceloj estas difinitaj en la dosiero `tiddlywiki.info` en la vikia dosierujo."
+    },
+    "$:/language/Help/clearpassword": {
+      "title": "$:/language/Help/clearpassword",
+      "description": "Forigi pasvorton por postaj ĉifradaj operacioj",
+      "text": "Forigi la pasvorton por postaj ĉifradaj operacioj\n\n```\n--clearpassword\n```"
+    },
+    "$:/language/Help/default": {
+      "title": "$:/language/Help/default",
+      "description": "",
+      "text": "\\define commandTitle()\n$:/language/Help/$(command)$\n\\end\n```\nusage: tiddlywiki [<wikidosierujo>] [--<command> [<args>...]...]\n```\n\nDisponeblaj komandoj:\n\n<ul>\n<$list filter=\"[commands[]sort[title]]\" variable=\"command\">\n<li><$link to=<<commandTitle>>><$macrocall $name=\"command\" $type=\"text/plain\" $output=\"text/plain\"/></$link>: <$transclude tiddler=<<commandTitle>> field=\"description\"/></li>\n</$list>\n</ul>\n\nPor ricevi detalan helpon pri komando:\n\n```\ntiddlywiki --help <command>\n```"
+    },
+    "$:/language/Help/deletetiddlers": {
+      "title": "$:/language/Help/deletetiddlers",
+      "description": "Forigas grupon de tiddler-oj",
+      "text": "<<.from-version \"5.1.20\">> Forigas grupon de tiddler-oj identigitaj per filtrilo.\n\n```\n--deletetiddlers <filter>\n```\n"
+    },
+    "$:/language/Help/editions": {
+      "title": "$:/language/Help/editions",
+      "description": "Listigas la disponeblajn eldonojn de TiddlyWiki",
+      "text": "Listigas la nomojn kaj priskribojn de la disponeblaj eldonoj. Vi povas krei novan vikion de la specifita eldono per la komando `--init`.\n\n```\n--editions\n```"
+    },
+    "$:/language/Help/fetch": {
+      "title": "$:/language/Help/fetch",
+      "description": "Alŝuti tiddler-ojn el vikio per URL",
+      "text": "Akiri unu aŭ pliajn dosierojn per HTTP/HTTPS, kaj importi la tiddler-ojn kongruajn kun filtrilo, laŭvole transformante la alvenajn titolojn.\n\n```\n--fetch file <url> <import-filter> <transform-filter>\n--fetch files <url-filter> <import-filter> <transform-filter>\n--fetch raw-file <url> <transform-filter>\n--fetch raw-files <url-filter> <transform-filter>\n```\n\nLa variaĵoj \"file\" kaj \"files\" akiras la specifitajn dosierojn kaj provas importi la tiddler-ojn en ili entenatajn (la sama prilaborado kiel ili ricevus se trenitaj en la retumilan fenestron). La variaĵoj \"raw-file\" kaj \"raw-files\" akiras la specifitajn dosierojn kaj konservas la krudajn informojn en tiddler-oj, sen apliki la importan logikon.\n\nKun la variaĵoj \"file\" kaj \"raw-file\" nur unu dosiero estas akirita kaj la unua parametro estas la URL de la dosiero legota.\n\nKun la variaĵoj \"files\" kaj \"raw-files\", pluraj dosieroj estas akiritaj kaj la unua parametro estas filtrilo, kiu formulas liston de URL-oj de la dosieroj legotaj. Ekzemple, donita listo de tiddler-oj etikeditaj \"malproksima-servilo\" kiuj enhavas \"url\"-kampon, la filtrilo `[tag[malproksima-servilo]get[url]]` kolektos ĉiujn disponeblajn URL-ojn.\n\nPor la variaĵoj \"file\" kaj \"files\", la parametro `<import-filter>` specifas filtrilon determinantan, kiuj tiddler-oj estas importitaj. Defaŭlte agordita al `[all[tiddlers]]` se preterlasita.\n\nPor ĉiuj variaĵoj, la parametro `<transform-filter>` specifas laŭvolan filtrilon, kiu transformas la titolojn de la importitaj tiddler-oj. Ekzemple, `[addprefix[$:/miaj-importoj/]]` aldonus la prefikson `$:/miaj-importoj/` al ĉiu titolo.\n\nAntaŭante la komandon `--fetch` per `--verbose` montros progreson dum la importado.\n\nNotu, ke TiddlyWiki ne kolektos antaŭan version de jam ŝargita kromaĵo.\n\nLa jena ekzemplo akiras ĉiujn ne-sistemajn tiddler-ojn de https://tiddlywiki.com kaj konservas ilin al JSON-dosiero:\n\n```\ntiddlywiki --verbose --fetch file \"https://tiddlywiki.com/\" \"[!is[system]]\" \"\" --rendertiddler \"$:/core/templates/exporters/JsonFile\" output.json text/plain \"\" exportFilter \"[!is[system]]\"\n```\n\nLa jena ekzemplo akiras la dosieron \"favicon\" de tiddlywiki.com kaj konservas ĝin al dosiero nomata \"output.ico\". Notu, ke la intera tiddler \"Icon Tiddler\" estas citita en la komando \"--fetch\" ĉar ĝi estas uzata kiel transforma filtrilo por anstataŭigi la defaŭltan titolon, dum ĝi ne estas citita por la komando \"--savetiddler\" ĉar ĝi estas uzata rekte kiel titolo.\n\n```\ntiddlywiki --verbose --fetch raw-file \"https://tiddlywiki.com/favicon.ico\" \"[[Icon Tiddler]]\" --savetiddler \"Icon Tiddler\" output.ico\n```\n\n"
+    },
+    "$:/language/Help/help": {
+      "title": "$:/language/Help/help",
+      "description": "Montras helpon por TiddlyWiki-komandoj",
+      "text": "Montras helpon por komando:\n\n```\n--help [<command>]\n```\n\nSe la komando estas preterlasita, listo de disponeblaj komandoj estos montrita."
+    },
+    "$:/language/Help/import": {
+      "title": "$:/language/Help/import",
+      "description": "Importi tiddler-ojn el dosiero",
+      "text": "Importi tiddler-ojn el TiddlyWiki (`.html`), `.tiddler`, `.tid`, `.json` aŭ aliaj lokaj dosieroj. La malkodilo devas esti eksplicite specifita, male al la komando `load`, kiu deduktas la malkodilon el la dosiera finaĵo.\n\n```\n--import <filepath> <deserializer> [<title>] [<encoding>]\n```\n\nLa defaŭlte enigitaj malkodiloj:\n\n* application/javascript\n* application/json\n* application/x-tiddler\n* application/x-tiddler-html-div\n* application/x-tiddlers\n* text/html\n* text/plain\n\nLa titolo de la importitaj tiddler-oj defaŭlte estas la dosiernomo.\n\nLa kodoprezento defaŭlte estas \"utf8\", sed povas esti \"base64\" por importi duumajn dosierojn.\n\nNotu, ke TiddlyWiki ne importios antaŭan version de jam ŝargita kromaĵo."
+    },
+    "$:/language/Help/init": {
+      "title": "$:/language/Help/init",
+      "description": "Inicialigi novan vikian dosierujon",
+      "text": "Inicialigas malplenan [[Vikidosierujo|WikiFolders]] kun kopio de la specifita eldono.\n\n```\n--init <eldono> [<eldono> ...]\n```\n\nEkzemple:\n\n```\ntiddlywiki ./MiaVikidosierujo --init empty\n```\n\nNoto:\n\n* La dosierujo por la vikio estos kreita se ĝi ne ekzistas\n* Defaŭlte la \"eldono\" estos ''empty''\n* La komando init malsukcesos se la specifita dosierujo ne malplenas\n* La komando init forigas iujn ajn agordojn de `includeWikis` en la dosiero `tiddlywiki.info` de la eldono\n* Kiam pluraj eldonoj estas specifitaj, la poste inicialigitaj eldonoj anstataŭigas iujn ajn dosierojn komunajn kun antaŭaj eldonoj (tiel ke la fina dosiero `tiddlywiki.info` estos kopiita de la lasta eldono)\n* `--editions` montras liston de disponeblaj eldonoj"
+    },
+    "$:/language/Help/listen": {
+      "title": "$:/language/Help/listen",
+      "description": "Provizi TiddlyWiki per HTTP-servila interfaco",
+      "text": "Servas vikion per HTTP.\n\nLa aŭskultaj komandoj uzas NomitajnKomandajnParametrojn:\n\n```\n--listen [<nomo>=<valoro>]...\n```\n\nĈiuj parametroj estas laŭvolaj kun sekuraj defaŭltoj, kaj povas esti specifitaj en iu ajn ordo. Rekonitaj parametroj estas:\n\n* ''host'' - laŭvola gastiganta nomo de kiu servi (defaŭlte \"127.0.0.1\" a.k.a. \"localhost\")\n* ''path-prefix'' - laŭvola vojprefikso\n* ''port'' - la pordnumero ĉe kiu aŭskulti; ne-nombraj valoroj estas interpretitaj kiel sistemaj mediaj variabloj el kiuj la pordnumero estas ĉerpita (defaŭlte \"8080\")\n* ''credentials'' - vojo al la CSV-dosiero de akreditaĵoj (relativa al la vikia dosierujo)\n* ''anon-username'' - la uzantnomo por subskribi redaktojn por anonimaj uzantoj\n* ''username'' - laŭvola uzantnomo por baza aŭtentikigo\n* ''password'' - laŭvola pasvorto por baza aŭtentikigo\n* ''authenticated-user-header'' - laŭvola kaplinia nomo uzota por fidinda aŭtentikigo\n* ''readers'' - komo-disigita listo de uzantoj permesitaj legi de ĉi tiu vikio\n* ''writers'' - komo-disigita listo de uzantoj permesitaj skribi al ĉi tiu vikio\n* ''csrf-disable'' - difinu al \"yes\" por malŝalti CSRF-kontrolon (defaŭlte \"no\")\n* ''root-tiddler'' - la tiddler servo kiel radiko (defaŭlte \"$:/core/save/all\")\n* ''root-render-type'' - la enhavtipo al kiu la radika tiddler estu prezentata (defaŭlte \"text/plain\")\n* ''root-serve-type'' - la enhavtipo kun kiu la radika tiddler estu servata (defaŭlte \"text/html\")\n* ''tls-cert'' - vojo al la TLS-atestila dosiero (relativa al la vikia dosierujo)\n* ''tls-key'' - vojo al la TLS-ŝlosila dosiero (relativa al la vikia dosierujo)\n* ''debug-level'' - laŭvola sencimiga nivelo; difinu al \"debug\" por vidi petajn detalojn (defaŭlte \"none\")\n* ''gzip'' - difinu al \"yes\" por ebligi gzip-kunpremadon por iuj http-finpunktoj (defaŭlte \"no\")\n\nPor informoj pri kiel malfermi vian kazo al la tuta loka reto, kaj eblaj sekurecaj zorgoj, vidu la tiddler-on WebServer ĉe TiddlyWiki.com.\n\n"
+    },
+    "$:/language/Help/load": {
+      "title": "$:/language/Help/load",
+      "description": "Ŝargi tiddler-ojn el dosiero",
+      "text": "Ŝargi tiddler-ojn el TiddlyWiki 2.x.x (`.html`), `.tiddler`, `.tid`, `.json` dosieroj aŭ aliaj dosieroj\n\n```\n--load <dosierindiko>\n```\n\nPor ŝargi tiddler-ojn el ĉifrita TiddlyWiki-dosiero, vi unue devas specifi pasvorton per la komando Password. Ekzemple:\n\n```\ntiddlywiki ./MiaVikio --password pa55w0rd --load mia_ĉifrita_vikio.html\n```\n\nTiddlyWiki ne ŝargos antaŭan version de jam ŝargita kromaĵo.\n"
+    },
+    "$:/language/Help/makelibrary": {
+      "title": "$:/language/Help/makelibrary",
+      "description": "Konstruas la bibliotekan kromaĵon bezonatan por la ĝisdatiga procezo",
+      "text": "Konstruas la tiddler-on `$:/UpgradeLibrary` por la ĝisdatiga procezo.\n\nLa ĝisdatiga biblioteko estas formatita kiel normala kromaĵo kun la kromaĵtipo agordita al `library`. Ĝi enhavas kopion de ĉiu el la disponeblaj kromaĵoj, temoj kaj lingvopakaĵoj ene de la deponejo TiddlyWiki5.\n\nĈi tiu komando estas por interna uzo; nur koncernas uzantojn kreantajn personecigitan ĝisdatigan procezon.\n\n```\n--makelibrary <titolo>\n```\n\nDefaŭlte la argumento estos `$:/UpgradeLibrary`."
+    },
+    "$:/language/Help/notfound": {
+      "title": "$:/language/Help/notfound",
+      "description": "",
+      "text": "Helpa elemento ne trovita"
+    },
+    "$:/language/Help/output": {
+      "title": "$:/language/Help/output",
+      "description": "Difinas la celdosierujon por postaj komandoj",
+      "text": "Difinas la bazan celdosierujon por postaj komandoj. La defaŭlta celdosierujo estas la subdosierujo `output` ene de la eldona dosierujo.\n\n```\n--output <vojo>\n```\n\nSe la specifita vojo estas relativa, ĝi estos solvita rilate al la nuna labordosierujo. Ekzemple, `--output .` agordas la celdosierujon al la nuna labordosierujo."
+    },
+    "$:/language/Help/password": {
+      "title": "$:/language/Help/password",
+      "description": "Agordi pasvorton por postaj ĉifradaj operacioj",
+      "text": "Agordas la pasvorton por postaj ĉifradaj operacioj\n\n```\n--password <pasvorto>\n```"
+    },
+    "$:/language/Help/render": {
+      "title": "$:/language/Help/render",
+      "description": "Reprezentas individuajn tiddler-ojn en dosieroj",
+      "text": "Reprezentas individuajn tiddler-ojn identigitajn per filtrilo kaj konservas la rezultojn en la specifitajn dosierojn.\n\nLaŭvole, la titolo de tiddler povas esti specifita. Tiukaze, anstataŭ reprezenti ĉiun tiddler-on nerekte, la modela tiddler estas reprezentata kun la variablo \"currentTiddler\" difinita kiel la titolo de la reprezentata tiddler.\n\nLaŭvole, nomo kaj valoro por plia variablo povas esti difinitaj.\n\n```\n--render <tiddler-filtrilo> [<dosiernomo-filtrilo>] [<reprezento-tipo>] [<ŝablono>] [<nomo>] [<valoro>]\n```\n\n* ''tiddler-filtrilo'': Filtrilo identiganta la reprezentatajn tiddler-ojn\n* ''dosiernomo-filtrilo'': Laŭvola filtrilo, kiu transformas titolojn en dosiernomojn. Se preterlasita, defaŭlte `[is[tiddler]addsuffix[.html]]`, kiu uzas la neŝanĝitan titolon de la tiddler kiel dosiernomon.\n* ''reprezento-tipo'': Laŭvola prezentotipo: `text/html` (defaŭlte) reprezentas la plenan HTML-tekston kaj `text/plain` nur redonas la tekstan enhavon (t.e., ignoras HTML-etikedojn kaj alian nelegeblan enhavon).\n* ''ŝablono'': Laŭvola ŝablono el kiu ĉiu tiddler estas reprezentata\n* ''nomo'': Laŭvola nomo de variablo\n* ''valoro'': Laŭvola valoro de variablo\n\nDefaŭlte, la dosiernomo estas solvata relative al la subdosierujo `output` de la redakta dosierujo. La komando `--output` povas esti uzata por redirekti la eliron al alia dosierujo.\n\nNotoj:\n\n* Ekzistantaj dosieroj en la eliga dosierujo ne estas forigitaj.\n* Ĉiuj mankantaj subdosierujoj en la eliga dosierujo estas aŭtomate kreitaj.\n* Kiam vi referencas tiddler-on kun spacoj en la titolo, atentu uzi kaj la citilojn postulitajn de via ŝelo kaj la duoblajn kvadratajn krampojn de TiddlyWiki: `--render \"[[Motovun Jack.jpg]]\"`\n* La dosiernomo-filtrilo estas taksata kun la elektitaj eroj difinitaj kiel la titolo de la nun reprezentata tiddler, permesante uzi la titolon kiel bazon por kalkuli la dosiernomon. Ekzemple, `[encodeuricomponent[]addprefix[static/]]` aplikas URI-kodigon al ĉiu titolo kaj poste aldonas la prefikson `static/`.\n* La komando `--render` estas pli fleksebla anstataŭaĵo por ambaŭ komandoj `--rendertiddler` kaj `--rendertiddlers`, kiuj estos forigitaj.\n\nEkzemploj:\n\n* `--render \"[!is[system]]\" \"[encodeuricomponent[]addprefix[tiddlers/]addsuffix[.html]]\"` -- reprezentas ĉiujn ne-sistemajn tiddler-ojn en subdosierujo \"tiddlers\" kun URL-kodigitaj titoloj kaj la finaĵo HTML\n\n"
+    },
+    "$:/language/Help/rendertiddler": {
+      "title": "$:/language/Help/rendertiddler",
+      "description": "Reprezentas individuan tiddler-on laŭ la specifita Enhavtipo",
+      "text": "Reprezentas individuan tiddler-on laŭ la specifita Enhavtipo, defaŭlte `text/html`, kaj konservas ĝin en la specifita dosiero:\n\n```\n--rendertiddler <titolo> <pado> [<tipo>]\n```\n\nDefaŭlte, la pado estas solvata relative al la subdosierujo `output` de la redakta dosierujo. La komando `--output` povas esti uzata por redirekti al alia cela dosierujo.\n\nĈiuj mankantaj dosierujoj en la cela pado estos aŭtomate kreitaj.\n"
+    },
+    "$:/language/Help/rendertiddlers": {
+      "title": "$:/language/Help/rendertiddlers",
+      "description": "Reprezentas tiddler-ojn egalantajn filtrilon laŭ la specifita Enhavtipo",
+      "text": "Reprezentas aron de tiddler-oj egalantaj filtrilon en apartajn dosierojn de specifa Enhavtipo (defaŭlte `text/html`) kaj finaĵo (defaŭlte `.html`).\n\n```\n--rendertiddlers <filtrilo> <ŝablono> <pado> [<tipo>] [<finaĵo>]\n```\n\nEkzemple:\n\n```\n--rendertiddlers [!is[system]] $:/core/templates/static.tiddler.html ./static text/plain\n```\n\nDefaŭlte, la pado estas solvata relative al la subdosierujo `output` de la redakta dosierujo. La komando `--output` povas esti uzata por redirekti al alia cela dosierujo.\n\nĈiuj dosieroj en la cela dosierujo estos forigitaj. Ĉiuj mankantaj dosierujoj en la celaj padoj estos aŭtomate kreitaj se mankas."
+    },
+    "$:/language/Help/save": {
+      "title": "$:/language/Help/save",
+      "description": "Konservas individuajn krudajn tiddler-ojn en dosieroj",
+      "text": "Konservas individuajn tiddler-ojn identigitajn per filtrilo en ilia kruda teksta aŭ duuma formato en specifitajn dosierojn.\n\n```\n--save <tiddler-filtrilo> <dosiernomo-filtrilo>\n```\n\n* ''tiddler-filtrilo'': Filtrilo identiganta la konservotajn tiddler-ojn\n* ''dosiernomo-filtrilo'': Laŭvola filtrilo, kiu transformas titolojn en dosiernomojn. Se preterlasita, defaŭlte `[is[tiddler]]`, kiu uzas la neŝanĝitan titolon de la tiddler kiel dosiernomon.\n\nDefaŭlte, la dosiernomo estas solvata relative al la subdosierujo `output` de la redakta dosierujo. La komando `--output` povas esti uzata por redirekti la eliron al alia dosierujo.\n\nNotoj:\n\n* Ekzistantaj dosieroj en la eliga dosierujo ne estas forigitaj.\n* Ĉiuj mankantaj subdosierujoj en la eliga dosierujo estas aŭtomate kreitaj.\n* Kiam vi referencas tiddler-on kun spacoj en la titolo, atentu uzi kaj la citilojn postulitajn de via ŝelo kaj la duoblajn kvadratajn krampojn de TiddlyWiki: `--render \"[[Motovun Jack.jpg]]\"`\n* La dosiernomo-filtrilo estas taksata kun la elektitaj eroj difinitaj kiel la titolo de la nun konservata tiddler, permesante uzi la titolon kiel bazon por kalkuli la dosiernomon. Ekzemple, `[encodeuricomponent[]addprefix[static/]]` aplikas URI-kodigon al ĉiu titolo kaj poste aldonas la prefikson `static/`.\n* La komando `--save` estas pli fleksebla anstataŭaĵo por ambaŭ komandoj `--savetiddler` kaj `--savetiddlers`, kiuj estos forigitaj.\n\nEkzemploj:\n\n* `--save \"[!is[system]is[image]]\" \"[encodeuricomponent[]addprefix[tiddlers/]]\"` -- konservas ĉiujn ne-sistemajn bildajn tiddler-ojn kiel dosierojn en subdosierujo \"tiddlers\" kun URL-kodigitaj titoloj\n"
+    },
+    "$:/language/Help/savetiddler": {
+      "title": "$:/language/Help/savetiddler",
+      "description": "Konservas krudan tiddler-on en dosieron",
+      "text": "Konservas individuan tiddler-on en ĝia kruda teksta aŭ duuma formato al la specifita pado.\n\n```\n--savetiddler <titolo> <dosiernomo>\n```\n\nDefaŭlte, la pado estas solvata relative al la subdosierujo `output` de la redakta dosierujo. La komando `--output` povas esti uzata por redirekti al alia cela dosierujo.\n\nĈiuj mankantaj dosierujoj en la cela pado estos aŭtomate kreitaj."
+    },
+    "$:/language/Help/savetiddlers": {
+      "title": "$:/language/Help/savetiddlers",
+      "description": "Konservas aron de krudaj tiddler-oj en dosierujon",
+      "text": "Konservas aron de tiddler-oj en ilia kruda teksta aŭ duuma formato al la specifita pado.\n\n```\n--savetiddlers <filtrilo> <pado>\n```\n\nDefaŭlte, la pado estas solvata relative al la subdosierujo `output` de la redakta dosierujo. La komando `--output` povas esti uzata por redirekti al alia cela dosierujo.\n\nĈiuj mankantaj dosierujoj en la cela pado estos aŭtomate kreitaj."
+    },
+    "$:/language/Help/savewikifolder": {
+      "title": "$:/language/Help/savewikifolder",
+      "description": "Konservas vikion en novan vikidosierujon",
+      "text": "<<.from-version \"5.1.20\">> Konservas la nunan vikion kiel vikidosierujon, inkluzive de tiddler-oj, kromaĵojn kaj agordojn:\n\n```\n--savewikifolder <vikidosieruja_pado> [<filtrilo>]\n```\n\n* La cela vikidosierujo devas esti malplena aŭ ne ekzistanta.\n* La filtrilo specifas, kiujn tiddler-ojn inkluzivi. Laŭvole, se preterlasita, defaŭltas al `[all[tiddlers]]`.\n* Kromaĵoj el la oficiala biblioteko estas anstataŭigitaj per referencoj al ili en la dosiero `tiddlywiki.info`.\n* Propraj kromaĵoj estas malpakataj en propran dosierujon.\n\nOfte uzata por konverti HTML-dosieron de TiddlyWiki en vikidosierujon:\n\n```\ntiddlywiki --load ./miavikio.html --savewikifolder ./miavikidosierujo\n```"
+    },
+    "$:/language/Help/server": {
+      "title": "$:/language/Help/server",
+      "description": "Provizas HTTP-servilan interfacon por TiddlyWiki",
+      "text": "La enigita servilo en TiddlyWiki 5 estas tre baza. Kvankam kongrua kun TiddlyWeb, ĝi ne subtenas multajn el la funkcioj necesaj por fortika interreta uzo.\n\nEn sia plej simpla formo, ĝi servas la reprezentaĵon de specifa tiddler. Kun pliaj parametroj, ĝi servas JSON-kodigitajn tiddler-ojn kaj subtenas bazajn HTTP-operaciojn por `GET`, `PUT` kaj `DELETE`.\n\n```\n--server <pordo> <radika_tiddler> <reprezenta_tipo> <serva_tipo> <uzantnomo> <pasvorto> <gastiganto> <pada_prefikso>\n```\n\nLa parametroj estas:\n\n* ''pordo'' - la pordnumero por servi (defaŭlte \"8080\")\n* ''radika_tiddler'' - la tiddler servota ĉe la radiko (defaŭlte \"$:/core/save/all\")\n* ''reprezenta_tipo'': la enhavtipo al kiu la tiddler estu reprezentata (defaŭlte \"text/plain\")\n* ''serva_tipo'': la enhavtipo kun kiu la tiddler estu servata (defaŭlte \"text/html\")\n* ''uzantnomo'' - la defaŭlta uzantnomo por subskribi redaktojn\n* ''pasvorto'' - laŭvola pasvorto por baza aŭtentikigo\n* ''gastiganto'' - laŭvola servila adreso de kiu servi (defaŭlte \"127.0.0.1\" a.k.a. \"localhost\")\n* ''pada_prefikso'' - laŭvola pada prefikso\n\nSe la parametro ''pasvorto'' estas specifita, la retumilo petos al la uzanto uzantnomon kaj pasvorton. Notu, ke la pasvorto estas sendata kiel simpla teksto, igante ĉi tiun efektivigon netaŭga por ĝenerala uzo.\n\nEkzemple:\n\n```\n--server 8080 $:/core/save/all text/plain text/html MiaUzantnomo pasvorto\n```\n\nLa uzantnomo kaj pasvorto povas esti malplenaj se vi bezonas difini la servilnomon aŭ padprefikson kaj ne volas, ke pasvorto estu postulata:\n\n```\n--server 8080 $:/core/save/all text/plain text/html \"\" \"\" 192.168.0.245\n```\n\nPor ruli plurajn TiddlyWiki-servilojn samtempe, vi devas meti ĉiun sur malsaman pordon."
+    },
+    "$:/language/Help/setfield": {
+      "title": "$:/language/Help/setfield",
+      "description": "Preparas eksterajn tiddler-ojn por uzo",
+      "text": "//Ĉi tiu komando estas eksperimenta kaj povas ŝanĝiĝi aŭ esti anstataŭigita antaŭ ol ĝi estos finita//\n\nDifinas specifan kampon de aro da tiddler-oj al la rezulto de interpretado de modela tiddler kun la variablo `currentTiddler` difinita kiel la tiddler.\n\n```\n--setfield <filtrilo> <kamponomo> <ŝablontitolo> <reprezenttipo>\n```\n\nLa parametroj estas:\n\n* ''filtrilo'' - filtrilo elektanta la tiddler-ojn kiuj estos trafitaj\n* ''kamponomo'' - la nomo de la kampo modifenda (defaŭlte \"teksto\")\n* ''ŝablontitolo'' - la tiddler interpretota por la specifita kampo. Se malplena aŭ mankanta, la specifita kampo estos forigita\n* ''reprezenttipo'' - La tipo de teksto interpretota (defaŭlte \"text/plain\"; \"text/html\" povas esti uzata por inkluzivi HTML-etikedojn)"
+    },
+    "$:/language/Help/unpackplugin": {
+      "title": "$:/language/Help/unpackplugin",
+      "description": "Eltiras la enhavajn tiddler-ojn de kromaĵo",
+      "text": "Eltiras la enhavon de kromaĵo, rekreante ĝin kiel ordinarajn tiddler-ojn:\n\n```\n--unpackplugin <titolo>\n```"
+    },
+    "$:/language/Help/verbose": {
+      "title": "$:/language/Help/verbose",
+      "description": "Aktivigas la detalan raportan vidon",
+      "text": "Aktivigas la detalan raportan vidon, utila por sencimigado\n\n```\n--verbose\n```\n"
+    },
+    "$:/language/Help/version": {
+      "title": "$:/language/Help/version",
+      "description": "Montras la versionumeron de TiddlyWiki",
+      "text": "Montras la versionumeron de TiddlyWiki.\n\n```\n--version\n```"
+    },
+    "$:/language/Import/Imported/Hint": {
+      "title": "$:/language/Import/Imported/Hint",
+      "text": "La jenaj tiddler-oj estis importitaj:"
+    },
+    "$:/language/Import/Listing/Cancel/Caption": {
+      "title": "$:/language/Import/Listing/Cancel/Caption",
+      "text": "Nuligi"
+    },
+    "$:/language/Import/Listing/Hint": {
+      "title": "$:/language/Import/Listing/Hint",
+      "text": "Ĉi tiuj tiddler-oj estas pretaj por importi:"
+    },
+    "$:/language/Import/Listing/Import/Caption": {
+      "title": "$:/language/Import/Listing/Import/Caption",
+      "text": "Importi"
+    },
+    "$:/language/Import/Listing/Preview": {
+      "title": "$:/language/Import/Listing/Preview",
+      "text": "Antaŭrigardo:"
+    },
+    "$:/language/Import/Listing/Preview/Diff": {
+      "title": "$:/language/Import/Listing/Preview/Diff",
+      "text": "Diferenco"
+    },
+    "$:/language/Import/Listing/Preview/DiffFields": {
+      "title": "$:/language/Import/Listing/Preview/DiffFields",
+      "text": "Diferenco (Kampoj)"
+    },
+    "$:/language/Import/Listing/Preview/Fields": {
+      "title": "$:/language/Import/Listing/Preview/Fields",
+      "text": "Kampoj"
+    },
+    "$:/language/Import/Listing/Preview/Text": {
+      "title": "$:/language/Import/Listing/Preview/Text",
+      "text": "Teksto"
+    },
+    "$:/language/Import/Listing/Preview/TextRaw": {
+      "title": "$:/language/Import/Listing/Preview/TextRaw",
+      "text": "Teksto (Simpla)"
+    },
+    "$:/language/Import/Listing/Select/Caption": {
+      "title": "$:/language/Import/Listing/Select/Caption",
+      "text": "Elekti"
+    },
+    "$:/language/Import/Listing/Status/Caption": {
+      "title": "$:/language/Import/Listing/Status/Caption",
+      "text": "Stato"
+    },
+    "$:/language/Import/Listing/Title/Caption": {
+      "title": "$:/language/Import/Listing/Title/Caption",
+      "text": "Titolo"
+    },
+    "$:/language/Import/Upgrader/Plugins/Suppressed/Incompatible": {
+      "title": "$:/language/Import/Upgrader/Plugins/Suppressed/Incompatible",
+      "text": "Blokitaj, nekongruaj aŭ malaktualaj kromaĵoj"
+    },
+    "$:/language/Import/Upgrader/Plugins/Suppressed/Version": {
+      "title": "$:/language/Import/Upgrader/Plugins/Suppressed/Version",
+      "text": "Blokita kromaĵo (ĉar <<incoming>> estas pli malnova ol la ekzistanta <<existing>>)"
+    },
+    "$:/language/Import/Upgrader/Plugins/Upgraded": {
+      "title": "$:/language/Import/Upgrader/Plugins/Upgraded",
+      "text": "Kromaĵo ĝisdatigita de <<incoming>> al <<upgraded>>"
+    },
+    "$:/language/Import/Upgrader/State/Suppressed": {
+      "title": "$:/language/Import/Upgrader/State/Suppressed",
+      "text": "Blokita provizora stata tiddler"
+    },
+    "$:/language/Import/Upgrader/System/Alert": {
+      "title": "$:/language/Import/Upgrader/System/Alert",
+      "text": "Vi pretas importi tiddler-on, kiu anstataŭigos kernan modulan tiddler-on. Ĉi tiu ago ne estas rekomendinda, ĉar ĝi povas malstabiligi la sistemon."
+    },
+    "$:/language/Import/Upgrader/System/Suppressed": {
+      "title": "$:/language/Import/Upgrader/System/Suppressed",
+      "text": "Blokita sistema tiddler"
+    },
+    "$:/language/Import/Upgrader/System/Warning": {
+      "title": "$:/language/Import/Upgrader/System/Warning",
+      "text": "Kerna modula tiddler"
+    },
+    "$:/language/Import/Upgrader/ThemeTweaks/Created": {
+      "title": "$:/language/Import/Upgrader/ThemeTweaks/Created",
+      "text": "Migrita temo agordita de <$text text=<<from>>/>"
+    },
+    "$:/language/AboveStory/ClassicPlugin/Warning": {
+      "title": "$:/language/AboveStory/ClassicPlugin/Warning",
+      "text": "Ŝajnas, ke vi provas instali kromaĵon faritan por TiddlyWiki Classic. Bonvolu noti, ke [[ĉi tiuj kromaĵoj ne funkcias kun TiddlyWiki 5.x.x|https://tiddlywiki.com/#TiddlyWikiClassic]]. Detektitaj kromaĵoj de TiddlyWiki Classic:"
+    },
+    "$:/language/BinaryWarning/Prompt": {
+      "title": "$:/language/BinaryWarning/Prompt",
+      "text": "Ĉi tiu tiddler enhavas duumajn informojn."
+    },
+    "$:/language/ClassicWarning/Hint": {
+      "title": "$:/language/ClassicWarning/Hint",
+      "text": "Ĉi tiu tiddler estas skribita en la vikiteksta formato de TiddlyWiki Classic, kiu ne estas plene kongrua kun TiddlyWiki 5. Vidu https://tiddlywiki.com/static/Upgrading.html por pliaj detaloj."
+    },
+    "$:/language/ClassicWarning/Upgrade/Caption": {
+      "title": "$:/language/ClassicWarning/Upgrade/Caption",
+      "text": "ĝisdatigi"
+    },
+    "$:/language/CloseAll/Button": {
+      "title": "$:/language/CloseAll/Button",
+      "text": "fermi ĉiujn"
+    },
+    "$:/language/ColourPicker/Recent": {
+      "title": "$:/language/ColourPicker/Recent",
+      "text": "Lastatempa:"
+    },
+    "$:/language/ConfirmCancelTiddler": {
+      "title": "$:/language/ConfirmCancelTiddler",
+      "text": "Ĉu vi volas forĵeti la ŝanĝojn faritajn en la tiddler \"<$text text=<<title>>/>\"?"
+    },
+    "$:/language/ConfirmDeleteTiddler": {
+      "title": "$:/language/ConfirmDeleteTiddler",
+      "text": "Ĉu vi volas forigi la tiddler-on \"<$text text=<<title>>/>\"?"
+    },
+    "$:/language/ConfirmEditShadowTiddler": {
+      "title": "$:/language/ConfirmEditShadowTiddler",
+      "text": "Vi estas redaktante ombran tiddler-on. Ĉiuj ŝanĝoj anstataŭigos la defaŭltan valoron, kaj malfaciligos plian ĝisdatigon. Ĉu vi certas, ke vi volas redakti \"<$text text=<<title>>/>\"?"
+    },
+    "$:/language/ConfirmOverwriteTiddler": {
+      "title": "$:/language/ConfirmOverwriteTiddler",
+      "text": "Ĉu vi volas anstataŭigi la tiddler-on \"<$text text=<<title>>/>\"?"
+    },
+    "$:/language/Count": {
+      "title": "$:/language/Count",
+      "text": "nombro"
+    },
+    "$:/language/DefaultNewTiddlerTitle": {
+      "title": "$:/language/DefaultNewTiddlerTitle",
+      "text": "Nova Tiddler"
+    },
+    "$:/language/Diffs/CountMessage": {
+      "title": "$:/language/Diffs/CountMessage",
+      "text": "<<diff-count>> diferencoj"
+    },
+    "$:/language/DropMessage": {
+      "title": "$:/language/DropMessage",
+      "text": "Demetu ĉi tien (aŭ premu Escape por nuligi)"
+    },
+    "$:/language/Encryption/Cancel": {
+      "title": "$:/language/Encryption/Cancel",
+      "text": "Nuligi"
+    },
+    "$:/language/Encryption/ConfirmClearPassword": {
+      "title": "$:/language/Encryption/ConfirmClearPassword",
+      "text": "Ĉu vi volas forigi la pasvorton? Ĉi tio forigos la ĉifradon uzatan por konservi ĉi tiun vikion."
+    },
+    "$:/language/Encryption/Password": {
+      "title": "$:/language/Encryption/Password",
+      "text": "Pasvorto"
+    },
+    "$:/language/Encryption/PasswordNoMatch": {
+      "title": "$:/language/Encryption/PasswordNoMatch",
+      "text": "La pasvortoj ne egalas."
+    },
+    "$:/language/Encryption/PromptSetPassword": {
+      "title": "$:/language/Encryption/PromptSetPassword",
+      "text": "Agordi novan pasvorton por ĉi tiu TiddlyWiki"
+    },
+    "$:/language/Encryption/RepeatPassword": {
+      "title": "$:/language/Encryption/RepeatPassword",
+      "text": "Ripetu pasvorton"
+    },
+    "$:/language/Encryption/SetPassword": {
+      "title": "$:/language/Encryption/SetPassword",
+      "text": "Agordi pasvorton"
+    },
+    "$:/language/Encryption/Username": {
+      "title": "$:/language/Encryption/Username",
+      "text": "Uzantnomo"
+    },
+    "$:/language/Error/Caption": {
+      "title": "$:/language/Error/Caption",
+      "text": "Eraro"
+    },
+    "$:/language/Error/Filter": {
+      "title": "$:/language/Error/Filter",
+      "text": "Filtrila eraro"
+    },
+    "$:/language/Error/FilterSyntax": {
+      "title": "$:/language/Error/FilterSyntax",
+      "text": "Sintaksa eraro en la filtrila esprimo"
+    },
+    "$:/language/Error/IsFilterOperator": {
+      "title": "$:/language/Error/IsFilterOperator",
+      "text": "Filtrila Eraro: Nekonata operando por la filtrila operatoro 'is'"
+    },
+    "$:/language/Error/LoadingPluginLibrary": {
+      "title": "$:/language/Error/LoadingPluginLibrary",
+      "text": "Eraro ŝargante la kromaĵbibliotekon"
+    },
+    "$:/language/Error/PutEditConflict": {
+      "title": "$:/language/Error/PutEditConflict",
+      "text": "La dosiero ŝanĝiĝis ĉe la servilo."
+    },
+    "$:/language/Error/RecursiveTransclusion": {
+      "title": "$:/language/Error/RecursiveTransclusion",
+      "text": "Eraro de rikura transkludo en la transkludila fenestraĵo"
+    },
+    "$:/language/Error/RetrievingSkinny": {
+      "title": "$:/language/Error/RetrievingSkinny",
+      "text": "Eraro akirante la maldikan liston de tiddler-oj"
+    },
+    "$:/language/Error/SavingToTWEdit": {
+      "title": "$:/language/Error/SavingToTWEdit",
+      "text": "Eraro konservante al TWEdit"
+    },
+    "$:/language/Error/WhileSaving": {
+      "title": "$:/language/Error/WhileSaving",
+      "text": "Eraro dum konservado"
+    },
+    "$:/language/Error/XMLHttpRequest": {
+      "title": "$:/language/Error/XMLHttpRequest",
+      "text": "Kodo de eraro XMLHttpRequest"
+    },
+    "$:/language/InternalJavaScriptError/Hint": {
+      "title": "$:/language/InternalJavaScriptError/Hint",
+      "text": "Nu, ĉi tio estas embarasa.  Estas rekomendite reŝargi vian TiddlyWiki per refreŝigo de via retumilo."
+    },
+    "$:/language/InternalJavaScriptError/Title": {
+      "title": "$:/language/InternalJavaScriptError/Title",
+      "text": "Interna JavaScript-eraro"
+    },
+    "$:/language/LazyLoadingWarning": {
+      "title": "$:/language/LazyLoadingWarning",
+      "text": "<p>Ŝargante eksteran tekston de ''<$text text={{!!_canonical_uri}}/>''</p><p>Se ĉi tiu mesaĝo ne malaperas, vi eble uzas retumilon, kiu ne subtenas malproksiman tekston en ĉi tiu konfiguracio. Vidu https://tiddlywiki.com/#ExternalText</p>"
+    },
+    "$:/language/LoginToTiddlySpace": {
+      "title": "$:/language/LoginToTiddlySpace",
+      "text": "Ensaluti al TiddlySpace"
+    },
+    "$:/language/Manager/Controls/FilterByTag/None": {
+      "title": "$:/language/Manager/Controls/FilterByTag/None",
+      "text": "(neniu)"
+    },
+    "$:/language/Manager/Controls/FilterByTag/Prompt": {
+      "title": "$:/language/Manager/Controls/FilterByTag/Prompt",
+      "text": "Filtri laŭ etikedo:"
+    },
+    "$:/language/Manager/Controls/Order/Prompt": {
+      "title": "$:/language/Manager/Controls/Order/Prompt",
+      "text": "Inversa ordo"
+    },
+    "$:/language/Manager/Controls/Search/Placeholder": {
+      "title": "$:/language/Manager/Controls/Search/Placeholder",
+      "text": "Serĉi"
+    },
+    "$:/language/Manager/Controls/Search/Prompt": {
+      "title": "$:/language/Manager/Controls/Search/Prompt",
+      "text": "Serĉi:"
+    },
+    "$:/language/Manager/Controls/Show/Option/Tags": {
+      "title": "$:/language/Manager/Controls/Show/Option/Tags",
+      "text": "etikedoj"
+    },
+    "$:/language/Manager/Controls/Show/Option/Tiddlers": {
+      "title": "$:/language/Manager/Controls/Show/Option/Tiddlers",
+      "text": "tiddler-oj"
+    },
+    "$:/language/Manager/Controls/Show/Prompt": {
+      "title": "$:/language/Manager/Controls/Show/Prompt",
+      "text": "Montri:"
+    },
+    "$:/language/Manager/Controls/Sort/Prompt": {
+      "title": "$:/language/Manager/Controls/Sort/Prompt",
+      "text": "Ordigi laŭ:"
+    },
+    "$:/language/Manager/Item/Colour": {
+      "title": "$:/language/Manager/Item/Colour",
+      "text": "Koloro"
+    },
+    "$:/language/Manager/Item/Fields": {
+      "title": "$:/language/Manager/Item/Fields",
+      "text": "Kampoj"
+    },
+    "$:/language/Manager/Item/Icon": {
+      "title": "$:/language/Manager/Item/Icon",
+      "text": "Piktogramo"
+    },
+    "$:/language/Manager/Item/Icon/None": {
+      "title": "$:/language/Manager/Item/Icon/None",
+      "text": "(neniu)"
+    },
+    "$:/language/Manager/Item/RawText": {
+      "title": "$:/language/Manager/Item/RawText",
+      "text": "Simpla teksto"
+    },
+    "$:/language/Manager/Item/Tags": {
+      "title": "$:/language/Manager/Item/Tags",
+      "text": "Etikedoj"
+    },
+    "$:/language/Manager/Item/Tools": {
+      "title": "$:/language/Manager/Item/Tools",
+      "text": "Iloj"
+    },
+    "$:/language/Manager/Item/WikifiedText": {
+      "title": "$:/language/Manager/Item/WikifiedText",
+      "text": "Vikigita teksto"
+    },
+    "$:/language/MissingTiddler/Hint": {
+      "title": "$:/language/MissingTiddler/Hint",
+      "text": "Tiddler \"<$text text=<<currentTiddler>>/>\" mankas - klaku {{||$:/core/ui/Buttons/edit}} por krei"
+    },
+    "$:/language/No": {
+      "title": "$:/language/No",
+      "text": "Ne"
+    },
+    "$:/language/OfficialPluginLibrary": {
+      "title": "$:/language/OfficialPluginLibrary",
+      "text": "Oficiala kromaĵbiblioteko de TiddlyWiki"
+    },
+    "$:/language/OfficialPluginLibrary/Hint": {
+      "title": "$:/language/OfficialPluginLibrary/Hint",
+      "text": "La oficiala kromaĵbiblioteko de TiddlyWiki ĉe tiddlywiki.com. Kromaĵoj, temoj kaj lingvo-pakaĵoj estas konservitaj de la kerna teamo."
+    },
+    "$:/language/PluginReloadWarning": {
+      "title": "$:/language/PluginReloadWarning",
+      "text": "Bonvolu konservi {{$:/core/ui/Buttons/save-wiki}} kaj reŝargi {{$:/core/ui/Buttons/refresh}} por ke ŝanĝoj al kromaĵoj efikiĝu."
+    },
+    "$:/language/RecentChanges/DateFormat": {
+      "title": "$:/language/RecentChanges/DateFormat",
+      "text": "YYYY-MM-DD"
+    },
+    "$:/language/SystemTiddler/Tooltip": {
+      "title": "$:/language/SystemTiddler/Tooltip",
+      "text": "Ĉi tiu estas sistema tiddler"
+    },
+    "$:/language/SystemTiddlers/Include/Prompt": {
+      "title": "$:/language/SystemTiddlers/Include/Prompt",
+      "text": "Inkluzivi sistemajn tiddler-ojn"
+    },
+    "$:/language/TagManager/Colour/Heading": {
+      "title": "$:/language/TagManager/Colour/Heading",
+      "text": "Koloro"
+    },
+    "$:/language/TagManager/Count/Heading": {
+      "title": "$:/language/TagManager/Count/Heading",
+      "text": "Nombro"
+    },
+    "$:/language/TagManager/Icon/Heading": {
+      "title": "$:/language/TagManager/Icon/Heading",
+      "text": "Piktogramo"
+    },
+    "$:/language/TagManager/Info/Heading": {
+      "title": "$:/language/TagManager/Info/Heading",
+      "text": "Informo"
+    },
+    "$:/language/TagManager/Tag/Heading": {
+      "title": "$:/language/TagManager/Tag/Heading",
+      "text": "Etikedo"
+    },
+    "$:/language/Tiddler/DateFormat": {
+      "title": "$:/language/Tiddler/DateFormat",
+      "text": "YYYY-MM-DD hh:mm"
+    },
+    "$:/language/UnsavedChangesWarning": {
+      "title": "$:/language/UnsavedChangesWarning",
+      "text": "Vi havas nekonservitajn ŝanĝojn en la TiddlyWiki"
+    },
+    "$:/language/Yes": {
+      "title": "$:/language/Yes",
+      "text": "Jes"
+    },
+    "$:/language/Modals/Download": {
+      "title": "$:/language/Modals/Download",
+      "type": "text/vnd.tiddlywiki",
+      "subtitle": "Elŝuti ŝanĝojn",
+      "footer": "<$button message=\"tm-close-tiddler\">Fermi</$button>",
+      "help": "https://tiddlywiki.com/static/DownloadingChanges.html",
+      "text": "Via retumilo nur subtenas manan konservadon.\n\nPor konservi vian modifitan vikion, alklaku la elŝutan butonon sube kaj elektu \"Elŝuti dosieron\" aŭ \"Konservi dosieron\", kaj poste elektu dosierujon kaj dosiernomon.\n\n//Vi povas iomete rapidigi la aferojn per klako de la ligilo tenante la stirklavo Control (Vindozo) aŭ Options/Alt (Mac OS X). Vi ne estos petita pri dosierujo aŭ dosiernomo, sed via retumilo probable donos al ĝi nekompreneblan nomon -- vi eble devos ŝanĝi la nomon por inkluzivi la finaĵon '.html' antaŭ ol vi povos fari ion kun ĝi.//\n\nEn porteblaj aparatoj, kiuj ne permesas dosielan elŝuton, vi povas alternative konservi la ligilon en viaj legosignoj aŭ markiloj, kaj poste sinkronigi ilin kun via komputilo kie vi povos konservi normale."
+    },
+    "$:/config/NewJournal/Tags": {
+      "title": "$:/config/NewJournal/Tags",
+      "text": "Ĵurnalo"
+    },
+    "$:/config/NewJournal/Text": {
+      "title": "$:/config/NewJournal/Text",
+      "text": ""
+    },
+    "$:/config/NewJournal/Title": {
+      "title": "$:/config/NewJournal/Title",
+      "text": "YYYY-MM-DD"
+    },
+    "$:/language/Notifications/CopiedToClipboard/Failed": {
+      "title": "$:/language/Notifications/CopiedToClipboard/Failed",
+      "text": "Kopio al la tondujo malsukcesis!"
+    },
+    "$:/language/Notifications/CopiedToClipboard/Succeeded": {
+      "title": "$:/language/Notifications/CopiedToClipboard/Succeeded",
+      "text": "Kopiita al la tondujo!"
+    },
+    "$:/language/Notifications/Save/Done": {
+      "title": "$:/language/Notifications/Save/Done",
+      "text": "Vikio konservita"
+    },
+    "$:/language/Notifications/Save/Starting": {
+      "title": "$:/language/Notifications/Save/Starting",
+      "text": "Komencante konservi la vikion"
+    },
+    "$:/language/Search/DefaultResults/Caption": {
+      "title": "$:/language/Search/DefaultResults/Caption",
+      "text": "Listo"
+    },
+    "$:/language/Search/Filter/Caption": {
+      "title": "$:/language/Search/Filter/Caption",
+      "text": "Filtrilo"
+    },
+    "$:/language/Search/Filter/Hint": {
+      "title": "$:/language/Search/Filter/Hint",
+      "text": "Serĉi per [[filtrila esprimo|https://tiddlywiki.com/static/Filters.html]]"
+    },
+    "$:/language/Search/Filter/Matches": {
+      "title": "$:/language/Search/Filter/Matches",
+      "text": "//<small><<resultCount>> trafoj</small>//"
+    },
+    "$:/language/Search/Matches": {
+      "title": "$:/language/Search/Matches",
+      "text": "//<small><<resultCount>> trafoj</small>//"
+    },
+    "$:/language/Search/Matches/All": {
+      "title": "$:/language/Search/Matches/All",
+      "text": "Ĉiuj trafoj:"
+    },
+    "$:/language/Search/Matches/Title": {
+      "title": "$:/language/Search/Matches/Title",
+      "text": "Trafoj en titoloj:"
+    },
+    "$:/language/Search/Search": {
+      "title": "$:/language/Search/Search",
+      "text": "Serĉi"
+    },
+    "$:/language/Search/Search/TooShort": {
+      "title": "$:/language/Search/Search/TooShort",
+      "text": "La serĉteksto estas tro mallonga"
+    },
+    "$:/language/Search/Shadows/Caption": {
+      "title": "$:/language/Search/Shadows/Caption",
+      "text": "Ombroj"
+    },
+    "$:/language/Search/Shadows/Hint": {
+      "title": "$:/language/Search/Shadows/Hint",
+      "text": "Serĉi ombrajn tiddler-ojn"
+    },
+    "$:/language/Search/Shadows/Matches": {
+      "title": "$:/language/Search/Shadows/Matches",
+      "text": "//<small><<resultCount>> trafoj</small>//"
+    },
+    "$:/language/Search/Standard/Caption": {
+      "title": "$:/language/Search/Standard/Caption",
+      "text": "Norma"
+    },
+    "$:/language/Search/Standard/Hint": {
+      "title": "$:/language/Search/Standard/Hint",
+      "text": "Serĉi normalajn tiddler-ojn"
+    },
+    "$:/language/Search/Standard/Matches": {
+      "title": "$:/language/Search/Standard/Matches",
+      "text": "//<small><<resultCount>> trafoj</small>//"
+    },
+    "$:/language/Search/System/Caption": {
+      "title": "$:/language/Search/System/Caption",
+      "text": "Sistema"
+    },
+    "$:/language/Search/System/Hint": {
+      "title": "$:/language/Search/System/Hint",
+      "text": "Serĉi sistemajn tiddler-ojn"
+    },
+    "$:/language/Search/System/Matches": {
+      "title": "$:/language/Search/System/Matches",
+      "text": "//<small><<resultCount>> trafoj</small>//"
+    },
+    "$:/language/SideBar/All/Caption": {
+      "title": "$:/language/SideBar/All/Caption",
+      "text": "Ĉiuj"
+    },
+    "$:/language/SideBar/Contents/Caption": {
+      "title": "$:/language/SideBar/Contents/Caption",
+      "text": "Enhavo"
+    },
+    "$:/language/SideBar/Drafts/Caption": {
+      "title": "$:/language/SideBar/Drafts/Caption",
+      "text": "Skizoj"
+    },
+    "$:/language/SideBar/Explorer/Caption": {
+      "title": "$:/language/SideBar/Explorer/Caption",
+      "text": "Esplorilo"
+    },
+    "$:/language/SideBar/Missing/Caption": {
+      "title": "$:/language/SideBar/Missing/Caption",
+      "text": "Mankantaj"
+    },
+    "$:/language/SideBar/More/Caption": {
+      "title": "$:/language/SideBar/More/Caption",
+      "text": "Pli"
+    },
+    "$:/language/SideBar/Open/Caption": {
+      "title": "$:/language/SideBar/Open/Caption",
+      "text": "Malfermitaj"
+    },
+    "$:/language/SideBar/Orphans/Caption": {
+      "title": "$:/language/SideBar/Orphans/Caption",
+      "text": "Orfoj"
+    },
+    "$:/language/SideBar/Recent/Caption": {
+      "title": "$:/language/SideBar/Recent/Caption",
+      "text": "Lastaj"
+    },
+    "$:/language/SideBar/Shadows/Caption": {
+      "title": "$:/language/SideBar/Shadows/Caption",
+      "text": "Ombroj"
+    },
+    "$:/language/SideBar/System/Caption": {
+      "title": "$:/language/SideBar/System/Caption",
+      "text": "Sistema"
+    },
+    "$:/language/SideBar/Tags/Caption": {
+      "title": "$:/language/SideBar/Tags/Caption",
+      "text": "Etikedoj"
+    },
+    "$:/language/SideBar/Tags/Untagged/Caption": {
+      "title": "$:/language/SideBar/Tags/Untagged/Caption",
+      "text": "senetikedaj"
+    },
+    "$:/language/SideBar/Tools/Caption": {
+      "title": "$:/language/SideBar/Tools/Caption",
+      "text": "Iloj"
+    },
+    "$:/language/SideBar/Types/Caption": {
+      "title": "$:/language/SideBar/Types/Caption",
+      "text": "Tipoj"
+    },
+    "$:/SiteSubtitle": {
+      "title": "$:/SiteSubtitle",
+      "text": "Esperanta traduko por TiddlyWiki 5"
+    },
+    "$:/SiteTitle": {
+      "title": "$:/SiteTitle",
+      "text": "Esperanta TiddlyWiki"
+    },
+    "$:/language/Snippets/ListByTag": {
+      "title": "$:/language/Snippets/ListByTag",
+      "tags": "$:/tags/TextEditor/Snippet",
+      "caption": "Listo de tiddler-oj laŭ etikedo",
+      "text": "<<list-links \"[tag[task]sort[title]]\">>\n"
+    },
+    "$:/language/Snippets/MacroDefinition": {
+      "title": "$:/language/Snippets/MacroDefinition",
+      "tags": "$:/tags/TextEditor/Snippet",
+      "caption": "Makroa difino",
+      "text": "\\define macroName(param1:\"default value\",param2)\nTeksto de la makro\n\\end\n"
+    },
+    "$:/language/Snippets/Table4x3": {
+      "title": "$:/language/Snippets/Table4x3",
+      "tags": "$:/tags/TextEditor/Snippet",
+      "caption": "Tabelo kun 4 kolumnoj kaj 3 linioj",
+      "text": "|! |!Alfa |!Beta |!Gama |!Delta |\n|!Unu| | | | |\n|!Du| | | | |\n|!Tri | | | | |\n"
+    },
+    "$:/language/Snippets/TableOfContents": {
+      "title": "$:/language/Snippets/TableOfContents",
+      "tags": "$:/tags/TextEditor/Snippet",
+      "caption": "Enhavtabelo",
+      "text": "<div class=\"tc-table-of-contents\">\n\n<<toc-selective-expandable 'TableOfContents'>>\n\n</div>"
+    },
+    "$:/language/ThemeTweaks/Metrics": {
+      "title": "$:/language/ThemeTweaks/Metrics",
+      "text": "Metrikaro"
+    },
+    "$:/language/ThemeTweaks/Metrics/BodyFontSize": {
+      "title": "$:/language/ThemeTweaks/Metrics/BodyFontSize",
+      "text": "Tipara grando por la tiddler-a korpo"
+    },
+    "$:/language/ThemeTweaks/Metrics/BodyLineHeight": {
+      "title": "$:/language/ThemeTweaks/Metrics/BodyLineHeight",
+      "text": "Linialteco por la tiddler-a korpo"
+    },
+    "$:/language/ThemeTweaks/Metrics/FontSize": {
+      "title": "$:/language/ThemeTweaks/Metrics/FontSize",
+      "text": "Tipara grando"
+    },
+    "$:/language/ThemeTweaks/Metrics/LineHeight": {
+      "title": "$:/language/ThemeTweaks/Metrics/LineHeight",
+      "text": "Linialteco"
+    },
+    "$:/language/ThemeTweaks/Metrics/SidebarBreakpoint": {
+      "title": "$:/language/ThemeTweaks/Metrics/SidebarBreakpoint",
+      "text": "Rompopunkto de la flanka breto"
+    },
+    "$:/language/ThemeTweaks/Metrics/SidebarBreakpoint/Hint": {
+      "title": "$:/language/ThemeTweaks/Metrics/SidebarBreakpoint/Hint",
+      "text": "la minimuma paĝlarĝo por kiu la tiddler-listo<br>kaj la flanka breto aperas flank-al-flanke"
+    },
+    "$:/language/ThemeTweaks/Metrics/SidebarWidth": {
+      "title": "$:/language/ThemeTweaks/Metrics/SidebarWidth",
+      "text": "Larĝo de la flanka breto"
+    },
+    "$:/language/ThemeTweaks/Metrics/SidebarWidth/Hint": {
+      "title": "$:/language/ThemeTweaks/Metrics/SidebarWidth/Hint",
+      "text": "la larĝo de la flanka breto en la fluida-fiksa aranĝo"
+    },
+    "$:/language/ThemeTweaks/Metrics/StoryLeft": {
+      "title": "$:/language/ThemeTweaks/Metrics/StoryLeft",
+      "text": "Maldekstra pozicio de la rakonto"
+    },
+    "$:/language/ThemeTweaks/Metrics/StoryLeft/Hint": {
+      "title": "$:/language/ThemeTweaks/Metrics/StoryLeft/Hint",
+      "text": "Distanco je kiu la maldekstra rando de la tiddler-listo<br>(la rakonta areo) estas de la maldekstra rando de la paĝo"
+    },
+    "$:/language/ThemeTweaks/Metrics/StoryRight": {
+      "title": "$:/language/ThemeTweaks/Metrics/StoryRight",
+      "text": "Dekstra flanko de la rakonto"
+    },
+    "$:/language/ThemeTweaks/Metrics/StoryRight/Hint": {
+      "title": "$:/language/ThemeTweaks/Metrics/StoryRight/Hint",
+      "text": "distanco de la maldekstra rando de la flanka panelo<br>ĝis la maldekstra rando de la paĝo"
+    },
+    "$:/language/ThemeTweaks/Metrics/StoryTop": {
+      "title": "$:/language/ThemeTweaks/Metrics/StoryTop",
+      "text": "Vertikala pozicio de la rakonto"
+    },
+    "$:/language/ThemeTweaks/Metrics/StoryTop/Hint": {
+      "title": "$:/language/ThemeTweaks/Metrics/StoryTop/Hint",
+      "text": "distanco de la supra rando de la<br>rakonto ĝis la supro de la paĝo"
+    },
+    "$:/language/ThemeTweaks/Metrics/StoryWidth": {
+      "title": "$:/language/ThemeTweaks/Metrics/StoryWidth",
+      "text": "Larĝo de la rakonto"
+    },
+    "$:/language/ThemeTweaks/Metrics/StoryWidth/Hint": {
+      "title": "$:/language/ThemeTweaks/Metrics/StoryWidth/Hint",
+      "text": "tuta larĝo de la rakonto"
+    },
+    "$:/language/ThemeTweaks/Metrics/TiddlerWidth": {
+      "title": "$:/language/ThemeTweaks/Metrics/TiddlerWidth",
+      "text": "Larĝo de la tiddler-oj"
+    },
+    "$:/language/ThemeTweaks/Metrics/TiddlerWidth/Hint": {
+      "title": "$:/language/ThemeTweaks/Metrics/TiddlerWidth/Hint",
+      "text": "larĝo de la tiddler-oj"
+    },
+    "$:/language/ThemeTweaks/Options": {
+      "title": "$:/language/ThemeTweaks/Options",
+      "text": "Opcioj"
+    },
+    "$:/language/ThemeTweaks/Options/CodeWrapping": {
+      "title": "$:/language/ThemeTweaks/Options/CodeWrapping",
+      "text": "Dividi longajn liniojn en kodblokoj"
+    },
+    "$:/language/ThemeTweaks/Options/SidebarLayout": {
+      "title": "$:/language/ThemeTweaks/Options/SidebarLayout",
+      "text": "Aranĝo de la flanka panelo"
+    },
+    "$:/language/ThemeTweaks/Options/SidebarLayout/Fixed-Fluid": {
+      "title": "$:/language/ThemeTweaks/Options/SidebarLayout/Fixed-Fluid",
+      "text": "Rakonto fiksa, panelo fluida"
+    },
+    "$:/language/ThemeTweaks/Options/SidebarLayout/Fluid-Fixed": {
+      "title": "$:/language/ThemeTweaks/Options/SidebarLayout/Fluid-Fixed",
+      "text": "Rakonto fluida, panelo fiksa"
+    },
+    "$:/language/ThemeTweaks/Options/StickyTitles": {
+      "title": "$:/language/ThemeTweaks/Options/StickyTitles",
+      "text": "Gluecaj titoloj"
+    },
+    "$:/language/ThemeTweaks/Options/StickyTitles/Hint": {
+      "title": "$:/language/ThemeTweaks/Options/StickyTitles/Hint",
+      "text": "Igas la titolbretojn de la tiddler-oj ĉiam videblaj kvazaŭ gluitaj ĉe la supro de la retumila fenestro."
+    },
+    "$:/language/ThemeTweaks/Settings": {
+      "title": "$:/language/ThemeTweaks/Settings",
+      "text": "Agordoj"
+    },
+    "$:/language/ThemeTweaks/Settings/BackgroundImage": {
+      "title": "$:/language/ThemeTweaks/Settings/BackgroundImage",
+      "text": "Fona bildo de la paĝo"
+    },
+    "$:/language/ThemeTweaks/Settings/BackgroundImageAttachment": {
+      "title": "$:/language/ThemeTweaks/Settings/BackgroundImageAttachment",
+      "text": "Aldonaĵo de fona bildo de la paĝo"
+    },
+    "$:/language/ThemeTweaks/Settings/BackgroundImageAttachment/Fixed": {
+      "title": "$:/language/ThemeTweaks/Settings/BackgroundImageAttachment/Fixed",
+      "text": "Fiksita rilate al la fenestro"
+    },
+    "$:/language/ThemeTweaks/Settings/BackgroundImageAttachment/Scroll": {
+      "title": "$:/language/ThemeTweaks/Settings/BackgroundImageAttachment/Scroll",
+      "text": "Ruli kun tiddler-oj"
+    },
+    "$:/language/ThemeTweaks/Settings/BackgroundImageSize": {
+      "title": "$:/language/ThemeTweaks/Settings/BackgroundImageSize",
+      "text": "Grando de la fona bildo"
+    },
+    "$:/language/ThemeTweaks/Settings/BackgroundImageSize/Auto": {
+      "title": "$:/language/ThemeTweaks/Settings/BackgroundImageSize/Auto",
+      "text": "Aŭtomata"
+    },
+    "$:/language/ThemeTweaks/Settings/BackgroundImageSize/Contain": {
+      "title": "$:/language/ThemeTweaks/Settings/BackgroundImageSize/Contain",
+      "text": "Enhavi"
+    },
+    "$:/language/ThemeTweaks/Settings/BackgroundImageSize/Cover": {
+      "title": "$:/language/ThemeTweaks/Settings/BackgroundImageSize/Cover",
+      "text": "Kovri"
+    },
+    "$:/language/ThemeTweaks/Settings/CodeFontFamily": {
+      "title": "$:/language/ThemeTweaks/Settings/CodeFontFamily",
+      "text": "Tipara familio por kodo"
+    },
+    "$:/language/ThemeTweaks/Settings/EditorFontFamily": {
+      "title": "$:/language/ThemeTweaks/Settings/EditorFontFamily",
+      "text": "Tipara familio por la redaktilo"
+    },
+    "$:/language/ThemeTweaks/Settings/FontFamily": {
+      "title": "$:/language/ThemeTweaks/Settings/FontFamily",
+      "text": "Tipara familio"
+    },
+    "$:/language/ThemeTweaks/ThemeTweaks": {
+      "title": "$:/language/ThemeTweaks/ThemeTweaks",
+      "text": "Temaj Agordoj"
+    },
+    "$:/language/ThemeTweaks/ThemeTweaks/Hint": {
+      "title": "$:/language/ThemeTweaks/ThemeTweaks/Hint",
+      "text": "Vi povas agordi kelkajn parametrojn de la temo ''Vanilla''."
+    },
+    "$:/language/TiddlerInfo/Advanced/Caption": {
+      "title": "$:/language/TiddlerInfo/Advanced/Caption",
+      "text": "Pliaj informoj"
+    },
+    "$:/language/TiddlerInfo/Advanced/PluginInfo/Empty/Hint": {
+      "title": "$:/language/TiddlerInfo/Advanced/PluginInfo/Empty/Hint",
+      "text": "neniu"
+    },
+    "$:/language/TiddlerInfo/Advanced/PluginInfo/Heading": {
+      "title": "$:/language/TiddlerInfo/Advanced/PluginInfo/Heading",
+      "text": "Kromaĵaj detaloj"
+    },
+    "$:/language/TiddlerInfo/Advanced/PluginInfo/Hint": {
+      "title": "$:/language/TiddlerInfo/Advanced/PluginInfo/Hint",
+      "text": "Ĉi tiu kromaĵo enhavas la jenajn ombrotiddler-ojn:"
+    },
+    "$:/language/TiddlerInfo/Advanced/ShadowInfo/Heading": {
+      "title": "$:/language/TiddlerInfo/Advanced/ShadowInfo/Heading",
+      "text": "Ombra stato"
+    },
+    "$:/language/TiddlerInfo/Advanced/ShadowInfo/NotShadow/Hint": {
+      "title": "$:/language/TiddlerInfo/Advanced/ShadowInfo/NotShadow/Hint",
+      "text": "La tiddler <$link to=<<infoTiddler>>><$text text=<<infoTiddler>>/></$link> ne estas ombrotiddler"
+    },
+    "$:/language/TiddlerInfo/Advanced/ShadowInfo/OverriddenShadow/Hint": {
+      "title": "$:/language/TiddlerInfo/Advanced/ShadowInfo/OverriddenShadow/Hint",
+      "text": "Superregita de normala tiddler"
+    },
+    "$:/language/TiddlerInfo/Advanced/ShadowInfo/Shadow/Hint": {
+      "title": "$:/language/TiddlerInfo/Advanced/ShadowInfo/Shadow/Hint",
+      "text": "La tiddler <$link to=<<infoTiddler>>><$text text=<<infoTiddler>>/></$link> estas ombrotiddler"
+    },
+    "$:/language/TiddlerInfo/Advanced/ShadowInfo/Shadow/Source": {
+      "title": "$:/language/TiddlerInfo/Advanced/ShadowInfo/Shadow/Source",
+      "text": "Ĝi estas difinita en la kromaĵo <$link to=<<pluginTiddler>>><$text text=<<pluginTiddler>>/></$link>"
+    },
+    "$:/language/TiddlerInfo/Fields/Caption": {
+      "title": "$:/language/TiddlerInfo/Fields/Caption",
+      "text": "Kampoj"
+    },
+    "$:/language/TiddlerInfo/List/Caption": {
+      "title": "$:/language/TiddlerInfo/List/Caption",
+      "text": "Listo"
+    },
+    "$:/language/TiddlerInfo/List/Empty": {
+      "title": "$:/language/TiddlerInfo/List/Empty",
+      "text": "Ĉi tiu tiddler ne havas liston"
+    },
+    "$:/language/TiddlerInfo/Listed/Caption": {
+      "title": "$:/language/TiddlerInfo/Listed/Caption",
+      "text": "Listigita"
+    },
+    "$:/language/TiddlerInfo/Listed/Empty": {
+      "title": "$:/language/TiddlerInfo/Listed/Empty",
+      "text": "Ĉi tiu tiddler ne estas listigita de iu alia"
+    },
+    "$:/language/TiddlerInfo/References/Caption": {
+      "title": "$:/language/TiddlerInfo/References/Caption",
+      "text": "Referencoj"
+    },
+    "$:/language/TiddlerInfo/References/Empty": {
+      "title": "$:/language/TiddlerInfo/References/Empty",
+      "text": "Neniu tiddler ligas al ĉi tiu"
+    },
+    "$:/language/TiddlerInfo/Tagging/Caption": {
+      "title": "$:/language/TiddlerInfo/Tagging/Caption",
+      "text": "Etikedoj"
+    },
+    "$:/language/TiddlerInfo/Tagging/Empty": {
+      "title": "$:/language/TiddlerInfo/Tagging/Empty",
+      "text": "Neniu tiddler estas etikedita per ĉi tiu"
+    },
+    "$:/language/TiddlerInfo/Tools/Caption": {
+      "title": "$:/language/TiddlerInfo/Tools/Caption",
+      "text": "Iloj"
+    },
+    "$:/language/Docs/Types/application/javascript": {
+      "title": "$:/language/Docs/Types/application/javascript",
+      "description": "JavaScript-kodo",
+      "name": "application/javascript",
+      "group": "Programisto"
+    },
+    "$:/language/Docs/Types/application/json": {
+      "title": "$:/language/Docs/Types/application/json",
+      "description": "JSON-informoj",
+      "name": "application/json",
+      "group": "Programisto"
+    },
+    "$:/language/Docs/Types/application/x-tiddler-dictionary": {
+      "title": "$:/language/Docs/Types/application/x-tiddler-dictionary",
+      "description": "Vortaro de informoj",
+      "name": "application/x-tiddler-dictionary",
+      "group": "Programisto"
+    },
+    "$:/language/Docs/Types/image/gif": {
+      "title": "$:/language/Docs/Types/image/gif",
+      "description": "GIF-bildo",
+      "name": "image/gif",
+      "group": "Bildo"
+    },
+    "$:/language/Docs/Types/image/jpeg": {
+      "title": "$:/language/Docs/Types/image/jpeg",
+      "description": "JPEG-bildo",
+      "name": "image/jpeg",
+      "group": "Bildo"
+    },
+    "$:/language/Docs/Types/image/png": {
+      "title": "$:/language/Docs/Types/image/png",
+      "description": "PNG-bildo",
+      "name": "image/png",
+      "group": "Bildo"
+    },
+    "$:/language/Docs/Types/image/svg+xml": {
+      "title": "$:/language/Docs/Types/image/svg+xml",
+      "description": "SVG-bildo (Scalable Vector Graphics)",
+      "name": "image/svg+xml",
+      "group": "Bildo"
+    },
+    "$:/language/Docs/Types/text/css": {
+      "title": "$:/language/Docs/Types/text/css",
+      "description": "Senmova stila folio",
+      "name": "text/css",
+      "group": "Programisto"
+    },
+    "$:/language/Docs/Types/text/html": {
+      "title": "$:/language/Docs/Types/text/html",
+      "description": "HTML-kodo",
+      "name": "text/html",
+      "group": "Teksto"
+    },
+    "$:/language/Docs/Types/text/plain": {
+      "title": "$:/language/Docs/Types/text/plain",
+      "description": "Simpla teksto",
+      "name": "text/plain",
+      "group": "Teksto"
+    },
+    "$:/language/Docs/Types/text/vnd.tiddlywiki": {
+      "title": "$:/language/Docs/Types/text/vnd.tiddlywiki",
+      "description": "TiddlyWiki 5",
+      "name": "text/vnd.tiddlywiki",
+      "group": "Teksto"
+    },
+    "$:/languages/eo/icon": {
+      "title": "$:/languages/eo/icon",
+      "type": "image/svg+xml",
+      "text": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"600\" height=\"400\"><path fill=\"#FFF\" d=\"m0,0h202v202H0\"/><path fill=\"#090\" d=\"m0,200H200V0H600V400H0m58-243 41-126 41,126-107-78h133\"/></svg>"
+    }
+  }
+}

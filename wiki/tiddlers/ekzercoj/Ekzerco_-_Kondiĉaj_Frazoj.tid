@@ -1,0 +1,10 @@
+title: Ekzerco - Kondiĉaj Frazoj
+tags: Ekzercoj B1
+angla-temo: kondicionaloj
+caption: Kondiĉaj frazoj
+
+Kompletigu la frazojn per la ĝusta formo de la verbo. Vidu [[Gramatiko - Kondiĉaj Frazoj]].
+
+<$ekzerco id="kond-01" speco="plenigi" demando="If it rains, I ___ (stay) at home." respondoj="will stay / 'll stay" traduko="Se pluvos, mi restos hejme." klarigo="Post if: prezenco (rains), ne will — kvankam Esperanto diras 'se pluvos'."/>
+<$ekzerco id="kond-02" speco="plenigi" demando="If I had a lot of money, I ___ (travel) the world." respondoj="would travel / 'd travel" traduko="Se mi havus multe da mono, mi vojaĝus tra la mondo."/>
+<$ekzerco id="kond-03" speco="plenigi" demando="If I had studied harder, I ___ (pass) the exam." respondoj="would have passed / 'd have passed" traduko="Se mi estus lerninta pli diligente, mi estus sukcesinta en la ekzameno."/>

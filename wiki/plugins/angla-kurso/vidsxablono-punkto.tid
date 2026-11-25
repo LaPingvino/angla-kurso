@@ -1,0 +1,9 @@
+title: $:/plugins/angla-kurso/ekzercoj/ViewTemplate/punkto
+tags: $:/tags/ViewTemplate
+list-before: $:/core/ui/ViewTemplate/body
+
+<$list filter="[all[current]has[angla-punkto]]" variable="ignore">
+<div class="ak-punktokapo">
+<<ak-insignoj>> el <$link to={{{ [all[current]tags[]tag[Gramatiko]] }}}><$transclude tiddler={{{ [all[current]tags[]tag[Gramatiko]] }}} field="caption"/></$link>
+</div>
+</$list>

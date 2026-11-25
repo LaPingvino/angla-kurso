@@ -1,0 +1,6 @@
+title: Gramatika Referenco
+tags: Enhavtabelo
+
+//La gramatika referenco nun estas la [[Gramatiko]].//
+
+<$transclude tiddler="Gramatiko" mode="block"/>

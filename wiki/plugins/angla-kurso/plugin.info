@@ -1,0 +1,9 @@
+{
+  "title": "$:/plugins/angla-kurso/ekzercoj",
+  "name": "Angla kurso",
+  "description": "Ekzercoj, gramatikaj ŝablonoj kaj stilo por la angla kurso",
+  "author": "Joop Kiefte",
+  "version": "0.1.0",
+  "core-version": ">=5.3.0",
+  "list": "readme"
+}

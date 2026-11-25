@@ -1,0 +1,13 @@
+title: Ekzerco - Substantivoj
+tags: Ekzercoj A1
+angla-temo: substantivoj
+caption: Multenombro de substantivoj
+
+Donu la multenombran formon. Vidu [[Gramatiko - Substantivoj]].
+
+<$ekzerco id="sub-01" speco="plenigi" demando="one cat, two ___" respondoj="cats" traduko="unu kato, du katoj"/>
+<$ekzerco id="sub-02" speco="plenigi" demando="one bus, two ___" respondoj="buses" traduko="unu buso, du busoj"/>
+<$ekzerco id="sub-03" speco="plenigi" demando="one man, two ___" respondoj="men" traduko="unu viro, du viroj"/>
+<$ekzerco id="sub-04" speco="plenigi" demando="one person, two ___" respondoj="people" traduko="unu homo, du homoj"/>
+<$ekzerco id="sub-05" speco="plenigi" demando="one city, two ___" respondoj="cities" traduko="unu urbo, du urboj"/>
+<$ekzerco id="sub-06" speco="plenigi" demando="one knife, two ___" respondoj="knives" traduko="unu tranĉilo, du tranĉiloj"/>

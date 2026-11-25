@@ -1,0 +1,17 @@
+{
+  "description": "angla.org: angla kurso por esperantistoj",
+  "plugins": [
+    "tiddlywiki/markdown",
+    "tiddlywiki/browser-storage",
+    "tiddlywiki/menubar"
+  ],
+  "themes": [
+    "tiddlywiki/vanilla",
+    "tiddlywiki/snowwhite"
+  ],
+  "build": {
+    "index": [
+      "--render", "$:/core/save/all", "index.html", "text/plain"
+    ]
+  }
+}

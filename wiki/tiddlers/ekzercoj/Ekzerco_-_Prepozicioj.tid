@@ -1,0 +1,11 @@
+title: Ekzerco - Prepozicioj
+tags: Ekzercoj A1
+angla-temo: prepozicioj
+caption: Prepozicioj de loko kaj direkto
+
+Elektu la ĝustan prepozicion. Vidu [[Gramatiko - Prepozicioj]].
+
+<$ekzerco id="prep-01" speco="elekto" demando="The cat is ___ the box." opcioj="in|on|at|to" gusta="0" traduko="La kato estas en la skatolo."/>
+<$ekzerco id="prep-02" speco="elekto" demando="The book is ___ the table." opcioj="in|on|at|to" gusta="1" traduko="La libro estas sur la tablo."/>
+<$ekzerco id="prep-03" speco="elekto" demando="I am ___ the bus stop." opcioj="in|on|at|to" gusta="2" traduko="Mi estas ĉe la bushaltejo."/>
+<$ekzerco id="prep-04" speco="elekto" demando="I am going ___ the shop." opcioj="in|on|at|to" gusta="3" traduko="Mi iras al la vendejo." klarigo="Direkto: to. La angla ne havas akuzativon de direkto (en la vendejon = into the shop)."/>

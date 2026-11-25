@@ -1,0 +1,17 @@
+title: Mia progreso
+tags: Enhavtabelo
+caption: Mia progreso
+
+Via progreso restas en ĉi tiu retumilo (ne en servilo). Solvitaj ekzercoj: <$count filter="[prefix[$:/state/angla-kurso/progreso/]rezulto[gusta]]"/> el <$count filter="[prefix[$:/state/angla-kurso/progreso/]]"/> provitaj.
+
+<table class="ak-tabelo">
+<tr><th>Ekzerco</th><th>Provoj</th><th>Ĝustaj</th><th>Laste</th></tr>
+<$list filter="[prefix[$:/state/angla-kurso/progreso/]]">
+<tr><td>{{!!angla-ekzerco}}</td><td>{{!!provoj}}</td><td>{{!!gustaj}}</td><td><$list filter="[all[current]rezulto[gusta]]" emptyMessage="✗">✓</$list></td></tr>
+</$list>
+</table>
+
+<$button>
+<$action-deletetiddler $filter="[prefix[$:/state/angla-kurso/progreso/]]"/>
+Forigi mian progreson
+</$button>

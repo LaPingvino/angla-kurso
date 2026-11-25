@@ -1,0 +1,11 @@
+title: Ekzerco - Pasiva Voĉo
+tags: Ekzercoj B1
+angla-temo: pasivo
+caption: El aktivo al pasivo
+
+Skribu la frazon en la pasivo. Vidu [[Gramatiko - Pasiva Voĉo]].
+
+<$ekzerco id="pas-01" speco="plenigi" demando="The cat eats the fish. → The fish ___ by the cat." respondoj="is eaten" traduko="La fiŝo estas manĝata de la kato."/>
+<$ekzerco id="pas-02" speco="plenigi" demando="Somebody broke the window yesterday. → The window ___ yesterday." respondoj="was broken" traduko="La fenestro estis rompita hieraŭ."/>
+<$ekzerco id="pas-03" speco="plenigi" demando="They will send the letter tomorrow. → The letter ___ tomorrow." respondoj="will be sent" traduko="La letero estos sendita morgaŭ."/>
+<$ekzerco id="pas-04" speco="ordigi" respondoj="The house was built in 1850." traduko="La domo estis konstruita en 1850."/>
