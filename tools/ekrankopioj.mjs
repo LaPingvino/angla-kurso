@@ -2,7 +2,8 @@
 // protocol. It answers activities of each kind on the stage, checks progress
 // survives a reload, reader mode for visitors and ?redakti for Joop, an old
 // permalink and the arrival from esperanto-kurso.net, and saves screenshots on
-// a phone and a desktop, in light and dark.
+// a phone and a desktop, in light and dark. Visitors leave a clean wiki (no
+// unsaved-changes prompt); a real edit under ?redakti still warns.
 //
 //   node tools/ekrankopioj.mjs <output-dir>
 // Needs chromium on PATH and wiki/output/index.html (npm run build).
@@ -109,6 +110,8 @@ const act = (js) =>
 const next = () => evaluate(`(() => { const cur = [...document.querySelectorAll('.ak-ero')].find(e => !e.hidden); cur.querySelector('.dock .btn.big').click(); return true; })()`);
 
 const results = [];
+// Leaving the page: what TiddlyWiki's beforeunload would say (nothing = no prompt).
+const leave = () => evaluate(`({ n: $tw.saverHandler.numChanges, prompt: window.onbeforeunload ? window.onbeforeunload({}) || "" : "" })`);
 const check = (name, ok) => results.push(`${ok ? "bone" : "MALBONE"}: ${name}`);
 
 try {
@@ -163,9 +166,15 @@ try {
     await shot("8-fino", false);
   }
 
+  // A visitor who answered and navigated leaves a clean wiki: no unsaved-changes prompt.
+  const l1 = await leave();
+  check(`legantoj: neniu averto pri nekonservitaj ŝanĝoj (${l1.n} ŝanĝoj)`, l1.n === 0 && !l1.prompt);
+
   // Progress survives a reload; home shows the next set.
   await setView(PHONE, false);
   await load(page);
+  const l2 = await leave();
+  check(`post reŝargo kun progreso: neniu averto (${l2.n} ŝanĝoj)`, l2.n === 0 && !l2.prompt);
   const kept = await evaluate(`$tw.wiki.filterTiddlers('[prefix[$:/state/angla-kurso/progreso/]solvita[jes]]').length`);
   check(`progreso post reŝargo (${kept} solvitaj)`, kept >= 3);
 
@@ -188,6 +197,12 @@ try {
   const tools = await evaluate(`!!document.querySelector('.tc-tiddler-controls') && getComputedStyle(document.querySelector('.tc-tiddler-controls')).display !== 'none'`);
   check("?redakti montras la redaktilojn", tools);
   await shot("10-redaktado");
+  // A real edit in edit mode still counts and warns before leaving.
+  await evaluate(`$tw.wiki.addTiddler({title: "Provo de redakto", text: "x"}); true`);
+  await sleep(300);
+  const l3 = await leave();
+  check("?redakti: vera redakto avertas antaŭ foriro", l3.n > 0 && !!l3.prompt);
+  await evaluate(`$tw.wiki.deleteTiddler("Provo de redakto"); $tw.saverHandler.numChanges = 0; $tw.saverHandler.updateDirtyStatus(); true`);
   await load(page + "?redakti=0");
 } finally {
   console.log(results.join("\n"));
