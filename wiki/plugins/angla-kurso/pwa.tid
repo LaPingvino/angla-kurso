@@ -1,0 +1,14 @@
+title: $:/plugins/angla-kurso/ekzercoj/pwa
+tags: $:/tags/RawMarkup
+
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#2A3F8F">
+<script>
+// angla.org as an app that works offline: the service worker (sw.js, built by
+// tools/pwa.mjs). Only where sw.js is published beside the wiki: not from a
+// file:// copy (under `npm run servi` there is no sw.js and nothing happens).
+if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
+  window.addEventListener("load", function () { navigator.serviceWorker.register("/sw.js").catch(function () {}); });
+}
+</script>

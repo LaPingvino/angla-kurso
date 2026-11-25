@@ -8,6 +8,7 @@ import { execFileSync } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
 import { ROOT } from "./gramatiko.mjs";
+import { FILES as PWA } from "./pwa.mjs";
 
 const site = path.join(ROOT, "..", "anglaorg-tiddlywiki");
 const git = (...a) => execFileSync("git", ["-C", site, ...a], { encoding: "utf8" }).trim();
@@ -17,10 +18,11 @@ if (git("status", "--porcelain")) throw new Error(`${site}: has uncommitted chan
 const before = git("branch", "--show-current");
 const branches = git("branch", "--list", branch);
 git("checkout", "-q", ...(branches ? [branch] : ["-b", branch]));
-for (const f of ["index.html", "_redirects"]) {
+const files = ["index.html", "_redirects", ...PWA];
+for (const f of files) {
   fs.copyFileSync(path.join(ROOT, "wiki", "output", f), path.join(site, f));
 }
-git("add", "index.html", "_redirects");
+git("add", ...files);
 if (!git("status", "--porcelain")) {
   console.log("publiki: nenio nova");
 } else {

@@ -5,7 +5,7 @@
   "scripts": {
     "konverti": "node tools/md2tid.mjs",
     "kontroli": "node tools/kontroli.mjs && node tools/test-ekzerco.mjs && node tools/kontrasto.mjs",
-    "build": "node tools/md2tid.mjs && tiddlywiki wiki --build index && node -e \"require('fs').copyFileSync('wiki/files/_redirects','wiki/output/_redirects')\" && node tools/permalinkoj.mjs",
+    "build": "node tools/md2tid.mjs && tiddlywiki wiki --build index && node -e \"require('fs').copyFileSync('wiki/files/_redirects','wiki/output/_redirects')\" && node tools/pwa.mjs && node tools/permalinkoj.mjs",
     "ekrankopioj": "node tools/ekrankopioj.mjs",
     "servi": "tiddlywiki wiki --listen port=8080",
     "publiki": "node tools/publiki.mjs"
