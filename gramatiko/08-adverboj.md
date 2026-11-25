@@ -1,0 +1,287 @@
+---
+titolo: Gramatiko - Adverboj
+slug: adverboj
+niveloj: A1-C1
+etikedoj: [Adjektivoj kaj Adverboj]
+---
+
+# Adverboj
+
+En Esperanto oni faras adverbon el preskaŭ ĉiu radiko per *-e*: *rapida* → *rapide*,
+*bona* → *bone*, *hejmo* → *hejme*. La angla havas similan sufikson, *-ly*: *quick* →
+*quickly*. Sed ĝi ne estas tiel regula:
+
+- iuj adverboj ne havas *-ly* (*fast*, *hard*, *well*);
+- iuj vortoj je *-ly* estas adjektivoj (*friendly*, *lonely*);
+- Esperanto uzas *-e* ankaŭ tie, kie la angla uzas adjektivon (*Estas varme* = *It's warm*;
+  *aspekti bele* = *look nice*).
+
+La loko de la adverbo en la frazo estas la alia granda diferenco: la angla ne permesas
+meti adverbon inter la verbon kaj ĝian objekton.
+
+## Formado per *-ly* {#ly nivelo=A2}
+
+La plej multaj adverboj de maniero venas de adjektivo + *-ly*:
+
+| Adjektivo | Adverbo | Esperanto |
+|-----------|---------|-----------|
+| *quick* | *quickly* | rapide |
+| *slow* | *slowly* | malrapide |
+| *careful* | *carefully* | zorge |
+| *quiet* | *quietly* | trankvile, mallaŭte |
+| *bad* | *badly* | malbone |
+| *happy* | *happily* | feliĉe |
+| *easy* | *easily* | facile |
+| *possible* | *possibly* | eble |
+| *terrible* | *terribly* | terure |
+| *basic* | *basically* | baze |
+| *true* | *truly* | vere |
+| *full* | *fully* | plene |
+
+Literumo: *-y* → *-ily* (*happy* → *happily*); *-le* → *-ly* (*possible* → *possibly*);
+*-ic* → *-ically* (*basic* → *basically*, escepto *publicly*); *-ll* → *-lly* (*full* →
+*fully*). Vidu [Literumaj reguloj](30-literumaj-reguloj.md).
+
+- *She speaks slowly and clearly.* — Ŝi parolas malrapide kaj klare.
+- *Drive carefully!* — Veturu zorge!
+- *He sings badly.* — Li kantas malbone.
+
+## Adjektivo aŭ adverbo? {#adjektivo-adverbo nivelo=A2 kontrasto}
+
+La adjektivo priskribas **substantivon**; la adverbo priskribas **verbon**, adjektivon,
+alian adverbon aŭ la tutan frazon:
+
+- *She is a careful driver.* — Ŝi estas zorga ŝoforo.
+- *She drives carefully.* — Ŝi veturas zorge.
+- *He is very quick.* — Li estas tre rapida.
+
+- ✗ *He speaks English very good.* → ✓ *He speaks English very well.* — Li parolas la anglan tre bone.
+- ✗ *Drive careful!* → ✓ *Drive carefully!* — Veturu zorge!
+- ✗ *She is extreme intelligent.* → ✓ *She is extremely intelligent.* — Ŝi estas ekstreme inteligenta.
+
+Sed **post verboj de stato kaj percepto** (*be*, *look*, *seem*, *sound*, *smell*, *taste*,
+*feel*, *become*, *get*) venas adjektivo, kie Esperanto ofte havas adverbon (vidu
+[Adjektivoj](07-adjektivoj.md#loko)):
+
+- ✗ *That sounds greatly.* → ✓ *That sounds great.* — Tio sonas bonege.
+- ✗ *It smells badly.* → ✓ *It smells bad.* — Ĝi malbone odoras.
+
+Kaj en frazoj sen subjekto, kie Esperanto uzas *-e* (*Estas varme*, *Estas bone*), la
+angla havas *it* + adjektivon:
+
+- ✗ *Is warmly today.* → ✓ *It's warm today.* — Estas varme hodiaŭ.
+- *It's good that you came.* — Estas bone, ke vi venis.
+
+Kelkaj verboj havas du sencojn: *He looked angry* (aspektis kolera) kontraŭ *He looked
+angrily at me* (rigardis min kolere). *The soup tastes good* kontraŭ *She tasted the
+soup carefully*.
+
+## Adverboj sen *-ly* {#sen-ly nivelo=A2 kontrasto}
+
+Kelkaj oftaj adverboj havas la saman formon kiel la adjektivo:
+
+| Vorto | Adjektivo | Adverbo |
+|-------|-----------|---------|
+| *fast* | *a fast car* (rapida aŭto) | *drive fast* (veturi rapide) |
+| *hard* | *a hard job* (malfacila laboro) | *work hard* (diligente labori) |
+| *late* | *a late train* (malfrua trajno) | *arrive late* (alveni malfrue) |
+| *early* | *an early start* (frua komenco) | *get up early* (ellitiĝi frue) |
+| *straight* | *a straight line* | *go straight on* (iri rekte antaŭen) |
+| *right*, *wrong* | *the right answer* | *guess right/wrong* |
+| *daily*, *weekly* | *a daily paper* | *published daily* |
+
+Kaj la plej grava neregula: ***good* → *well***.
+
+- *She is a good singer. She sings well.* — Ŝi estas bona kantisto. Ŝi bone kantas.
+
+*Well* estas ankaŭ adjektivo kun la senco *sana*: *I don't feel well* (mi ne fartas
+bone).
+
+Atentu: kelkaj vortoj je *-ly* havas **alian signifon**:
+
+| Sen *-ly* | Kun *-ly* |
+|-----------|-----------|
+| *hard* (diligente, forte) | *hardly* (apenaŭ) |
+| *late* (malfrue) | *lately* (lastatempe) |
+| *near* (proksime) | *nearly* (preskaŭ) |
+| *high* (alte) | *highly* (tre, multe: *highly recommended*) |
+| *free* (senpage) | *freely* (libere) |
+| *short* (subite: *stop short*) | *shortly* (baldaŭ) |
+
+- ✗ *He works hardly.* → ✓ *He works hard.* — Li laboras diligente.
+- *I can hardly hear you.* — Mi apenaŭ aŭdas vin.
+- *I've been very busy lately.* — Lastatempe mi estis tre okupata.
+- *We nearly missed the train.* — Ni preskaŭ maltrafis la trajnon.
+
+Kaj kelkaj vortoj je *-ly* estas adjektivoj, ne adverboj: *friendly*, *lovely*, *lonely*,
+*silly*, *ugly*, *likely*, *elderly*. Ili ne havas adverbon; oni diras *in a friendly
+way*:
+
+- ✗ *She smiled friendly.* → ✓ *She smiled in a friendly way.* — Ŝi amike ridetis.
+
+## La loko de la adverbo {#loko nivelo=A2 kontrasto}
+
+La plej grava regulo: **ne metu adverbon inter verbon kaj ĝian rektan objekton.**
+Esperanto, kun sia *-n*, permesas *Mi parolas bone la anglan*; la angla ne.
+
+- ✗ *I speak very well English.* → ✓ *I speak English very well.* — Mi parolas la anglan tre bone.
+- ✗ *She reads often books.* → ✓ *She often reads books.* — Ŝi ofte legas librojn.
+- ✗ *I like very much chocolate.* → ✓ *I like chocolate very much.* — Mi tre ŝatas ĉokoladon.
+
+La angla havas tri ĉefajn lokojn por adverboj:
+
+1. **Fine** de la frazo (post la objekto): plej ofte por maniero, loko kaj tempo.
+   La ordo tie estas kutime **maniero – loko – tempo**:
+   *She sang beautifully at the concert last night.*
+2. **Meze**, antaŭ la ĉefverbo (sed post *be* kaj post la unua helpverbo): por ofteco,
+   certeco kaj kelkaj aliaj (*always*, *often*, *never*, *probably*, *just*, *already*, *also*):
+   *She always sings.* *She is always happy.* *She has always lived here.*
+3. **Komence**: por ligo kaj emfazo (*However*, *Yesterday*, *Unfortunately*).
+
+- *He drove slowly through the town yesterday.* — Hieraŭ li veturis malrapide tra la urbo.
+- *I usually get up at seven.* — Mi kutime ellitiĝas je la sepa.
+- *She is usually late.* — Ŝi kutime malfruas.
+- *We have never been to Spain.* — Ni neniam estis en Hispanio.
+- *Tomorrow we're going to the beach.* — Morgaŭ ni iros al la plaĝo.
+
+- ✗ *I go always to school by bus.* → ✓ *I always go to school by bus.* — Mi ĉiam iras al la lernejo per buso.
+- ✗ *He never is late.* → ✓ *He is never late.* — Li neniam malfruas.
+
+## Adverboj de ofteco {#ofteco nivelo=A1}
+
+| Angla | Esperanto |
+|-------|-----------|
+| *always* | ĉiam |
+| *usually* | kutime |
+| *often* | ofte |
+| *sometimes* | iafoje, foje |
+| *occasionally* | okaze, de tempo al tempo |
+| *rarely*, *seldom* | malofte |
+| *hardly ever* | preskaŭ neniam |
+| *never* | neniam |
+| *ever* | iam (en demandoj) |
+
+Ili staras en la meza loko (antaŭ la ĉefverbo, post *be*). *Sometimes*, *usually* kaj
+*often* povas stari ankaŭ komence aŭ fine.
+
+- *I often go to the cinema.* — Mi ofte iras al la kinejo.
+- *Sometimes I walk to work.* — Foje mi piediras al la laboro.
+- *Do you ever eat meat?* — Ĉu vi iam manĝas viandon?
+- *We hardly ever watch TV.* — Ni preskaŭ neniam spektas televidon.
+
+Por precizaj oftecoj oni uzas esprimojn je la fino: *every day*, *once a week*, *twice
+a month*, *three times a year*, *every other day* (ĉiun duan tagon).
+
+- *I call my mother once a week.* — Mi telefonas al mia patrino unufoje semajne.
+
+## Grado: *very*, *too*, *enough*, *quite*, *rather* {#grado nivelo=A2 kontrasto}
+
+| Angla | Esperanto | Ekzemplo |
+|-------|-----------|----------|
+| *very* | tre | *very cold* |
+| *too* | tro | *too cold* |
+| *enough* | sufiĉe | *warm enough* (post!) |
+| *so* | tiel, tiom | *so cold* |
+| *quite* | sufiĉe, iom (BA); tre (UA) | *quite cold* |
+| *rather* | iom (ofte negative) | *rather cold* |
+| *pretty* | sufiĉe, tre (neformale) | *pretty good* |
+| *a bit*, *a little* | iom | *a bit cold* |
+| *extremely* | ekstreme | *extremely cold* |
+| *really* | vere, tre | *really cold* |
+
+***Too*** signifas *tro* (negativa), ne *tre*:
+
+- ✗ *Thank you, it's too beautiful!* → ✓ *Thank you, it's very beautiful!* — Dankon, ĝi estas tre bela!
+- *This coffee is too hot to drink.* — Ĉi tiu kafo estas tro varma por trinki.
+
+***Enough*** staras **post** adjektivo kaj adverbo, sed **antaŭ** substantivo:
+
+- ✗ *He is enough old.* → ✓ *He is old enough.* — Li estas sufiĉe aĝa.
+- *We don't have enough time.* — Ni ne havas sufiĉe da tempo.
+- *You didn't run fast enough.* — Vi ne kuris sufiĉe rapide.
+
+***So*** kaj ***such***: *so* antaŭ adjektivo sola, *such (a)* antaŭ adjektivo + substantivo:
+
+- *It was so cold!* — Estis tiel malvarme!
+- *It was such a cold day!* — Estis tiel malvarma tago!
+- ✗ *It was so a nice day.* → ✓ *It was such a nice day.* — Estis tiel bela tago.
+
+*Very* ne iras kun verboj; tie oni uzas *very much* (fine) aŭ *really* (meze):
+
+- ✗ *I very like it.* → ✓ *I like it very much.* / *I really like it.* — Mi tre ŝatas ĝin.
+
+***Quite*** estas danĝera: en brita angla *quite good* ofte signifas *sufiĉe bona, ne pli*;
+en usona angla *tre bona*. Kun ekstremaj adjektivoj ĝi signifas *tute*: *quite
+impossible*, *quite right*.
+
+## La komparo de adverboj {#komparo nivelo=B1}
+
+Adverboj je *-ly* komparas per *more* kaj *most*; la adverboj sen *-ly* per *-er*, *-est*:
+
+| Adverbo | Komparativo | Superlativo |
+|---------|-------------|-------------|
+| *carefully* | *more carefully* | *most carefully* |
+| *fast* | *faster* | *fastest* |
+| *hard* | *harder* | *hardest* |
+| *early* | *earlier* | *earliest* |
+| *well* | *better* | *best* |
+| *badly* | *worse* | *worst* |
+| *far* | *farther/further* | *farthest/furthest* |
+| *much* | *more* | *most* |
+| *little* | *less* | *least* |
+
+- *Could you speak more slowly, please?* — Ĉu vi povus paroli pli malrapide, mi petas?
+- *She runs faster than her brother.* — Ŝi kuras pli rapide ol ŝia frato.
+- *Who sings best?* — Kiu kantas plej bone?
+
+- ✗ *Speak slowlier.* → ✓ *Speak more slowly.* — Parolu pli malrapide.
+
+## Frazaj adverboj kaj ligaj adverboj {#frazaj nivelo=B2}
+
+Kelkaj adverboj komentas la tutan frazon, ofte komence kun komo:
+
+- vidpunkto: *Fortunately*, *Unfortunately*, *Luckily*, *Surprisingly*, *Obviously*,
+  *Apparently*, *Honestly*, *Personally*;
+- certeco (ofte meze): *probably*, *certainly*, *definitely*, *perhaps*, *maybe*;
+- ligo: *However*, *Therefore*, *Moreover*, *Nevertheless*, *Meanwhile*, *Otherwise*, *Still*.
+
+- *Unfortunately, the shop was closed.* — Bedaŭrinde la vendejo estis fermita.
+- *She'll probably come later.* — Ŝi verŝajne venos poste.
+- *It was expensive. However, it was worth it.* — Ĝi estis multekosta. Tamen ĝi valoris la prezon.
+- *Apparently, they got married.* — Ŝajne ili geedziĝis.
+
+Rimarku la lokon de *probably* kaj *definitely*: post *will*, sed antaŭ *won't*:
+*She'll probably come* / *She probably won't come*.
+
+***Hopefully*** en moderna angla signifas *espereble* (*Hopefully it won't rain*).
+Ĝi estas normala hodiaŭ, kvankam iuj malnovaj gramatikistoj protestis.
+
+***Actually*** ne signifas *aktuale*, sed *fakte*, *efektive*. Vidu ankaŭ la "falsajn
+amikojn" en [Vortfarado](29-vortfarado.md#falsaj-amikoj).
+
+- ✗ *Actually the prices are high.* (por *nuntempe*) → ✓ *Currently prices are high.* — Aktuale la prezoj estas altaj.
+- *Actually, I don't agree.* — Fakte, mi ne konsentas.
+
+## Adverboj de loko kaj direkto {#loko-direkto nivelo=A2 kontrasto}
+
+Esperanto montras direkton per *-n* ĉe adverboj: *hejmen*, *tien*, *supren*, *antaŭen*. La
+angla ofte uzas la saman vorton por loko kaj direkto, aŭ apartan vorton:
+
+| Loko | Direkto | Esperanto |
+|------|---------|-----------|
+| *here* | *here* | ĉi tie / ĉi tien |
+| *there* | *there* | tie / tien |
+| *at home* | *home* | hejme / hejmen |
+| *upstairs* | *upstairs* | supre / supren (en domo) |
+| *inside* | *inside*, *in* | interne / internen |
+| *abroad* | *abroad* | eksterlande / eksterlanden |
+
+- *Come here!* — Venu ĉi tien!
+- *I'm going home.* — Mi iras hejmen.
+- *She's at home.* — Ŝi estas hejme.
+- ✗ *I'm going to home.* → ✓ *I'm going home.* — Mi iras hejmen.
+- ✗ *I went to there.* → ✓ *I went there.* — Mi iris tien.
+
+La direkton de movo esprimas ofte **partikulo** post la verbo (*go up*, *come in*, *run
+away*, *fall down*): vidu [Frazverboj](21-frazverboj.md) kaj
+[Prepozicioj](27-prepozicioj.md#direkto).
