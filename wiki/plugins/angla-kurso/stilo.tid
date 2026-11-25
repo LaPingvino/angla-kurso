@@ -235,6 +235,9 @@ ul.examples .ok { color: var(--right-text); font-weight: 700; }
   @keyframes ak-stamp { from { transform: rotate(-8deg) scale(1.25); opacity: 0; } to { transform: rotate(-8deg) scale(1); opacity: 1; } }
 }
 
-/* No gap above the sticky header. */
+/* The page templates come wrapped in a <p>: its margin showed as a strip of
+   background above the header, and as the header's parent it kept the header
+   from sticking. Margin off, and the header's <p> out of the box tree. */
 html body.tc-body { margin: 0; }
-.tc-page-container, .tc-page-container-wrapper { padding-top: 0 !important; margin-top: 0 !important; }
+.tc-page-container-inner > p { margin: 0; }
+.tc-page-container-inner > p:has(> .sh) { display: contents; }

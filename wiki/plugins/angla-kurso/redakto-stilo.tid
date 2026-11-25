@@ -18,5 +18,12 @@ type: text/vnd.tiddlywiki
 <$list filter="[[$:/state/angla-kurso/redakto]text[jes]]" variable="ignore">
 .tc-tiddler-frame .tc-titlebar, .tc-tiddler-frame .tc-tags-wrapper { display: block; }
 .tc-tiddler-controls { float: right; }
+/* The sidebar beside the page, not above it, where there is room. */
+@media (min-width: 960px) {
+  .tc-page-container-inner { display: grid; grid-template-columns: minmax(0, 1fr) 340px; grid-auto-flow: row dense; align-items: start; align-content: start; }
+  .tc-page-container-inner > *, .tc-page-container-inner .sh { grid-column: 1 / -1; }
+  .tc-page-container-inner > .tc-story-river { grid-column: 1; }
+  .tc-page-container-inner > .tc-sidebar-scrollable { grid-column: 2; position: sticky !important; top: 70px; max-height: calc(100vh - 70px); overflow-y: auto; border-block-start: 0; border-inline-start: var(--border) solid var(--line); padding: var(--space-4) !important; }
+}
 body::after { content: "redaktado ŝaltita (Ctrl+Alt+E)"; position: fixed; right: .5em; bottom: .5em; padding: .2em .6em; font-size: .75em; background: var(--note-tint); color: var(--note-text); border: 1px solid var(--note-text); border-radius: .4em; z-index: 1000; }
 </$list>
