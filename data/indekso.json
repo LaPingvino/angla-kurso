@@ -21,6 +21,7 @@
     "sonsistemo/malfortaj-formoj",
     "sonsistemo/kunligado",
     "sonsistemo/intonacio",
+    "sonsistemo/kunfandigoj",
     "sonsistemo/lerni"
    ]
   },
@@ -794,6 +795,15 @@
    "nivelo": "B1",
    "kontrasto": true,
    "resumo": "La melodio de la frazo portas signifon."
+  },
+  {
+   "id": "sonsistemo/kunfandigoj",
+   "temo": "sonsistemo",
+   "tiddler": "Gramatiko - Sonsistemo - Kunfandiĝoj: kie regionoj diferencas",
+   "titolo": "Kunfandiĝoj: kie regionoj diferencas",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": "En iuj regionoj du sonoj, kiujn BA aŭ UA distingas, fariĝis unu sono."
   },
   {
    "id": "sonsistemo/lerni",

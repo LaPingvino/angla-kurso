@@ -19,7 +19,7 @@ kiun ankaŭ ĉiu bona angla vortaro uzas. Sono (fonemo) staras inter oblikvaj st
 
 Esperanto havas 5 vokalojn; la angla havas ĉirkaŭ 12 simplajn vokalojn kaj 8
 diftongojn. Ĉi tie estas la ĉefa laboro por esperantistoj: aŭdi kaj fari diferencojn,
-kiujn Esperanto ne konas (*ship* kaj *sheep*, *bad* kaj *bed*, *full* kaj *fool*). La
+kiujn Esperanto ne konas (*ship* kaj *sheep*, *cup* kaj *cap*, *wine* kaj *vine*). La
 konsonantoj estas multe pli facilaj: plej multaj ekzistas ankaŭ en Esperanto.
 
 Vidu ankaŭ [La alfabeto de Esperanto ĉe esperanto-kurso.net](https://esperanto-kurso.net/ekzerco/ekc-la-alfabeto-de-esperanto)
@@ -39,6 +39,8 @@ Ambaŭ estas same ĝustaj kaj same bone komprenataj en la tuta mondo. Elektu unu
 restu ĉe ĝi; miksi ne estas grava eraro, sed konsekvenca prononco sonas pli klare. Kie
 ili diferencas, ni donas ambaŭ: *car* BA /kɑː/, UA /kɑr/.
 
+<$prononcoj vorto="car" ipa="ba=kɑː; ua=kɑr; au=kaː; ie=kɑːɹ; sk=kar; in=kaːr; za=kɑː"/>
+
 La ĉefaj diferencoj (pli en [Brita kaj usona angla](33-brita-kaj-usona.md#prononco)):
 
 - UA prononcas ĉiun *r*; BA prononcas *r* nur antaŭ vokalo (*car* BA /kɑː/, UA /kɑr/).
@@ -55,7 +57,9 @@ La kvin esperantaj vokaloj *a, e, i, o, u* estas ĉiam samaj: ne longaj, ne mall
 1. **Ekzistas paroj de "streĉa" kaj "malstreĉa" vokalo**, kiuj por esperantista orelo
    sonas preskaŭ same: /iː/ kaj /ɪ/ (*sheep*, *ship*), /uː/ kaj /ʊ/ (*fool*, *full*).
    La diferenco estas ne nur la longo: la malstreĉa vokalo estas pli malfermita kaj
-   pli "mola". Tiuj paroj distingas vortojn, do ili gravas.
+   pli "mola". Tiuj paroj distingas vortojn, do ili gravas. La paro /iː/–/ɪ/ validas
+   en ĉiuj regionoj; /uː/–/ʊ/ ne: en Skotlando *full* kaj *fool* sonas same (vidu
+   [Kunfandiĝoj](#kunfandigoj)).
 2. **Ekzistas vokaloj, kiujn Esperanto tute ne havas**: /æ/ (*cat*), /ʌ/ (*cup*), /ɜː/
    (*bird*), /ə/ (*about*), /ɒ/ (*hot*, BA).
 3. **Neakcentitaj vokaloj malfortiĝas**, plej ofte al /ə/ (vidu
@@ -89,7 +93,9 @@ La plej gravaj por esperantistoj:
 - /æ/ kontraŭ /e/: *bad*, *bed*; *man*, *men*; *sat*, *set*. Se vi diras *e* en ambaŭ,
   oni ne scias, ĉu vi parolas pri unu viro aŭ pluraj.
 - /ʌ/ kontraŭ /æ/: *cup*, *cap*; *much*, *match*; *hut*, *hat*.
-- /ɪ/ kontraŭ /iː/: *live* /lɪv/ (vivi) kaj *leave* /liːv/ (foriri).
+- /ɪ/ kontraŭ /iː/: *live* /lɪv/ (vivi) kaj *leave* /liːv/ (foriri). Atentu: *live* kiel
+  adjektivo (*a live concert*, viva koncerto) sonas /laɪv/; vidu
+  [Unu literumo, pluraj prononcoj](02-literoj-kaj-sonoj.md#homografoj).
 
 - *I live here.* — Mi loĝas ĉi tie.
 - *I leave here.* — Mi foriras de ĉi tie.
@@ -119,7 +125,10 @@ similan sonon. Ne diru *[vork]* por *work*: tio sonas kiel *walk* /wɔːk/ (pied
 - *I walk every day.* — Mi piediras ĉiutage.
 
 **BA kaj UA ĉe *bath*, *ask*, *dance*:** en BA ĉi tiuj vortoj havas /ɑː/ (/bɑːθ/), en UA
-/æ/ (/bæθ/). Same *can't*: BA /kɑːnt/, UA /kænt/.
+/æ/ (/bæθ/). Same *can't*: BA /kɑːnt/, UA /kænt/. Ankaŭ en Britio mem ne ĉiuj diras
+/ɑː/: en norda Anglio *bath* havas la saman mallongan /a/ kiel *cat*.
+
+<$prononcoj vorto="bath" regionoj="ba ua na au ie sk in za" ipa="ba=bɑːθ; ua=bæθ; na=baθ; au=baːθ; ie=baːθ; sk=baθ; in=baːθ; za=bɑːθ"/>
 
 ## Diftongoj {#diftongoj nivelo=A1 kontrasto}
 
@@ -360,6 +369,58 @@ enuiĝinta, ne neŭtrala.
 
 - *Could you help me?* — Ĉu vi povus helpi min? (altiĝanta fine: ĝentila peto)
 - *Thank you.* — Dankon. (falanta: vera danko; plata: sonas devige)
+
+## Kunfandiĝoj: kie regionoj diferencas {#kunfandigoj nivelo=B1}
+
+En iuj regionoj du sonoj, kiujn BA aŭ UA distingas, fariĝis unu sono. La angla nomas tion
+*merger* (kunfandiĝo de sonoj): la parolantoj tie diras ambaŭ vortojn same kaj komprenas
+ilin el la kunteksto. Kunfandiĝo ne estas eraro: ĝi estas la norma prononco de milionoj da denaskuloj. Por vi
+ĝi signifas du aferojn: lernu la distingojn de via modelo (BA aŭ UA), sed ne maltrankviliĝu,
+se denaskulo ne faras ilin.
+
+La butonoj legas la vorton per la voĉoj de via aparato, po unu por ĉiu regiono. Kie via
+aparato ne havas voĉon de iu regiono, tio estas skribita sub la vico; la IFA ĉiam montras
+la tipan prononcon de tiu regiono.
+
+**cot kaj caught.** BA distingas /ɒ/ kaj /ɔː/. En granda parto de Usono, en Kanado kaj en
+Skotlando ambaŭ vortoj sonas same.
+
+<$prononcoj vorto="cot · caught" regionoj="ba ua ca sk au" ipa="ba=kɒt kɔːt; ua=kɑt kɑt (ofte); ca=kɑt kɑt; sk=kɔt kɔt; au=kɔt koːt"/>
+
+**Mary, marry, merry.** BA havas tri vokalojn: /ˈmeəri/, /ˈmæri/, /ˈmeri/. En plej
+multaj usonaj kaj kanadaj prononcoj ĉiuj tri sonas /ˈmɛri/.
+
+<$prononcoj vorto="Mary · marry · merry" regionoj="ba ua au ie sk" ipa="ba=ˈmeəri ˈmæri ˈmeri; ua=ˈmɛri ˈmɛri ˈmɛri; au=ˈmeːri ˈmæri ˈmeri; ie=ˈmeːri ˈmari ˈmɛri; sk=ˈmere ˈmare ˈmɛre"/>
+
+**full kaj fool.** En Skotlando /ʊ/ kaj /uː/ kunfandiĝas al /ʉ/: *full* kaj *fool*, *pull*
+kaj *pool* sonas same.
+
+<$prononcoj vorto="full · fool" regionoj="ba ua sk ie au" ipa="ba=fʊl fuːl; ua=fʊl ful; sk=fʉl fʉl; ie=fʊl fuːl; au=fʊl fʉːl"/>
+
+**pin kaj pen.** En la sudo de Usono /e/ antaŭ *n* aŭ *m* fariĝas /ɪ/: *pen* sonas kiel
+*pin*, *ten* kiel *tin*. Tial sudusonanoj ofte diras *ink pen* kaj *stick pin*.
+
+**horse kaj hoarse.** Iam du malsamaj vokaloj; nun samsonaj preskaŭ ĉie (BA /hɔːs/, UA
+/hɔrs/). La malnovan distingon tenas ankoraŭ multaj skotoj kaj irlandanoj.
+
+<$prononcoj vorto="horse · hoarse" regionoj="ba ua sk ie" ipa="ba=hɔːs hɔːs; ua=hɔrs hɔrs; sk=hɔrs hors; ie=hɔːrs hoːrs"/>
+
+**which kaj witch.** Plej multaj parolantoj diras ambaŭ /wɪtʃ/. En Skotlando, Irlando kaj
+partoj de Usono *wh* ankoraŭ estas aparta, senvoĉa sono /ʍ/ (kiel *ŭ* kun aerblovo).
+
+<$prononcoj vorto="which · witch" regionoj="ba ua sk ie" ipa="ba=wɪtʃ wɪtʃ; ua=wɪtʃ wɪtʃ; sk=ʍɪtʃ wɪtʃ; ie=ʍɪtʃ wɪtʃ"/>
+
+**cup kaj put.** En norda Anglio la vokalo /ʌ/ mankas: *cup* havas la saman /ʊ/ kiel
+*put*, kaj *putt* (golfa bato) kaj *put* sonas same.
+
+<$prononcoj vorto="cup · put" regionoj="ba ua na" ipa="ba=kʌp pʊt; ua=kʌp pʊt; na=kʊp pʊt"/>
+
+**bath kaj trap.** Ĉi tie inverse: en suda Anglio unu vokalo disiĝis en du (*cat* /æ/,
+*bath* /ɑː/), en UA kaj en norda Anglio ne. Vidu [Longaj vokaloj](#longaj-vokaloj).
+
+Tial la unua sonekzerco de ĉi tiu kurso uzas nur parojn, kiuj validas ĉie (*ship–sheep*,
+*think–sink*, *wine–vine*, *bag–back*). La parojn de ĉi tiu sekcio ekzercu poste, kun
+brita voĉo: <$link to="Ekzercoj - Sonoj laŭ regiono">Sonoj laŭ regiono</$link>.
 
 ## Kiel lerni la prononcon {#lerni nivelo=A0}
 

@@ -166,6 +166,18 @@ try {
     await shot("8-fino", false);
   }
 
+  // Regional pronunciations: every region keeps its row; without voices (headless
+  // Chromium has none unless started with --enable-speech-dispatcher) each row
+  // says "mankas" and the line under it says so, instead of another accent.
+  await setView(PHONE, false);
+  await open("Gramatiko - Sonsistemo - Kunfandiĝoj: kie regionoj diferencas");
+  const pr = await evaluate(`(() => { const f = [...document.querySelectorAll('.ak-prononcoj')]; const rows = f.flatMap(x => [...x.querySelectorAll('.ak-pr-regiono')]); return { n: f.length, rows: rows.length, silent: rows.filter(r => r.querySelector('button').disabled && r.textContent.includes('mankas')).length, note: f.every(x => !x.querySelector('.ak-pr-mankas').hidden), voices: speechSynthesis.getVoices().length }; })()`);
+  check(`prononcoj laŭ regiono: ${pr.n} vicoj, ${pr.rows} regionoj, ${pr.voices} voĉoj`, pr.n >= 6 && pr.rows >= 20 && (pr.voices > 0 || (pr.silent === pr.rows && pr.note)));
+  await shot("11-prononcoj");
+  await reopen("Ekzercoj - Sonoj laŭ regiono");
+  const r5 = await act(`tile('bad').click(); btn.click();`);
+  check("sonoj laŭ regiono: bad kun brita voĉo", r5.dock.includes("right") && r5.text.includes("Sudafriko"));
+
   // A visitor who answered and navigated leaves a clean wiki: no unsaved-changes prompt.
   const l1 = await leave();
   check(`legantoj: neniu averto pri nekonservitaj ŝanĝoj (${l1.n} ŝanĝoj)`, l1.n === 0 && !l1.prompt);

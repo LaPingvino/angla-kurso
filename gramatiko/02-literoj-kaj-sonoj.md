@@ -142,6 +142,11 @@ la vokalo estas aparta; en UA la *r* sonas.
 | *ire* | /aɪə/ | /aɪr/ | *fire, tired* |
 | *ure* | /ʊə/, /ɔː/ | /ʊr/ | *pure, sure* |
 
+<$prononcoj vorto="bird · car · here" regionoj="ba ua ie sk in au" ipa="ba=bɜːd kɑː hɪə; ua=bɝd kɑr hɪr; ie=bɜːɹd kɑːɹ hiːɹ; sk=bɪrd kar hir; in=bəːrd kaːr hɪər; au=bɜːd kaː hɪə"/>
+
+Irlandanoj, skotoj kaj multaj baratanoj prononcas la *r* kiel UA; aŭstralianoj,
+novzelandanoj kaj sudafrikanoj ne, kiel BA.
+
 Rimarku la grupojn *wor* (/wɜː/) kaj *war* (/wɔː/): post *w* la vokaloj sonas alie.
 Same *wa* ofte sonas /wɒ/ (BA): *want*, *watch*, *was*, *what*.
 
@@ -254,6 +259,9 @@ Iuj vortoj havas la saman literumon sed malsaman prononcon kaj signifon:
 - *I read every day.* — Mi legas ĉiutage. (*read* /riːd/)
 - *Please close the door.* — Bonvolu fermi la pordon. (/kləʊz/)
 - *We live close to the station.* — Ni loĝas proksime al la stacidomo. (/lɪv/, /kləʊs/)
+
+Ĉi tiujn vortojn ne lernu per maŝina voĉo: eĉ en frazo ĝi ofte elektas la malĝustan
+prononcon (*Yesterday I read a book* kun /riːd/). Fidu la IFA kaj la kuntekston.
 
 Kaj inverse: malsamaj literumoj, sama prononco (*homofonoj*). Ili ne ĝenas en parolo,
 sed gravas en skribo: *there / their / they're* /ðeə/; *to / too / two* /tuː/; *write

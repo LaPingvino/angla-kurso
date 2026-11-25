@@ -109,6 +109,23 @@ body:has(.ak-stage) .tc-tiddler-body { max-width: none; }
 .play .ico { width: 44px; height: 44px; stroke-width: 2; }
 .play.slow { width: 60px; height: 60px; border-radius: 18px; background: var(--surface); color: var(--accent-text); border: var(--tile-border) solid var(--accent-fill); }
 .play.slow span { font: 700 var(--text-sm)/1 var(--font-ui); }
+.ak-voco { text-align: center; font-size: var(--text-sm); margin: 0; }
+
+/* ── Regional pronunciations (<$prononcoj>) ───────────────────────── */
+.ak-prononcoj { margin: var(--space-4) 0; padding: var(--space-3) var(--space-4); background: var(--surface); color: var(--ink); border: var(--border) solid var(--line); border-radius: var(--radius-lg); }
+.ak-pr-kapo { display: flex; align-items: baseline; gap: var(--space-3); flex-wrap: wrap; margin-bottom: var(--space-2); }
+.ak-pr-vorto { font: 600 var(--text-xl)/var(--leading-tight) var(--font-read); color: var(--accent-text); }
+.ak-pr-titolo { font-size: var(--text-sm); }
+.ak-pr-listo { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr)); gap: var(--space-2); }
+.ak-pr-regiono { display: flex; align-items: center; gap: var(--space-2); min-height: var(--tap); }
+.ak-pr-ludi { flex: none; width: var(--tap); height: var(--tap); border-radius: var(--radius-md); border: 0; background: var(--accent-fill); color: var(--accent-on-fill); display: grid; place-items: center; cursor: pointer; }
+.ak-pr-ludi .ico { width: 22px; height: 22px; }
+.ak-pr-ludi[disabled] { background: var(--sunk); color: var(--ink-muted); cursor: default; }
+.ak-pr-nomo { font-weight: 600; }
+.ak-pr-regiono .ipa { color: var(--ink); }
+.ak-pr-stato { color: var(--ink-muted); font-size: var(--text-sm); }
+.ak-pr-mankas, .ak-pr-noto { margin: var(--space-2) 0 0; font-size: var(--text-sm); }
+.ak-pr-noto { color: var(--ink); }
 .answer-input { width: 100%; min-height: var(--tile-min); font: 400 var(--text-lg) var(--font-read); color: var(--ink); background: var(--surface); border: var(--tile-border) solid var(--edge); border-radius: var(--radius-md); padding: var(--space-2) var(--space-3); box-sizing: border-box; }
 .answer-input.ak-truo { width: 8.5em; min-height: 44px; display: inline-block; margin: 0 .2em; vertical-align: baseline; }
 .answer-input[data-s="right"] { border-color: var(--right-edge); background: var(--right-tint); color: var(--right-text); }

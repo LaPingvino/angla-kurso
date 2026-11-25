@@ -1,0 +1,13 @@
+title: Ekzercoj - Sonoj laŭ regiono
+tags: Ekzercoj B1
+angla-temo: sonsistemo
+caption: Sonoj laŭ regiono: cot aŭ caught?
+angla-priskribo: Paroj, kiujn BA distingas, sed kiuj en iuj regionoj sonas same. Ĉiu ero legas per brita (BA) voĉo; la klarigo diras, kie la paro kunfandiĝas.
+
+<$ekzercaro reen="Gramatiko - Sonsistemo - Kunfandiĝoj: kie regionoj diferencas">
+<$ekzerco id="rd-01" speco="auskulti" voco="ba" opcioj="bad|bed" ipa="bæd|bed" gusta="0" traduko="bad = malbona; bed = lito" klarigo="BA distingas /æ/ kaj /e/. En Nov-Zelando kaj Sudafriko /æ/ estas pli alta, do tie bad povas soni kiel brita bed."/>
+<$ekzerco id="rd-02" speco="auskulti" voco="ba" opcioj="full|fool" ipa="fʊl|fuːl" gusta="1" traduko="fool = malsaĝulo; full = plena" klarigo="BA kaj UA distingas /ʊ/ kaj /uː/. En Skotlando ambaŭ sonas /ʉ/: tie full kaj fool estas samsonaj."/>
+<$ekzerco id="rd-03" speco="auskulti" voco="ba" opcioj="cot|caught" ipa="kɒt|kɔːt" gusta="1" traduko="caught = kaptis, kaptita; cot = infanlito" klarigo="BA: /ɒ/ kontraŭ /ɔː/. En granda parto de Usono, en Kanado kaj en Skotlando ambaŭ vortoj sonas same."/>
+<$ekzerco id="rd-04" speco="auskulti" voco="ba" opcioj="pin|pen" ipa="pɪn|pen" gusta="1" traduko="pen = plumo; pin = pinglo" klarigo="BA kaj plejparto de UA distingas ilin. En la sudo de Usono /e/ antaŭ n aŭ m fariĝas /ɪ/: pen sonas kiel pin."/>
+<$ekzerco id="rd-05" speco="auskulti" voco="ba" opcioj="marry|merry|Mary" ipa="ˈmæri|ˈmeri|ˈmeəri" gusta="0" traduko="marry = edziĝi; merry = gaja; Mary = Maria" klarigo="BA havas tri malsamajn vokalojn. En plej multaj usonaj kaj kanadaj prononcoj ĉiuj tri sonas /ˈmɛri/."/>
+</$ekzercaro>

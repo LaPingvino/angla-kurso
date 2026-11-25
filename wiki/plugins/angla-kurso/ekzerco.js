@@ -18,6 +18,10 @@ Attributes of <$ekzerco>
   ipa         optional IPA per tile ("ʃɪp|ʃiːp"), shown on the tiles and in the verdict
   vortoj      ordigi: the tiles, separated by "|" (default: the answer's words)
   teksto      auskulti: the English read aloud (default: the right tile / answer)
+  voco        auskulti: region whose voice must read it (keys in vocoj.js). Set it
+              for contrasts that only some accents keep: without that voice the
+              item says so and stays silent. Unset: BA, else UA, else any English
+              voice, with a line naming the accent actually heard.
   traduko     Esperanto translation, shown in the verdict
   klarigo     one line of why, shown in the verdict
 
@@ -37,6 +41,7 @@ are ignored, and fill-in gaps may have alternatives (don't / do not).
   var ik = require("$:/plugins/angla-kurso/ekzercoj/ikonoj.js");
   var PREFIX = "$:/state/angla-kurso/progreso/";
 
+  var V = require("$:/plugins/angla-kurso/ekzercoj/vocoj.js");
   var R = require("$:/plugins/angla-kurso/ekzercoj/reguloj.js");
   var splitList = R.splitList, parseAnswers = R.parseAnswers, matches = R.matches, seededShuffle = R.seededShuffle;
 
@@ -62,6 +67,7 @@ are ignored, and fill-in gaps may have alternatives (don't / do not).
     this.ipa = String(this.getAttribute("ipa", "")).split("|").map(function (x) { return x.trim(); });
     this.vortoj = splitList(this.getAttribute("vortoj", ""), "|");
     this.teksto = this.getAttribute("teksto", "");
+    this.voco = this.getAttribute("voco", "");
     this.traduko = this.getAttribute("traduko", "");
     this.klarigo = this.getAttribute("klarigo", "");
   };
@@ -277,13 +283,27 @@ are ignored, and fill-in gaps may have alternatives (don't / do not).
     var text = this.teksto || (this.opcioj.length ? this.opcioj[this.gusta] : (this.respondoj[0] || [])[0] || "");
     var row = this.el("div", "listen");
     var win = this.document.defaultView;
+    var note = this.el("p", "ak-voco muted", null, "eo");
+    var strict = this.voco;
+    // The voice to use now, and the line saying which accent that is.
+    function pick() {
+      var want = strict || "ba";
+      var v = V.voco(win, want);
+      var r = V.regiono(want);
+      if (v || !V.nombro(win)) return { v: v, msg: "" };
+      if (strict) return { v: null, msg: "Ĉi tiu ekzerco bezonas voĉon de " + r.nomo + ", kaj via aparato ne havas ĝin. Rigardu la IFA sur la kaheloj." };
+      var alt = V.voco(win, "ua") ? "ua" : null;
+      v = alt ? V.voco(win, alt) : null;
+      if (!v) V.regionoj.some(function (x) { v = V.voco(win, x.key); alt = x.key; return !!v; });
+      return { v: v, msg: v ? "Vi aŭdas " + V.regiono(alt).nomo + ": via aparato ne havas voĉon por " + r.nomo + "." : "" };
+    }
+    function shownote() { var p = pick(); note.textContent = p.msg; note.hidden = !p.msg; }
     function speak(rate) {
-      if (!win || !win.speechSynthesis) { row.appendChild(self.el("p", "muted", "Via retumilo ne povas legi laŭte.")); return; }
-      var u = new win.SpeechSynthesisUtterance(text);
-      u.lang = "en-GB";
-      u.rate = rate;
-      win.speechSynthesis.cancel();
-      win.speechSynthesis.speak(u);
+      if (!V.ebla(win)) { note.textContent = "Via retumilo ne povas legi laŭte."; note.hidden = false; return; }
+      var p = pick();
+      shownote();
+      if (!p.v && strict && V.nombro(win)) return;
+      V.paroli(win, text, p.v, rate, "en-GB");
     }
     var play = this.html("button", "play", ik.svg("sound"));
     play.type = "button";
@@ -297,6 +317,9 @@ are ignored, and fill-in gaps may have alternatives (don't / do not).
     row.appendChild(play);
     row.appendChild(slow);
     body.appendChild(row);
+    body.appendChild(note);
+    shownote();
+    this.unsub = V.ebla(win) ? V.sciigi(win, shownote) : null;
     if (this.demando) body.appendChild(this.el("p", "prompt-text", this.demando, "en"));
     if (this.opcioj.length) {
       this.tileGrid(body, this.opcioj, this.ipa[0] ? this.ipa : null);
@@ -366,6 +389,11 @@ are ignored, and fill-in gaps may have alternatives (don't / do not).
     }
     if (this.speco === "auskulti") return { text: this.listenText };
     return { text: (this.respondoj[0] || [])[0] || "" };
+  };
+
+  EkzercoWidget.prototype.removeChildDomNodes = function () {
+    if (this.unsub) { this.unsub(); this.unsub = null; }
+    Widget.prototype.removeChildDomNodes.call(this);
   };
 
   EkzercoWidget.prototype.refresh = function () {

@@ -69,6 +69,14 @@ La plej aŭdeblaj diferencoj (pli pri la sonoj en [La sonoj de la angla](01-sons
 | *t* inter vokaloj | /t/ | [ɾ] (rapida *d*) | *better, city, water* |
 | *u* post *t, d, n* | /juː/ | /u/ | *Tuesday* BA /ˈtjuːzdeɪ/, UA /ˈtuzdeɪ/; *new* BA /njuː/, UA /nu/ |
 
+Aŭskultu la samajn vortojn ankaŭ en aliaj regionoj:
+
+<$prononcoj vorto="water" regionoj="ba ua au ie sk in za" ipa="ba=ˈwɔːtə; ua=ˈwɑɾɚ; au=ˈwoːɾə; ie=ˈwɑːtəɹ; sk=ˈwʌtər; in=ˈʋɔːʈər; za=ˈwɔːtə"/>
+
+<$prononcoj vorto="hot" regionoj="ba ua ca au ie sk" ipa="ba=hɒt; ua=hɑt; ca=hɑt; au=hɔt; ie=hɑt; sk=hɔt"/>
+
+<$prononcoj vorto="go" regionoj="ba ua au ie sk in za" ipa="ba=ɡəʊ; ua=ɡoʊ; au=ɡəʉ; ie=ɡoː; sk=ɡo; in=ɡoː; za=ɡœː"/>
+
 Kelkaj vortoj havas tute alian prononcon:
 
 | Vorto | BA | UA |
@@ -82,6 +90,8 @@ Kelkaj vortoj havas tute alian prononcon:
 | *leisure* | /ˈleʒə/ | /ˈliʒɚ/ |
 | *route* | /ruːt/ | /rut/ aŭ /raʊt/ |
 | *Z* (litero) | /zed/ | /zi/ |
+
+<$prononcoj vorto="tomato" regionoj="ba ua au ie in" ipa="ba=təˈmɑːtəʊ; ua=təˈmeɪtoʊ; au=təˈmɑːtəʉ; ie=təˈmɑːtoː; in=ʈəˈmaːʈoː"/>
 
 **Akcento:** kelkaj francdevenaj vortoj havas la akcenton malsame: BA *ˈballet*, UA
 *balˈlet*; BA *ˈgarage*, UA *gaˈrage*; BA *adˈdress*, UA *ˈaddress* (substantivo, ofte).
@@ -210,6 +220,13 @@ Krom BA kaj UA vi renkontos multajn aliajn variantojn:
 - **Irlanda kaj skota angla:** propraj prononcoj (ofte kun *r*), vortoj kaj esprimoj.
 - **Barata, niĝeria, singapura angla** kaj aliaj: propraj normoj, uzataj de centoj da
   milionoj da homoj, kun propraj vortoj kaj prononcoj.
+
+Unu frazo en ĉiuj regionoj, por kiuj via aparato havas voĉon:
+
+<$prononcoj vorto="I can't find my car keys." regionoj="ba ua ca au nz ie sk na in za" ipa="ba=aɪ kɑːnt faɪnd maɪ kɑː kiːz; ua=aɪ kænt faɪnd maɪ kɑr kiz; au=ɑe kaːnt fɑend mɑe kaː kiːz; ie=aɪ kaːnt faɪnd maɪ kɑːɹ kiːz; sk=aɪ kant fəind maɪ kar kiz; in=aɪ kaːnʈ faɪnɖ maɪ kaːr kiːz; ca=aɪ kænt faɪnd maɪ kɑr kiz; nz=ɑe kɐːnt fɑend mɑe kɐː kiːz; na=aɪ kant faɪnd maɪ kɑː kiːz; za=aɪ kɑːnt faɪnd maɪ kɑː kiːz"/>
+
+Kiel sonas la vokaloj, kiujn iuj regionoj kunfandas, vidu en
+[Kunfandiĝoj: kie regionoj diferencas](01-sonsistemo.md#kunfandigoj).
 
 Plej multaj anglalingvanoj en la mondo ne estas denaskuloj. En internaciaj situacioj la
 celo estas klara, komprenebla angla, ne iu "perfekta" nacia varianto. Ĉi tio estas
