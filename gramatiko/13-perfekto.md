@@ -175,8 +175,8 @@ momenton: *since I moved here*, *since we met*.
 - *She has just left.* — Ŝi ĵus foriris.
 - *I still haven't finished the book.* — Mi ankoraŭ ne finis la libron.
 
-Esperanto uzas *jam* en ĉiuj ĉi kazoj, sed la angla distingas: en jesaj frazoj
-*already*, en demandoj kaj neaj frazoj *yet*.
+Esperanto uzas *jam* en jesaj frazoj kaj demandoj, kaj *ankoraŭ ne* en neaj; la angla
+distingas alie: en jesaj frazoj *already*, en demandoj kaj neaj frazoj *yet*.
 
 - *Have you eaten yet?* — Ĉu vi jam manĝis? (ordinara demando)
 - *Have you already eaten?* — Ĉu vi jam manĝis?! (surprizo: tiel frue?)

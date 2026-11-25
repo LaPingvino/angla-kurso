@@ -61,10 +61,11 @@ subjunktivo ofte estas ĝusta. Sed atentu: ĉi tiu strukturo estas formala, prec
 brita angla, kaj multaj Esperantaj *ke ... -u* frazoj tradukiĝas alie (vidu
 [la sekvan punkton](#alternativoj)).
 
-- ✗ *I suggest that he sees a doctor.* → ✓ *I suggest that he see a doctor.* — Mi proponas, ke li vizitu kuraciston.
+- *I suggest that he see a doctor.* — Mi proponas, ke li vizitu kuraciston.
 
-(La formo kun *sees* estas ofta en neformala brita angla; vidu sube. Sed ĝi povas
-esti miskomprenata kiel konstato, ke li vizitas kuraciston.)
+(En brita angla oni ofte diras ankaŭ *I suggest that he sees a doctor* aŭ *that he
+should see a doctor*; vidu sube. La formo kun *sees* estas ĝusta, sed ĝi povas esti
+miskomprenata kiel konstato, ke li vizitas kuraciston.)
 
 ## Brita *should* kaj aliaj alternativoj {#alternativoj nivelo=B2 kontrasto}
 

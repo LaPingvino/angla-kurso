@@ -265,7 +265,7 @@ rimedo kaj trafikilo (sen artikolo):
 
 - *She opened the door with a key.* — Ŝi malfermis la pordon per ŝlosilo.
 - *We went by train.* — Ni veturis per trajno.
-- ✗ *I pay with card.* → ✓ *I'll pay by card.* — Mi pagos per karto.
+- ✗ *I'll pay with card.* → ✓ *I'll pay by card.* / *I'll pay with a card.* — Mi pagos per karto.
 - ✗ *We came with the bus.* → ✓ *We came by bus.* — Ni venis per buso.
 
 Esperanto *pro* = *because of* (kaŭzo), ne *for*:

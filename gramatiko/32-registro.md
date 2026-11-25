@@ -246,5 +246,6 @@ Esperanto havas similan diskuton (*-in-*, *ŝi/li*, *ri*), sed la angla tradicie
 havas gramatikan sekson ĉe substantivoj, do la plej multaj profesiaj vortoj (*teacher*,
 *doctor*, *student*, *writer*) jam estas neŭtralaj.
 
-- ✗ *Every student must bring his book.* (malnova) → ✓ *Every student must bring their book.* — Ĉiu studento devas kunporti sian libron.
+- *Every student must bring their book.* — Ĉiu studento devas kunporti sian libron. (Hodiaŭ la normala formo.)
+- *Every student must bring his or her book.* — Same; pli formala kaj iom peza. *His* sola sonas malnove.
 - *My teacher is a woman.* — Mia instruisto estas virino. (ne necesas *instruistino*-formo: *teacher* jam estas neŭtrala)

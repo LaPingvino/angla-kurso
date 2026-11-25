@@ -231,7 +231,9 @@ En la lasta ekzemplo Esperanto uzas *estos*, ĉar ĝi konservas la tempon de la
 originala penso. La angla movas la tempon reen: *will* → *would*. Same funkcias la
 nerekta parolo; vidu [Nerekta parolo](26-nerekta-parolo.md).
 
-- ✗ *She said she will come.* → ✓ *She said she would come.* — Ŝi diris, ke ŝi venos.
+- *She said she would come.* — Ŝi diris, ke ŝi venos.
+
+(*She said she will come* ankaŭ eblas, se ŝia veno ankoraŭ estas en la futuro; vidu tie.)
 - *He was about to leave when I arrived.* — Li estis tuj foriranta, kiam mi alvenis.
 
 ## La pasinteco por nereala nuno {#nereala nivelo=B1 kontrasto}
