@@ -1,0 +1,12 @@
+title: Ekzercoj - Kondiĉaj Frazoj
+tags: Ekzercoj B1
+angla-temo: kondicionaloj
+caption: Kondiĉaj frazoj
+
+Vidu [[Gramatiko - Kondiĉaj Frazoj]].
+
+<$ekzerco id="ko-01" speco="plenigi" demando="If you ___ (heat) ice, it melts." respondoj="heat" traduko="Se oni varmigas glacion, ĝi degelas."/>
+<$ekzerco id="ko-02" speco="plenigi" demando="If she ___ (call), I'll tell you." respondoj="calls" traduko="Se ŝi telefonos, mi diros al vi." klarigo="Post if: prezenco, ne will."/>
+<$ekzerco id="ko-03" speco="plenigi" demando="If I ___ (be) you, I would wait." respondoj="were / was" traduko="Se mi estus vi, mi atendus."/>
+<$ekzerco id="ko-04" speco="plenigi" demando="If we had left earlier, we ___ (not / miss) the train." respondoj="wouldn't have missed / would not have missed" traduko="Se ni estus foririntaj pli frue, ni ne estus maltrafintaj la trajnon."/>
+<$ekzerco id="ko-05" speco="elekto" demando="I wish I ___ more time." opcioj="have|had|would have" gusta="1" traduko="Mi dezirus havi pli da tempo."/>

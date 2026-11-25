@@ -1,0 +1,12 @@
+title: Ekzercoj - Prezenco
+tags: Ekzercoj A1
+angla-temo: prezenco
+caption: La prezenco: I work kaj I am working
+
+Vidu [[Gramatiko - Verboj - Prezenco]].
+
+<$ekzerco id="pz-01" speco="plenigi" demando="My sister ___ (live) in Dublin." respondoj="lives" traduko="Mia fratino loĝas en Dublino." klarigo="he/she/it: -s."/>
+<$ekzerco id="pz-02" speco="plenigi" demando="___ your father speak Spanish?" respondoj="Does" traduko="Ĉu via patro parolas la hispanan?"/>
+<$ekzerco id="pz-03" speco="plenigi" demando="Be quiet, the baby ___ (sleep)." respondoj="is sleeping / 's sleeping" traduko="Silentu, la bebo dormas." klarigo="Ĝuste nun: be + -ing."/>
+<$ekzerco id="pz-04" speco="elekto" demando="I ___ the answer now." opcioj="know|am knowing" gusta="0" traduko="Mi nun scias la respondon." klarigo="Know estas verbo de stato: ne en la -ing-formo."/>
+<$ekzerco id="pz-05" speco="ordigi" respondoj="Where does your brother work?" traduko="Kie laboras via frato?"/>

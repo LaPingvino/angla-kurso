@@ -1,0 +1,5 @@
+title: $:/plugins/angla-kurso/ekzercoj/redakto-klavo
+tags: $:/tags/KeyboardShortcut
+key: ((angla-redakto))
+
+<$action-setfield $tiddler="$:/state/angla-kurso/redakto" text={{{ [{$:/state/angla-kurso/redakto}match[jes]then[ne]else[jes]] }}}/>

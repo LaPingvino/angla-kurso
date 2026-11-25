@@ -18,9 +18,8 @@ const PAGES = [
   ["content/_index.md", "Bonvenon al angla.org (2019)", "Blogo", "/"],
   ["content/blogo/bonvenon.md", "Blogo - Bonvenon", "Blogo", "/blogo/bonvenon/"],
   ["content/blogo/kiel-lerni-lingvon.md", "Blogo - Kiel Lerni Lingvon", "Blogo", "/blogo/kiel-lerni-lingvon/"],
-  ["content/blogo/forumo.md", "Blogo - Forumo", "Blogo", "/blogo/forumo/"],
   ["content/kurso/saluti.md", "Saluti", "Kursoj", "/kurso/saluti/"],
-  ["content/kurso/alfabeto-kaj-prononco.md", "Alfabeto kaj Prononco", "[[Lerni la alfabeton]]", "/kurso/alfabeto-kaj-prononco/"],
+  ["content/kurso/alfabeto-kaj-prononco.md", "Alfabeto kaj Prononco", "Kursoj", "/kurso/alfabeto-kaj-prononco/"],
 ];
 
 function convert(body) {
@@ -51,7 +50,8 @@ for (const [file, title, tags, url] of PAGES) {
   if (url !== "/") redirects.push(`${url} /#${encodeURIComponent(title)} 301`);
 }
 // Section pages and feeds of the Hugo site.
-redirects.push("/blogo/ /#Blogo 301", "/kurso/ /#Kursoj 301", "/kontribui/ /#Pri%20Angla.org 301", "/etikedoj/* / 301");
+// The forum post announced forum.angla.org, which no longer exists: left out.
+redirects.push("/blogo/forumo/ /#Blogo 301", "/blogo/ /#Blogo 301", "/kurso/ /#Kursoj 301", "/kontribui/ /#Pri%20Angla.org 301", "/etikedoj/* / 301");
 const files = path.join(ROOT, "wiki", "files");
 fs.mkdirSync(files, { recursive: true });
 fs.writeFileSync(

@@ -1,0 +1,18 @@
+title: $:/plugins/angla-kurso/ekzercoj/redakto-stilo
+tags: $:/tags/Stylesheet
+type: text/vnd.tiddlywiki
+
+\rules only filteredtranscludeinline transcludeinline macrodef macrocallinline html
+<$list filter="[[$:/state/angla-kurso/redakto]!text[jes]]" variable="ignore">
+/* Reader mode: a visitor sees the site, not TiddlyWiki's editing tools.
+   Ctrl+Alt+E, or ?redakti in the URL, turns the tools on (and ?redakti=0 off);
+   the choice is remembered in this browser. */
+.tc-tiddler-controls,
+.tc-page-controls,
+.tc-sidebar-tabs-main,
+.tc-tiddler-frame .tc-tags-wrapper .tc-tag-label + .tc-drop-down,
+.tc-dirty-indicator { display: none !important; }
+</$list>
+<$list filter="[[$:/state/angla-kurso/redakto]text[jes]]" variable="ignore">
+body::after { content: "redaktado ŝaltita (Ctrl+Alt+E)"; position: fixed; right: .5em; bottom: .5em; padding: .2em .6em; font-size: .75em; background: #fff3c4; color: #3d2c00; border: 1px solid #c9a227; border-radius: .4em; z-index: 1000; }
+</$list>

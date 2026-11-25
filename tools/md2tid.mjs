@@ -126,6 +126,18 @@ export function build() {
       );
     }
   }
+  // Old angla.org titles whose pages were dropped (wiki/aliasoj.json): each
+  // shows its replacement, so old #Title links keep working.
+  const aliases = JSON.parse(fs.readFileSync(path.join(ROOT, "wiki", "aliasoj.json"), "utf8"));
+  for (const [alias, target] of Object.entries(aliases)) {
+    fs.writeFileSync(
+      path.join(OUT, safeName(alias) + ".tid"),
+      tid(
+        { title: alias, "angla-alias-de": target, type: "text/vnd.tiddlywiki" },
+        `//Ĉi tiu paĝo nun estas [[${target}]].//\n\n<$transclude tiddler="${target}" mode="block"/>`,
+      ),
+    );
+  }
   // The front index: the old angla.org "Gramatiko" tiddler, now generated.
   fs.writeFileSync(
     path.join(OUT, "Gramatiko.tid"),

@@ -1,0 +1,12 @@
+title: Ekzercoj - Pronomoj
+tags: Ekzercoj A1
+angla-temo: pronomoj
+caption: Pronomoj
+
+Vidu [[Gramatiko - Pronomoj]].
+
+<$ekzerco id="pr-01" speco="elekto" demando="Can you help ___? (ni)" opcioj="we|us|our" gusta="1" traduko="Ĉu vi povas helpi nin?" klarigo="Post verbo aŭ prepozicio: la objekta formo us."/>
+<$ekzerco id="pr-02" speco="elekto" demando="Is this bag ___? (via)" opcioj="your|yours|you" gusta="1" traduko="Ĉu ĉi tiu sako estas via?" klarigo="Sen sekva substantivo: yours."/>
+<$ekzerco id="pr-03" speco="elekto" demando="Tom took ___ umbrella. (sian)" opcioj="his|its|her" gusta="0" traduko="Tom prenis sian ombrelon." klarigo="La angla ne havas si-n: Tom → his."/>
+<$ekzerco id="pr-04" speco="plenigi" demando="___ is raining again." respondoj="It" traduko="Denove pluvas." klarigo="La angla frazo bezonas subjekton: it."/>
+<$ekzerco id="pr-05" speco="plenigi" demando="Anna and Ben looked at ___ ___. (unu la alian)" respondoj="each | other" traduko="Anna kaj Ben rigardis unu la alian."/>

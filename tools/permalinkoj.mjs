@@ -19,10 +19,13 @@ const skip = new Set(["tiddlers.zip", "Export tiddlers as Zip file"]);
 const missing = old.map((t) => t.title).filter((t) => !t.startsWith("$:/") && !skip.has(t) && !built.has(t));
 
 const topics = allTopics();
-const expected = topics.reduce((n, t) => n + 1 + t.points.length + t.aliases.length, 1);
+const aliases = JSON.parse(fs.readFileSync(path.join(ROOT, "wiki", "aliasoj.json"), "utf8"));
+const expected = topics.reduce((n, t) => n + 1 + t.points.length + t.aliases.length, 1) + Object.keys(aliases).length;
+const badTargets = Object.entries(aliases).filter(([, to]) => !built.has(to));
+for (const [from, to] of badTargets) console.log(`  alias ${from} → ${to}: celo mankas`);
 const generated = fs.readdirSync(path.join(ROOT, "wiki", "tiddlers", "generated")).length;
 
 console.log(`permalinkoj: ${old.length} malnovaj tiddler-oj, ${missing.length} mankas`);
 for (const t of missing) console.log("  mankas:", t);
 console.log(`generitaj dosieroj: ${generated}, atenditaj ${expected}`);
-if (missing.length || generated !== expected) process.exit(1);
+if (missing.length || badTargets.length || generated !== expected) process.exit(1);

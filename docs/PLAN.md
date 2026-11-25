@@ -29,16 +29,11 @@ Status: November 2026. Local repository only; nothing pushed or deployed.
 | Other | `tiddlers.zip` (an export of the same wiki, 4 MB), Telegram icon | |
 
 **Authorship.** The site texts (`Pri Angla.org`, `What is this website?`,
-`Disvolvoplanoj`) are Joop's. The bulk of the grammar, exercise, vocabulary
-and expression tiddlers were added on one day (2025-09-13, 20 saves) with
-round-number timestamps and no modifier field; whether they are Joop's own
-writing or generated is **a question for Joop**. Either way they are in his
-MIT repo, so reuse is not a licence problem. Content-wise they are
-**superseded** by the new grammar: they are correct in what they say but
-cover little, and a few things are off (the "British Council" blurb in
-`Rimedoj de YouTube` linked a Cookie Monster song — fixed in the import;
-"Nerektaj Demandoj" (indirect questions) is used as the title for reported
-speech, which is a different thing).
+`Disvolvoplanoj`) are Joop's. The batch saved on 2025-09-13/14 (grammar,
+exercises, alphabet, vocabulary, expressions, resources, placeholders) was
+made by an earlier Claude and Joop's own early attempts. **Joop's decision:
+drop their content entirely**; their titles live on only as aliases to the
+new pages (§5).
 
 **Third-party, not ours to reuse as content:** Ogden's Basic English word
 list (the list itself is old and widely reproduced, but its status should be
@@ -46,29 +41,26 @@ checked before shipping it as ours), the Extra English and Sesame Street
 videos (we only link to them, which is fine), the Tidme plugins (open source
 by their author; not carried over), the Cupper Hugo theme (MIT, history only).
 
-`forum.angla.org` could not be checked from here (the sandbox proxy
-returned 502 on the tunnel); its state is **unverified**, not known to be down.
 The Telegram group is `t.me/anglaorg`.
 
 ### The older Hugo site (history)
 
 `~/Projects/angla.org`: Hugo + Cupper theme, 2019–2021, served via IPFS at
 the time. Six pages, all Joop's own writing, signed: the welcome page, three
-blog posts (Bonvenon, Kiel Lerni Lingvon, Forumo), two lessons (Saluti,
+blog posts (Bonvenon, Kiel Lerni Lingvon, and a third, out of date,
+left out), two lessons (Saluti,
 Alfabeto kaj Prononco), plus Forvo and word-list shortcodes and Disqus
 comments. Reusable as is.
 
 ### What was carried over
 
-Everything worth keeping is now in `wiki/tiddlers/`, under its old title:
-
-- `angla-org/`: the 66 live tiddlers except the old grammar and exercises
-  (superseded under the same titles, see §5) and `tiddlers.zip`
-  (`tools/importi-angla-org.mjs`);
-- `ekzercoj/`: the nine old exercise sets, rewritten for the new widget,
-  same titles, same questions plus a few more, with translations;
-- `hugo-2019/`: the six Hugo pages as Markdown tiddlers
-  (`tools/importi-hugo.mjs`), and `wiki/files/_redirects` for their URLs.
+- `angla-org/`: the 25 tiddlers that are not from the 2025-09 batch: Joop's
+  site pages, the two video pages, the menubar, the Esperanto language plugin,
+  the GitHub saver settings (`tools/importi-angla-org.mjs`);
+- `hugo-2019/`: five Hugo pages as Markdown tiddlers (`tools/importi-hugo.mjs`),
+  and `wiki/files/_redirects` for their URLs;
+- everything else is new: the grammar, new exercise sets (`ekzercoj/`), and
+  the pages `Vortaro`, `Rimedoj`, `Ekzercoj`, `Blogo`.
 
 ## 2. Architecture: TiddlyWiki first
 
@@ -188,58 +180,49 @@ small extractor can turn them into fill-in and multiple-choice items).
 ## 5. Keeping angla.org's URLs
 
 - **TiddlyWiki permalinks** (`https://angla.org/#Title`): the fragment never
-  reaches a server, so server redirects cannot help; the wiki itself must
-  have a tiddler with that title. It does:
-  - kept as is: every imported tiddler (alphabet, vocabulary, resources,
-    site pages) and the nine `Ekzerco - …` sets;
-  - same title, new content: `Gramatiko`, `Gramatiko - Artikoloj`,
-    `Substantivoj`, `Pronomoj`, `Prepozicioj`, `Frazstrukturo`,
-    `Relativaj Subpropozicioj`, `Pasiva Voĉo`, `Kondiĉaj Frazoj`,
-    `Gerundioj kaj Infinitivoj`, `Participoj`, `Formala kaj Neformala
-    Lingvaĵo`, `Verboj`, `Verboj - Modalaj Verboj`;
-  - alias tiddlers (generated from `aliasoj` in the front matter, showing the
-    new page): `Gramatiko - Adjektivoj kaj Adverboj`, `Pri Esprimoj`,
-    `Nerektaj Demandoj`, and the ten old verb-tense pages (`Verboj - Simpla
-    Prezenco` … `Perfektaj Kontinuaj Tempoj`);
-  - `Gramatika Referenco` now shows the grammar index.
-  `tools/ekrankopioj.mjs` checks one old permalink in a real browser.
+  reaches a server, so the wiki itself must have a tiddler with that title.
+  It does, for all 181 old titles (`tools/permalinkoj.mjs` checks the build):
+  - kept: Joop's own pages (above);
+  - same title, new content: `Gramatiko` and the old grammar topics that the
+    new topics took over (`Artikoloj`, `Substantivoj`, `Pronomoj`,
+    `Prepozicioj`, `Frazstrukturo`, `Relativaj Subpropozicioj`, `Pasiva Voĉo`,
+    `Kondiĉaj Frazoj`, `Gerundioj kaj Infinitivoj`, `Participoj`, `Formala kaj
+    Neformala Lingvaĵo`, `Verboj`, `Verboj - Modalaj Verboj`), and `Ekzercoj`;
+  - aliases, which show the new page in place of the dropped one: the old
+    verb-tense pages and the other grammar titles (front matter `aliasoj`),
+    and everything else from the batch (`wiki/aliasoj.json`: the 27 alphabet
+    pages → *Literoj kaj sonoj*, vocabulary → `Vortaro` / *Numeraloj* /
+    `Saluti`, expressions → *Frazverboj*, resources → `Rimedoj`, the nine
+    `Ekzerco - …` sets → the new `Ekzercoj - …` sets, placeholders → their
+    nearest page).
 - **Hugo URLs** (2019–2021: `/kurso/saluti/`, `/blogo/…`, `/kontribui/`,
-  `/etikedoj/…`): `wiki/files/_redirects` (Cloudflare Pages format) sends
-  them to the imported tiddlers.
-- If the site ever moves off TiddlyWiki (option 2 below), the `#Title`
-  links need a small script on the new front page that reads
-  `location.hash` and redirects to the new URL from a mapping table that the
-  build can generate from the tiddler titles.
+  `/etikedoj/…`): `wiki/files/_redirects` (Cloudflare Pages format).
+  Untested on Cloudflare so far.
 
-## 6. Switchover
+## 6. Switchover (decided: option 1(a), editable)
 
-The live site is the `anglaorg-tiddlywiki` repo served by Cloudflare.
-Replacing it is Joop's call; nothing has been pushed.
+**Joop's decision:** angla.org stays a TiddlyWiki he can edit in the browser
+and save to GitHub, as today. The build from this repo is committed into
+`anglaorg-tiddlywiki` as `index.html` (with `_redirects`); Cloudflare needs no
+change. Not pushed yet.
 
-**Option 1: stay static, on Cloudflare (recommended).**
-Either (a) commit the built `index.html` and `_redirects` into
-`anglaorg-tiddlywiki` — Cloudflare needs no change at all — or (b) point the
-Cloudflare Pages project at this repo with build command
-`npm ci && npm run build` and output directory `wiki/output`. (b) is cleaner
-(one source, every change reviewed as a file diff); (a) is the zero-risk
-first step and can be done today by hand.
-
-**Option 2: App Engine, like esperanto-kurso.** Serve the course from the Go
-engine (Datastore, Glicko, accounts), point angla.org there, redirect the
-old permalinks with the hash script above.
-
-**Recommendation: option 1, and add the sync API on esperanto-kurso's App
-Engine when accounts are wanted.** It keeps the TiddlyWiki strengths (offline
-file, free hosting, the old links working natively, community editing), and
-the things only a server can do (sync, item calibration, the game's
-progress) go to the one server that already does them for Esperanto. Option
-2 would rebuild in Go what the wiki already gives, and lose the offline file.
-
-One consequence of option 1(b): the in-browser "edit and save to GitHub"
-workflow of the current wiki ends, because the files in this repo become the
-source. Edits made in the browser come back as a saved HTML file;
-`tiddlywiki --load saved.html --savewikifolder` (or a small script) turns
-them into file changes for review.
+- **Reader mode for visitors.** The tiddler toolbar, the page controls and the
+  sidebar tools are hidden by default; a visitor sees a clean site.
+  **Ctrl+Alt+E** toggles the tools, or open the site once with `?redakti`
+  (`?redakti=0` turns them off). The choice is remembered in that browser
+  (`$:/state/angla-kurso/redakto`, kept by browser-storage, never saved into
+  the file). Saving works as before (the GitHub saver settings are carried
+  over; the token stays in each browser).
+- **The round trip.** Edits saved from the browser land in
+  `anglaorg-tiddlywiki/index.html`. Before the next build here, run
+  `node tools/el-retejo.mjs`: it rewrites the `.tid` files of changed pages,
+  adds new ones under `wiki/tiddlers/el-retejo/`, and lists changed grammar
+  pages, whose change goes into `gramatiko/*.md` by hand (the Markdown stays
+  the source of the grammar). Then `npm run build` and commit the new
+  `index.html` there.
+- **Later, if wanted:** a sync API on esperanto-kurso's App Engine for
+  accounts and item calibration (§2). App Engine for the whole site
+  (option 2) is not planned.
 
 ## 7. Sharing code with esperanto-kurso
 
@@ -276,24 +259,27 @@ Links back to the course use real slugs, checked against the live site
 (`/ekzerco/pmeg-participoj` etc.). One seed slug,
 `ekc-baza-gramatiko-substantivoj-ka`, is 404 on production and is not used.
 
-## 9. Open questions for Joop
+## 9. Decisions (Joop, 2026-11-25) and what is still open
 
-1. **Hosting:** option 1(a), 1(b) or 2 (§6)? And which Cloudflare project /
-   account builds angla.org today?
-2. **Licence for the content.** The old wiki repo is MIT (a software
-   licence). For the grammar and exercises a content licence fits better,
-   e.g. CC BY-SA 4.0 or CC BY 4.0. Code MIT.
-3. **Authorship of the 2025-09-13 tiddlers** (§1): yours, or generated?
-   (Affects only how they are credited; they are superseded.)
-4. **forum.angla.org:** still running? Link it or drop it?
-5. **British or American first?** The grammar gives both, British first
-   (BA = modern Standard Southern British, UA = General American). Exercises
-   accept both where they differ. Keep that?
-6. **Audio:** the browser's speech synthesis for now. Recorded or TTS audio
-   (like the esperanto-voice work) for listening and every example?
-7. **Tidme / FSRS flashcards** from the old wiki: bring back for vocabulary,
-   or use esperanto-kurso's own vocab cards via the sync API?
-8. **TiddlyWiki version:** pinned 5.3.8 (the old site is 5.3.6); 5.4.x exists.
-   Upgrade after the switchover?
-9. **Sync API on esperanto-kurso** (§2): yes in principle? It touches the
-   live Esperanto site, so it waits for your go.
+Decided:
+
+- hosting: option 1(a), the editable TiddlyWiki in `anglaorg-tiddlywiki`,
+  with reader mode for visitors (§6);
+- the 2025-09-13/14 tiddlers: content dropped, titles kept as aliases;
+- no forum: nothing on the site mentions or links one;
+- terms: PMEG for Esperanto grammar terms; for English-only elements the
+  English term (*cleft sentence*, *end weight*, *phrasal verb*, *present
+  perfect*…) with a paraphrase in Esperanto, no coined Esperanto terms;
+- licence: content CC BY-SA 4.0, code MIT (`LICENSE.md`);
+- British English first, American beside it;
+- audio: the browser's speech synthesis for now;
+- vocabulary: from esperanto-kurso's word cards, later;
+- TiddlyWiki stays on 5.3.8;
+- visual design: from `~/Projects/kurso-design`.
+
+Still open:
+
+1. Pushing the new `index.html` to `anglaorg-tiddlywiki` (Joop's go).
+2. The sync API on the live esperanto-kurso (§2): needs Joop's yes.
+3. Ogden's Basic English list is no longer used; nothing third-party is
+   shipped as content except links to videos.

@@ -1,0 +1,13 @@
+title: Ekzercoj - Artikoloj
+tags: Ekzercoj A1
+angla-temo: artikoloj
+caption: Artikoloj: a, an, the aŭ nenio
+
+Elektu aŭ skribu la ĝustan artikolon. Vidu [[Gramatiko - Artikoloj]].
+
+<$ekzerco id="ar-01" speco="elekto" demando="My brother is ___ nurse." opcioj="a|an|the|— (nenio)" gusta="0" traduko="Mia frato estas flegisto." klarigo="Profesio post be: a/an. Esperanto ĉi tie ne havas artikolon."/>
+<$ekzerco id="ar-02" speco="elekto" demando="Can you open ___ window, please? It's hot in here." opcioj="a|an|the|— (nenio)" gusta="2" traduko="Ĉu vi bonvolus malfermi la fenestron? Estas varme ĉi tie." klarigo="Ambaŭ scias, pri kiu fenestro temas: the."/>
+<$ekzerco id="ar-03" speco="elekto" demando="___ honesty is important to me." opcioj="A|An|The|— (nenio)" gusta="3" traduko="Honesteco gravas al mi." klarigo="Abstrakta afero en ĝenerala senco: neniu artikolo."/>
+<$ekzerco id="ar-04" speco="plenigi" demando="She waited for ___ hour at the station." respondoj="an" traduko="Ŝi atendis dum unu horo ĉe la stacidomo." klarigo="La h de hour ne sonas: an."/>
+<$ekzerco id="ar-05" speco="plenigi" demando="He studies at ___ university in Leeds." respondoj="a" traduko="Li studas en universitato en Leeds." klarigo="University komenciĝas per la sono /j/: a."/>
+<$ekzerco id="ar-06" speco="plenigi" demando="We go to ___ bed at eleven." respondoj="— / -" traduko="Ni enlitiĝas je la dek-unua." klarigo="Fiksita esprimo: go to bed, sen artikolo. Skribu - (streko)."/>

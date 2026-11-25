@@ -1,0 +1,12 @@
+title: Ekzercoj - Pasivo
+tags: Ekzercoj B1
+angla-temo: pasivo
+caption: La pasivo
+
+Vidu [[Gramatiko - Pasiva Voĉo]].
+
+<$ekzerco id="pa-01" speco="plenigi" demando="This bridge ___ (build) in 1890." respondoj="was built" traduko="Ĉi tiu ponto estis konstruita en 1890."/>
+<$ekzerco id="pa-02" speco="plenigi" demando="English ___ (speak) here." respondoj="is spoken" traduko="Ĉi tie oni parolas la anglan."/>
+<$ekzerco id="pa-03" speco="plenigi" demando="The results ___ (announce) tomorrow." respondoj="will be announced" traduko="La rezultoj estos anoncitaj morgaŭ."/>
+<$ekzerco id="pa-04" speco="plenigi" demando="The road ___ (repair) at the moment." respondoj="is being repaired" traduko="La vojo estas riparata nun."/>
+<$ekzerco id="pa-05" speco="ordigi" respondoj="I was given a new phone." traduko="Oni donis al mi novan telefonon."/>

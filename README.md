@@ -47,9 +47,16 @@ and Cloudflare Pages can serve it as angla.org does today.
    exercise kinds esperanto-kurso.net uses (fill-in, multiple choice,
    vocabulary cards, reading, listening, phrasebook) plus sentence building.
 3. **Vocabulary and readings** level by level, A0 to C2.
-4. **Switchover** of angla.org, keeping every old permalink. See
-   [docs/PLAN.md](docs/PLAN.md) for the options and the questions for Joop.
+4. **Switchover** of angla.org: the build is committed into
+   `anglaorg-tiddlywiki` as `index.html`, keeping every old permalink.
+
+## Editing the live site
+
+angla.org stays an editable TiddlyWiki. Visitors see a clean site; press
+**Ctrl+Alt+E** (or open it once with `?redakti`) to get the editing tools,
+then save to GitHub as before. Bring those edits back here with
+`node tools/el-retejo.mjs` before the next build. See docs/PLAN.md §6.
 
 ## Licence
 
-Not chosen yet; see the open questions in [docs/PLAN.md](docs/PLAN.md).
+Content CC BY-SA 4.0, code MIT: see [LICENSE.md](LICENSE.md).
