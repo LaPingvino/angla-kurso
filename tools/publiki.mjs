@@ -14,6 +14,7 @@ const git = (...a) => execFileSync("git", ["-C", site, ...a], { encoding: "utf8"
 const branch = "angla-kurso";
 
 if (git("status", "--porcelain")) throw new Error(`${site}: has uncommitted changes; not touching it`);
+const before = git("branch", "--show-current");
 const branches = git("branch", "--list", branch);
 git("checkout", "-q", ...(branches ? [branch] : ["-b", branch]));
 for (const f of ["index.html", "_redirects"]) {
@@ -27,3 +28,5 @@ if (!git("status", "--porcelain")) {
   git("commit", "-q", "-m", `angla.org from angla-kurso ${head}\n\nBuilt from the angla-kurso repo (~/Projects/angla-kurso) at ${head}.\nNot pushed; merge into main and push to publish.`);
   console.log(`publiki: ${git("log", "--oneline", "-1")} (branĉo ${branch}, ne puŝita)`);
 }
+// Leave the site repo on the branch it was on.
+git("checkout", "-q", before);
