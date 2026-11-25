@@ -82,8 +82,11 @@ if (fs.existsSync(verbsFile) && verbsMd && (!only.length || only.includes(verbsM
     seen.add(v.infinitivo);
   }
   const md = fs.readFileSync(path.join(GRAMATIKO, verbsMd), "utf8");
+  // Only the table whose header starts "| Infinitivo |".
+  const tableStart = md.search(/^\| Infinitivo \|/m);
+  const table = tableStart < 0 ? "" : md.slice(tableStart).split(/\n(?!\|)/)[0];
   const inTable = new Set(
-    [...md.matchAll(/^\| \*([a-z][a-z ()/-]*)\* \|/gm)].map((m) => m[1].trim()),
+    [...table.matchAll(/^\| \*([a-z][a-z ()/-]*)\* \|/gm)].map((m) => m[1].trim()),
   );
   for (const v of seen) if (!inTable.has(v)) err(`${verbsMd}: table lacks ${v} (in the JSON list)`);
   for (const v of inTable) if (!seen.has(v)) err(`${verbsMd}: table has ${v}, not in the JSON list`);
