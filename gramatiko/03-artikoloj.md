@@ -71,7 +71,7 @@ En Esperanto la substantivo staras sola. En la angla tio estas eraro:
 - *I have one brother (not two).* — Mi havas unu fraton (ne du).
 
 *A/an* ne havas multenombron. Por nedifinita multenombro oni uzas nenion aŭ *some*
-(vidu [Determinantoj](06-determinantoj.md)): *a dog* → *dogs* / *some dogs*.
+(vidu [*Determiners*](06-determinantoj.md)): *a dog* → *dogs* / *some dogs*.
 
 ## Profesio, rolo kaj ano de grupo {#profesio nivelo=A1 kontrasto}
 
@@ -255,9 +255,9 @@ Multaj esprimoj havas fiksitan artikolon (aŭ neniun), kiun oni simple lernas:
 - *We watched television all evening.* — Ni spektis televidon la tutan vesperon.
 - *He learned the poem by heart.* — Li parkere lernis la poemon.
 
-## Artikolo kaj aliaj determinantoj {#determinantoj nivelo=A2 kontrasto}
+## Artikolo kaj aliaj *determiners* {#determinantoj nivelo=A2 kontrasto}
 
-La artikolo ne staras kune kun alia determinanto antaŭ la substantivo. Esperanto
+La artikolo ne staras kune kun alia *determiner* antaŭ la substantivo. Esperanto
 same ne diras *la mia libro* en ordinara parolado (kvankam *la mia* ekzistas en
 poezio kaj kiel pronomo), sed esperantistoj kelkfoje kunmetas aliajn vortojn:
 
@@ -274,8 +274,8 @@ price*. Kaj *the* staras antaŭ nombroj kaj *other*, *same*, *few* (*the other d
 - *All the shops were closed.* — Ĉiuj vendejoj estis fermitaj.
 - *It costs twice the price.* — Ĝi kostas duoblan prezon.
 
-Pli pri *some*, *any*, *each*, *every* kaj la aliaj determinantoj en
-[Determinantoj kaj kvantoroj](06-determinantoj.md).
+Pli pri *some*, *any*, *each*, *every* kaj la aliaj *determiners* en
+[*Determiners* kaj *quantifiers*](06-determinantoj.md).
 
 ## Pli subtilaj uzoj {#subtilaj nivelo=C1}
 

@@ -23,15 +23,15 @@ conditionals*.
 | nula | prezenco | prezenco | ĉiam vera |
 | unua | prezenco | *will* + baza formo | reala, ebla futuro |
 | dua | pasinteco | *would* + baza formo | nereala nun, malprobabla futuro |
-| tria | perfekta pasinteco | *would have* + participo | nereala pasinteco |
+| tria | *past perfect* | *would have* + participo | nereala pasinteco |
 
 Du regulojn esperantistoj plej ofte rompas:
 
 1. En la *if*-parto **ne estas *will* nek *would*** (preskaŭ neniam).
-2. La angla *would* (kondicionalo) estas en la **ĉefa** parto, dum en la *if*-parto
+2. La angla *would* (*conditional*) estas en la **ĉefa** parto, dum en la *if*-parto
    staras pasinteco: *If I had time, I would come*. Esperanto metas *-us* en ambaŭ.
 
-## La nula kondicionalo: ĝeneralaj veroj {#nula nivelo=A2}
+## La *zero conditional*: ĝeneralaj veroj {#nula nivelo=A2}
 
 *If* + prezenco, prezenco. Por aferoj, kiuj ĉiam aŭ kutime veras: sciencaj faktoj,
 kutimoj. *If* ĉi tie signifas preskaŭ *kiam ajn* (*when*, *whenever*).
@@ -40,11 +40,11 @@ kutimoj. *If* ĉi tie signifas preskaŭ *kiam ajn* (*when*, *whenever*).
 - *If I drink coffee at night, I can't sleep.* — Se mi trinkas kafon vespere, mi ne povas dormi.
 - *Plants die if they don't get water.* — Plantoj mortas, se ili ne ricevas akvon.
 
-Kun imperativo en la ĉefa parto (instrukcioj):
+Kun *imperative* (ordono) en la ĉefa parto (instrukcioj):
 
 - *If you feel ill, call a doctor.* — Se vi sentas vin malsana, voku kuraciston.
 
-## La unua kondicionalo: reala futuro {#unua nivelo=A2 kontrasto}
+## La *first conditional*: reala futuro {#unua nivelo=A2 kontrasto}
 
 *If* + **prezenco**, ***will*** + baza formo. Por kondiĉo, kiu povas realiĝi en la
 futuro.
@@ -61,18 +61,18 @@ esperantistoj kopias ĝin. La angla uzas la prezencon (vidu ankaŭ
 - ✗ *If it will rain, we'll stay at home.* → ✓ *If it rains, we'll stay at home.* — Se pluvos, ni restos hejme.
 - ✗ *If you will come, I will be happy.* → ✓ *If you come, I'll be happy.* — Se vi venos, mi estos feliĉa.
 
-En la ĉefa parto, anstataŭ *will*, ankaŭ eblas aliaj modaloj aŭ imperativo:
+En la ĉefa parto, anstataŭ *will*, ankaŭ eblas aliaj *modal verbs* aŭ *imperative*:
 
 - *If you finish early, you can go home.* — Se vi finos frue, vi povos iri hejmen.
 - *If you see Tom, tell him to call me.* — Se vi vidos Tom, diru al li telefoni al mi.
 - *If it's sunny tomorrow, we might go to the beach.* — Se morgaŭ estos sune, eble ni iros al la plaĝo.
 
-Kaj en la *if*-parto ankaŭ eblas la progresiva aŭ perfekta prezenco:
+Kaj en la *if*-parto ankaŭ eblas la *progressive* aŭ la *present perfect*:
 
 - *If you've finished, you can leave.* — Se vi finis, vi rajtas foriri.
 - *If you're going to the shop, can you buy some milk?* — Se vi iras al la vendejo, ĉu vi povas aĉeti lakton?
 
-## La dua kondicionalo: nereala nun, malprobabla futuro {#dua nivelo=B1 kontrasto}
+## La *second conditional*: nereala nun, malprobabla futuro {#dua nivelo=B1 kontrasto}
 
 *If* + **pasinteco**, ***would*** + baza formo. Por situacio, kiu ne estas vera nun
 (*Se mi estus riĉa...*) aŭ kiu estas malprobabla en la futuro (*Se mi gajnus la
@@ -108,7 +108,7 @@ tie la logiko estas la sama; nur la formoj diferencas.
 
 ## *If I were* {#were nivelo=B1}
 
-En la dua kondicionalo oni povas uzi ***were*** por ĉiuj personoj, ankaŭ por *I*,
+En la *second conditional* oni povas uzi ***were*** por ĉiuj personoj, ankaŭ por *I*,
 *he*, *she*, *it*. Ĝi estas restaĵo de la malnova subjunktivo (vidu
 [Subjunktivo](18-subjunktivo.md)).
 
@@ -121,9 +121,9 @@ En formala skribo kaj en la fiksa esprimo ***If I were you*** (konsilo), uzu *we
 
 - *If I was rich, I'd stop working.* — Se mi estus riĉa, mi ĉesus labori. (neformale)
 
-## La tria kondicionalo: nereala pasinteco {#tria nivelo=B1 kontrasto}
+## La *third conditional*: nereala pasinteco {#tria nivelo=B1 kontrasto}
 
-*If* + **perfekta pasinteco**, ***would have*** + participo. Por imagata pasinteco, kiu
+*If* + ***past perfect***, ***would have*** + participo. Por imagata pasinteco, kiu
 ne okazis: oni pensas pri alia ebla rezulto.
 
 - *If I had known, I would have come.* — Se mi estus sciinta, mi estus veninta. / Se mi scius, mi venus.
@@ -133,7 +133,7 @@ ne okazis: oni pensas pri alia ebla rezulto.
 
 Esperanto ĉi tie ofte uzas la simplan *-us* (*Se mi scius, mi venus*), kaj la
 kunteksto montras, ke temas pri la pasinteco; aŭ, pli precize, la kunmetitan formon
-*estus -inta*. La angla devas uzi la perfektajn formojn; la simpla formo parolus pri
+*estus -inta*. La angla devas uzi la formojn de la *perfect*; la simpla formo parolus pri
 nun:
 
 - ✗ *If I knew yesterday, I would come.* → ✓ *If I had known yesterday, I would have come.* — Se mi estus sciinta hieraŭ, mi estus veninta.
@@ -146,11 +146,11 @@ Ankaŭ *could have* kaj *might have*:
 
 - *If we had hurried, we could have caught the bus.* — Se ni estus rapidintaj, ni povus esti kaptintaj la buson.
 
-## Miksitaj kondicionaloj {#miksitaj nivelo=B2}
+## *Mixed conditionals* {#miksitaj nivelo=B2}
 
 Kiam la kondiĉo kaj la rezulto rilatas al malsamaj tempoj, oni kombinas la formojn:
 
-**Pasinta kondiĉo, nuna rezulto** (*if* + perfekta pasinteco, *would* + baza formo):
+**Pasinta kondiĉo, nuna rezulto** (*if* + *past perfect*, *would* + baza formo):
 
 - *If I had taken the job, I would be rich now.* — Se mi estus akceptinta la laboron, mi nun estus riĉa.
 - *If she hadn't missed the plane, she would be here now.* — Se ŝi ne estus maltrafinta la aviadilon, ŝi nun estus ĉi tie.
@@ -189,7 +189,7 @@ ke*, *se nur*:
 - *I'll write down your number in case I forget it.* — Mi notos vian numeron, por la okazo, ke mi forgesos ĝin.
 
 Aliaj: ***suppose / supposing*** (supozu, ke), ***what if*** (kio, se), ***even if***
-(eĉ se), ***otherwise*** (alie), ***or*** (alie, post imperativo).
+(eĉ se), ***otherwise*** (alie), ***or*** (alie, post *imperative*).
 
 - *What if he doesn't come?* — Kio, se li ne venos?
 - *Even if you apologise, she won't forgive you.* — Eĉ se vi petos pardonon, ŝi ne pardonos vin.
@@ -204,7 +204,7 @@ pasintaj formoj kiel en la kondiĉaj frazoj. Esperanto uzas *-us*: *Mi dezirus, 
 | Deziro pri | Formo | Ekzemplo |
 |------------|-------|----------|
 | nun | *wish* + pasinteco | *I wish I had a car.* |
-| pasinteco | *wish* + perfekta pasinteco | *I wish I had studied more.* |
+| pasinteco | *wish* + *past perfect* | *I wish I had studied more.* |
 | ŝanĝo de ies konduto | *wish* + *would* | *I wish you would stop.* |
 
 - *I wish I knew her name.* — Mi dezirus scii ŝian nomon. / Se mi nur scius ŝian nomon!
@@ -252,7 +252,7 @@ En ĝentilaj petoj la angla ja uzas *would* post *if*, kun la senco de *voli*:
 - *If you'd like to follow me...* — Se vi bonvolas sekvi min...
 
 Ĉi tiuj estas esceptoj, ne la regulo: *would* ĉi tie havas sian malnovan sencon de
-*voli*, ne de kondicionalo. En ĉiuj aliaj kazoj tenu *would* ekster la *if*-parto.
+*voli*, ne de *conditional*. En ĉiuj aliaj kazoj tenu *would* ekster la *if*-parto.
 
 Ankaŭ por mildigi diron, la angla uzas *would*, kie Esperanto uzus simplan prezencon:
 *I would say it's about ten kilometres* (Mi dirus, ke estas ĉirkaŭ dek kilometroj),

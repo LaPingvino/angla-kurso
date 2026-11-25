@@ -12,7 +12,7 @@ aŭ hispana. Hodiaŭ restas nur kelkaj formoj, kaj ili aspektas kiel aliaj formo
 baza formo (*that he **be***, *that she **go***) kaj *were* (*if I **were***). Oni ne
 lernas ilin kiel tabelon, sed kiel kelkajn apartajn strukturojn.
 
-Esperanto havas nenion nomatan *subjunktivo*, sed ĝia **volitivo** (*-u*) en
+Esperanto havas nenion nomatan *subjunktivo*, sed ĝia **u-modo** (volitivo, *-u*) en
 *ke*-subfrazoj plenumas similan rolon: *Mi proponas, ke li venu*; *Estas grave, ke ŝi
 estu ĉe la kunveno*. Ĝuste tie, kie Esperanto uzas *ke ... -u*, la angla foje uzas la
 subjunktivon, sed pli ofte ĝi uzas tute alian strukturon (infinitivon, *should*, aŭ
@@ -20,11 +20,11 @@ simplan prezencon).
 
 Tri specoj de subjunktivo restas:
 
-1. la **devig-subjunktivo** (*mandative subjunctive*): *I suggest that he be told*;
+1. la ***mandative subjunctive***: *I suggest that he be told*;
 2. la ***were*-subjunktivo**: *If I were you*, *I wish she were here*;
 3. **fiksaj esprimoj**: *God save the King*, *so be it*, *be that as it may*.
 
-## La devig-subjunktivo {#devig nivelo=B2 kontrasto}
+## La *mandative subjunctive* {#devig nivelo=B2 kontrasto}
 
 Post verboj, adjektivoj kaj substantivoj de **postulo, propono, rekomendo kaj
 graveco**, la *that*-subfrazo povas havi la **bazan formon** de la verbo, sen *-s*,
@@ -55,7 +55,7 @@ Nee: ***not*** + baza formo, **sen *do***:
 - *It is important that he not be disturbed.* — Gravas, ke oni ne ĝenu lin. / Gravas, ke li ne estu ĝenata.
 - *She asked that we not tell anyone.* — Ŝi petis, ke ni diru al neniu.
 
-Ĉi tie la angla subjunktivo kaj la Esperanta volitivo kongruas tre bone: ambaŭ
+Ĉi tie la angla subjunktivo kaj la Esperanta u-modo kongruas tre bone: ambaŭ
 esprimas, kio **estu**, ne kio **estas**. Se vi pensas *ke ... -u*, la angla
 subjunktivo ofte estas ĝusta. Sed atentu: ĉi tiu strukturo estas formala, precipe en
 brita angla, kaj multaj Esperantaj *ke ... -u* frazoj tradukiĝas alie (vidu
@@ -69,7 +69,7 @@ miskomprenata kiel konstato, ke li vizitas kuraciston.)
 
 ## Brita *should* kaj aliaj alternativoj {#alternativoj nivelo=B2 kontrasto}
 
-Usona angla uzas la devig-subjunktivon ofte, ankaŭ en ordinara lingvo. Brita angla
+Usona angla uzas la *mandative subjunctive* ofte, ankaŭ en ordinara lingvo. Brita angla
 ofte preferas aliajn formojn:
 
 **1. *Should* + baza formo** (brite, tre ofte):
@@ -105,7 +105,7 @@ Kaj post *suggest* kaj *recommend* ne eblas infinitivo kun objekto:
 
 - ✗ *I suggest you to see a doctor.* → ✓ *I suggest (that) you see a doctor.* — Mi proponas, ke vi vizitu kuraciston.
 
-Vidu [Gerundioj kaj infinitivoj](19-infinitivo-kaj-gerundio.md) por la plena listo.
+Vidu [*Gerunds* kaj infinitivoj](19-infinitivo-kaj-gerundio.md) por la plena listo.
 
 ## La *were*-subjunktivo {#were nivelo=B1}
 
@@ -162,7 +162,7 @@ Se la afero eble veras, oni uzas la prezencon: *It looks as if it's going to rai
 ## Fiksaj esprimoj kun subjunktivo {#fiksaj nivelo=B1}
 
 Kelkaj malnovaj formuloj konservas la bazan formon kiel deziron (kiel la Esperanta
-volitivo en *Vivu!*, *Estu tiel!*). Oni ne povas libere fari novajn tiajn frazojn;
+u-modo en *Vivu!*, *Estu tiel!*). Oni ne povas libere fari novajn tiajn frazojn;
 lernu ilin kiel vortojn:
 
 | Esprimo | Signifo |

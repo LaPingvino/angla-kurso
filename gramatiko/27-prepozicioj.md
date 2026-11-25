@@ -26,7 +26,7 @@ Tri aferoj estas aparte malfacilaj por esperantistoj:
 Post prepozicio pronomo havas la objektan formon (*for me*, *with him*): vidu
 [Pronomoj](05-pronomoj.md#subjekto-objekto). Kaj post prepozicio verbo havas la
 *-ing*-formon, ne la infinitivon (*before leaving*, ne ✗ *before to leave*): vidu
-[Gerundioj kaj infinitivoj](19-infinitivo-kaj-gerundio.md).
+[*Gerunds* kaj infinitivoj](19-infinitivo-kaj-gerundio.md).
 
 ## Loko: *in*, *on*, *at* {#loko nivelo=A1 kontrasto}
 
@@ -143,7 +143,7 @@ fell in the river*, *Come in!*
 - ✗ *Let's go to home.* → ✓ *Let's go home.* — Ni iru hejmen.
 
 Pri adverboj de direkto (*up*, *down*, *away*, *back*) vidu [Adverboj](08-adverboj.md#loko-direkto)
-kaj [Frazverboj](21-frazverboj.md).
+kaj [*Phrasal verbs*](21-frazverboj.md).
 
 ## Movo: *through*, *across*, *along*, *past*, *towards* {#movo nivelo=A2}
 
@@ -205,7 +205,7 @@ En usona angla oni ofte forlasas *on* antaŭ tagoj: *I'll see you Monday.*
 | Angla | Esperanto | Uzo |
 |-------|-----------|-----|
 | *for* | dum (daŭro), de (ĝis nun) | + daŭro: *for two hours* |
-| *since* | ekde | + komenca momento: *since Monday* (kun perfekto) |
+| *since* | ekde | + komenca momento: *since Monday* (kun *perfect*) |
 | *during* | dum | + substantivo: *during the film* |
 | *while* | dum (ke) | + subfrazo: *while I was eating* |
 | *until*, *till* | ĝis | + momento, daŭro de stato: *wait until five* |
@@ -229,8 +229,8 @@ En usona angla oni ofte forlasas *on* antaŭ tagoj: *I'll see you Monday.*
 - ✗ *after ten minutes* (por futuro) → ✓ *in ten minutes* — post dek minutoj
 
 Esperanto *dum* havas tri anglajn tradukojn (*for*, *during*, *while*), kaj *antaŭ* + daŭro
-iĝas *ago* **post** la daŭro. Pri *for* kaj *since* kun la perfekto vidu
-[Perfekto](13-perfekto.md#since-for).
+iĝas *ago* **post** la daŭro. Pri *for* kaj *since* kun la *perfect* vidu
+[*Perfect*](13-perfekto.md#since-for).
 
 *Until* aŭ *by*? *Until* por stato, kiu daŭras ĝis la momento; *by* por ago finita
 plej malfrue je la momento:
@@ -389,13 +389,13 @@ Por diferenco ĉe komparo la angla metas la kvanton **antaŭ** la komparativon a
 
 Multaj vortoj, kiuj estas prepozicioj (*in*, *on*, *up*, *off*, *over*, *through*), staras
 ankaŭ sen substantivo post verbo kaj ŝanĝas ĝian signifon: *come in*, *put on*, *give up*,
-*get over*. Tiam ili estas **partikuloj** de **frazverboj**. Komparu:
+*get over*. Tiam ili estas **partikuloj** de ***phrasal verbs***. Komparu:
 
 - *He ran up the hill.* — Li kuris supren laŭ la monteto. (prepozicio: *up the hill*)
-- *He ran up a big bill.* — Li akumulis grandan fakturon. (frazverbo: *run up*)
-- *She looked up the word.* — Ŝi serĉis la vorton (en vortaro). (frazverbo: *look up*)
+- *He ran up a big bill.* — Li akumulis grandan fakturon. (*phrasal verb*: *run up*)
+- *She looked up the word.* — Ŝi serĉis la vorton (en vortaro). (*phrasal verb*: *look up*)
 
-Vidu [Frazverboj](21-frazverboj.md).
+Vidu [*Phrasal verbs*](21-frazverboj.md).
 
 ## Kunmetitaj prepozicioj {#kunmetitaj nivelo=B2}
 

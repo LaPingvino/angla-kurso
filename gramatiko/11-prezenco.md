@@ -14,12 +14,12 @@ formojn por tio, kaj ili ne estas interŝanĝeblaj:
 
 - la **simpla prezenco** (*present simple*): *I work*. Por kutimoj, ĝeneralaj veroj
   kaj statoj.
-- la **progresiva prezenco** (*present continuous* aŭ *present progressive*): *I am
+- la ***present progressive*** (*present continuous* aŭ *present progressive*): *I am
   working*. Por agoj, kiuj okazas nun aŭ ĉirkaŭ nun, kaj por provizoraj situacioj.
 
 Ĉiufoje kiam vi volas diri *-as* en la angla, vi devas elekti inter tiuj du. Kaj por
 io, kio komenciĝis antaŭe kaj daŭras ĝis nun (*Mi loĝas ĉi tie de du jaroj*), la
-angla uzas neniun el ili, sed la perfekton; vidu [Perfekto](13-perfekto.md#since-for).
+angla uzas neniun el ili, sed la *perfect*; vidu [*Perfect*](13-perfekto.md#since-for).
 
 ## Formo de la simpla prezenco {#simpla-formo nivelo=A1}
 
@@ -90,8 +90,8 @@ La simpla prezenco parolas pri aferoj, kiuj validas ĝenerale, ne nur nun:
 - *What do you do?* — Kio vi estas profesie? (laŭvorte: kion vi faras?)
 - *I work for a big company.* — Mi laboras ĉe granda firmao.
 
-**4. Statoj** (kun verboj de stato, eĉ nun): *I know*, *I like*, *I want*, *it
-costs*. Vidu [Verboj de stato](10-verboj.md#stato-ago).
+**4. Statoj** (kun *stative verbs*, t.e. verboj pri stato, eĉ nun): *I know*, *I like*, *I want*, *it
+costs*. Vidu [*Stative verb*](10-verboj.md#stato-ago).
 
 - *I don't understand this word.* — Mi ne komprenas ĉi tiun vorton.
 - *How much does it cost?* — Kiom ĝi kostas?
@@ -106,9 +106,9 @@ de libroj kaj filmoj.
 Atentu la demandon *What do you do?*: ĝi ne demandas, kion vi faras nun, sed kio estas
 via profesio. Por la nuna ago: *What are you doing?*
 
-## Formo de la progresiva prezenco {#progresiva-formo nivelo=A1}
+## Formo de la *present progressive* {#progresiva-formo nivelo=A1}
 
-La progresiva prezenco konsistas el *am* / *is* / *are* kaj la *-ing*-formo:
+La *present progressive* konsistas el *am* / *is* / *are* kaj la *-ing*-formo:
 
 | Persono | Jesa | Nea | Demanda |
 |---------|------|-----|---------|
@@ -125,7 +125,7 @@ La *-ing*-formo: *work* → *working*; *-e* falas: *make* → *making*; unu mall
 vokalo + konsonanto duobligas: *sit* → *sitting*, *run* → *running*; *-ie* → *-ying*:
 *lie* → *lying*. Vidu [Literumaj reguloj](30-literumaj-reguloj.md).
 
-## Kiam la progresiva prezenco {#progresiva-uzo nivelo=A1 kontrasto}
+## Kiam la *present progressive* {#progresiva-uzo nivelo=A1 kontrasto}
 
 **1. Ago, kiu okazas nun, en ĉi tiu momento:**
 
@@ -148,7 +148,7 @@ vokalo + konsonanto duobligas: *sit* → *sitting*, *run* → *running*; *-ie* �
 - *The climate is getting warmer.* — La klimato fariĝas pli varma.
 - *Your English is improving.* — Via angla pliboniĝas.
 
-**5. Ĝenaj kutimoj, kun *always*:** la progresivo kun *always* esprimas ĝenon aŭ
+**5. Ĝenaj kutimoj, kun *always*:** la *progressive* kun *always* esprimas ĝenon aŭ
 surprizon.
 
 - *He's always losing his keys!* — Li ĉiam perdas siajn ŝlosilojn!
@@ -156,12 +156,12 @@ surprizon.
 
 **6. Planoj por la futuro:** vidu [la sekvan punkton](#futuro).
 
-## Simpla aŭ progresiva? {#simpla-aux-progresiva nivelo=A2 kontrasto}
+## Simpla aŭ *progressive*? {#simpla-aux-progresiva nivelo=A2 kontrasto}
 
 Esperanto diras *mi laboras* en ambaŭ kazoj; la angla devigas elekti. La demando
 estas: **ĉu vi parolas pri io ĝenerala kaj daŭra, aŭ pri io nuna kaj provizora?**
 
-| Simpla: ĝenerale | Progresiva: nun / provizore |
+| Simpla: ĝenerale | *Progressive*: nun / provizore |
 |------------------|------------------------------|
 | *I speak three languages.* | *I'm speaking English now.* |
 | *She plays the piano.* | *She's playing the piano (listen!).* |
@@ -176,19 +176,19 @@ estas: **ĉu vi parolas pri io ĝenerala kaj daŭra, aŭ pri io nuna kaj provizo
 - ✗ *Usually I'm going to bed at ten.* → ✓ *Usually I go to bed at ten.* — Kutime mi enlitiĝas je la deka.
 
 La plej ofta eraro de esperantistoj ĉe la komenco estas uzi la simplan prezencon por
-nunaj agoj (*I read now*); poste, kiam ili kutimiĝis al la progresivo, ili trouzas
-ĝin kun verboj de stato (*I'm knowing*). Memoru ambaŭ flankojn.
+nunaj agoj (*I read now*); poste, kiam ili kutimiĝis al la *progressive*, ili trouzas
+ĝin kun *stative verbs* (*I'm knowing*). Memoru ambaŭ flankojn.
 
 Vortoj, kiuj kutime akompanas la simplan prezencon: *always*, *usually*, *often*,
 *sometimes*, *rarely*, *never*, *every day*, *on Sundays*, *once a week*. Vortoj, kiuj
-kutime akompanas la progresivan: *now*, *right now*, *at the moment*, *currently*,
+kutime akompanas la *progressive*: *now*, *right now*, *at the moment*, *currently*,
 *today*, *this week*, *these days*, *Look!*, *Listen!*.
 
 ## La prezenco por la futuro {#futuro nivelo=A2 kontrasto}
 
 Ambaŭ prezencoj povas paroli pri la futuro, kun malsama nuanco:
 
-- **Progresiva prezenco: persona plano, jam aranĝita** (ofte kun tempo kaj loko).
+- ***Present progressive*: persona plano, jam aranĝita** (ofte kun tempo kaj loko).
 
 - *I'm meeting Sarah tomorrow.* — Mi renkontos Sarah morgaŭ (ni jam interkonsentis).
 - *What are you doing this weekend?* — Kion vi faros ĉi-semajnfine?
@@ -216,9 +216,8 @@ En subfrazoj de tempo kaj kondiĉo pri la futuro (post *when*, *if*, *as soon as
 - *As soon as she gets the results, she'll tell us.* — Tuj kiam ŝi ricevos la rezultojn, ŝi diros al ni.
 
 La futuro jam estas klara el la ĉeffrazo (*I'll call*), do la subfrazo ne ripetas
-ĝin. Se la ago de la subfrazo estos finita antaŭ la alia, oni uzas la perfektan
-prezencon: *I'll call you when I've finished* (vidu
-[Perfekto](13-perfekto.md#futuro)).
+ĝin. Se la ago de la subfrazo estos finita antaŭ la alia, oni uzas la *present perfect*: *I'll call you when I've finished* (vidu
+[*Perfect*](13-perfekto.md#futuro)).
 
 Atentu: tio validas nur por subfrazoj de **tempo kaj kondiĉo**. Post *when* en
 demando, aŭ post *if* kun la signifo *ĉu*, la futuro restas:

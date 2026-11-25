@@ -19,14 +19,12 @@ preskaŭ ĉie. En la angla la samaj ideoj ofte bezonas tute alian formon. Ĉi ti
 temo kolektas la punktojn, kiuj ne apartenas al unu gramatika kategorio, sed kiuj
 faras la diferencon inter bona kaj tre bona angla.
 
-Rilataj temoj: [Vortordo kaj frazstrukturo](24-vortordo.md) (inversio, fendaj
-frazoj, emfazo), [Formala kaj neformala lingvaĵo](32-registro.md), [La
+Rilataj temoj: [Vortordo kaj frazstrukturo](24-vortordo.md) (inversio, *cleft sentences*, emfazo), [Formala kaj neformala lingvaĵo](32-registro.md), [La
 subjunktivo](18-subjunktivo.md) (formalaj restaĵoj), [Participoj](20-participoj.md).
 
 ## Elipso: forlasi tion, kio estas klara {#elipso nivelo=C1 kontrasto}
 
-La angla ŝatas forlasi vortojn, kiuj estas jam diritaj. Post helpverbo aŭ modala
-verbo, la cetero de la verba grupo ofte simple malaperas:
+La angla ŝatas forlasi vortojn, kiuj estas jam diritaj. Post helpverbo aŭ *modal verb*, la cetero de la verba grupo ofte simple malaperas:
 
 - *She said she would help, and she did.* — Ŝi diris, ke ŝi helpos, kaj ŝi helpis.
 - *I can't come tonight, but Anna can.* — Mi ne povas veni ĉi-vespere, sed Anna povas.
@@ -127,7 +125,7 @@ Esperanto faras nominaligon facile per *-ado* kaj *-o* (*decidi* → *decido*,
 (*-tion*, *-ment*, *-ure*, *-th*, *-al*), kiujn oni devas lerni vorton post vorto;
 vidu [Vortfarado](29-vortfarado.md).
 
-## Singardaj asertoj: *it would seem*, *arguably*, *tend to* {#singardo nivelo=C1 kontrasto}
+## *Hedging* (singardaj asertoj): *it would seem*, *arguably*, *tend to* {#singardo nivelo=C1 kontrasto}
 
 En akademia kaj profesia angla oni malofte asertas ion kiel absolutan veron. Oni
 **mildigas** la aserton per ŝajno, probableco aŭ ĝeneraleco. Angle tio nomiĝas
@@ -136,7 +134,7 @@ En akademia kaj profesia angla oni malofte asertas ion kiel absolutan veron. Oni
 | Rimedo | Ekzemploj |
 |--------|-----------|
 | verboj de ŝajno | *seem*, *appear*, *suggest*, *indicate* |
-| modalaj verboj | *may*, *might*, *could*, *would* |
+| *modal verbs* | *may*, *might*, *could*, *would* |
 | adverboj | *arguably*, *apparently*, *possibly*, *largely*, *to some extent* |
 | *tend to* | *People tend to...* |
 | neantaŭdirantaj frazoj | *It is possible that...*, *There is some evidence that...* |
@@ -161,10 +159,10 @@ povas soni kruda; vidu [Formala kaj neformala lingvaĵo](32-registro.md#gentilec
 Sed ne troigu: tri mildigoj en unu frazo (✗ *It might possibly perhaps seem...*)
 sonas necerte kaj malklare. Unu sufiĉas.
 
-## Diskursaj markiloj kaj kohero {#kohero nivelo=C1 kontrasto}
+## *Discourse markers* kaj kohero {#kohero nivelo=C1 kontrasto}
 
 Bona teksto ne estas nur vico de bonaj frazoj. La frazoj ligiĝas unu al la alia per
-**diskursaj markiloj** (vortoj kiuj montras la rilaton inter ideoj) kaj per
+***discourse markers*** (vortoj kiuj montras la rilaton inter ideoj) kaj per
 **referenco** (pronomoj, *this*, *such*, sinonimoj).
 
 | Funkcio | Formala | Neŭtrala / parola |
@@ -199,14 +197,13 @@ pronomojn, *this* + substantivo (*this problem*, *this approach*), aŭ sinonimoj
 Atentu, ke sola *this* (✗ *This shows that...*) en formala skribo ofte estas
 malklara: *This result shows that...* estas pli preciza.
 
-## Informa strukturo: konata antaŭ nova {#informa-strukturo nivelo=C1 kontrasto}
+## *Information structure*: konata antaŭ nova {#informa-strukturo nivelo=C1 kontrasto}
 
 En angla frazo la **konata** informo (tio, pri kio oni jam parolas) kutime staras
 komence, kaj la **nova**, grava informo fine. La fino de la frazo estas la loko de
 la emfazo (*end-focus*). Ĉar la angla vortordo estas fiksa (subjekto – verbo –
 objekto; vidu [Vortordo](24-vortordo.md#svo)), oni ne povas simple movi vortojn kiel
-en Esperanto. Oni elektas alian **konstruon**: la pasivon, *there is*, fendan
-frazon, alian verbon.
+en Esperanto. Oni elektas alian **konstruon**: la pasivon, *there is*, *cleft sentence*, alian verbon.
 
 Komparu. La temo estas jam *la nova ponto*:
 
@@ -225,7 +222,7 @@ Kelkaj verboj permesas elekti, kio estas subjekto, sen pasivo: *give / receive*,
 - *The house belongs to my uncle.* — La domo apartenas al mia onklo. (temo: la domo)
 - *My uncle owns the house.* — Mia onklo posedas la domon. (temo: mia onklo)
 
-## Fina pezo: longaj partoj al la fino {#fina-pezo nivelo=C1}
+## *End weight*: longaj partoj al la fino {#fina-pezo nivelo=C1}
 
 Rilata principo: longaj, "pezaj" frazpartoj iras al la fino (*end-weight*). Longa
 subjekto komence de frazo, kun mallonga verbo poste, sonas mallerte.
@@ -238,8 +235,8 @@ La unuaj formoj ne estas gramatike malĝustaj, sed ili estas malfacile legeblaj;
 fino.
 
 La sama principo validas por objektoj kaj partikuloj: longa objekto iras post la
-partikulo de frazverbo, mallonga povas stari antaŭ ĝi (vidu
-[Frazverboj](21-frazverboj.md)):
+partikulo de *phrasal verb*, mallonga povas stari antaŭ ĝi (vidu
+[*Phrasal verbs*](21-frazverboj.md)):
 
 - *She turned down the offer of a permanent job in New York.* — Ŝi rifuzis la proponon de konstanta laboro en Novjorko.
 - *She turned it down.* — Ŝi rifuzis ĝin.
@@ -249,9 +246,9 @@ fino, eĉ se tio ŝanĝas la kutiman ordon:
 
 - *I explained to the committee the reasons for my decision.* — Mi klarigis al la komitato la kialojn de mia decido.
 
-## Stila antaŭenmeto kaj inversio en skribo {#antauenmeto nivelo=C2}
+## Stila *fronting* kaj inversio en skribo {#antauenmeto nivelo=C2}
 
-La bazoj de antaŭenmeto kaj inversio estas en [Vortordo](24-vortordo.md#emfazo) kaj
+La bazoj de *fronting* kaj inversio estas en [Vortordo](24-vortordo.md#emfazo) kaj
 [Inversio](24-vortordo.md#inversio). Je C2 aldoniĝas kelkaj stilaj formoj, kiuj
 aperas precipe en literaturo, retoriko kaj formala skribo.
 
@@ -268,7 +265,7 @@ comes*, ne ✗ *Here comes it*.
 
 - ✗ *Here comes he.* → ✓ *Here he comes.* — Jen li venas.
 
-**Antaŭenmeto de predikativo aŭ komparo**, por literatura efiko:
+***Fronting* de perverba priskribo aŭ komparo**, por literatura efiko:
 
 - *Strange as it may seem, he was right.* — Kiel ajn strange tio ŝajnu, li pravis.
 - *Such was his anger that he could not speak.* — Tiel granda estis lia kolero, ke li ne povis paroli.
@@ -367,7 +364,7 @@ participajn grupojn **post** la substantivo, aŭ uzas rilativan subfrazon (vidu
 - ✗ *the just-arrived letter* → ✓ *the letter that has just arrived* — la ĵus alveninta letero
 
 **4. Esperantaj kunmetitaj tempoj.** *Ŝi estas foririnta* ne tradukiĝas al ✗ *She is
-having left*; vidu [La perfekto](13-perfekto.md#esperanto) kaj
+having left*; vidu [La *perfect*](13-perfekto.md#esperanto) kaj
 [Participoj](20-participoj.md#kunmetitaj).
 
 ## Kalkoj kaj troaj formuloj {#kalkoj nivelo=C2 kontrasto}

@@ -350,7 +350,7 @@ La melodio de la frazo portas signifon. La bazaj reguloj:
 - **Altiĝanta tono** ↗ ĉe jes/ne-demandoj kaj ĉe nefinitaj listoj: *Do you ↗live here?*
 - **Fal-altiĝanta tono** ↘↗ montras ĝentilecon, dubon aŭ "sed...": *It's ↘↗nice...*
   (sed mi ne aĉetos ĝin).
-- Ĉe **demandaj vostoj** (vidu [Demandoj kaj neado](23-demandoj-kaj-neado.md)):
+- Ĉe ***question tags*** (vidu [Demandoj kaj neado](23-demandoj-kaj-neado.md)):
   falanta tono, se vi atendas konsenton (*It's cold, ↘isn't it?*); altiĝanta, se vi
   vere demandas (*You're coming, ↗aren't you?*).
 

@@ -9,19 +9,19 @@ aliasoj: [Gramatiko - Verboj - Simpla Pasinteco, Gramatiko - Verboj - Pasinteco 
 # La pasinteco: *I worked* kaj *I was working*
 
 Esperanto havas unu pasintecon: *mi laboris*. La angla havas du simplajn
-pasintajn formojn, kaj krome du perfektajn:
+pasintajn formojn, kaj krome du formojn de la *perfect*:
 
 - la **simpla pasinteco** (*past simple*): *I worked*, *I went*. Finitaj agoj en
   finita tempo.
-- la **progresiva pasinteco** (*past continuous*): *I was working*. Ago, kiu daŭris
+- la ***past progressive*** (*past continuous*): *I was working*. Ago, kiu daŭris
   ĉirkaŭ iu momento en la pasinteco.
-- la perfekta pasinteco (*I had worked*) kaj la perfekta prezenco (*I have worked*):
-  vidu [Perfekto](13-perfekto.md).
+- la *past perfect* (*I had worked*) kaj la *present perfect* (*I have worked*):
+  vidu [*Perfect*](13-perfekto.md).
 
 La simpla pasinteco estas la ĉefa rakonta tempo de la angla. Ĝi respondas plej ofte
 al la Esperanta *-is*, sed ne ĉiam: kiam la pasinteco rilatas al nun, la angla ofte
-preferas la perfekton (*I've lost my keys*). Vidu
-[Perfekta prezenco aŭ simpla pasinteco?](13-perfekto.md#aux-pasinteco).
+preferas la *perfect* (*I've lost my keys*). Vidu
+[*Present perfect* aŭ simpla pasinteco?](13-perfekto.md#aux-pasinteco).
 
 Krome la angla havas apartajn rimedojn por pasintaj kutimoj (*used to*, *would*),
 kiujn Esperanto esprimas per *kutimis* aŭ per la sufikso *-ad-*.
@@ -111,9 +111,9 @@ Atentu la esprimon de tempo **antaŭ** nun: Esperanto diras *antaŭ du tagoj*, l
 *Before* ekzistas, sed ĝi signifas *antaŭ* iu alia momento aŭ okazaĵo (*before
 dinner*, *before I left*), aŭ *antaŭe* sen daŭro (*I've seen him before*).
 
-## Formo kaj uzo de la progresiva pasinteco {#progresiva nivelo=A2 kontrasto}
+## Formo kaj uzo de la *past progressive* {#progresiva nivelo=A2 kontrasto}
 
-La progresiva pasinteco estas *was* / *were* + *-ing*:
+La *past progressive* estas *was* / *were* + *-ing*:
 
 | | Jesa | Nea | Demanda |
 |---|------|-----|---------|
@@ -127,7 +127,7 @@ la ago jam komenciĝis kaj ankoraŭ ne finiĝis.
 - *What were you doing last night at ten?* — Kion vi faris hieraŭ vespere je la deka?
 - *It was raining all morning.* — Pluvis la tutan matenon.
 
-La tipa uzo estas **fono kaj okazaĵo**: longa ago (progresiva) estas interrompata de
+La tipa uzo estas **fono kaj okazaĵo**: longa ago (*progressive*) estas interrompata de
 mallonga (simpla).
 
 - *I was reading when the phone rang.* — Mi legis, kiam la telefono sonoris.
@@ -141,17 +141,17 @@ Komparu:
 
 Esperanto ofte uzas ĉi tie simple *-is*, kaj la kunteksto montras la sencon. La
 angla devas elekti. La kunmetita formo *estis -anta* ekzistas en Esperanto, sed ĝi
-estas multe malpli ofta ol la angla progresivo; ne tradukadu mekanike.
+estas multe malpli ofta ol la angla *progressive*; ne tradukadu mekanike.
 
-Du agoj, kiuj daŭris samtempe, ambaŭ estas en la progresivo:
+Du agoj, kiuj daŭris samtempe, ambaŭ estas en la *progressive*:
 
 - *While I was working, the children were playing in the garden.* — Dum mi laboris, la infanoj ludis en la ĝardeno.
 
-La progresiva pasinteco ankaŭ priskribas la scenon en la komenco de rakonto:
+La *past progressive* ankaŭ priskribas la scenon en la komenco de rakonto:
 
 - *The sun was shining and the birds were singing.* — La suno brilis, kaj la birdoj kantis.
 
-Kiel ĉe la prezenco, verboj de stato ne iras en la progresivon:
+Kiel ĉe la prezenco, *stative verbs* (verboj pri stato) ne iras en la *progressive*:
 
 - ✗ *I was knowing the answer.* → ✓ *I knew the answer.* — Mi sciis la respondon.
 
@@ -241,7 +241,7 @@ nerekta parolo; vidu [Nerekta parolo](26-nerekta-parolo.md).
 La angla uzas pasintajn formojn ankaŭ por aferoj, kiuj **ne estas veraj nun**: en
 kondiĉaj frazoj, post *wish*, *if only*, *it's time*, *I'd rather*. Tiam la pasinteco
 ne parolas pri pasinta tempo, sed pri malproksimeco de la realo. Esperanto ĉi tie
-uzas la kondicionalon *-us*:
+uzas la us-modon (*-us*):
 
 - *If I had more time, I would learn Japanese.* — Se mi havus pli da tempo, mi lernus la japanan.
 - *I wish I knew the answer.* — Mi dezirus scii la respondon. / Se mi nur scius la respondon!

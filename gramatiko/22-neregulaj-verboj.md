@@ -15,7 +15,7 @@ La angla verbo havas tri ĉefajn formojn, kiujn oni lernas kune:
 
 1. la **baza formo** (infinitivo): *work*, *go*;
 2. la **pasinteco**: *worked*, *went*;
-3. la ***-ed*-participo** (por la perfekto kaj la pasivo): *worked*, *gone*.
+3. la ***-ed*-participo** (por la *perfect* kaj la pasivo): *worked*, *gone*.
 
 Ĉe **regulaj** verboj la dua kaj la tria formoj estas samaj kaj finiĝas per *-ed*.
 Ĉe **neregulaj** verboj unu aŭ ambaŭ formoj estas aliaj. Estas nur ĉirkaŭ 200
@@ -49,11 +49,11 @@ eraro de esperantistoj, kiuj kutimas prononci ĉiun literon. Vidu
 ## Kie la formoj de neregulaj verboj aperas {#uzo nivelo=A1}
 
 La pasinteco (dua formo) estas uzata nur sola, en la simpla pasinteco. La participo
-(tria formo) estas uzata post *have* (perfekto), post *be* (pasivo), kaj kiel
+(tria formo) estas uzata post *have* (*perfect*), post *be* (pasivo), kaj kiel
 adjektivo.
 
 - *I saw her yesterday.* — Mi vidis ŝin hieraŭ. (pasinteco)
-- *I have seen that film.* — Mi vidis tiun filmon. (perfekto)
+- *I have seen that film.* — Mi vidis tiun filmon. (*perfect*)
 - *The thief was seen by a neighbour.* — La ŝtelisto estis vidita de najbaro. (pasivo)
 - *a broken cup* — rompita taso (adjektivo)
 

@@ -6,9 +6,9 @@ etikedoj: [Verboj]
 aliasoj: [Gramatiko - Pri Esprimoj]
 ---
 
-# Frazverboj (*phrasal verbs*)
+# *Phrasal verbs*
 
-**Frazverbo** (angle *phrasal verb*) estas verbo kun unu aŭ du vortetoj, kiuj kune
+***Phrasal verb*** estas verbo kun unu aŭ du vortetoj, kiuj kune
 havas propran signifon: *get up* (ellitiĝi), *give up* (rezigni), *look after*
 (prizorgi), *run out of* (elĉerpi). La vortetoj (angle *particles*) estas kutime
 adverboj aŭ prepozicioj: *up*, *down*, *in*, *out*, *on*, *off*, *away*, *back*,
@@ -20,26 +20,26 @@ vorteto donas direkton aŭ aspekton al la ago. La diferencoj:
 
 - en la angla la vorteto staras **post** la verbo, ofte eĉ post la objekto
   (*take the bag out*, *take it out*);
-- multaj frazverboj havas signifon, kiun oni ne povas diveni el la partoj (*put up
+- multaj *phrasal verbs* havas signifon, kiun oni ne povas diveni el la partoj (*put up
   with* = toleri, *make up* = elpensi aŭ repaciĝi);
-- la sama frazverbo ofte havas plurajn signifojn (*take off* = demeti, ekflugi,
+- la sama *phrasal verb* ofte havas plurajn signifojn (*take off* = demeti, ekflugi,
   forte sukcesi).
 
-Frazverboj estas tre oftaj en parolata angla. Ofte ekzistas pli formala unuvorta
+*Phrasal verbs* estas tre oftaj en parolata angla. Ofte ekzistas pli formala unuvorta
 verbo kun la sama signifo (*find out* / *discover*, *put off* / *postpone*), kaj ĝi
 plej ofte devenas el la latina, do ĝi estas pli facila por esperantistoj. Sed por
-kompreni ĉiutagan anglan, frazverboj estas nepre lernendaj.
+kompreni ĉiutagan anglan, *phrasal verbs* estas nepre lernendaj.
 
-## Kio estas frazverbo {#difino nivelo=A2}
+## Kio estas *phrasal verb* {#difino nivelo=A2}
 
 Komparu:
 
 - *He looked up.* — Li suprenrigardis. (laŭvorta: direkto)
-- *He looked up the word.* — Li serĉis la vorton (en vortaro). (frazverbo kun nova signifo)
+- *He looked up the word.* — Li serĉis la vorton (en vortaro). (*phrasal verb* kun nova signifo)
 - *She ran into the room.* — Ŝi enkuris en la ĉambron. (verbo + prepozicio)
-- *She ran into an old friend.* — Ŝi hazarde renkontis malnovan amikon. (frazverbo)
+- *She ran into an old friend.* — Ŝi hazarde renkontis malnovan amikon. (*phrasal verb*)
 
-Do frazverboj estas de tri specoj laŭ signifo:
+Do *phrasal verbs* estas de tri specoj laŭ signifo:
 
 1. **Laŭvortaj**: la vorteto donas direkton: *go out* (eliri), *come back* (reveni),
    *sit down* (sidiĝi), *stand up* (stariĝi).
@@ -114,9 +114,9 @@ Atentu du erarojn, kiuj venas el la Esperanta kutimo:
 
 - ✗ *He out went.* → ✓ *He went out.* — Li eliris.
 
-## Disigeblaj kaj nedisigeblaj frazverboj {#disigeblaj nivelo=B1 kontrasto}
+## Disigeblaj kaj nedisigeblaj *phrasal verbs* {#disigeblaj nivelo=B1 kontrasto}
 
-Ĉe frazverboj kun objekto, la vorteto foje povas stari antaŭ aŭ post la objekto
+Ĉe *phrasal verbs* kun objekto, la vorteto foje povas stari antaŭ aŭ post la objekto
 (**disigeblaj**), foje nur antaŭ ĝi (**nedisigeblaj**).
 
 **Disigeblaj** (la vorteto estas adverbo): *turn on*, *take off*, *put on*, *pick up*,
@@ -137,11 +137,11 @@ Atentu du erarojn, kiuj venas el la Esperanta kutimo:
 lights in the house* (ne *Turn all the lights in the house off*).
 
 Vortaroj montras la diferencon: *turn sth on* (disigebla), *look after sb*
-(nedisigebla). Lernu ĉiun frazverbon kun tiu informo.
+(nedisigebla). Lernu ĉiun *phrasal verb* kun tiu informo.
 
 ## Pronomo kiel objekto: *turn it off* {#pronomo nivelo=B1 kontrasto}
 
-Kiam la objekto de disigebla frazverbo estas **pronomo** (*it*, *them*, *him*, *her*,
+Kiam la objekto de disigebla *phrasal verb* estas **pronomo** (*it*, *them*, *him*, *her*,
 *me*), la pronomo **devas** stari inter la verbo kaj la vorteto:
 
 - ✗ *Turn off it.* → ✓ *Turn it off.* — Malŝaltu ĝin.
@@ -149,18 +149,18 @@ Kiam la objekto de disigebla frazverbo estas **pronomo** (*it*, *them*, *him*, *
 - ✗ *I wrote down them.* → ✓ *I wrote them down.* — Mi notis ilin.
 - *If you don't know the word, look it up.* — Se vi ne konas la vorton, serĉu ĝin en vortaro.
 
-Ĉe nedisigeblaj frazverboj la pronomo staras post la vorteto, kiel post ĉiu
+Ĉe nedisigeblaj *phrasal verbs* la pronomo staras post la vorteto, kiel post ĉiu
 prepozicio:
 
 - *She looks after them.* — Ŝi prizorgas ilin.
 - *I ran into him yesterday.* — Mi hazarde renkontis lin hieraŭ.
 
-## Tripartaj frazverboj {#tripartaj nivelo=B2}
+## Tripartaj *phrasal verbs* {#tripartaj nivelo=B2}
 
-Kelkaj frazverboj havas du vortetojn: adverbon kaj prepozicion. Ili estas
+Kelkaj *phrasal verbs* havas du vortetojn: adverbon kaj prepozicion. Ili estas
 nedisigeblaj: la objekto venas fine.
 
-| Frazverbo | Signifo |
+| *Phrasal verb* | Signifo |
 |-----------|---------|
 | *put up with* | toleri |
 | *look forward to* | ĝoje atendi |
@@ -184,20 +184,20 @@ nedisigeblaj: la objekto venas fine.
 - *You should cut down on sugar.* — Vi devus manĝi malpli da sukero.
 
 Post *look forward to* venas *-ing*: *I look forward to seeing you*; vidu
-[Infinitivo kaj gerundio](19-infinitivo-kaj-gerundio.md#to-prepozicio).
+[Infinitivo kaj *gerund*](19-infinitivo-kaj-gerundio.md#to-prepozicio).
 
-## Frazverboj en la pasivo kaj kiel substantivoj {#pasivo-substantivoj nivelo=B2}
+## *Phrasal verbs* en la pasivo kaj kiel substantivoj {#pasivo-substantivoj nivelo=B2}
 
-Frazverboj kun objekto povas esti en la pasivo; la vorteto restas post la verbo:
+*Phrasal verbs* kun objekto povas esti en la pasivo; la vorteto restas post la verbo:
 
 - *The meeting has been put off.* — La kunveno estas prokrastita.
 - *The children are well looked after.* — Oni bone prizorgas la infanojn.
 - *The fire was put out quickly.* — La fajro estis rapide estingita.
 
-El multaj frazverboj venas substantivoj, kutime skribataj kiel unu vorto aŭ kun
+El multaj *phrasal verbs* venas substantivoj, kutime skribataj kiel unu vorto aŭ kun
 streketo. La akcento estas sur la unua parto:
 
-| Frazverbo | Substantivo |
+| *Phrasal verb* | Substantivo |
 |-----------|-------------|
 | *break down* (paneo) | *a breakdown* |
 | *take off* (ekflugi) | *take-off* |
@@ -211,13 +211,13 @@ streketo. La akcento estas sur la unua parto:
 - *The car had a breakdown on the motorway.* — La aŭto paneis sur la aŭtovojo.
 - *Check-in closes at ten.* — La registriĝo fermiĝas je la deka.
 
-## Formala unuvorta verbo aŭ frazverbo? {#registro nivelo=B2}
+## Formala unuvorta verbo aŭ *phrasal verb*? {#registro nivelo=B2}
 
 Ofte ekzistas unuvorta verbo kun proksima signifo. La unuvorta estas pli formala, la
-frazverbo pli ĉiutaga. Por esperantistoj la unuvorta ofte estas pli facile komprenebla,
+*phrasal verb* pli ĉiutaga. Por esperantistoj la unuvorta ofte estas pli facile komprenebla,
 sed en parolado ĝi povas soni rigida.
 
-| Frazverbo | Formala verbo | Esperanto |
+| *Phrasal verb* | Formala verbo | Esperanto |
 |-----------|---------------|-----------|
 | *find out* | *discover* | eltrovi |
 | *put off* | *postpone* | prokrasti |
@@ -236,14 +236,14 @@ sed en parolado ĝi povas soni rigida.
 - *The police are investigating the case.* — La polico esploras la aferon.
 
 En skribita formala angla (leteroj, raportoj) preferu la unuvortan verbon; en
-konversacio la frazverbo estas pli natura. Vidu [Registro](32-registro.md).
+konversacio la *phrasal verb* estas pli natura. Vidu [Registro](32-registro.md).
 
-## Kerna listo de oftaj frazverboj {#listo nivelo=A2}
+## Kerna listo de oftaj *phrasal verbs* {#listo nivelo=A2}
 
-Ĉi tiuj frazverboj estas inter la plej oftaj. *sth* = io (*something*), *sb* = iu
-(*somebody*); la loko de *sth*/*sb* montras, ĉu la frazverbo estas disigebla.
+Ĉi tiuj *phrasal verbs* estas inter la plej oftaj. *sth* = io (*something*), *sb* = iu
+(*somebody*); la loko de *sth*/*sb* montras, ĉu la *phrasal verb* estas disigebla.
 
-| Frazverbo | Signifo |
+| *Phrasal verb* | Signifo |
 |-----------|---------|
 | *ask sb out* | inviti al rendevuo |
 | *be over* | finiĝi |
@@ -346,7 +346,7 @@ konversacio la frazverbo estas pli natura. Vidu [Registro](32-registro.md).
 
 ## Idiomoj kaj fiksaj esprimoj {#idiomoj nivelo=B2}
 
-Kiel frazverboj, **idiomoj** estas esprimoj, kies signifo ne sekvas el la vortoj.
+Kiel *phrasal verbs*, **idiomoj** estas esprimoj, kies signifo ne sekvas el la vortoj.
 Ankaŭ Esperanto havas tiajn (*havi la nazon supren*, *trafi la najlon sur la kapon*),
 sed la anglaj idiomoj estas tre multaj kaj ofte uzataj en ĉiutaga parolado:
 

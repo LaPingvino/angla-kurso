@@ -134,8 +134,8 @@ monbileto en UA; *first floor* estas teretaĝo en UA, sed la unua etaĝo supre e
 
 La gramatiko estas preskaŭ sama. La ĉefaj diferencoj:
 
-**1. La perfekto kun *just, already, yet*.** UA ofte uzas la simplan pasintecon, kie BA
-uzas la perfekton (vidu [Perfekto](13-perfekto.md#aux-pasinteco)):
+**1. La *perfect* kun *just, already, yet*.** UA ofte uzas la simplan pasintecon, kie BA
+uzas la *perfect* (vidu [*Perfect*](13-perfekto.md#aux-pasinteco)):
 
 - BA: *I've just eaten. Have you finished yet?* — Mi ĵus manĝis. Ĉu vi jam finis?
 - UA: *I just ate. Did you finish yet?* — Mi ĵus manĝis. Ĉu vi jam finis?

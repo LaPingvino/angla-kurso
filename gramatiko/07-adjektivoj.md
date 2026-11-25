@@ -48,7 +48,7 @@ la ordon *domo granda*, precipe en poezio; la angla ne.
 - *It's getting dark.* — Mallumiĝas.
 
 Atentu la verbojn de percepto: post *look*, *sound*, *smell*, *taste*, *feel* venas
-**adjektivo**, ne adverbo, ĉar ĝi priskribas la subjekton (Esperanto: predikativo).
+**adjektivo**, ne adverbo, ĉar ĝi priskribas la subjekton (Esperanto: perverba priskribo).
 
 - ✗ *You look nicely.* → ✓ *You look nice.* — Vi aspektas bele.
 - ✗ *This tastes well.* → ✓ *This tastes good.* — Ĉi tio bongustas.

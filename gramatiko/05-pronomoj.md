@@ -16,7 +16,7 @@ danĝeraj: la mankanta *si*, la du posedaj formoj, la "malplena" subjekto *it* k
 
 Vidu ankaŭ [Pronomoj ĉe esperanto-kurso.net](https://esperanto-kurso.net/ekzerco/pmeg-pronomoj).
 
-| Esperanto | Subjekto | Objekto | Poseda determinanto | Poseda pronomo | Refleksivo |
+| Esperanto | Subjekto | Objekto | Poseda *determiner* | Poseda pronomo | Refleksivo |
 |-----------|----------|---------|---------------------|----------------|------------|
 | mi | *I* | *me* | *my* | *mine* | *myself* |
 | vi (unu) | *you* | *you* | *your* | *yours* | *yourself* |
@@ -303,7 +303,7 @@ book*); ĝi estas peza kaj iom malaperas.
 ## Demonstrativoj kaj demandaj pronomoj {#demonstrativoj nivelo=A1}
 
 *This/these* (ĉi tiu, ĉi tio, ĉi tiuj) kaj *that/those* (tiu, tio, tiuj) funkcias kaj
-kiel determinantoj kaj kiel pronomoj; vidu [Determinantoj](06-determinantoj.md#this-that).
+kiel *determiners* kaj kiel pronomoj; vidu [*Determiners*](06-determinantoj.md#this-that).
 La demandaj pronomoj respondas al la Esperantaj *ki-* tabelvortoj:
 
 | Esperanto | Angla |

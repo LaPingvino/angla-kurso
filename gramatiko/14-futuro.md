@@ -17,7 +17,7 @@ horaron.
 |-------|--------------|----------|
 | *will* + baza formo | antaŭdiro, tuja decido, promeso, propono | *It will rain.* *I'll help you.* |
 | *be going to* + baza formo | intenco, antaŭdiro el videblaj signoj | *I'm going to buy a car.* *Look, it's going to rain.* |
-| progresiva prezenco | aranĝita persona plano | *I'm meeting Tom tomorrow.* |
+| *present progressive* | aranĝita persona plano | *I'm meeting Tom tomorrow.* |
 | simpla prezenco | horaro, programo | *The train leaves at six.* |
 | *will be* + *-ing* | ago en progreso en futura momento; ordinara okazonta afero | *This time tomorrow I'll be flying.* |
 | *will have* + participo | finita antaŭ futura momento | *I'll have finished by six.* |
@@ -29,7 +29,7 @@ klare malĝustaj, kaj la plej grava regulo por esperantistoj estas: **post *if*,
 
 ## *Will*: formo {#will-formo nivelo=A1}
 
-*Will* estas modala verbo: ĝi estas sama por ĉiuj personoj, sen *-s*, kaj sekvas ĝin
+*Will* estas *modal verb*: ĝi estas sama por ĉiuj personoj, sen *-s*, kaj sekvas ĝin
 la baza formo sen *to*. Mallonge: *I'll*, *you'll*, *she'll*, *it'll*, *we'll*,
 *they'll*. Nee: *will not* → ***won't*** /wəʊnt/ (UA /woʊnt/).
 
@@ -78,7 +78,7 @@ Prononcu *won't* /wəʊnt/ klare malsame ol *want* /wɒnt/; la diferenco gravas.
 
 Esperantistoj tendencas uzi *will* ĉie, kie Esperanto havas *-os*. Tio ne ĉiam estas
 malĝusta, sed ofte sonas nenature: por aranĝitaj planoj la angla preferas la
-progresivan prezencon, por intencoj *going to*.
+*present progressive*, por intencoj *going to*.
 
 - *I'm seeing the doctor on Monday.* — Mi vizitos la kuraciston lundon (la renkonto estas aranĝita).
 
@@ -112,9 +112,9 @@ call him*. Vi aŭdos tion ofte, sed skribu *going to*.
 - *I'm going to buy bread.* — Mi aĉetos panon. (*going to* + verbo = intenco)
 - *I'm going to go to the shop.* — Mi iros al la vendejo. (ambaŭ)
 
-## Progresiva kaj simpla prezenco por la futuro {#prezenco nivelo=A2}
+## *Present progressive* kaj simpla prezenco por la futuro {#prezenco nivelo=A2}
 
-La **progresiva prezenco** estas la normala formo por **personaj aranĝoj**: renkontoj,
+La ***present progressive*** estas la normala formo por **personaj aranĝoj**: renkontoj,
 vojaĝoj, eventoj kun fiksita tempo, kiujn oni jam organizis.
 
 - *I'm having lunch with Anna tomorrow.* — Morgaŭ mi tagmanĝos kun Anna.
@@ -129,7 +129,7 @@ La **simpla prezenco** estas por **horaroj kaj programoj**, ofte ne personaj:
 
 Detaloj kaj pli da ekzemploj en [Prezenco](11-prezenco.md#futuro).
 
-## La progresiva futuro (*will be* + *-ing*) {#progresiva nivelo=B1}
+## La *future progressive* (*will be* + *-ing*) {#progresiva nivelo=B1}
 
 *Will be* + *-ing* esprimas:
 
@@ -148,10 +148,10 @@ decido. Tial ĝi estas ankaŭ ĝentila maniero demandi pri ies planoj:
 Esperanto ĉi tie simple uzas *-os*, kaj ĝiaj kunmetitaj formoj (*estos -anta*) estus
 tro pezaj.
 
-## La perfekta futuro {#perfekta nivelo=B1}
+## La *future perfect* {#perfekta nivelo=B1}
 
 *Will have* + participo: io estos finita antaŭ iu futura momento. Plene klarigita en
-[Perfekto](13-perfekto.md#futuro).
+[*Perfect*](13-perfekto.md#futuro).
 
 - *By the end of the year I'll have saved enough money.* — Ĝis la fino de la jaro mi estos ŝparinta sufiĉe da mono.
 - *They will have left by the time we get there.* — Ili jam estos foririntaj, kiam ni alvenos.
@@ -168,7 +168,7 @@ En subfrazoj de tempo kaj kondiĉo (post *if*, *when*, *as soon as*, *before*, *
 - ✗ *I'll wait until you will be ready.* → ✓ *I'll wait until you're ready.* — Mi atendos, ĝis vi estos preta.
 - ✗ *Take an umbrella in case it will rain.* → ✓ *Take an umbrella in case it rains.* — Prenu ombrelon, por la okazo, ke pluvos.
 
-La sama regulo validas por la perfekto: *when I will have finished* → *when I've
+La sama regulo validas por la *perfect*: *when I will have finished* → *when I've
 finished*.
 
 Tri esceptoj, kie *will* ja aperas post *if* aŭ *when*:
@@ -213,7 +213,7 @@ Ankaŭ ***be on the point of*** + *-ing* (estis tuj...) kaj ***be bound to*** (c
 Hodiaŭ ĝi estas malofta, krom en kelkaj uzoj:
 
 **1. Proponoj kaj demandoj pri decido, kun *I* kaj *we*** (precipe brite). Esperanto
-ĉi tie uzas la volitivon:
+ĉi tie uzas la u-modon:
 
 - *Shall I open the window?* — Ĉu mi malfermu la fenestron?
 - *Shall we go?* — Ĉu ni iru?
@@ -248,7 +248,7 @@ Resumo por la tradukado de *-os*:
 | *Mi ne scias, ĉu li venos.* | nerekta demando | *I don't know if he'll come.* |
 | *Ĉu mi fermu la pordon?* | propono | *Shall I close the door?* |
 
-Por aranĝita rendevuo *will* ne estas malĝusta, sed sonas nenature; la progresiva prezenco estas la natura elekto:
+Por aranĝita rendevuo *will* ne estas malĝusta, sed sonas nenature; la *present progressive* estas la natura elekto:
 
 - *I'm going to the dentist tomorrow at three.* — Mi iros al la dentisto morgaŭ je la tria.
 

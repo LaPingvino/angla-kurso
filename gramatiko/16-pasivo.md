@@ -37,15 +37,15 @@ Pasivo = la ĝusta formo de ***be*** + la ***-ed*-participo** de la ĉefverbo. L
 | Tempo | Aktivo | Pasivo |
 |-------|--------|--------|
 | simpla prezenco | *They make cars here.* | *Cars are made here.* |
-| progresiva prezenco | *They are making a film.* | *A film is being made.* |
+| *present progressive* | *They are making a film.* | *A film is being made.* |
 | simpla pasinteco | *They made it in 1990.* | *It was made in 1990.* |
-| progresiva pasinteco | *They were repairing the road.* | *The road was being repaired.* |
-| perfekta prezenco | *They have sold the house.* | *The house has been sold.* |
-| perfekta pasinteco | *They had sold the house.* | *The house had been sold.* |
+| *past progressive* | *They were repairing the road.* | *The road was being repaired.* |
+| *present perfect* | *They have sold the house.* | *The house has been sold.* |
+| *past perfect* | *They had sold the house.* | *The house had been sold.* |
 | futuro | *They will open the shop.* | *The shop will be opened.* |
 | *going to* | *They are going to build a school.* | *A school is going to be built.* |
-| modalo | *You must sign the form.* | *The form must be signed.* |
-| modalo + *have* | *They should have told us.* | *We should have been told.* |
+| *modal verb* | *You must sign the form.* | *The form must be signed.* |
+| *modal verb* + *have* | *They should have told us.* | *We should have been told.* |
 | infinitivo | *I want them to invite me.* | *I want to be invited.* |
 | *-ing*-formo | *I hate people watching me.* | *I hate being watched.* |
 
@@ -66,11 +66,11 @@ sold*, *Has it been sold?*. Neniam *do* kun la pasivo:
 
 En Esperanto la participo mem montras, ĉu la ago daŭras (*-ata*), estas finita
 (*-ita*) aŭ venos (*-ota*). En la angla la participo ĉiam estas la sama; la *be*-formo
-kaj la progresivo faras la laboron:
+kaj la *progressive* faras la laboron:
 
-- *-ata* (daŭranta ago) → progresiva pasivo kun ***being***:
+- *-ata* (daŭranta ago) → *progressive* pasivo kun ***being***:
   *La ponto estas konstruata* → *The bridge is being built*.
-- *-ita* (finita ago, rezulto) → simpla aŭ perfekta pasivo:
+- *-ita* (finita ago, rezulto) → simpla aŭ *perfect* pasivo:
   *La ponto estas konstruita* → *The bridge has been built* / *is built* (stato).
 - *-ota* → *going to be*, *will be*, *is to be*:
   *La ponto estas konstruota* → *The bridge is going to be built* / *is to be built*.
@@ -211,8 +211,8 @@ kaj formala skribado:
 - *She is thought to have left the country.* — Oni pensas, ke ŝi forlasis la landon.
 - *They are expected to win.* — Oni atendas, ke ili venkos.
 
-Por io pasinta, uzu la perfektan infinitivon (*to have left*); por io nun daŭranta,
-la progresivan (*to be living*):
+Por io pasinta, uzu la *perfect infinitive* (*to have left*); por io nun daŭranta,
+la *progressive* (*to be living*):
 
 - *He is said to be living in Paris now.* — Oni diras, ke li nun loĝas en Parizo.
 
@@ -267,4 +267,4 @@ bag stolen* (Oni ŝtelis ŝian sakon).
 - *He had his passport stolen on holiday.* — Oni ŝtelis lian pasporton dum la ferioj.
 
 Por *-igi* kun persono kiel objekto (*igi iun fari ion*), vidu *make*, *have*, *get*
-kaj *let* en [Gerundioj kaj infinitivoj](19-infinitivo-kaj-gerundio.md).
+kaj *let* en [*Gerunds* kaj infinitivoj](19-infinitivo-kaj-gerundio.md).

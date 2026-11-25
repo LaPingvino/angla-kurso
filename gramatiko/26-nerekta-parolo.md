@@ -17,9 +17,9 @@ Anna diris *estas*, do ni raportas *ke ŝi estas laca*, kvankam ŝi diris tion h
 La Esperanta tempo en subfrazo estas **relativa**: ĝi montras la tempon kompare al la
 momento de la ĉefverbo.
 
-La angla funkcias alie. Post raporta verbo en la pasinteco (*said*, *told*, *asked*)
-la verbo de la subfrazo kutime "**retroiras**" unu paŝon en la pasintecon (angle
-*backshift*): *Anna said that she **was** tired.* Ĉi tio estas la ĉefa malfacilaĵo de
+La angla funkcias alie. Post *reporting verb* (verbo, kiu enkondukas la raporton) en la pasinteco (*said*, *told*, *asked*)
+la verbo de la subfrazo kutime moviĝas unu paŝon reen en la pasintecon (angle
+***backshift***): *Anna said that she **was** tired.* Ĉi tio estas la ĉefa malfacilaĵo de
 la temo por esperantistoj.
 
 Ne konfuzu nerektan parolon kun **nerekta demando** (*Mi ne scias, kie li loĝas*):
@@ -27,19 +27,19 @@ tio estas demando ene de frazo, pri kiu vidu
 [Demandoj kaj neado](23-demandoj-kaj-neado.md#nerektaj). Raportitaj demandoj (*Ŝi
 demandis, kie mi loĝas*) estas ambaŭ samtempe; vidu [sube](#demandoj).
 
-## La tempa retroiro {#retroiro nivelo=B1 kontrasto}
+## La tempa *backshift* {#retroiro nivelo=B1 kontrasto}
 
-Kiam la raporta verbo estas en la pasinteco, la tempoj de la rekta parolo ŝanĝiĝas
+Kiam la *reporting verb* estas en la pasinteco, la tempoj de la rekta parolo ŝanĝiĝas
 jene:
 
 | Rekta parolo | Nerekta parolo |
 |--------------|----------------|
 | *am / is / are* | *was / were* |
 | simpla prezenco *I work* | simpla pasinteco *she worked* |
-| progresiva prezenco *I'm working* | progresiva pasinteco *she was working* |
-| simpla pasinteco *I worked* | perfekta pasinteco *she had worked* (aŭ senŝanĝe) |
-| perfekta prezenco *I have worked* | perfekta pasinteco *she had worked* |
-| perfekta pasinteco *I had worked* | senŝanĝe *she had worked* |
+| *present progressive* *I'm working* | *past progressive* *she was working* |
+| simpla pasinteco *I worked* | *past perfect* *she had worked* (aŭ senŝanĝe) |
+| *present perfect* *I have worked* | *past perfect* *she had worked* |
+| *past perfect* *I had worked* | senŝanĝe *she had worked* |
 | *will* | *would* |
 | *can* | *could* |
 | *may* | *might* |
@@ -54,7 +54,7 @@ jene:
 - *"I can't swim."* → *She said she couldn't swim.* — Ŝi diris, ke ŝi ne scipovas naĝi.
 
 Rimarku: en ĉiuj ĉi ekzemploj la Esperanta traduko konservas la tempon de la rekta
-parolo (*estas*, *loĝas*, *helpos*), dum la angla retroiras.
+parolo (*estas*, *loĝas*, *helpos*), dum la angla movas la tempon reen (*backshift*).
 
 - ✗ *She said she is tired.* (kiam ŝi diris tion antaŭ semajno) → ✓ *She said she was tired.* — Ŝi diris, ke ŝi estas laca.
 - ✗ *He said he will come.* (pri pasinta promeso) → ✓ *He said he would come.* — Li diris, ke li venos.
@@ -66,12 +66,12 @@ rekte: *diris, ke li venos* → ✗ *said that he will come*.
 
 - *"I would like a coffee."* → *She said she would like a coffee.* — Ŝi diris, ke ŝi ŝatus kafon.
 
-## Kiam la retroiro ne necesas {#sen-retroiro nivelo=B2}
+## Kiam la *backshift* ne necesas {#sen-retroiro nivelo=B2}
 
-La retroiro ne estas deviga en ĉiuj kazoj. Oni povas konservi la originalan tempon:
+La *backshift* ne estas deviga en ĉiuj kazoj. Oni povas konservi la originalan tempon:
 
-**1. Kiam la raporta verbo estas en la prezenco, perfekto aŭ futuro.** Tiam neniu
-retroiro:
+**1. Kiam la *reporting verb* estas en la prezenco, *perfect* aŭ futuro.** Tiam neniu
+*backshift*:
 
 - *She says she's tired.* — Ŝi diras, ke ŝi estas laca.
 - *He has told me he's moving to Berlin.* — Li diris al mi, ke li translokiĝos al Berlino.
@@ -82,10 +82,10 @@ retroiro:
 - *She said she lives / lived in Oslo.* — Ŝi diris, ke ŝi loĝas en Oslo. (kaj ŝi ankoraŭ loĝas tie)
 - *He told me he's / he was a vegetarian.* — Li diris al mi, ke li estas vegetarano.
 
-La versio sen retroiro emfazas, ke la afero daŭre validas; la versio kun retroiro
+La versio sen *backshift* emfazas, ke la afero daŭre validas; la versio kun *backshift*
 estas neŭtrala raporto.
 
-**3. Ĝeneralaj veraĵoj** ofte ne retroiras:
+**3. Ĝeneralaj veraĵoj** ofte ne havas *backshift*:
 
 - *The teacher said the earth goes round the sun.* — La instruisto diris, ke la tero rondiras ĉirkaŭ la suno.
 
@@ -93,7 +93,7 @@ estas neŭtrala raporto.
 
 - *"I saw him on Monday."* → *She said she saw / had seen him on Monday.* — Ŝi diris, ke ŝi vidis lin lundon.
 
-Sed: se la afero evidente ne plu veras aŭ estis malvera, retroiro estas necesa:
+Sed: se la afero evidente ne plu veras aŭ estis malvera, *backshift* estas necesa:
 
 - *You said you were coming! Why didn't you come?* — Vi diris, ke vi venos! Kial vi ne venis?
 
@@ -148,9 +148,9 @@ story*, *tell a joke*, *tell the time*, *tell the difference*.
 
 Kun *say* oni ankaŭ citas rekte: *"Hello," she said.* (*Tell* ne eblas tiel.)
 
-## Aliaj raportaj verboj {#verboj nivelo=B2}
+## Aliaj *reporting verbs* {#verboj nivelo=B2}
 
-Anstataŭ ĉiam *said*, la angla havas multajn raportajn verbojn, kiuj montras la
+Anstataŭ ĉiam *said*, la angla havas multajn *reporting verbs*, kiuj montras la
 intencon. Atentu iliajn strukturojn:
 
 | Verbo | Strukturo | Ekzemplo |
@@ -175,14 +175,14 @@ intencon. Atentu iliajn strukturojn:
 - *He apologised for forgetting my birthday.* — Li pardonpetis, ke li forgesis mian naskiĝtagon.
 - *They warned us not to swim there.* — Ili avertis nin ne naĝi tie.
 
-Vidu [Infinitivo kaj gerundio](19-infinitivo-kaj-gerundio.md) pri la strukturoj
+Vidu [Infinitivo kaj *gerund*](19-infinitivo-kaj-gerundio.md) pri la strukturoj
 *to do* kaj *doing*.
 
 ## Raportitaj demandoj {#demandoj nivelo=B1 kontrasto}
 
 Por raporti demandon oni uzas *ask*, *wonder*, *want to know*, kaj la demando iĝas
 **nerekta demando**: ordo de jesa frazo (subjekto antaŭ verbo), sen *do*, sen
-demandosigno. La tempoj retroiras kiel ĉe deklaroj.
+demandosigno. La tempoj moviĝas reen (*backshift*) kiel ĉe deklaroj.
 
 **Demandoj kun demandvorto:** la demandvorto restas.
 
@@ -207,7 +207,7 @@ demandosigno. La tempoj retroiras kiel ĉe deklaroj.
 ## Raportitaj ordonoj kaj petoj {#ordonoj nivelo=B1 kontrasto}
 
 Ordonojn kaj petojn oni raportas per *tell*, *ask*, *order*, *advise*, *beg* + persono
-+ *to*-infinitivo. Esperanto ĉi tie uzas *ke* + volitivo (*Li diris, ke mi atendu*);
++ *to*-infinitivo. Esperanto ĉi tie uzas *ke* + u-modo (*Li diris, ke mi atendu*);
 la angla ne uzas *that*-subfrazon post *tell* por ordonoj:
 
 - *"Wait here."* → *He told me to wait there.* — Li diris al mi, ke mi atendu tie.
@@ -229,21 +229,21 @@ suggested going out* / *She suggested that we go out.*
 
 Post verboj de postulo kaj propono (*suggest*, *insist*, *recommend*, *demand*,
 *propose*) la angla ofte uzas la bazan formon de la verbo en la subfrazo, sen *-s*
-kaj sen retroiro (la subjunktivo, vidu [Subjunktivo](18-subjunktivo.md)), aŭ, precipe
+kaj sen *backshift* (la subjunktivo, vidu [Subjunktivo](18-subjunktivo.md)), aŭ, precipe
 en brita angla, *should*:
 
 - *The doctor recommended that he rest.* — La kuracisto rekomendis, ke li ripozu.
 - *She insisted that he be present.* — Ŝi insistis, ke li ĉeestu.
 - *They suggested that we should leave early.* — Ili proponis, ke ni foriru frue.
 
-Ĉi tie la angla estas pli proksima al la Esperanta volitivo (*ke li ripozu*) ol
+Ĉi tie la angla estas pli proksima al la Esperanta u-modo (*ke li ripozu*) ol
 kutime.
 
 ## Resumo: el Esperanto al la angla {#resumo nivelo=B1 kontrasto}
 
 Kiam vi tradukas nerektan parolon el Esperanto, demandu vin:
 
-1. Ĉu la raporta verbo estas en la pasinteco (*diris*, *demandis*)? Tiam movu la
+1. Ĉu la *reporting verb* estas en la pasinteco (*diris*, *demandis*)? Tiam movu la
    anglan verbon de la subfrazo unu paŝon reen: *estas* → *was*, *iros* → *would go*,
    *iris* → *had gone* (aŭ *went*).
 2. Ĉu temas pri ordono (*ke* + *-u*)? Tiam: *tell/ask* + persono + *to*.

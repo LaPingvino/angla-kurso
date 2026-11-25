@@ -48,7 +48,7 @@ La sistemo estas tre simila al la esperanta. La ĉefaj diferencoj por esperantis
 
 **Ripeto de la subjekto:** kiam du verboj havas la saman subjekton, la angla (kiel
 Esperanto) povas forlasi la duan: *She came in and sat down.* Sed la helpverbo de
-progresiva aŭ perfekta formo ankaŭ povas esti forlasita nur se ĝi estas sama: *I have
+formo de *progressive* aŭ *perfect* ankaŭ povas esti forlasita nur se ĝi estas sama: *I have
 read the book and seen the film.*
 
 **Komenci frazon per *and* aŭ *but*** estas tute normale en moderna angla, ankaŭ en
@@ -99,8 +99,8 @@ longa, konservu *that*.
 - ✗ *I hope, that you are well.* → ✓ *I hope (that) you are well.* — Mi esperas, ke vi fartas bone.
 
 **Post kelkaj verboj *that* ne eblas**, kaj oni uzas infinitivon (vidu
-[Infinitivo kaj gerundio](19-infinitivo-kaj-gerundio.md)). Esperanto ofte uzas *ke* +
-volitivo, kie la angla uzas objekton + infinitivon:
+[Infinitivo kaj *gerund*](19-infinitivo-kaj-gerundio.md)). Esperanto ofte uzas *ke* +
+u-modo, kie la angla uzas objekton + infinitivon:
 
 - ✗ *I want that you come.* → ✓ *I want you to come.* — Mi volas, ke vi venu.
 - *She asked me to help her.* — Ŝi petis, ke mi helpu ŝin.
@@ -128,7 +128,7 @@ estis surprizita de tio, ke...).
 | *by the time* | ĝis kiam, kiam (jam) |
 
 **La prezenco pri la futuro.** Post subjunkcio de tempo (kaj post *if*, vidu sube) la
-angla uzas la prezencon (aŭ la perfektan prezencon) por futura signifo. Esperanto uzas
+angla uzas la prezencon (aŭ la *present perfect*) por futura signifo. Esperanto uzas
 la futuron. Ĉi tio estas tre ofta eraro.
 
 - ✗ *I'll call you when I will arrive.* → ✓ *I'll call you when I arrive.* — Mi telefonos al vi, kiam mi alvenos.
@@ -167,7 +167,7 @@ Esperanto distingas *antaŭ* kaj *antaŭ ol*.
 - *I'm saving money to travel.* — Mi ŝparas monon por vojaĝi.
 - ✗ *I came for to see you.* → ✓ *I came to see you.* — Mi venis por vidi vin.
 
-Esperanto uzas *por ke* + volitivo (*por ke mi povu*); la angla uzas *so that* +
+Esperanto uzas *por ke* + u-modo (*por ke mi povu*); la angla uzas *so that* +
 *can/could/will/would*.
 
 **Sekvo:** *so* (do), *so ... that* (tiel ... ke), *such ... that* (tia ... ke).

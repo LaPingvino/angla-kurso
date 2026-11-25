@@ -209,7 +209,7 @@ historic day*) kontraŭ *historical* (rilata al la historio: *historical documen
 
 Esperanto faras kaŭzan verbon el preskaŭ ĉio per *-ig-* (*blanka* → *blankigi*, *pura* →
 *purigi*) kaj la netransitivan paron per *-iĝ-* (*blankiĝi*, *puriĝi*). La angla havas
-kelkajn sufiksojn por tio, sed multe pli ofte ĝi uzas la **saman vorton** aŭ **frazverbon**:
+kelkajn sufiksojn por tio, sed multe pli ofte ĝi uzas la **saman vorton** aŭ ***phrasal verb***:
 
 | Sufikso | Ekzemploj | Esperanto |
 |---------|-----------|-----------|
@@ -289,7 +289,7 @@ adjektivoj ofte havas streketon:
 
 Ofta kunmetaĵo estas **verbo + partikulo**, kiu iĝas substantivo: *a breakdown* (paneo,
 el *break down*), *a takeover* (transpreno), *a check-in*, *a workout* (trejnado), *a
-setback* (malsukceso). Vidu [Frazverboj](21-frazverboj.md).
+setback* (malsukceso). Vidu [*Phrasal verbs*](21-frazverboj.md).
 
 ## Mallongigoj kaj aliaj manieroj {#mallongigoj nivelo=B2}
 
@@ -376,7 +376,7 @@ aspektas kiel Esperantaj, sed signifas ion alian. Kelkaj danĝeraj paroj:
 - ✗ *The actual situation is difficult.* (por *aktuala*) → ✓ *The current situation is difficult.* — La aktuala situacio estas malfacila.
 
 Pri *billion* vidu [Numeraloj](09-numeraloj.md); pri *must not* vidu
-[Modalaj verboj](15-modalaj-verboj.md).
+[*Modal verbs*](15-modalaj-verboj.md).
 
 ## Kial la angla vortfarado estas malpli regula {#kial nivelo=C1}
 

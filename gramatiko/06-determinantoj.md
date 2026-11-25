@@ -5,11 +5,11 @@ niveloj: A1-B1
 etikedoj: [Substantivoj]
 ---
 
-# Determinantoj kaj kvantoroj
+# *Determiners* kaj *quantifiers*
 
-Determinantoj estas la vortetoj antaŭ substantivo, kiuj diras *kiu* aŭ *kiom*: la
+*Determiners* estas la vortetoj antaŭ substantivo, kiuj diras *kiu* aŭ *kiom*: la
 artikoloj (*the*, *a*), la posedaj vortoj (*my*, *your*), la demonstrativoj (*this*,
-*that*) kaj la **kvantoroj** (*some*, *any*, *much*, *many*, *all*, *every*...).
+*that*) kaj la ***quantifiers*** (*some*, *any*, *much*, *many*, *all*, *every*...).
 
 En Esperanto granda parto de tiu laboro estas farata de la **tabelvortoj**: *iu*, *ĉiu*,
 *neniu*, *kiom*, *tiom*... (vidu
@@ -299,9 +299,9 @@ Vidu [Demandoj kaj neado](23-demandoj-kaj-neado.md).
 - ✗ *The most people like music.* → ✓ *Most people like music.* — La plej multaj homoj ŝatas muzikon.
 - ✗ *Most of people* → ✓ *Most people* / *Most of the people* — la plej multaj homoj
 
-## *Of* post kvantoroj {#of nivelo=B1}
+## *Of* post *quantifiers* {#of nivelo=B1}
 
-Kvantoro + *of* + **difinita** grupo (*the*, *my*, *these*, pronomo). Sen difinita grupo,
+*Quantifier* + *of* + **difinita** grupo (*the*, *my*, *these*, pronomo). Sen difinita grupo,
 sen *of*:
 
 | Ĝenerala | Difinita grupo |

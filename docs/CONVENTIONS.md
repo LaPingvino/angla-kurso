@@ -67,7 +67,7 @@ aliasoj: [Gramatiko - Verboj - Prezenco Perfekta]
 
 Introductory paragraphs (become the topic tiddler's own text).
 
-## Formo de la perfekta prezenco {#formo nivelo=A2}
+## Formo de la *present perfect* {#formo nivelo=A2}
 
 Text of the sub-point...
 
@@ -113,7 +113,7 @@ no translation.
 
 - Explanations in correct, natural Esperanto, in the style of PMEG; English in
   italics. Speak to the reader with *vi*.
-- One term per concept:
+- One term per concept (PMEG for Esperanto terms):
 
 | Concept | Term |
 |---------|------|
@@ -122,50 +122,40 @@ no translation.
 | article | artikolo (difina *the*, nedifina *a/an*) |
 | preposition | prepozicio (PMEG: rolvorteto; mention once) |
 | coordinating / subordinating conjunction | konjunkcio / subjunkcio |
-| clause / main clause / subordinate clause | frazo / ĉeffrazo / subfrazo |
+| clause / main clause / subordinate clause | frazo / ĉefa frazo / subfrazo |
 | relative clause | rilativa subfrazo |
-| tense / aspect / mood | tempo / aspekto / modo |
+| tense / mood | tempo (as-/is-/os-tenso) / modo |
 | present, past, future | prezenco, pasinteco, futuro |
-| progressive (continuous) | progresiva aspekto (*-ing*-formo kun *be*) |
-| perfect | perfekto, perfekta aspekto |
-| present perfect, past perfect, future perfect | perfekta prezenco, perfekta pasinteco, perfekta futuro |
-| present progressive etc. | progresiva prezenco, progresiva pasinteco, progresiva futuro |
-| present perfect progressive | perfekta progresiva prezenco |
-| auxiliary verb, modal verb, main verb | helpverbo, modala verbo, ĉefverbo |
-| infinitive, bare infinitive | infinitivo, nuda infinitivo (sen *to*) |
-| gerund | gerundio |
-| participle (-ing / -ed) | participo: *-ing*-participo, *-ed*-participo (pasiva/perfekta) |
+| Esperanto -u / -us | u-modo (volitivo) / us-modo |
+| auxiliary verb, main verb | helpverbo, ĉefverbo |
+| infinitive | infinitivo |
+| participle (-ing / -ed) | participo: *-ing*-participo, *-ed*-participo |
 | passive (voice) | pasivo |
-| conditional | kondicionalo; conditional sentence: kondiĉa frazo |
-| subjunctive | subjunktivo |
-| imperative | imperativo (EO: volitivo) |
-| phrasal verb | frazverbo |
+| conditional sentence | kondiĉa frazo |
 | subject, object, direct/indirect object | subjekto, objekto, rekta/nerekta objekto |
-| subject complement | predikativo |
+| subject complement | perverba priskribo |
 | accusative, nominative | akuzativo, nominativo |
 | singular, plural | ununombro, multenombro |
 | countable / uncountable noun | kalkulebla / nekalkulebla substantivo |
-| determiner, quantifier | determinanto, kvantoro |
 | correlatives (EO) | tabelvortoj |
 | stress / syllable / vowel / consonant / diphthong | akcento / silabo / vokalo / konsonanto / diftongo |
 | voiced / voiceless | voĉa / senvoĉa |
 | reported speech / indirect question | nerekta parolo / nerekta demando (not the same thing) |
 | affix, prefix, suffix, root | afikso, prefikso, sufikso, radiko |
-| question tag | demanda vosto |
-| do-support | *do*-subteno |
-| stative / dynamic verb | verbo de stato / verbo de ago |
-| mandative subjunctive | devig-subjunktivo |
-| backshift (reported speech) | retroiro |
-| reporting verb | raporta verbo |
-| defining / non-defining relative clause | identiga / aldona rilativa subfrazo |
-| cleft sentence | fenda frazo |
-| fronting | antaŭenmeto |
-| discourse marker | diskursa markilo |
-| end-weight / information structure | fina pezo / informa strukturo |
 
-- Give the English term once in parentheses where learners will meet it
-  (*present perfect*, *phrasal verb*), since that is what other English materials
-  use.
+**Esperanto grammar terms follow PMEG.** For grammar elements that only English
+has, use the proper English term in italics, with a plain Esperanto paraphrase at
+its first use in a topic where the meaning is not obvious; do not coin Esperanto
+terms. These include: *the progressive* (*present / past / future progressive*,
+also called *continuous*), *the perfect* (*present / past / future perfect*,
+*present perfect progressive*...), *modal verb*, *bare infinitive*, *gerund*,
+*imperative* (for English; Esperanto: u-modo), *phrasal verb*, *determiner*,
+*quantifier*, *question tag*, *do-support*, *stative / dynamic verb*, *mandative
+subjunctive*, *backshift*, *reporting verb*, *defining / non-defining relative
+clause*, *cleft sentence*, *fronting*, *discourse marker*, *end weight*,
+*information structure*, *hedging*. Old permalink titles (e.g. "Gramatiko -
+Frazverboj") stay as they are.
+
 
 ## Pronunciation
 

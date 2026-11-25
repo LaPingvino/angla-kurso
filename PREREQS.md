@@ -54,7 +54,6 @@ out here. Rerun the tool after the course grows.
 | nominativo; objekta formo | `24-vortordo.md#pronomoj` | A2 |
 | oni as the translation of the English passive | `16-pasivo#uzo` | A2 |
 | orda numeralo | `09-numeraloj.md#ordaj` | A2 |
-| perfekto, perfekta aspekto | `13-perfekto.md` | A2 |
 | permeso, permesi, malpermeso | `15-modalaj-verboj#permeso` | A2 |
 | prezenco, pasinteco, futuro (as terms) | `13-perfekto.md#formo` | A2 |
 | rifuzi, promesi, insisti, klopodi, permesi, eviti | `19#verboj-to`, `19#verboj-ing`, `26#verboj` | A2 |
@@ -77,8 +76,6 @@ out here. Rerun the tool after the course grows.
 | -ig- in "tondigi, riparigi, farbigi" (have something done) | `16-pasivo#have-done` | B1 |
 | akordiĝi (gramatika akordo) | `04-substantivoj.md#sen-akuzativo`, `07-adjektivoj.md#sen-akordo` | B1 |
 | citaĵo | `31-interpunkcio.md#citiloj` | B1 |
-| demanda vosto | `10-verboj#helpverboj` | B1 |
-| demanda vosto (vosto) | `23-demandoj-kaj-neado.md#vostoj` | B1 |
 | diftongo | `01-sonsistemo.md#diftongoj` | B1 |
 | dungito / dunganto | `29-vortfarado.md#personoj` | B1 |
 | ebleco, malprobabla, verŝajne | `15-modalaj-verboj#ebleco`, `17-kondicionaloj#dua` | B1 |
@@ -90,11 +87,10 @@ out here. Rerun the tool after the course grows.
 | fiksa esprimo | `15-modalaj-verboj#need-dare`, `18-subjunktivo#fiksaj` | B1 |
 | fiksita (esprimo, prepozicio) | `03-artikoloj.md#esprimoj`, `27-prepozicioj.md#dependaj` | B1 |
 | fondi | `21#registro`, `22#paroj` | B1 |
-| frazverbo, vorteto (particle) | `21-frazverboj.md#difino` | B1 |
-| gerundio | `10-verboj#formoj`, `16-pasivo#have-done`, `19-infinitivo-kaj-gerundio.md#gerundio` | B1 |
+| vorteto (particle) | `21-frazverboj.md#difino` | B1 |
 | helpverbo | `23-demandoj-kaj-neado.md#do-subteno` | B1 |
-| helpverbo, ĉefverbo, modala verbo | `10-verboj#helpverboj`, `15-modalaj-verboj#formo` | B1 |
-| imperativo (vs volitivo) | `10-verboj#imperativo` | B1 |
+| helpverbo, ĉefverbo | `10-verboj#helpverboj`, `15-modalaj-verboj#formo` | B1 |
+| u-modo (volitivo) as a term | `10-verboj#imperativo` | B1 |
 | institucio | `03-artikoloj.md#institucioj` | B1 |
 | insularo, dezerto, oceano | `03-artikoloj.md#nomoj` | B1 |
 | intenco, intenci | `14-futuro#going-to` | B1 |
@@ -113,22 +109,17 @@ out here. Rerun the tool after the course grows.
 | maltrafi | `13-perfekto.md#infinitivo` | B1 |
 | miliardo / biliono (10^9 vs 10^12) | `09-numeraloj.md#grandaj-nombroj` | B1 |
 | nerekta demando / nerekta parolo / rekta parolo | `26-nerekta-parolo.md`, `23-demandoj-kaj-neado.md#nerektaj` | B1 |
-| nuda infinitivo | `19-infinitivo-kaj-gerundio.md#nuda` | B1 |
 | parkere | `03-artikoloj.md#esprimoj` | B1 |
 | participoj -ata/-ita/-ota and the ata/ita distinction | `16-pasivo#esperanto` | B1 |
 | pasivo, aktiva/pasiva | `20-participoj.md#esperanto-tabelo` | B1 |
-| perfekto, perfekta | `10-verboj#tempo-aspekto`, `13-perfekto`, `19-infinitivo-kaj-gerundio.md#formoj` | B1 |
-| predikativo (implied) | `—` | B1 |
 | prezenco, pasinteco, futuro (as grammar terms; pasinteco is in the course seed) | `10-verboj#tempo-aspekto`, `11-prezenco`, `12-pasinteco` | B1 |
 | prezenco, pasinteco, futuro (as nouns for tenses) | `20-participoj.md#kunmetitaj`, `26-nerekta-parolo.md#retroiro` | B1 |
 | prezenco, pasinteco, futuro, perfekto, subjunktivo, kondicionalo (as terms) | `28`, `30`, `33` | B1 |
-| progresiva aspekto | `13-perfekto.md#progresiva` | B1 |
-| progresiva aspekto, progresivo | `10-verboj#tempo-aspekto`, `11-prezenco#simpla-aux-progresiva` | B1 |
 | rarer words kept: fantomo, specimeno, arkitekto, sekurzono, graveda, alteriĝi, eksiĝi, promocii | `16-pasivo#is-said`, `16-pasivo#uzo`, `15-modalaj-verboj#devo` | B1 |
 | reciproka (unu la alian) | `05-pronomoj.md#reciproko` | B1 |
 | refleksiva pronomo | `10-verboj#transitiveco` | B1 |
 | refleksivo, refleksiva pronomo | `05-pronomoj.md#refleksivo` | B1 |
-| rilativa subfrazo; identiga / aldona subfrazo | `25-rilativaj-subfrazoj.md#komoj` | B1 |
+| rilativa subfrazo | `25-rilativaj-subfrazoj.md#komoj` | B1 |
 | Se nur ...-us! (wish construction) | `17-kondicionaloj#wish` | B1 |
 | specifa | `03-artikoloj.md#the`, `#generala` | B1 |
 | stilo | `19#gerundio`, `24#inversio`, `25#whom` | B1 |
@@ -154,7 +145,6 @@ out here. Rerun the tool after the course grows.
 | analizo, tendenco | `34-altnivela-stilo.md#nominaligo` | B2 |
 | aserto, asertas | `34-altnivela-stilo.md#singardo` | B2 |
 | demonstrativo | `05-pronomoj.md#demonstrativoj`, `06-determinantoj.md#this-that` | B2 |
-| determinanto, kvantoro | `06-determinantoj.md` | B2 |
 | ekstrema (adjektivo) | `07-adjektivoj.md#grado` | B2 |
 | emfazo, emfazi, emfaza | `10-verboj#have-do`, `10-verboj#tempo-aspekto` | B2 |
 | eventuale, eventuala | `34-altnivela-stilo.md#kalkoj` | B2 |
@@ -175,12 +165,9 @@ out here. Rerun the tool after the course grows.
 | mildigi (aserton) | `34-altnivela-stilo.md#singardo` | B2 |
 | participo -ante/-inte/-ite (adverbaj participoj) | `20-participoj.md#participaj-frazoj` | B2 |
 | partikulo | `27-prepozicioj.md#partikuloj` | B2 |
-| predikativo | `07-adjektivoj.md#loko` | B2 |
-| progresiva (aspekto) | `19-infinitivo-kaj-gerundio.md#gerundio` | B2 |
+| perverba priskribo (PMEG) | `07-adjektivoj.md#loko` | B2 |
 | prudenta | `29-vortfarado.md#falsaj-amikoj` | B2 |
-| raporta verbo | `26-nerekta-parolo.md#verboj` | B2 |
 | referenco (en teksto) | `34-altnivela-stilo.md#kohero` | B2 |
-| retroiro (tempa retroiro, backshift) | `26-nerekta-parolo.md#retroiro` | B2 |
 | rigide | `06-determinantoj.md#much-many` | B2 |
 | rondigi (lipojn), rondigita | `01-sonsistemo.md#mallongaj-vokaloj` | B2 |
 | seniluziigi | `20#bored-boring` | B2 |
@@ -193,16 +180,12 @@ out here. Rerun the tool after the course grows.
 | verboj de percepto (percepto) | `19-infinitivo-kaj-gerundio.md#percepto` | B2 |
 | "ju ... des" not used; "kiom ajn ..." concessive | `28-konjunkcioj.md#formalaj` | C1 |
 | anstataŭigo (gramatika senco) | `34-altnivela-stilo.md#anstatauigo` | C1 |
-| antaŭenmeto (fronting) | `24-vortordo.md#emfazo` | C1 |
-| antaŭenmeto, inversio | `34-altnivela-stilo.md#antauenmeto` | C1 |
+| inversio | `34-altnivela-stilo.md#antauenmeto` | C1 |
 | arkaika | `22#listo` | C1 |
-| diskursa markilo | `34-altnivela-stilo.md#kohero` | C1 |
 | elipso | `34-altnivela-stilo.md#elipso` | C1 |
-| fenda frazo (cleft) | `24-vortordo.md#fendaj` | C1 |
-| fina pezo | `34-altnivela-stilo.md#fina-pezo` | C1 |
 | fonemo | `01-sonsistemo.md (intro)` | C1 |
 | gradigebla | `07-adjektivoj.md#grado` | C1 |
-| informa strukturo, konata/nova informo | `34-altnivela-stilo.md#informa-strukturo` | C1 |
+| konata/nova informo | `34-altnivela-stilo.md#informa-strukturo` | C1 |
 | inversio | `24-vortordo.md#inversio` | C1 |
 | kalko | `34-altnivela-stilo.md#kalkoj` | C1 |
 | kohero | `34-altnivela-stilo.md#kohero` | C1 |

@@ -284,7 +284,7 @@ frazon per ciferoj: *Twenty people came*, ne ✗ *20 people came*.
   kutima ol *two times*.
 - *single, double, triple* — unuobla, duobla, triobla.
 - *both* (ambaŭ), *either* (unu aŭ la alia), *neither* (neniu el la du); vidu
-  [Determinantoj kaj kvantoroj](06-determinantoj.md).
+  [*Determiners* kaj *quantifiers*](06-determinantoj.md).
 
 - *I've been there twice.* — Mi estis tie dufoje.
 - *We bought a dozen eggs.* — Ni aĉetis dek du ovojn.

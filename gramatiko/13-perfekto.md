@@ -6,28 +6,28 @@ etikedoj: [Verboj]
 aliasoj: [Gramatiko - Verboj - Prezenco Perfekta, Gramatiko - Verboj - Pasinteco Perfekta, Gramatiko - Verboj - Futuro Perfekta, Gramatiko - Verboj - Perfektaj Kontinuaj Tempoj]
 ---
 
-# La perfekto (*have* + participo)
+# La *perfect* (*have* + participo)
 
 La angla havas apartan verboformon por agoj kaj statoj, kiuj komenciĝis aŭ okazis
 antaŭe, sed kiuj ankoraŭ rilatas al la momento, pri kiu oni parolas. Tiu formo
-estas la **perfekto**: la helpverbo *have* kaj la *-ed*-participo de la ĉefverbo
+estas la ***perfect***: la helpverbo *have* kaj la *-ed*-participo de la ĉefverbo
 (*I have worked*, *she has seen*). En anglaj lerniloj ĝi nomiĝas *present perfect*,
 *past perfect* kaj *future perfect*.
 
 Esperanto ne bezonas tian formon. Ni diras *Mi perdis la ŝlosilojn* (pasinteco),
 *Mi loĝas ĉi tie de kvin jaroj* (prezenco), kaj la vortetoj *jam*, *ĵus*,
-*ankoraŭ ne* donas la ceteron. Ĝuste tial la perfekto estas unu el la plej malfacilaj
+*ankoraŭ ne* donas la ceteron. Ĝuste tial la *perfect* estas unu el la plej malfacilaj
 punktoj de la angla por esperantistoj: ofte, kie Esperanto uzas la pasintecon aŭ la
-prezencon, la angla postulas la perfekton, kaj inverse.
+prezencon, la angla postulas la *perfect*, kaj inverse.
 
-La plej grava regulo: **la perfekta prezenco rigardas el la nuno malantaŭen**. Ĝi
+La plej grava regulo: **la *present perfect* rigardas el la nuno malantaŭen**. Ĝi
 parolas pri la pasinteco, sed ĉiam kun ligo al nun. Kiam la tempo estas finita kaj
 nomita (*yesterday*, *in 2010*, *two years ago*), la angla uzas la simplan
 pasintecon.
 
-## Formo de la perfekta prezenco {#formo nivelo=A2}
+## Formo de la *present perfect* {#formo nivelo=A2}
 
-La perfekta prezenco konsistas el *have* (por *he*, *she*, *it*: *has*) kaj la
+La *present perfect* konsistas el *have* (por *he*, *she*, *it*: *has*) kaj la
 *-ed*-participo. Ĉe regulaj verboj la participo finiĝas per *-ed*, same kiel la
 pasinteco (*worked*, *played*). Ĉe neregulaj verboj ĝi havas propran formon, la
 trian en la listo (*go – went – gone*, *see – saw – seen*); vidu
@@ -54,9 +54,9 @@ finished?* Vidu [Demandoj kaj neado](23-demandoj-kaj-neado.md).
 
 - ✗ *Do you have finished?* → ✓ *Have you finished?* — Ĉu vi finis?
 
-## Kion la perfekta prezenco esprimas {#signifo nivelo=A2 kontrasto}
+## Kion la *present perfect* esprimas {#signifo nivelo=A2 kontrasto}
 
-La perfekta prezenco ĉiam ligas la pasintecon al la nuno. Kvar kutimaj uzoj:
+La *present perfect* ĉiam ligas la pasintecon al la nuno. Kvar kutimaj uzoj:
 
 **1. Sperto: io okazis iam en la vivo ĝis nun.** Ne gravas kiam.
 
@@ -86,14 +86,14 @@ year*).
 Rimarku, ke Esperanto ĉi tie uzas la pasintecon (uzoj 1, 2, 4) aŭ la prezencon (uzo
 3). Neniu el tiuj Esperantaj formoj tradukiĝas al la angla per la sama tempo.
 
-## Perfekta prezenco aŭ simpla pasinteco? {#aux-pasinteco nivelo=A2 kontrasto}
+## *Present perfect* aŭ simpla pasinteco? {#aux-pasinteco nivelo=A2 kontrasto}
 
 Ĉi tio estas la ĉefa demando. La regulo:
 
 - Se la ago okazis en **finita tempo, kiun oni nomas aŭ ambaŭ konas**: simpla
   pasinteco (*I worked*).
 - Se la tempo **ne estas nomita**, aŭ **ankoraŭ daŭras**, aŭ la **rezulto gravas
-  nun**: perfekta prezenco (*I have worked*).
+  nun**: *present perfect* (*I have worked*).
 
 Vortoj, kiuj montras finitan tempon, postulas la simplan pasintecon: *yesterday*,
 *last week*, *in 2010*, *two hours ago*, *when I was a child*, *at five o'clock*.
@@ -105,7 +105,7 @@ Vortoj, kiuj montras finitan tempon, postulas la simplan pasintecon: *yesterday*
 La demando *When...?* ĉiam demandas pri difinita momento, do ĝi postulas la
 pasintecon.
 
-Ofte oni komencas per la perfekto (novaĵo, sen tempo) kaj daŭrigas per la
+Ofte oni komencas per la *perfect* (novaĵo, sen tempo) kaj daŭrigas per la
 pasinteco, tuj kiam la tempo aŭ la detaloj estas konataj:
 
 - *I've been to Japan. I went there in 2019.* — Mi estis en Japanio. Mi iris tien en 2019.
@@ -123,7 +123,7 @@ him* (BA: *I've just seen him*). Ambaŭ estas ĝustaj; vidu
 ## Daŭro ĝis nun: *since* kaj *for* {#since-for nivelo=A2 kontrasto}
 
 Kiam io komenciĝis antaŭe kaj daŭras ĝis nun, Esperanto uzas la prezencon: *Mi loĝas
-ĉi tie de kvin jaroj*. La angla ĉi tie **ne** uzas la prezencon, sed la perfekton.
+ĉi tie de kvin jaroj*. La angla ĉi tie **ne** uzas la prezencon, sed la *perfect*.
 Ĉi tio estas la plej ofta eraro de esperantistoj (kaj de parolantoj de multaj aliaj
 lingvoj).
 
@@ -157,7 +157,7 @@ momenton: *since I moved here*, *since we met*.
 
 ## *Ever*, *never*, *already*, *yet*, *just*, *still* {#adverboj nivelo=A2}
 
-Ĉi tiuj adverboj ofte akompanas la perfekton. Ilia loko en la frazo gravas.
+Ĉi tiuj adverboj ofte akompanas la *perfect*. Ilia loko en la frazo gravas.
 
 | Vorto | Signifo | Loko | Ekzemplo |
 |-------|---------|------|----------|
@@ -189,7 +189,7 @@ diru *I have been to Rome* aŭ *I have been to Rome before*.
 
 ## *Been* kaj *gone* {#been-gone nivelo=B1}
 
-La verbo *go* havas du perfektajn formojn kun malsama signifo:
+La verbo *go* havas du formojn de la *perfect* kun malsama signifo:
 
 - *has gone* (*to*): la persono iris tien kaj **estas tie nun** (aŭ survoje).
 - *has been* (*to*): la persono iris tien kaj **revenis**; ĝi estas sperto.
@@ -199,9 +199,9 @@ La verbo *go* havas du perfektajn formojn kun malsama signifo:
 - *Where have you been?* — Kie vi estis? (vi revenis; kie vi estis la tutan tempon?)
 - *Where has she gone?* — Kien ŝi iris? (ŝi ne estas ĉi tie)
 
-## La perfekta progresiva prezenco (*have been* + *-ing*) {#progresiva nivelo=B1 kontrasto}
+## La *present perfect progressive* (*have been* + *-ing*) {#progresiva nivelo=B1 kontrasto}
 
-Kombinu la perfekton kun la progresiva aspekto (vidu [Prezenco](11-prezenco.md)) kaj
+Kombinu la *perfect* kun la *progressive* (vidu [Prezenco](11-prezenco.md)) kaj
 vi ricevas *have been working*: agado, kiu daŭris ĝis nun (aŭ ĝis antaŭ tre mallonge).
 Ĝi estas la plej natura formo por **daŭro de agado** kun *for*, *since* kaj
 *How long...?*
@@ -216,26 +216,26 @@ vi ricevas *have been working*: agado, kiu daŭris ĝis nun (aŭ ĝis antaŭ tre
 - *You're out of breath. Have you been running?* — Vi spiras peze. Ĉu vi kuris?
 - *Her eyes are red. She's been crying.* — Ŝiaj okuloj estas ruĝaj. Ŝi ploris.
 
-**Simpla aŭ progresiva?** La simpla perfekto atentigas pri la **rezulto** aŭ pri
-**kiom** (nombro, kvanto); la progresiva atentigas pri la **agado** kaj ĝia **daŭro**.
+**Simpla aŭ *progressive*?** La simpla *perfect* atentigas pri la **rezulto** aŭ pri
+**kiom** (nombro, kvanto); la *progressive* atentigas pri la **agado** kaj ĝia **daŭro**.
 
 - *I've written three emails this morning.* — Mi skribis tri retleterojn ĉi-matene (rezulto, nombro).
 - *I've been writing emails all morning.* — Mi skribadis retleterojn la tutan matenon (agado, daŭro).
 - *Someone has eaten my cake.* — Iu manĝis mian kukon (ĝi malaperis).
 - *Someone has been eating my cake.* — Iu manĝis el mia kuko (parto mankas).
 
-Kun verboj de stato (*know*, *like*, *have* = posedi, *believe*, *belong*) oni ne
-uzas la progresivon; ilia daŭro estas esprimata per la simpla perfekto:
+Kun *stative verbs* (verboj pri stato: *know*, *like*, *have* = posedi, *believe*, *belong*) oni ne
+uzas la *progressive*; ilia daŭro estas esprimata per la simpla *perfect*:
 
 - ✗ *I have been knowing her for years.* → ✓ *I have known her for years.* — Mi konas ŝin de jaroj.
 
 Ĉe *live*, *work*, *study*, *teach* ambaŭ formoj eblas, preskaŭ sen diferenco: *I've
-lived / I've been living here for years.* La progresiva aŭdiĝas iom pli
+lived / I've been living here for years.* La *progressive* aŭdiĝas iom pli
 provizora.
 
-## La perfekta pasinteco (*had* + participo) {#pasinteco nivelo=B1 kontrasto}
+## La *past perfect* (*had* + participo) {#pasinteco nivelo=B1 kontrasto}
 
-La perfekta pasinteco (*past perfect*) estas *had* + *-ed*-participo, por ĉiuj
+La *past perfect* estas *had* + *-ed*-participo, por ĉiuj
 personoj: *I had worked*, *she had seen*, mallonge *I'd*, *she'd*. Ĝi rigardas
 malantaŭen el momento en la pasinteco: io okazis **antaŭ** alia pasinta afero.
 
@@ -250,11 +250,11 @@ Komparu, kiel la ordo de la okazaĵoj ŝanĝiĝas:
 
 Esperanto ĉi tie kutime simple uzas la pasintecon kun *jam* aŭ *antaŭe*, aŭ (pli
 precize) la kunmetitan formon *estis foririnta*. Ambaŭ estas bonaj, sed en la angla
-la perfekta pasinteco estas multe pli ofta ol *estis -inta* en Esperanto; ne evitu
+la *past perfect* estas multe pli ofta ol *estis -inta* en Esperanto; ne evitu
 ĝin. Ĝi estas necesa en tri situacioj:
 
 1. Kiam la ordo de la okazaĵoj alie ne estas klara (kiel supre).
-2. En nerekta parolo, kiam la rekta parolo estis en la pasinteco aŭ perfekto (vidu
+2. En nerekta parolo, kiam la rekta parolo estis en la pasinteco aŭ *perfect* (vidu
    [Nerekta parolo](26-nerekta-parolo.md)): *"I've finished." → She said she had finished.*
 3. En kondiĉaj frazoj pri la pasinteco (vidu [Kondiĉaj frazoj](17-kondicionaloj.md)):
    *If I had known, I would have come.* — Se mi estus sciinta, mi estus veninta.
@@ -263,18 +263,18 @@ Kun *after* kaj *before* la ordo jam estas klara, do la simpla pasinteco ofte su
 
 - *After she (had) finished her work, she went home.* — Fininte sian laboron, ŝi iris hejmen.
 
-## La perfekta progresiva pasinteco (*had been* + *-ing*) {#pasinteco-progresiva nivelo=B2}
+## La *past perfect progressive* (*had been* + *-ing*) {#pasinteco-progresiva nivelo=B2}
 
-Same kiel la perfekta progresiva prezenco, sed el pasinta vidpunkto: agado daŭris ĝis
+Same kiel la *present perfect progressive*, sed el pasinta vidpunkto: agado daŭris ĝis
 iu momento en la pasinteco.
 
 - *We had been walking for hours when we found the village.* — Ni jam marŝis dum horoj, kiam ni trovis la vilaĝon.
 - *He was tired because he had been working all night.* — Li estis laca, ĉar li laboris la tutan nokton.
 - *How long had you been waiting when the bus came?* — Kiom longe vi jam atendis, kiam venis la buso?
 
-## La perfekta futuro (*will have* + participo) {#futuro nivelo=B1}
+## La *future perfect* (*will have* + participo) {#futuro nivelo=B1}
 
-La perfekta futuro rigardas malantaŭen el momento en la futuro: io estos finita
+La *future perfect* rigardas malantaŭen el momento en la futuro: io estos finita
 antaŭ tiu momento. Ofte kun *by* (ĝis, antaŭ): *by Friday*, *by the time you come*,
 *by 2030*.
 
@@ -285,19 +285,19 @@ antaŭ tiu momento. Ofte kun *by* (ĝis, antaŭ): *by Friday*, *by the time you 
 Ĉi tie Esperanto ofte uzas *estos -inta*, aŭ simple la futuron kun *jam*: *Ĝis
 vendredo mi jam finos la raporton*.
 
-Ekzistas ankaŭ la perfekta progresiva futuro, por daŭro ĝis futura momento:
+Ekzistas ankaŭ la *future perfect progressive*, por daŭro ĝis futura momento:
 
 - *Next month I'll have been working here for ten years.* — Venontmonate mi laboros ĉi tie jam dek jarojn.
 
 Post *when*, *by the time*, *after*, *as soon as* en subfrazo pri la futuro, la angla
-uzas la perfektan prezencon anstataŭ la perfektan futuron (kiel ĝi uzas la prezencon
+uzas la *present perfect* anstataŭ la *future perfect* (kiel ĝi uzas la prezencon
 anstataŭ *will*; vidu [Futuro](14-futuro.md)):
 
 - ✗ *Call me when you will have finished.* → ✓ *Call me when you have finished.* — Telefonu al mi, kiam vi finos.
 
-## Perfekta infinitivo kaj *-ing*-formo {#infinitivo nivelo=B2}
+## *Perfect infinitive* kaj *-ing*-formo {#infinitivo nivelo=B2}
 
-La perfekto ekzistas ankaŭ ekster la tempoj: kiel infinitivo (*to have done*) kaj kiel
+La *perfect* ekzistas ankaŭ ekster la tempoj: kiel infinitivo (*to have done*) kaj kiel
 *-ing*-formo (*having done*). Ili montras, ke la ago okazis antaŭe.
 
 - *She seems to have forgotten.* — Ŝajnas, ke ŝi forgesis.
@@ -305,8 +305,8 @@ La perfekto ekzistas ankaŭ ekster la tempoj: kiel infinitivo (*to have done*) k
 - *Having finished dinner, we went for a walk.* — Fininte la vespermanĝon, ni promenis.
 - *He denied having taken the money.* — Li neis, ke li prenis la monon.
 
-Kun modalaj verboj, *have* + participo parolas pri la pasinteco (vidu
-[Modalaj verboj](15-modalaj-verboj.md)):
+Kun *modal verbs*, *have* + participo parolas pri la pasinteco (vidu
+[*Modal verbs*](15-modalaj-verboj.md)):
 
 - *You should have told me.* — Vi devus esti dirinta al mi. / Estus bone, se vi estus dirinta al mi.
 - *He must have missed the train.* — Li certe maltrafis la trajnon.
@@ -319,23 +319,23 @@ anglalingvanoj mem foje skribas erare ✗ *should of*. Ĝi ĉiam estas *should h
 ## *It's the first time...* {#unua-fojo nivelo=B2 kontrasto}
 
 Post *It's the first (second, third...) time* kaj *It's the best/worst... I've ever*,
-la angla uzas la perfekton, kie Esperanto uzas la prezencon aŭ la pasintecon:
+la angla uzas la *perfect*, kie Esperanto uzas la prezencon aŭ la pasintecon:
 
 - ✗ *It's the first time I eat sushi.* → ✓ *It's the first time I've eaten sushi.* — Estas la unua fojo, ke mi manĝas suŝion.
 - *This is the best book I've ever read.* — Ĉi tiu estas la plej bona libro, kiun mi iam legis.
 - *It was the first time she had flown.* — Estis la unua fojo, ke ŝi flugis.
 
-## La perfekto kaj la kunmetitaj formoj de Esperanto {#esperanto nivelo=C1 kontrasto}
+## La *perfect* kaj la kunmetitaj formoj de Esperanto {#esperanto nivelo=C1 kontrasto}
 
 Esperanto ja havas kunmetitajn verboformojn: *mi estas manĝinta*, *mi estis
 manĝinta*, *mi estos manĝinta* (vidu
 [Participoj ĉe esperanto-kurso.net](https://esperanto-kurso.net/ekzerco/pmeg-participoj)).
-Ili aspektas kiel la angla perfekto, sed ili ne funkcias same:
+Ili aspektas kiel la angla *perfect*, sed ili ne funkcias same:
 
 - En Esperanto ili estas **malofta precizigo**. Oni uzas ilin nur kiam necesas klare
   montri, ke ago estis finita antaŭ alia momento; ordinare la simpla formo kun *jam*
   sufiĉas.
-- En la angla la perfekto estas **ordinara, ofta, ofte deviga** formo. Ĝi ne estas
+- En la angla la *perfect* estas **ordinara, ofta, ofte deviga** formo. Ĝi ne estas
   stila elekto.
 - *Mi estas manĝinta* priskribas staton nun (mi estas en la stato de iu, kiu manĝis).
   *I have eaten* ofte havas tiun sencon, sed ankaŭ la sencojn de sperto, de daŭro ĝis

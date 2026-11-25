@@ -5,7 +5,7 @@ niveloj: A1-B2
 etikedoj: [Verboj]
 ---
 
-# Infinitivo kaj gerundio (*to do*, *doing*)
+# Infinitivo kaj *gerund* (*to do*, *doing*)
 
 Esperanto havas unu formon por la verbo kiel nomo de ago: la **infinitivon** je *-i*
 (*Mi ŝatas naĝi*, *Naĝi estas sane*). Kiam ni volas fari el la ago veran substantivon,
@@ -14,8 +14,8 @@ ni uzas *-ado* (*la naĝado*).
 La angla havas tri formojn por tiu laboro:
 
 - la **infinitivo kun *to***: *to swim*;
-- la **nuda infinitivo**, sen *to*: *swim* (post modalaj verboj, *make*, *let*...);
-- la **gerundio**: la *-ing*-formo uzata kiel substantivo: *swimming*.
+- la ***bare infinitive***, sen *to*: *swim* (post *modal verbs*, *make*, *let*...);
+- la ***gerund***: la *-ing*-formo uzata kiel substantivo: *swimming*.
 
 La malfacilaĵo por esperantistoj: post multaj verboj nur unu el tiuj formoj eblas, kaj
 la elekto ne sekvas el Esperanto. *Mi ĝuas naĝi* estas *I enjoy swimming*, sed *Mi
@@ -92,12 +92,12 @@ Kiam la ago havas propran subjekton, la angla uzas *for* + subjekto + *to*:
 - *It's hard for me to understand him.* — Estas malfacile por mi kompreni lin.
 - *The plan is for everyone to meet at six.* — La plano estas, ke ĉiuj renkontiĝu je la sesa.
 
-## La nuda infinitivo (sen *to*) {#nuda nivelo=A2}
+## La *bare infinitive* (sen *to*) {#nuda nivelo=A2}
 
 Sen *to* la infinitivo venas:
 
-- post la **modalaj verboj**: *can*, *could*, *may*, *might*, *must*, *shall*,
-  *should*, *will*, *would* (vidu [Modalaj verboj](15-modalaj-verboj.md));
+- post la ***modal verbs***: *can*, *could*, *may*, *might*, *must*, *shall*,
+  *should*, *will*, *would* (vidu [*Modal verbs*](15-modalaj-verboj.md));
 - post *had better*, *would rather*;
 - post ***make*** kaj ***let*** kun objekto;
 - post verboj de percepto (*see*, *hear*, *watch*, *feel*) kun objekto;
@@ -113,7 +113,7 @@ Sen *to* la infinitivo venas:
 ## *Make*, *let*, *help*, *have* + objekto + verbo {#make-let nivelo=B1 kontrasto}
 
 Esperanto esprimas *igi iun fari ion* per *-igi* aŭ per *igi* + infinitivo, kaj
-*permesi* per *lasi*. La angla uzas verbon + objekton + nudan infinitivon:
+*permesi* per *lasi*. La angla uzas verbon + objekton + *bare infinitive*:
 
 | Angla | Signifo | Ekzemplo |
 |-------|---------|----------|
@@ -140,9 +140,9 @@ Esperanto ofte uzas *-igi* por tio: *ridigi* = *make laugh*, *plorigi* = *make c
 
 - *Please let me know.* — Bonvolu sciigi min.
 
-## La gerundio: la *-ing*-formo kiel substantivo {#gerundio nivelo=A2 kontrasto}
+## La *gerund*: la *-ing*-formo kiel substantivo {#gerundio nivelo=A2 kontrasto}
 
-La **gerundio** estas la *-ing*-formo de verbo, uzata kiel substantivo. Ĝi povas esti
+La ***gerund*** estas la *-ing*-formo de verbo, uzata kiel substantivo. Ĝi povas esti
 subjekto, objekto, aŭ veni post prepozicio. Ĝi respondas parte al la Esperanta
 infinitivo, parte al *-ado*:
 
@@ -151,29 +151,29 @@ infinitivo, parte al *-ado*:
 - *Thank you for coming.* — Dankon, ke vi venis.
 - *Smoking is not allowed.* — Fumi estas malpermesite.
 
-Kiel subjekto, la gerundio estas pli kutima ol la infinitivo: *Learning languages is
+Kiel subjekto, la *gerund* estas pli kutima ol la infinitivo: *Learning languages is
 fun* estas pli natura ol *To learn languages is fun* (ĝusta, sed formala).
 
-La gerundio restas verbo: ĝi povas havi objekton kaj adverbon (*reading books
+La *gerund* restas verbo: ĝi povas havi objekton kaj adverbon (*reading books
 quickly*), kaj ĝi havas nean formon (*not knowing*), pasivon (*being seen*) kaj
-perfekton (*having done*, vidu [Perfekto](13-perfekto.md#infinitivo)).
+*perfect* (*having done*, vidu [*Perfect*](13-perfekto.md#infinitivo)).
 
 - *Not knowing the language made it hard.* — Ne koni la lingvon faris ĝin malfacila.
 - *She hates being late.* — Ŝi malamas malfrui.
 
-La gerundio povas havi propran subjekton: en zorga stilo posedan (*I don't mind your
+La *gerund* povas havi propran subjekton: en zorga stilo posedan (*I don't mind your
 coming*), en ĉiutaga stilo objektan (*I don't mind you coming*). Ambaŭ estas ĝustaj.
 
 - *Do you mind me opening the window?* — Ĉu ĝenas vin, se mi malfermas la fenestron?
 
-**Gerundio aŭ participo?** La sama *-ing*-formo ankaŭ estas participo (*a sleeping
-child*, *she is sleeping*); vidu [Participoj](20-participoj.md). La gerundio
-funkcias kiel substantivo, la participo kiel adjektivo aŭ en la progresiva aspekto.
+***Gerund* aŭ participo?** La sama *-ing*-formo ankaŭ estas participo (*a sleeping
+child*, *she is sleeping*); vidu [Participoj](20-participoj.md). La *gerund*
+funkcias kiel substantivo, la participo kiel adjektivo aŭ en la *progressive*.
 
 ## Post prepozicioj: ĉiam *-ing* {#post-prepozicio nivelo=A2 kontrasto}
 
 En Esperanto post prepozicio povas veni infinitivo (*anstataŭ labori*, *sen paroli*,
-*por helpi*). En la angla post prepozicio venas ĉiam la **gerundio**, neniam la
+*por helpi*). En la angla post prepozicio venas ĉiam la ***gerund***, neniam la
 infinitivo:
 
 - ✗ *She left without to say goodbye.* → ✓ *She left without saying goodbye.* — Ŝi foriris sen adiaŭi.
@@ -236,9 +236,9 @@ promise, refuse, seem, tend, threaten, want, wish, would like*
 - *They seem to be happy.* — Ili ŝajnas esti feliĉaj.
 - *I'd like to order, please.* — Mi ŝatus mendi, mi petas.
 
-## Verboj kun gerundio {#verboj-ing nivelo=B1 kontrasto}
+## Verboj kun *gerund* {#verboj-ing nivelo=B1 kontrasto}
 
-Ĉi tiuj verboj havas post si la gerundion, ne la infinitivon. Ĉi tie Esperanto uzas
+Ĉi tiuj verboj havas post si la *gerund*, ne la infinitivon. Ĉi tie Esperanto uzas
 la infinitivon, do la eraro estas tre ofta:
 
 *admit, avoid, can't help, can't stand, consider, delay, deny, dislike, enjoy, finish,
@@ -316,10 +316,10 @@ forgesi*), do ĉi tie gravas pensi pri la signifo, ne traduki vorton post vorto.
 
 ## Verboj de percepto: *see him go* kaj *see him going* {#percepto nivelo=B2}
 
-Post *see*, *watch*, *hear*, *feel*, *notice* kun objekto venas aŭ la nuda infinitivo
+Post *see*, *watch*, *hear*, *feel*, *notice* kun objekto venas aŭ la *bare infinitive*
 aŭ la *-ing*-formo:
 
-- nuda infinitivo: la tuta ago, de komenco ĝis fino;
+- *bare infinitive*: la tuta ago, de komenco ĝis fino;
 - *-ing*: parto de la ago, dum ĝi daŭris.
 
 - *I saw him cross the street.* — Mi vidis lin transiri la straton (la tutan agon).
@@ -327,13 +327,13 @@ aŭ la *-ing*-formo:
 - *We heard someone shout.* — Ni aŭdis iun ekkrii.
 - *I felt the house shaking.* — Mi sentis la domon tremi.
 
-En la pasivo la nuda infinitivo reprenas *to*: *He was seen to leave* (formala).
+En la pasivo la *bare infinitive* reprenas *to*: *He was seen to leave* (formala).
 
 ## Objekto + *to*-infinitivo: *I want you to come* {#objekto-to nivelo=B1 kontrasto}
 
 Post *want*, *would like*, *ask*, *tell*, *expect*, *allow*, *advise*, *encourage*,
 *invite*, *remind*, *teach*, *warn*, *force*, *persuade* venas objekto kaj
-*to*-infinitivo. Esperanto ĉi tie ofte uzas *ke* + volitivon (*Mi volas, ke vi
+*to*-infinitivo. Esperanto ĉi tie ofte uzas *ke* + u-modon (*Mi volas, ke vi
 venu*); la angla ne uzas *that*-subfrazon post *want*:
 
 - ✗ *I want that you come.* → ✓ *I want you to come.* — Mi volas, ke vi venu.
@@ -365,17 +365,17 @@ post *kiel*, *kion*, *kien*:
 
 Post *why* oni ne uzas ĉi tiun strukturon: ✗ *I don't know why to go*.
 
-## Perfektaj kaj pasivaj formoj {#formoj nivelo=B2}
+## Formoj de *perfect* kaj pasivo {#formoj nivelo=B2}
 
-Ambaŭ, la infinitivo kaj la gerundio, havas perfektan kaj pasivan formon:
+Ambaŭ, la infinitivo kaj la *gerund*, havas formon de *perfect* kaj pasivan formon:
 
 | | Aktiva | Pasiva |
 |---|---|---|
 | Infinitivo | *to do* | *to be done* |
-| Perfekta infinitivo | *to have done* | *to have been done* |
-| Progresiva infinitivo | *to be doing* | — |
-| Gerundio | *doing* | *being done* |
-| Perfekta gerundio | *having done* | *having been done* |
+| *Perfect infinitive* | *to have done* | *to have been done* |
+| *Progressive infinitive* | *to be doing* | — |
+| *Gerund* | *doing* | *being done* |
+| *Perfect gerund* | *having done* | *having been done* |
 
 - *She hopes to be chosen.* — Ŝi esperas esti elektita.
 - *He seems to have left.* — Ŝajnas, ke li foriris.
@@ -383,7 +383,7 @@ Ambaŭ, la infinitivo kaj la gerundio, havas perfektan kaj pasivan formon:
 - *I hate being told what to do.* — Mi malamas, ke oni diras al mi, kion fari.
 - *He was accused of having lied.* — Oni akuzis lin, ke li mensogis.
 
-Kiam la tempo estas klara el la kunteksto, la simpla gerundio sufiĉas: *He admitted
+Kiam la tempo estas klara el la kunteksto, la simpla *gerund* sufiĉas: *He admitted
 taking the money* = *He admitted having taken the money*.
 
 ## Infinitivo kaj *-ado* en Esperanto: resumo {#esperanto nivelo=B2 kontrasto}
@@ -391,13 +391,13 @@ taking the money* = *He admitted having taken the money*.
 | Esperanto | Angla | Ekzemplo |
 |-----------|-------|----------|
 | *-i* post *voli*, *decidi*, *esperi* | *to*-infinitivo | *I hope to see you.* |
-| *-i* post *ĝui*, *eviti*, *fini*, *ĉesi* | gerundio | *I enjoy dancing.* |
-| *-i* post modala verbo | nuda infinitivo | *I can dance.* |
+| *-i* post *ĝui*, *eviti*, *fini*, *ĉesi* | *gerund* | *I enjoy dancing.* |
+| *-i* post *modal verb* | *bare infinitive* | *I can dance.* |
 | *por* + *-i* | *to*-infinitivo | *I came to dance.* |
-| *sen*, *anstataŭ*, *post* + *-i* | prepozicio + gerundio | *without dancing* |
-| *-i* kiel subjekto | gerundio (kutime) | *Dancing is fun.* |
-| *-ado* | gerundio aŭ substantivo | *the dancing*, *dance* |
-| *ke* + volitivo post *voli* | objekto + *to* | *I want you to dance.* |
+| *sen*, *anstataŭ*, *post* + *-i* | prepozicio + *gerund* | *without dancing* |
+| *-i* kiel subjekto | *gerund* (kutime) | *Dancing is fun.* |
+| *-ado* | *gerund* aŭ substantivo | *the dancing*, *dance* |
+| *ke* + u-modo post *voli* | objekto + *to* | *I want you to dance.* |
 
 - *I hope to see you soon.* — Mi esperas baldaŭ revidi vin.
 - *Dancing is fun.* — Danci estas amuze.

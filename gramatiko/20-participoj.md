@@ -16,7 +16,7 @@ La angla havas nur du participojn:
 
 - la ***-ing*-participon** (*working*, *falling*): aktiva, kutime samtempa;
 - la ***-ed*-participon** (*worked*, *fallen*): ĉe transitivaj verboj pasiva, kaj ankaŭ
-  la formo en la perfekto (*have worked*).
+  la formo en la *perfect* (*have worked*).
 
 Ĉe neregulaj verboj la *-ed*-participo havas propran formon (*broken*, *written*,
 *sung*); vidu [Neregulaj verboj](22-neregulaj-verboj.md).
@@ -29,14 +29,14 @@ kaj la angla multe pli ofte uzas subfrazon aŭ alian strukturon ol participon.
 
 | Formo | Kiel ĝi fariĝas | Uzoj |
 |-------|------------------|------|
-| *-ing* | baza formo + *-ing* | progresiva aspekto, adjektivo, participa frazo |
-| *-ed* | regule + *-ed*, nereguloj aparte | perfekto, pasivo, adjektivo, participa frazo |
+| *-ing* | baza formo + *-ing* | *progressive*, adjektivo, participa frazo |
+| *-ed* | regule + *-ed*, nereguloj aparte | *perfect*, pasivo, adjektivo, participa frazo |
 
 Pri la literumo (*making*, *running*, *stopped*, *studied*) vidu
 [Literumaj reguloj](30-literumaj-reguloj.md).
 
-- *She is working.* — Ŝi laboras. (progresiva aspekto, vidu [Prezenco](11-prezenco.md))
-- *She has worked.* — Ŝi laboris. (perfekto, vidu [Perfekto](13-perfekto.md))
+- *She is working.* — Ŝi laboras. (*progressive*, vidu [Prezenco](11-prezenco.md))
+- *She has worked.* — Ŝi laboris. (*perfect*, vidu [*Perfect*](13-perfekto.md))
 - *The work was done.* — La laboro estis farita. (pasivo, vidu [Pasivo](16-pasivo.md))
 - *a working mother* — laboranta patrino
 - *a broken window* — rompita fenestro
@@ -79,7 +79,7 @@ ekvivalenton. La angla havas siajn proprajn sistemojn:
 | Esperanto | Angla | Kie |
 |-----------|-------|-----|
 | *mi estas manĝanta* | *I am eating* (sed ofte simple *Mi manĝas*) | [Prezenco](11-prezenco.md) |
-| *mi estas manĝinta* | *I have eaten* (ofte *Mi manĝis*) | [Perfekto](13-perfekto.md) |
+| *mi estas manĝinta* | *I have eaten* (ofte *Mi manĝis*) | [*Perfect*](13-perfekto.md) |
 | *mi estas manĝonta* | *I am going to eat* / *I am about to eat* | [Futuro](14-futuro.md) |
 | *ĝi estas farata* | *it is being done* | [Pasivo](16-pasivo.md) |
 | *ĝi estas farita* | *it has been done* / *it is done* | [Pasivo](16-pasivo.md) |
@@ -89,7 +89,7 @@ ekvivalenton. La angla havas siajn proprajn sistemojn:
 - *The road is being repaired.* — La vojo estas riparata.
 - *The road has been repaired.* — La vojo estas riparita.
 
-Gravas: la angla *-ing* post *be* (progresiva aspekto) estas ordinara ĉiutaga formo,
+Gravas: la angla *-ing* post *be* (*progressive*) estas ordinara ĉiutaga formo,
 dum la Esperanta *estas -anta* estas malofta. Inverse, *estas -ita* estas tre ofta en
 Esperanto, kaj la angla pasivo kun *be* + *-ed* same ofta. Vidu
 [Pasivo](16-pasivo.md) pri la diferenco inter *-ata* kaj *-ita*.
@@ -205,7 +205,7 @@ En formala aŭ literatura angla la participa frazo povas havi propran subjekton
 
 En ĉiutaga parolado oni anstataŭe uzas subfrazon (*because*, *when*) aŭ *with*.
 
-## *Having* + *-ed*: la perfekta participo {#having nivelo=B2}
+## *Having* + *-ed*: la *perfect participle* {#having nivelo=B2}
 
 *Having done* montras, ke la ago finiĝis antaŭ la ago de la ĉeffrazo; ĝi respondas al
 la Esperanta *-inte*. La pasiva formo estas *having been done*.
@@ -222,7 +222,7 @@ finiĝi antaŭ la dua, uzu *having*:
 ## Participo post objekto: *I heard him singing*, *I had my hair cut* {#post-objekto nivelo=B1}
 
 Post verboj de percepto venas objekto kaj *-ing*-participo: *I saw her leaving*
-(vidu [Infinitivo kaj gerundio](19-infinitivo-kaj-gerundio.md#percepto)).
+(vidu [Infinitivo kaj *gerund*](19-infinitivo-kaj-gerundio.md#percepto)).
 
 Post *have* kaj *get* venas objekto kaj *-ed*-participo, kiam **alia homo** faras la
 agon por vi (angle: *causative have*):

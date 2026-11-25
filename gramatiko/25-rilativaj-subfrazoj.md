@@ -30,7 +30,7 @@ La angla rilativa sistemo diferencas en tri punktoj:
 | *who* | homoj (subjekto, ofte ankaŭ objekto) | kiu, kiuj, kiun, kiujn |
 | *whom* | homoj (objekto, formala) | kiun, kiujn |
 | *which* | aĵoj, bestoj | kiu, kiuj, kiun, kiujn |
-| *that* | homoj kaj aĵoj (nur en identigaj subfrazoj) | kiu, kiun... |
+| *that* | homoj kaj aĵoj (nur en *defining relative clauses*) | kiu, kiun... |
 | *whose* | poseda, por homoj kaj aĵoj | kies |
 | *what* | tio, kio | tio, kio / tion, kion |
 | *where* | loko | kie |
@@ -69,15 +69,15 @@ malĝusta, sed en konversacio ĝi sonas tro oficiala. Ne uzu *whom* kiel subjekt
 
 - ✗ *The man whom lives next door...* → ✓ *The man who lives next door...* — La viro, kiu loĝas apude...
 
-## Identigaj kaj aldonaj subfrazoj: la komoj {#komoj nivelo=B1 kontrasto}
+## *Defining* kaj *non-defining relative clauses*: la komoj {#komoj nivelo=B1 kontrasto}
 
 La angla distingas du specojn de rilativaj subfrazoj:
 
-**Identiga subfrazo** (angle *defining*): ĝi diras, **pri kiu** oni parolas. Sen ĝi la
+***Defining relative clause*** (subfrazo, kiu identigas): ĝi diras, **pri kiu** oni parolas. Sen ĝi la
 frazo ne estas kompleta aŭ ŝanĝas sencon. **Neniuj komoj.** Eblas *that* kaj forlaso
 de la pronomo.
 
-**Aldona subfrazo** (angle *non-defining*): ĝi donas pluan informon pri jam konata
+***Non-defining relative clause*** (subfrazo, kiu aldonas informon): ĝi donas pluan informon pri jam konata
 afero. Oni povus forpreni ĝin. **Komoj** antaŭe kaj poste. **Ne** *that*, kaj la
 pronomo ne povas forfali.
 
@@ -99,9 +99,9 @@ estas aldona, do kun komoj.
 
 ## *That* {#that nivelo=B1}
 
-*That* povas anstataŭi *who* kaj *which* en **identigaj** subfrazoj. En ĉiutaga angla
+*That* povas anstataŭi *who* kaj *which* en ***defining relative clauses***. En ĉiutaga angla
 ĝi estas tre ofta, precipe por aĵoj. En usona angla *that* estas la preferata formo por
-identigaj subfrazoj pri aĵoj; *which* tie restas por aldonaj subfrazoj.
+*defining relative clauses* pri aĵoj; *which* tie restas por *non-defining relative clauses*.
 
 - *The film that we saw was boring.* — La filmo, kiun ni vidis, estis enuiga.
 - *Is there anything that I can do?* — Ĉu estas io, kion mi povas fari?
@@ -120,7 +120,7 @@ Atentu: rilativa *that* (*kiu*) kaj subjunkcia *that* (*ke*) aspektas samaj:
 
 ## Forlaso de la rilativa pronomo {#forlaso nivelo=B1 kontrasto}
 
-En identiga subfrazo oni povas forlasi la pronomon, **kiam ĝi estas la objekto** (ne
+En *defining relative clause* oni povas forlasi la pronomon, **kiam ĝi estas la objekto** (ne
 la subjekto) de la subfrazo. Ĉi tio estas tre ofta en parolado; Esperanto ne konas
 ĝin.
 
@@ -209,9 +209,9 @@ aŭ nenion:
 - *That was the moment (when) I knew.* — Tio estis la momento, kiam mi sciis.
 - *The reason (why) I'm late is the traffic.* — La kialo, kial mi malfruas, estas la trafiko.
 
-## Kvantoroj kun *of which*, *of whom* {#of-which nivelo=C1}
+## *Quantifiers* kun *of which*, *of whom* {#of-which nivelo=C1}
 
-En aldonaj subfrazoj, post kvantoroj (*some*, *many*, *most*, *all*, *none*, *both*,
+En *non-defining relative clauses*, post *quantifiers* (*some*, *many*, *most*, *all*, *none*, *both*,
 *neither*, nombroj) oni uzas *of whom* / *of which*:
 
 - *She has three sisters, all of whom live abroad.* — Ŝi havas tri fratinojn, kiuj ĉiuj loĝas eksterlande.

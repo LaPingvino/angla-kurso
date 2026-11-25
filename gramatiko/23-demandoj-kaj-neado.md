@@ -14,7 +14,7 @@ antaŭ la verbo.
 La angla ne havas *ĉu*. Por demandi kaj nei, ĝi uzas **helpverbon**: ĝi metas la
 helpverbon antaŭ la subjekton (demando) aŭ metas *not* post ĝi (neado). Se la frazo
 ne havas helpverbon, la angla aldonas ***do*** (*does*, *did*). Tio nomiĝas
-***do*-subteno** (angle *do-support*), kaj ĝi estas unu el la plej gravaj kaj plej
+***do-support***, kaj ĝi estas unu el la plej gravaj kaj plej
 strangaj trajtoj de la angla gramatiko.
 
 | Esperanto | Angla |
@@ -24,11 +24,11 @@ strangaj trajtoj de la angla gramatiko.
 | *Vi ne parolas la anglan.* | *You don't speak English.* |
 | *Kion vi parolas?* | *What do you speak?* |
 
-## Helpverboj kaj *do*-subteno {#do-subteno nivelo=A1 kontrasto}
+## Helpverboj kaj *do-support* {#do-subteno nivelo=A1 kontrasto}
 
 La regulo havas du paŝojn:
 
-1. Ĉu la frazo havas helpverbon (*be*, *have* en perfekto, *can*, *will*, *must*,
+1. Ĉu la frazo havas helpverbon (*be*, *have* en *perfect*, *can*, *will*, *must*,
    *should*...)? Tiam: por demandi, metu la helpverbon antaŭ la subjekton; por nei,
    metu *not* post la helpverbon.
 2. Ĉu ne? (simpla prezenco aŭ simpla pasinteco de ordinara verbo) Tiam aldonu *do*
@@ -144,7 +144,7 @@ La lasta eraro estas tre ofta: en Esperanto (kaj en multaj lingvoj) *Kion signif
 tiu vorto?* estas normala ordo. En la angla oni bezonas *does*.
 
 *How much* iras kun nekalkuleblaj substantivoj, *how many* kun kalkuleblaj; vidu
-[Determinantoj kaj kvantoroj](06-determinantoj.md).
+[*Determiners* kaj *quantifiers*](06-determinantoj.md).
 
 ## Demandoj pri la subjekto: sen *do* {#subjekto nivelo=A2 kontrasto}
 
@@ -248,7 +248,7 @@ Esperanto uzas la *neni*-formojn sen *ne*, aŭ la *i*-formojn kun *ne*:
 - *Is there anything I can do?* — Ĉu estas io, kion mi povas fari?
 
 En jesaj frazoj *any* signifas *ajna*: *Take any book you like* (prenu ajnan
-libron). Vidu [Determinantoj kaj kvantoroj](06-determinantoj.md#some-any).
+libron). Vidu [*Determiners* kaj *quantifiers*](06-determinantoj.md#some-any).
 
 ## Neaj demandoj {#neaj-demandoj nivelo=B1 kontrasto}
 
@@ -274,9 +274,9 @@ iru al la kinejo? = propono).
 
 - *Why don't you sit down?* — Bonvolu sidiĝi. / Kial vi ne sidiĝas?
 
-## Demandaj vostoj: *..., isn't it?* {#vostoj nivelo=B1 kontrasto}
+## *Question tags*: *..., isn't it?* {#vostoj nivelo=B1 kontrasto}
 
-La angla ofte finas frazon per mallonga demando, la **demanda vosto** (angle
+La angla ofte finas frazon per mallonga demando, la ***question tag*** (angle
 *question tag*). Ĝi respondas al la Esperanta *ĉu ne?*, sed ĝi ŝanĝiĝas laŭ la frazo:
 ĝi ripetas la helpverbon (aŭ *do*) kaj la subjekton kiel pronomon, kaj ĝi inversigas
 la polusecon:
@@ -345,9 +345,9 @@ akcentita en parolado. Esperanto ĉi tie uzas *ja*:
 
 Vidu ankaŭ [Frazstrukturo](24-vortordo.md#emfazo).
 
-## Imperativo: nea kaj ĝentila {#imperativo nivelo=A1}
+## *Imperative*: nea kaj ĝentila {#imperativo nivelo=A1}
 
-La angla imperativo (Esperanta volitivo en ordono) estas la baza formo sen subjekto:
+La angla *imperative* (en Esperanto: u-modo en ordono) estas la baza formo sen subjekto:
 *Come here!* La nea formo havas *don't*, eĉ kun *be*:
 
 - *Don't worry.* — Ne zorgu.

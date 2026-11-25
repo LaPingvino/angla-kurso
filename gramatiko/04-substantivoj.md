@@ -173,7 +173,7 @@ Multaj vortoj estas ambaŭ, kun malsama signifo:
 - *There isn't enough light.* — Ne estas sufiĉe da lumo.
 
 Pri artikoloj kun nekalkuleblaj vortoj vidu [Artikoloj](03-artikoloj.md#nekalkuleblaj),
-pri *much*, *many*, *some*, *any* vidu [Determinantoj](06-determinantoj.md).
+pri *much*, *many*, *some*, *any* vidu [*Determiners*](06-determinantoj.md).
 
 ## Partoj de maso: *a piece of*, *a cup of* {#partoj nivelo=A2}
 

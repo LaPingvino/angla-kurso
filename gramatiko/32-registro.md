@@ -17,7 +17,7 @@ En la angla la registro tuŝas pli da niveloj:
 
 - **la vortojn**: ofte ekzistas paro de ĝermana (ĉiutaga) kaj latina (formala) vorto
   por la sama afero: *ask* kaj *enquire*, *buy* kaj *purchase*, *help* kaj *assist*;
-- **la gramatikon**: mallongigoj (*don't*), frazverboj (*find out*), la pasivo, la loko de
+- **la gramatikon**: mallongigoj (*don't*), *phrasal verbs* (*find out*), la pasivo, la loko de
   prepozicioj;
 - **la ĝentilecon**: rektaj ordonoj kaj demandoj sonas en la angla multe pli malĝentile
   ol en Esperanto aŭ en multaj aliaj lingvoj.
@@ -31,7 +31,7 @@ Simpligite oni povas distingi tri nivelojn:
 
 | Nivelo | Kie | Trajtoj |
 |--------|-----|---------|
-| **Neformala** | amikoj, familio, babilejoj | mallongigoj, frazverboj, slango, mallongaj frazoj, forlasitaj vortoj |
+| **Neformala** | amikoj, familio, babilejoj | mallongigoj, *phrasal verbs*, slango, mallongaj frazoj, forlasitaj vortoj |
 | **Neŭtrala** | plej multaj laboraj situacioj, novaĵoj, lernolibroj | normalaj vortoj, mallongigoj en parolo, klaraj frazoj |
 | **Formala** | oficialaj leteroj, juraj tekstoj, sciencaj artikoloj, paroladoj | latinaj vortoj, plenaj formoj, pasivo, longaj frazoj |
 
@@ -94,7 +94,7 @@ formala, rigida, eĉ ridinda en ĉiutaga parolo.
 - ✗ *Can you assist me to obtain a ticket?* (al amiko) → ✓ *Can you help me get a ticket?* — Ĉu vi povas helpi min akiri bileton?
 - ✗ *I must inform you that I'm hungry.* → ✓ *I'm hungry.* — Mi malsatas.
 
-Lernu la ĉiutagajn ĝermanajn vortojn kaj frazverbojn (vidu [Frazverboj](21-frazverboj.md)):
+Lernu la ĉiutagajn ĝermanajn vortojn kaj *phrasal verbs* (vidu [*Phrasal verbs*](21-frazverboj.md)):
 ili estas la kerno de la parola angla.
 
 **Falsaj amikoj.** Kelkaj latinaj vortoj havas en la angla alian signifon ol en
@@ -118,10 +118,10 @@ Esperanto:
 
 ## Ĝentileco: petoj kaj demandoj {#gentileco nivelo=A2 kontrasto}
 
-Ĉi tio estas la plej grava punkto de la ĉapitro. En la angla rekta imperativo (*Give me
+Ĉi tio estas la plej grava punkto de la ĉapitro. En la angla rekta *imperative* (*Give me
 the salt.*) aŭ rekta demando (*I want a coffee.*) sonas tre malĝentile, eĉ kun
 *please*. Anglalingvanoj, precipe britoj, esprimas petojn **nerekte**, per demandoj kaj
-modalaj verboj.
+*modal verbs*.
 
 Esperanta *bonvolu* ne havas rektan ekvivalenton. *Please* helpas, sed ne sufiĉas.
 
@@ -138,7 +138,7 @@ Esperanta *bonvolu* ne havas rektan ekvivalenton. *Please* helpas, sed ne sufiĉ
 - ✗ *Please give me a beer.* → ✓ *Can I have a beer, please?* — Bonvolu doni al mi bieron.
 - ✗ *I want the bill.* → ✓ *Could we have the bill, please?* — Bonvolu doni al ni la kalkulon.
 
-Vidu ankaŭ [Modalaj verboj](15-modalaj-verboj.md). La pasintaj formoj *could* kaj *would*
+Vidu ankaŭ [*Modal verbs*](15-modalaj-verboj.md). La pasintaj formoj *could* kaj *would*
 estas pli ĝentilaj ol *can* kaj *will*, ĉar ili estas malpli rektaj.
 
 **Respondoj:** al demando *Would you like...?* oni ne respondas simple *Yes.* aŭ
@@ -190,7 +190,7 @@ UA uzas *Sincerely,* aŭ *Sincerely yours,* en ambaŭ formalaj kazoj.
 En sciencaj kaj profesiaj tekstoj validas aliaj kutimoj ol en parolo:
 
 - **Plenaj formoj**: *do not*, *it is*, ne *don't*, *it's*.
-- **Malpli da frazverboj**: *investigate* anstataŭ *look into*, *increase* anstataŭ *go up*.
+- **Malpli da *phrasal verbs***: *investigate* anstataŭ *look into*, *increase* anstataŭ *go up*.
 - **Pasivo kaj senpersonaj strukturoj**, kiam la aganto ne gravas: *The samples were
   analysed*, *It has been shown that...* (vidu [Pasiva voĉo](16-pasivo.md)). Moderna
   scienca stilo tamen ankaŭ uzas *we*: *We analysed the samples.*
@@ -215,7 +215,7 @@ Parola angla havas trajtojn, kiujn skribaj gramatikoj ofte ne montras:
   you) Want some tea?* *(I'll) See you later.*
 - **Vortetoj de plenigo**: *well*, *you know*, *I mean*, *like*, *kind of*, *sort of*.
   Ili donas tempon por pensi kaj mildigas la diron. Ne troigu ilin.
-- **Demandaj vostoj** por konfirmo kaj kontakto: *Nice day, isn't it?* (vidu
+- ***Question tags*** por konfirmo kaj kontakto: *Nice day, isn't it?* (vidu
   [Demandoj kaj neado](23-demandoj-kaj-neado.md)).
 - ***They* por unu persono** de nekonata aŭ ne grava sekso: *Someone called, but they
   didn't leave a message.* Ĉi tio estas norma ankaŭ en skribo.

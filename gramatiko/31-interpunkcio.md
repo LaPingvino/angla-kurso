@@ -138,7 +138,7 @@ malsamajn subjektojn; ne necesa ĉe mallongaj.
 
 **Ĉirkaŭ alparolo:** *Thank you, Anna.* *Anna, can you help me?*
 
-**Antaŭ demanda vosto kaj citaĵo:** *It's cold, isn't it?* — *He said, "I'm tired."*
+**Antaŭ *question tag* kaj citaĵo:** *It's cold, isn't it?* — *He said, "I'm tired."*
 
 **Neniam inter subjekto kaj verbo**, eĉ kiam la subjekto estas longa:
 

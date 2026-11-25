@@ -12,29 +12,28 @@ En Esperanto ĉiu verbo havas la samajn finaĵojn: *-as*, *-is*, *-os*, *-us*, *
 [Verbaj finaĵoj ĉe esperanto-kurso.net](https://esperanto-kurso.net/ekzerco/pmeg-verboj)).
 La angla funkcias alie. Ĝia verbo havas nur kelkajn formojn, kaj la plej multajn
 tempojn oni konstruas per **helpverboj**: *be*, *have*, *do*, *will* kaj la aliaj
-modalaj verboj. *I will work*, *I have worked*, *I am working*, *I don't work*: en
+*modal verbs*. *I will work*, *I have worked*, *I am working*, *I don't work*: en
 ĉiu el ili la ĉefverbo *work* apenaŭ ŝanĝiĝas, kaj la helpverbo portas la tempon.
 
 Krom la **tempo** (prezenco, pasinteco, futuro), la angla verbo esprimas ankaŭ
-**aspekton**: ĉu la ago estas vidata kiel daŭranta (progresiva aspekto: *I am
-working*) aŭ kiel rigardata el posta momento (perfekto: *I have worked*). Esperanto
+**aspekton**: ĉu la ago estas vidata kiel daŭranta (*progressive*: *I am
+working*) aŭ kiel rigardata el posta momento (*perfect*: *I have worked*). Esperanto
 povas esprimi tion per vortoj (*nun*, *jam*, *ĵus*) aŭ per participoj, sed ne devas.
-La angla devas: ĉiu angla verba frazo elektas inter simpla, progresiva kaj perfekta
-formo. Tial ĉi tiu ĉapitro donas la tutan sistemon; la detaloj sekvas en
+La angla devas: ĉiu angla verba frazo elektas inter la simpla formo, la *progressive* kaj la *perfect*. Tial ĉi tiu ĉapitro donas la tutan sistemon; la detaloj sekvas en
 [Prezenco](11-prezenco.md), [Pasinteco](12-pasinteco.md),
-[Perfekto](13-perfekto.md) kaj [Futuro](14-futuro.md).
+[*Perfect*](13-perfekto.md) kaj [Futuro](14-futuro.md).
 
 ## La kvin formoj de la verbo {#formoj nivelo=A1}
 
-Ĉiu angla verbo (krom *be* kaj la modalaj verboj) havas ne pli ol kvin formojn:
+Ĉiu angla verbo (krom *be* kaj la *modal verbs*) havas ne pli ol kvin formojn:
 
 | Formo | Regula verbo | Neregula verbo | Uzo |
 |-------|--------------|-----------------|-----|
-| baza formo (infinitivo) | *work* | *go* | prezenco, imperativo, post *to*, post *do* kaj modaloj |
+| baza formo (infinitivo) | *work* | *go* | prezenco, imperativo, post *to*, post *do* kaj *modal verbs* |
 | *-s*-formo | *works* | *goes* | prezenco por *he*, *she*, *it* |
 | pasinteco | *worked* | *went* | simpla pasinteco |
-| *-ed*-participo | *worked* | *gone* | perfekto, pasivo |
-| *-ing*-formo | *working* | *going* | progresiva aspekto, gerundio |
+| *-ed*-participo | *worked* | *gone* | *perfect*, pasivo |
+| *-ing*-formo | *working* | *going* | *progressive*, *gerund* |
 
 Ĉe regulaj verboj la pasinteco kaj la *-ed*-participo estas samaj (*worked*). Ĉe
 neregulaj verboj ili ofte malsamas (*go – went – gone*, *write – wrote – written*),
@@ -51,7 +50,7 @@ skribas *-s*, *-ed* kaj *-ing* (*stops*, *stopped*, *stopping*), vidu
 Atentu, ke la sama formo povas havi plurajn rolojn. *Worked* estas pasinteco en *I
 worked* kaj participo en *I have worked*. *Working* estas parto de verbo en *I am
 working*, sed substantivo en *Working at night is hard* (vidu
-[Gerundioj kaj infinitivoj](19-infinitivo-kaj-gerundio.md)).
+[*Gerunds* kaj infinitivoj](19-infinitivo-kaj-gerundio.md)).
 
 ## La verbo *be* {#be nivelo=A0}
 
@@ -75,7 +74,7 @@ Mallongaj formoj: *I'm*, *you're*, *he's*, *she's*, *it's*, *we're*, *they're*; 
 - *Was it expensive?* — Ĉu ĝi estis multekosta?
 
 *Be* havas du rolojn: kiel ĉefverbo (*She is a doctor*) kaj kiel helpverbo por la
-progresiva aspekto (*She is working*) kaj la pasivo (*It was made in China*). En
+*progressive* (*She is working*) kaj la pasivo (*It was made in China*). En
 ambaŭ roloj ĝi formas demandojn kaj neajn frazojn sen *do*:
 
 - ✗ *Do you are ready?* → ✓ *Are you ready?* — Ĉu vi pretas?
@@ -92,7 +91,7 @@ Kelkaj Esperantaj verboj tradukiĝas per *be* + adjektivo: *malfrui* = *be late*
 ## La verboj *have* kaj *do* {#have-do nivelo=A1}
 
 ***Have*** (*havi*) havas la formojn *have*, *has*, *had*, *having*. Ĝi estas
-ĉefverbo (*I have a car*) kaj helpverbo de la perfekto (*I have seen*). Kiel ĉefverbo
+ĉefverbo (*I have a car*) kaj helpverbo de la *perfect* (*I have seen*). Kiel ĉefverbo
 ĝi ankaŭ formas multajn esprimojn, kie Esperanto uzas alian verbon:
 
 - *We had lunch at one.* — Ni tagmanĝis je la unua.
@@ -105,7 +104,7 @@ car*. Ĝi ekzistas nur en la prezenco.
 
 ***Do*** (*fari*) havas la formojn *do*, *does*, *did*, *done*, *doing*. Ĝi estas
 ĉefverbo (*I do my homework*), sed precipe ĝi estas la helpverbo de demandoj kaj
-neaj frazoj en la simplaj tempoj (*do*-subteno): *Do you know?*, *I don't know*.
+neaj frazoj en la simplaj tempoj (*do-support*: *do* subtenas la demandon aŭ neon): *Do you know?*, *I don't know*.
 Esperanto ne havas ion similan: *Ĉu vi scias?* kaj *Mi ne scias* bezonas neniun
 helpverbon. Vidu [Demandoj kaj neado](23-demandoj-kaj-neado.md).
 
@@ -121,11 +120,11 @@ did call, but you were out* (Ŝi ja telefonis, sed vi estis ekstere).
 
 ## Tempo kaj aspekto: la dek du formoj {#tempo-aspekto nivelo=A2 kontrasto}
 
-La angla kombinas tri tempojn kun du aspektoj (progresiva kaj perfekta), kiuj ankaŭ
+La angla kombinas tri tempojn kun du aspektoj (la *progressive* kaj la *perfect*), kiuj ankaŭ
 povas kuniĝi. Tiel ekestas dek du formoj. Jen ili kun la verbo *work* kaj kun la
 kutima Esperanta traduko:
 
-| Tempo | Simpla | Progresiva | Perfekta | Perfekta progresiva |
+| Tempo | Simpla | *Progressive* | *Perfect* | *Perfect progressive* |
 |-------|--------|------------|----------|---------------------|
 | prezenco | *I work* | *I am working* | *I have worked* | *I have been working* |
 | pasinteco | *I worked* | *I was working* | *I had worked* | *I had been working* |
@@ -149,7 +148,7 @@ kutima Esperanta traduko:
 Vi vidas, ke Esperanto ofte havas unu formon, kie la angla havas tri aŭ kvar. La
 kunmetitaj formoj de Esperanto (*estas laboranta*, *estis laborinta*) ja ekzistas,
 sed ili estas maloftaj kaj emfazaj; la anglaj formoj estas ordinaraj kaj ofte
-devigaj. Ne tradukadu la anglan progresivon per *estas -anta*, nek la perfekton per
+devigaj. Ne tradukadu la anglan *progressive* per *estas -anta*, nek la *perfect* per
 *estas -inta*, krom kiam vi vere volas emfazi.
 
 - *Listen! The baby is crying.* — Aŭskultu! La bebo ploras.
@@ -157,8 +156,8 @@ devigaj. Ne tradukadu la anglan progresivon per *estas -anta*, nek la perfekton 
 - *We have finished.* — Ni finis.
 - *By noon I will have been driving for six hours.* — Je tagmezo mi veturos jam ses horojn.
 
-Al tiuj formoj aldoniĝas la kondicionalo (*would work*, *would be working*, *would
-have worked*), la modalaj verboj (vidu [Modalaj verboj](15-modalaj-verboj.md)) kaj la
+Al tiuj formoj aldoniĝas la *conditional* (*would work*, *would be working*, *would
+have worked*), la *modal verbs* (vidu [*Modal verbs*](15-modalaj-verboj.md)) kaj la
 pasivo (vidu [Pasiva voĉo](16-pasivo.md)).
 
 ## Helpverbo kaj ĉefverbo {#helpverboj nivelo=A2}
@@ -181,17 +180,17 @@ Se ne estas helpverbo (en la simpla prezenco kaj la simpla pasinteco), oni aldon
 - ✗ *Does she works here?* → ✓ *Does she work here?* — Ĉu ŝi laboras ĉi tie?
 - ✗ *He didn't went.* → ✓ *He didn't go.* — Li ne iris.
 
-La helpverbo ankaŭ servas por mallongaj respondoj kaj demandaj vostoj, kie
+La helpverbo ankaŭ servas por mallongaj respondoj kaj *question tags*, kie
 Esperanto diras simple *jes* aŭ *ne*:
 
 - *Are you coming? – Yes, I am.* — Ĉu vi venas? – Jes.
 - *Have you seen it? – No, I haven't.* — Ĉu vi vidis ĝin? – Ne.
 - *You live here, don't you?* — Vi loĝas ĉi tie, ĉu ne?
 
-## La imperativo kaj *let's* {#imperativo nivelo=A1 kontrasto}
+## La *imperative* kaj *let's* {#imperativo nivelo=A1 kontrasto}
 
-La angla **imperativo** estas simple la baza formo, sen subjekto: *Come!*, *Sit
-down*, *Be careful*. Ĝi respondas al la Esperanta volitivo (*-u*) en ordonoj al *vi*.
+La angla ***imperative*** (ordona formo) estas simple la baza formo, sen subjekto: *Come!*, *Sit
+down*, *Be careful*. Ĝi respondas al la Esperanta u-modo (volitivo, *-u*) en ordonoj al *vi*.
 La nea formo ĉiam uzas *don't*, eĉ ĉe *be*:
 
 - *Open the window, please.* — Bonvolu malfermi la fenestron. / Malfermu la fenestron, mi petas.
@@ -199,7 +198,7 @@ La nea formo ĉiam uzas *don't*, eĉ ĉe *be*:
 - *Don't be late.* — Ne malfruu.
 - ✗ *Be not afraid.* → ✓ *Don't be afraid.* — Ne timu.
 
-La Esperanta volitivo havas multe pli da uzoj ol la angla imperativo. Por la aliaj
+La Esperanta u-modo havas multe pli da uzoj ol la angla *imperative*. Por la aliaj
 la angla bezonas aliajn rimedojn:
 
 | Esperanto | Angla |
@@ -216,29 +215,29 @@ la angla bezonas aliajn rimedojn:
 - *Shall we dance?* — Ĉu ni dancu?
 - *Let me help you.* — Lasu min helpi vin. / Mi helpu vin.
 
-Atentu: post *ke* Esperanto uzas la volitivon (*Mi volas, ke vi venu*), sed la angla
+Atentu: post *ke* Esperanto uzas la u-modon (*Mi volas, ke vi venu*), sed la angla
 tie preskaŭ neniam uzas *that*-subfrazon. Ĝi uzas infinitivon: ✗ *I want that you
 come* → ✓ *I want you to come*. Vidu
-[Gerundioj kaj infinitivoj](19-infinitivo-kaj-gerundio.md) kaj
+[*Gerunds* kaj infinitivoj](19-infinitivo-kaj-gerundio.md) kaj
 [Subjunktivo](18-subjunktivo.md).
 
 - ✗ *I want that you come.* → ✓ *I want you to come.* — Mi volas, ke vi venu.
 
-La ĝentileco ankaŭ funkcias alie. En la angla nuda imperativo al plenkreskulo
+La ĝentileco ankaŭ funkcias alie. En la angla nuda *imperative* al plenkreskulo
 ofte sonas malĝentile. Uzu *please*, aŭ pli bone demandon: *Could you open the
 window?* (Ĉu vi povus malfermi la fenestron?). Vidu
 [Formala kaj neformala lingvaĵo](32-registro.md).
 
-## Verboj de stato kaj verboj de ago {#stato-ago nivelo=A2 kontrasto}
+## *Stative verbs* kaj *dynamic verbs* {#stato-ago nivelo=A2 kontrasto}
 
 La angla distingas du grupojn de verboj:
 
-- **Verboj de ago** (*dinamikaj*): *work*, *eat*, *run*, *write*, *read*, *play*.
-  Ili povas esti en la progresiva aspekto: *I am eating*.
-- **Verboj de stato** (*stativaj*): ili esprimas staton, senton, scion aŭ posedon. Ili
-  kutime **ne** iras en la progresivan aspekton, eĉ kiam ili parolas pri nun.
+- ***Dynamic verbs*** (verboj pri ago): *work*, *eat*, *run*, *write*, *read*, *play*.
+  Ili povas esti en la *progressive*: *I am eating*.
+- ***Stative verbs*** (verboj pri stato): ili esprimas staton, senton, scion aŭ posedon. Ili
+  kutime **ne** iras en la *progressive*, eĉ kiam ili parolas pri nun.
 
-Tipaj verboj de stato:
+Tipaj *stative verbs*:
 
 | Grupo | Verboj |
 |-------|--------|
@@ -253,7 +252,7 @@ Tipaj verboj de stato:
 - ✗ *This book is belonging to me.* → ✓ *This book belongs to me.* — Ĉi tiu libro apartenas al mi.
 - ✗ *Are you understanding?* → ✓ *Do you understand?* — Ĉu vi komprenas?
 
-Ĉar Esperanto ne havas tian distingon, esperantistoj ofte trouzas la progresivon,
+Ĉar Esperanto ne havas tian distingon, esperantistoj ofte trouzas la *progressive*,
 post kiam ili lernis ĝin. Demandu vin: ĉu ĝi estas ago, kiu daŭras kaj finiĝos, aŭ
 stato?
 

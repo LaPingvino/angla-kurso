@@ -224,11 +224,11 @@ Inversio ankaŭ aperas:
 - *She can't swim. — Neither can I.* — Ŝi ne scipovas naĝi. — Ankaŭ mi ne.
 - ✗ *I'm tired. — Me too am.* → ✓ *I'm tired. — So am I.* — Mi estas laca. — Ankaŭ mi.
 
-## Fendaj frazoj: *It was John who...* {#fendaj nivelo=B2 kontrasto}
+## *Cleft sentences*: *It was John who...* {#fendaj nivelo=B2 kontrasto}
 
 Esperanto emfazas parton de frazo simple per vortordo: *Johano rompis la fenestron*
 → *La fenestron rompis Johano* (ne alia). La angla ne povas tiel movi la vortojn, do
-ĝi uzas **fendan frazon** (angle *cleft sentence*): *It was John who broke the
+ĝi uzas ***cleft sentence*** (frazo "fendita" en du partojn, por emfazi unu el ili): *It was John who broke the
 window.*
 
 **1. *It* + *be* + emfazata parto + *who/that*:**
@@ -237,7 +237,7 @@ window.*
 - *It's the weekend that I'm looking forward to.* — Estas la semajnfino, kiun mi ĝoje atendas.
 - *It was in Paris that they met.* — Estis en Parizo, ke ili konatiĝis.
 
-**2. *What* + subfrazo + *be* (pseŭdofenda frazo):**
+**2. *What* + subfrazo + *be* (*pseudo-cleft sentence*):**
 
 - *What I need is a holiday.* — Kion mi bezonas, estas ferio.
 - *What surprised me was his age.* — Kio surprizis min, estis lia aĝo.
@@ -252,7 +252,7 @@ is...*
 Por esperantistoj ĉi tiuj frazoj aspektas pezaj, sed en la angla ili estas
 ordinaraj, precipe en parolado, kie ili anstataŭas la liberan vortordon.
 
-## Antaŭenmeto kaj emfazo {#emfazo nivelo=B2}
+## *Fronting* kaj emfazo {#emfazo nivelo=B2}
 
 Ankaŭ la angla povas meti objekton komence, por kontrasto aŭ emfazo (angle
 *fronting*), sed multe pli malofte ol Esperanto, kaj nur kiam la kunteksto klarigas:

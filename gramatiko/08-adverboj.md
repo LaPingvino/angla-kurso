@@ -59,7 +59,7 @@ alian adverbon aŭ la tutan frazon:
 - ✗ *Drive careful!* → ✓ *Drive carefully!* — Veturu zorge!
 - ✗ *She is extreme intelligent.* → ✓ *She is extremely intelligent.* — Ŝi estas ekstreme inteligenta.
 
-Sed **post verboj de stato kaj percepto** (*be*, *look*, *seem*, *sound*, *smell*, *taste*,
+Sed **post *stative verbs* (verboj pri stato) kaj percepto** (*be*, *look*, *seem*, *sound*, *smell*, *taste*,
 *feel*, *become*, *get*) venas adjektivo, kie Esperanto ofte havas adverbon (vidu
 [Adjektivoj](07-adjektivoj.md#loko)):
 
@@ -283,5 +283,5 @@ angla ofte uzas la saman vorton por loko kaj direkto, aŭ apartan vorton:
 - ✗ *I went to there.* → ✓ *I went there.* — Mi iris tien.
 
 La direkton de movo esprimas ofte **partikulo** post la verbo (*go up*, *come in*, *run
-away*, *fall down*): vidu [Frazverboj](21-frazverboj.md) kaj
+away*, *fall down*): vidu [*Phrasal verbs*](21-frazverboj.md) kaj
 [Prepozicioj](27-prepozicioj.md#direkto).
