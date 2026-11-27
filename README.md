@@ -22,15 +22,15 @@ explanations need that the course does not teach are listed in
 | [kurso/](kurso/README.md) | The rest of the course in the same format: vocabulary, readings and sector tracks (study, customer service, health, online work, tourism, humanitarian work), level by level. Why these tracks: [docs/B2-ESPLORO.md](docs/B2-ESPLORO.md). |
 | [data/](data/) | Machine-readable data: `indekso.json` (topic → level → key points, generated), `neregulaj-verboj.json` (the irregular verbs), `kurso-radikoj.json` (the Esperanto roots esperanto-kurso.net shows). |
 | [wiki/](wiki/) | The site: a TiddlyWiki node edition. `plugins/angla-kurso/` holds the exercise widget, the grammar templates and the one stylesheet; `tiddlers/` the hand-written pages, the exercises and the imported old angla.org content. |
-| [tools/](tools/) | Converter (`md2tid`), checks (`kontroli`, `test-ekzerco`, `kursvortoj`), the headless browser check (`ekrankopioj`), and the one-off imports of the old site. |
+| [tools/](tools/) | Converter (`md2tid`), checks (`kontroli`, `test-ekzerco`, `test-takso`, `kursvortoj`), the headless browser check (`ekrankopioj`), and the one-off imports of the old site. |
 | [docs/PLAN.md](docs/PLAN.md) | The plan: inventory of the old angla.org, the course from A0 to C2, architecture, switchover, open questions. |
-| [docs/CONVENTIONS.md](docs/CONVENTIONS.md) | How the grammar files are written. |
+| [docs/CONVENTIONS.md](docs/CONVENTIONS.md) | How the grammar files are written, and how an exercise set gets its rating. |
 
 ## Building
 
 ```sh
 npm install          # TiddlyWiki 5.3.8, pinned
-npm run kontroli     # format checks of the grammar, widget answer rules
+npm run kontroli     # format checks of the grammar, widget answer rules, the rating
 npm run build        # gramatiko/ + kurso/ → tiddlers → wiki/output/index.html (+ _redirects)
 npm run servi        # or: a local TiddlyWiki server on :8080 for editing
 npm run ekrankopioj -- /some/dir   # play the built wiki in headless Chromium (phone/desktop, light/dark)

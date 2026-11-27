@@ -11,7 +11,12 @@ Via progreso restas en ĉi tiu retumilo (ne en servilo). Solvitaj ekzercoj: <$co
 </$list>
 </table>
 
+<$list filter="[[$:/temp/angla-kurso/takso]is[tiddler]]" variable="ignore">
+
+Via takso: <$text text={{{ [ak.nivelo[]] }}}/> (<$text text={{{ [aktakso[]] }}}/> ± <$text text={{{ [aktakso[devio]] }}}/>, post <$text text={{$:/temp/angla-kurso/takso!!respondoj}}/> respondoj).
+</$list>
+
 <$button>
-<$action-deletetiddler $filter="[prefix[$:/state/angla-kurso/progreso/]]"/>
+<$action-deletetiddler $filter="[prefix[$:/state/angla-kurso/progreso/]] [[$:/temp/angla-kurso/takso]]"/>
 Forigi mian progreson
 </$button>

@@ -2,8 +2,8 @@ title: $:/plugins/angla-kurso/ekzercoj/makrooj
 tags: $:/tags/Global
 
 \define ak-re() ^[ABC][0-2]$
-\function ak.nivelo() [list[Ekzercoj]aknefinitaj[]first[]tags[]regexp<ak-re>else[A0]]
-\function ak.sekva() [list[Ekzercoj]aknefinitaj[]first[]]
+\function ak.nivelo() [aktakso[nivelo]] :else[list[Ekzercoj]aknefinitaj[]first[]tags[]regexp<ak-re>else[A0]]
+\function ak.sekva() [list[Ekzercoj]aknefinitaj[]aklaurtakso[]first[]]
 \function ak.niveloj() A0 A1 A2 B1 B2 C1 C2
 
 \define ak-insignoj()
@@ -22,6 +22,12 @@ tags: $:/tags/Global
 \end
 
 \define ak-nivelo(nivelo)
+<$let nun={{{ [ak.nivelo[]] }}} sekva={{{ [tag[Ekzercoj]tag[$nivelo$]aknefinitaj[]aklaurtakso[]first[]] }}}>
+<div class="flow ak-por-vi">
+<$list filter="[<sekva>!match[]]" variable="ignore"><div class="practice" style="flex:1"><span class="k"><<ak-ikono blocks>></span><p><$link to=<<sekva>>><$transclude tiddler=<<sekva>> field="caption"/></$link><br/><small><$text text={{{ [<sekva>akkalkulo[]] }}}/> solvitaj</small></p></div></$list>
+<$list filter="[<nun>!match[$nivelo$]]" variable="ignore"><$link to=<<nun>> class="chip lvl solid" aria-label="Via nivelo">→ <<nun>></$link></$list>
+</div>
+</$let>
 <$list filter="Gramatiko Vortaro Legado Fakoj" variable="sekcio">
 <$list filter="[tag<sekcio>tagging[]tag[$nivelo$]limit[1]]" variable="ignore">
 
@@ -39,6 +45,12 @@ tags: $:/tags/Global
 </$list>
 </$list>
 </$list>
+</$list>
+<$list filter="[tag[Ekzercoj]tag[$nivelo$]limit[1]]" variable="ignore">
+
+!! <$link to="Ekzercoj">Ekzercoj</$link>
+
+<<list-links filter:"[tag[Ekzercoj]tag[$nivelo$]aklaurtakso[]]">>
 </$list>
 \end
 

@@ -221,3 +221,33 @@ Where the English point leans on an Esperanto one, link the matching lesson
 | affixes and word building | `pmeg-vortfarado` |
 
 Link text names the lesson, e.g. `[Participoj ĉe esperanto-kurso.net](https://esperanto-kurso.net/ekzerco/pmeg-participoj)`.
+
+## Exercise sets and the learner's rating
+
+An exercise set is a tiddler tagged `Ekzercoj` and one level (`A0` … `C2`),
+holding `<$ekzerco id="…">` items (see the comment in
+`wiki/plugins/angla-kurso/ekzerco.js`); add it to the `list` of `Ekzercoj` for
+its place in the course. That is all a new set needs to count in the rating:
+
+- **Scale.** esperanto-kurso.net's: each level is a band 200 wide (A0 below
+  1000, A1 1000–1199, … C1 1800–1999, C2 from 2000), with the middle as the
+  level's rating (A0 900, A1 1100, … C2 2100), as its builder gives new items.
+- **Item difficulty** is fixed: the level's middle, plus up to ±50 by the
+  set's place among the sets of that level (in `Ekzercoj` order: later is
+  harder) and up to ±40 by the item's place in its set. The total stays under
+  ±100, so an item never leaves its level. An item may set its own level with
+  `nivelo="B1"`; an item with no level (neither its own nor its set's) does not
+  count. Items do not learn from answers; their deviation is 200.
+- **The learner** starts at 900 ± 350 (A0, volatility 0.06) and every answer,
+  first try or repeat, is one Glicko-2 game against the item (a port of
+  esperanto-kurso's `internal/glicko`, τ = 0.5). The rating lives in the
+  browser (localStorage `angla-kurso/takso`), shown once the deviation is
+  under 250 (esperanto-kurso's "placed"); before that the level is the one of
+  the next unfinished set.
+- **What it steers:** the level chip in the header (with ↗/↘ for the trend
+  over the last ten answers), "you are here" on the map, the next set on the
+  home page and each level page (the unfinished set nearest the rating), and
+  the order of the sets on the level pages.
+
+Code: `takso.js` (arithmetic, tested by `tools/test-takso.mjs`),
+`takso-starto.js` (storage), `filtriloj.js` (`aktakso`, `aklaurtakso`).

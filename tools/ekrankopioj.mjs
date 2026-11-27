@@ -1,7 +1,8 @@
 // ekrankopioj: plays the built wiki in headless Chromium over the DevTools
 // protocol. It answers activities of each kind on the stage, checks progress
 // survives a reload, reader mode for visitors and ?redakti for Joop, an old
-// permalink and the arrival from esperanto-kurso.net, and saves screenshots on
+// permalink and the arrival from esperanto-kurso.net, the learner's rating
+// (stored, kept over a reload, shown in the header, steering the map), and saves screenshots on
 // a phone and a desktop, in light and dark. Visitors leave a clean wiki (no
 // unsaved-changes prompt); a real edit under ?redakti still warns.
 //
@@ -40,8 +41,10 @@ const ws = new WebSocket(await target());
 await new Promise((r) => ws.addEventListener("open", r, { once: true }));
 let seq = 0;
 const pending = new Map();
+let jsErrors = 0;
 ws.addEventListener("message", (e) => {
   const m = JSON.parse(e.data);
+  if (m.method === "Runtime.exceptionThrown" || (m.method === "Runtime.consoleAPICalled" && m.params.type === "error")) jsErrors++;
   if (m.method === "Runtime.exceptionThrown") console.log("JS-eraro:", m.params.exceptionDetails.exception?.description || m.params.exceptionDetails.text);
   if (m.method === "Runtime.consoleAPICalled" && m.params.type === "error") console.log("konzolo:", m.params.args.map((a) => a.value ?? a.description).join(" "));
   if (m.id && pending.has(m.id)) {
@@ -123,6 +126,9 @@ try {
   // Reader mode: no editing tools for visitors.
   const hidden = await evaluate(`getComputedStyle(document.querySelector('.tc-tiddler-controls') || document.body).display === 'none' || !document.querySelector('.tc-tiddler-controls')`);
   check("legantoj ne vidas la redaktilojn", hidden);
+  const takso = `(() => { let s = null; try { s = JSON.parse(localStorage.getItem('angla-kurso/takso')); } catch (e) {} const t = $tw.wiki.getTiddler('$:/temp/angla-kurso/takso'); const c = document.querySelector('.sh .who .chip'); return { n: s ? s.n : 0, r: s ? Math.round(s.r) : 0, mirror: t ? t.fields.respondoj : '', chip: c ? c.textContent : '' }; })()`;
+  const tk0 = await evaluate(takso);
+  if (!tk0.n) check(`sen respondoj la kapo montras A0 (${tk0.chip})`, tk0.chip === "A0");
 
   for (const [v, d] of [[PHONE, false], [DESK, false], [PHONE, true], [DESK, true]]) {
     await setView(v, d);
@@ -178,6 +184,10 @@ try {
   const r5 = await act(`tile('bad').click(); btn.click();`);
   check("sonoj laŭ regiono: bad kun brita voĉo", r5.dock.includes("right") && r5.text.includes("Sudafriko"));
 
+  // Every answer moved the rating; the header shows its level.
+  const tk = await evaluate(takso);
+  check(`takso post ${tk.n} respondoj: ${tk.r}, kapo ${tk.chip}`, tk.n >= 10 && String(tk.n) === tk.mirror && /^[ABC][0-2]/.test(tk.chip));
+
   // A visitor who answered and navigated leaves a clean wiki: no unsaved-changes prompt.
   const l1 = await leave();
   check(`legantoj: neniu averto pri nekonservitaj ŝanĝoj (${l1.n} ŝanĝoj)`, l1.n === 0 && !l1.prompt);
@@ -189,6 +199,15 @@ try {
   check(`post reŝargo kun progreso: neniu averto (${l2.n} ŝanĝoj)`, l2.n === 0 && !l2.prompt);
   const kept = await evaluate(`$tw.wiki.filterTiddlers('[prefix[$:/state/angla-kurso/progreso/]solvita[jes]]').length`);
   check(`progreso post reŝargo (${kept} solvitaj)`, kept >= 3);
+  const tk2 = await evaluate(takso);
+  check(`takso post reŝargo (${tk2.n} respondoj, ${tk2.chip})`, tk2.n === tk.n && tk2.mirror === String(tk.n) && tk2.chip === tk.chip);
+  await open("Mapo");
+  const here = await evaluate(`(() => { const h = document.querySelector('.stop.here h3'); return h ? h.textContent : ''; })()`);
+  check(`mapo: "Vi estas ĉi tie" ĉe ${here}`, !!here && tk2.chip.startsWith(here));
+  await open(here || "A1");
+  const lv = await evaluate(`({ next: !!document.querySelector('.ak-por-vi'), sets: [...document.querySelectorAll('.tc-story-river a')].filter(a => decodeURIComponent(a.getAttribute('href') || '').includes('Ekzercoj - ')).length })`);
+  check(`nivelpaĝo ${here}: sekva aro kaj ekzercoj`, lv.next && lv.sets > 0);
+  await shot("12-nivelo");
 
   // An old permalink of a dropped page shows its replacement.
   await load(page + "#Lerni%20la%20alfabeton%20-%20A");
@@ -216,6 +235,7 @@ try {
   check("?redakti: vera redakto avertas antaŭ foriro", l3.n > 0 && !!l3.prompt);
   await evaluate(`$tw.wiki.deleteTiddler("Provo de redakto"); $tw.saverHandler.numChanges = 0; $tw.saverHandler.updateDirtyStatus(); true`);
   await load(page + "?redakti=0");
+  check(`neniu JS-eraro (${jsErrors})`, jsErrors === 0);
 } finally {
   console.log(results.join("\n"));
   ws.close();

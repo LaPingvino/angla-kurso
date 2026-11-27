@@ -15,5 +15,5 @@ list-before: $:/core/ui/PageTemplate/topleftbar
 <<ak-loko Gramatiko gram Gramatiko>>
 <<ak-loko "Gramatiko - Sonsistemo" sound Sonoj>>
 </ul></nav>
-<div class="who"><$link to="Mapo" class="chip lvl solid" aria-label="Via nivelo (KER)"><<ak.nivelo>></$link></div>
+<div class="who"><$let t={{{ [aktakso[tendenco]] }}}><$link to="Mapo" class="chip lvl solid" aria-label={{{ [ak.nivelo[]addprefix[Via nivelo (KER): ]] [<t>match[supren]then[, iras supren]] [<t>match[malsupren]then[, iras malsupren]] +[join[]] }}} tooltip={{{ [aktakso[]] [aktakso[devio]] +[join[ ± ]addprefix[Takso ]] }}}><<ak.nivelo>><$list filter="[<t>!match[]]" variable="ignore"><span class={{{ [[ak-tendenco ]addsuffix<t>] }}} aria-hidden="true"><$text text={{{ [<t>match[supren]then[↗]else[↘]] }}}/></span></$list></$link></$let></div>
 </header>

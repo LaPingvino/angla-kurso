@@ -16,7 +16,7 @@ ak-sen-kapo: jes
 </$list>
 <h2>Hodiaŭ</h2>
 <ul class="today">
-<$list filter="[list[Ekzercoj]aknefinitaj[]] :and[first[4]]" variable="aro" emptyMessage="""<li class="farita"><$link to="Ekzercoj"><span class="k"><<ak-ikono check>></span><span class="t">Ĉio farita<small>Vidu ĉiujn arojn</small></span><span class="s farita">Farita</span></$link></li>""">
+<$list filter="[list[Ekzercoj]aknefinitaj[]aklaurtakso[]] :and[first[4]]" variable="aro" emptyMessage="""<li class="farita"><$link to="Ekzercoj"><span class="k"><<ak-ikono check>></span><span class="t">Ĉio farita<small>Vidu ĉiujn arojn</small></span><span class="s farita">Farita</span></$link></li>""">
 <$macrocall $name="ak-vico" aro=<<aro>>/>
 </$list>
 </ul>

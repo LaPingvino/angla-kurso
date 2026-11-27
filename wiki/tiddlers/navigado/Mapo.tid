@@ -9,13 +9,13 @@ ak-sen-kapo: jes
 <ol class="line">
 <$list filter="[ak.niveloj[]]" variable="niv">
 <$let sum={{{ [list[Ekzercoj]tag<niv>count[]] }}} fin={{{ [list[Ekzercoj]tag<niv>akfinitaj[]count[]] }}} gram={{{ [tag[Gramatiko]tagging[]tag<niv>count[]] }}}
- stato={{{ [<sum>match[0]then[later]] ~[<niv>match<nun>then[here]] ~[<fin>match<sum>then[done]] ~[[]] }}}>
+ stato={{{ [<niv>match<nun>then[here]] ~[<sum>match[0]then[later]] ~[<fin>match<sum>then[done]] ~[[]] }}}>
 <li class={{{ [[stop]addsuffix[ ]addsuffix<stato>] }}}>
 <span class="st"><$list filter="[<stato>match[done]]" variable="ignore"><<ak-ikono check>></$list></span>
 <div class="stop-head"><h3><<niv>></h3>
 <$list filter="[<stato>match[here]]" variable="ignore" emptyMessage="""<small><<sum>> aroj · <$link to=<<niv>>><<gram>> gramatikaj punktoj</$link></small>"""><span class="here-tag">Vi estas ĉi tie</span></$list>
 </div>
-<$list filter="[<stato>match[here]]" variable="ignore">
+<$list filter="[<stato>match[here]] :filter[<sekva>!match[]]" variable="ignore">
 <div class="here-card"><strong><$transclude tiddler=<<sekva>> field="caption"/></strong><span class="muted"><$text text={{{ [<sekva>akkalkulo[]] }}}/> solvitaj · <$link to=<<niv>>><<gram>> gramatikaj punktoj ĉe <<niv>></$link></span><$link to=<<sekva>> class="btn">Daŭrigi <<ak-ikono right>></$link></div>
 </$list>
 <$list filter="[<sum>match[0]]" variable="ignore" emptyMessage="""<div class="series"><$list filter="[list[Ekzercoj]tag<niv>]" variable="aro"><$link to=<<aro>> class={{{ [<aro>akfinitaj[]then[fin]] }}}><$list filter="[<aro>akfinitaj[]]" variable="ignore"><<ak-ikono check>></$list><$transclude tiddler=<<aro>> field="caption"/></$link></$list></div>""">

@@ -24,6 +24,11 @@ Attributes of <$ekzerco>
               voice, with a line naming the accent actually heard.
   traduko     Esperanto translation, shown in the verdict
   klarigo     one line of why, shown in the verdict
+  nivelo      optional KER level of this item (A0 … C2); default: the set's level tag
+
+Every answer also moves the learner's rating (takso-starto.js): the item's
+difficulty comes from its level and its place, so a new set needs nothing more
+than its level tag.
 
 Attributes of <$ekzercaro>
   reen        tiddler that close (×) and the finish screen lead back to
@@ -40,6 +45,7 @@ are ignored, and fill-in gaps may have alternatives (don't / do not).
   var Widget = require("$:/core/modules/widgets/widget.js").widget;
   var ik = require("$:/plugins/angla-kurso/ekzercoj/ikonoj.js");
   var PREFIX = "$:/state/angla-kurso/progreso/";
+  var takso = require("$:/plugins/angla-kurso/ekzercoj/takso-starto.js");
 
   var V = require("$:/plugins/angla-kurso/ekzercoj/vocoj.js");
   var R = require("$:/plugins/angla-kurso/ekzercoj/reguloj.js");
@@ -70,6 +76,7 @@ are ignored, and fill-in gaps may have alternatives (don't / do not).
     this.voco = this.getAttribute("voco", "");
     this.traduko = this.getAttribute("traduko", "");
     this.klarigo = this.getAttribute("klarigo", "");
+    this.nivelo = this.getAttribute("nivelo", "");
   };
 
   EkzercoWidget.prototype.el = function (tag, cls, text, lang) {
@@ -99,6 +106,7 @@ are ignored, and fill-in gaps may have alternatives (don't / do not).
       solvita: ok || f.solvita === "jes" ? "jes" : "ne",
       text: ""
     }, this.wiki.getModificationFields()));
+    takso.respondi(this.wiki, this.getVariable("currentTiddler"), this.ekId, ok, this.nivelo);
   };
 
   EkzercoWidget.prototype.render = function (parent, nextSibling) {

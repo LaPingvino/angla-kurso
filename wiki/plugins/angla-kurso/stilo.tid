@@ -62,6 +62,8 @@ body:has(.ak-stage) .tc-tiddler-body { max-width: none; }
 .chip.lvl.solid { background: var(--accent-fill); color: var(--accent-on-fill) !important; }
 .chip.note { background: var(--note-tint); color: var(--note-text) !important; }
 .chip .ico { width: 1em; height: 1em; }
+.ak-tendenco { font-size: 0.85em; opacity: 0.85; margin-inline-start: 0.15em; }
+.ak-por-vi { align-items: center; margin-block-end: var(--space-4); }
 .btn, a.btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2); min-height: var(--tap); padding: 0 var(--space-4); font: 650 var(--text-md)/1 var(--font-ui); border-radius: var(--radius-md); border: var(--border-strong) solid var(--accent-fill); background: var(--accent-fill); color: var(--accent-on-fill) !important; text-decoration: none; cursor: pointer; }
 .btn.ghost { background: transparent; color: var(--accent-text) !important; }
 .btn.quiet { background: transparent; border-color: var(--edge); color: var(--ink) !important; font-weight: 400; }

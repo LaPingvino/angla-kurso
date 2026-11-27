@@ -7,3 +7,5 @@ La kromprogramo de la angla kurso:
 * la stilfolio `$:/plugins/angla-kurso/ekzercoj/stilo` — la tuta aspekto en unu loko, facile anstataŭigebla.
 
 Progreso restas en la retumilo: `$:/state/angla-kurso/progreso/<id>`, konservata de la kromprogramo browser-storage.
+
+La takso de la lernanto (Glicko-2, kiel ĉe esperanto-kurso.net) restas en localStorage (`angla-kurso/takso`), kun kopio en `$:/temp/angla-kurso/takso`; nova aro bezonas nur sian nivel-etikedon. Vidu docs/CONVENTIONS.md.
