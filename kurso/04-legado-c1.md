@@ -131,7 +131,7 @@ rubejon kaj bazaron de Agbogbloshie.
 
 For years, Agbogbloshie in central Accra was known around the world as a symbol of electronic waste. Photographs showed young men burning cables to recover the copper inside, surrounded by black smoke. In 2021 the site was cleared by the authorities, and the scrap dealers were moved on.
 
-Clearing a site, however, does not make the waste disappear. Ghana, like most countries, produces more electronic waste every year, most of it from its own growing use of phones and computers rather than from imports, as is often assumed. The work of dismantling and recovering metals has not stopped; it has spread to smaller yards across the city, where it is harder to see and harder to regulate.
+Clearing a site, however, does not make the waste disappear. Ghana, like most countries, produces more electronic waste every year, and much of it comes from its own growing use of phones and computers, not only from imports, as is often assumed. The work of dismantling and recovering metals has not stopped; it has spread to smaller yards across the city, where it is harder to see and harder to regulate.
 
 Kwesi Mensah, who has repaired phones in Accra for fifteen years, sees the problem differently from the photographers. "Most of what comes to me, I fix," he says. "A phone that is repaired three times is a phone that does not become waste." He would like to see repairers trained and licensed, and safe recycling centres where the metals can be recovered without burning.
 

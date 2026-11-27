@@ -439,7 +439,7 @@ Kelkaj konsiloj:
 ## Akcento en vortfamilioj: *PHOtograph*, *phoTOgraphy*, *photoGRAPHic* {#akcentsxovo nivelo=C1 kontrasto}
 
 En Esperanto la akcento ĉiam falas sur la antaŭlasta silabo, do ĝi movas sin
-memage, kiam vi aldonas sufikson: *FOto*, *foTOgrafo*, *fotograFIo*. En la angla
+aŭtomate, kiam vi aldonas sufikson: *FOto*, *foTOgrafo*, *fotograFIo*. En la angla
 la akcento ankaŭ moviĝas en vortfamilio, sed laŭ aliaj reguloj, kaj kun ĝi ŝanĝiĝas
 la vokaloj: la akcentita silabo havas plenan vokalon, la aliaj ofte la ŝvaon /ə/
 (vidu [La ŝvao](01-sonsistemo.md#svao)).
@@ -456,9 +456,9 @@ la vokaloj: la akcentita silabo havas plenan vokalon, la aliaj ofte la ŝvaon /�
 Tri utilaj reguloj (kun esceptoj):
 
 - Antaŭ ***-ic***, ***-ical***, ***-ion*** kaj ***-ity*** la akcento falas sur la silabo
-  **tuj antaŭ** la sufikso: *eCOnomy* → *ecoNOmic*, *eduCAtion*, *univerSIty*.
+  **tuj antaŭ** la sufikso: *eCOnomy* → *ecoNOmic*, *eduCAtion*, *uniVERsity*.
 - Antaŭ ***-y***, ***-ate*** kaj ***-ize/-ise*** ĝi ofte falas sur la **tria silabo de
-  la fino**: *phoTOgraphy*, *deMOcracy*, *COMmunicate*.
+  la fino**: *phoTOgraphy*, *deMOcracy*, *comMUnicate*.
 - Multaj sufiksoj ne movas ĝin: ***-ness***, ***-ment***, ***-ful***, ***-er***: *deVELop*,
   *deVELopment*.
 
@@ -467,11 +467,12 @@ Tri utilaj reguloj (kun esceptoj):
 
 **Substantivo kaj verbo.** Ĉe ĉirkaŭ cent paroj la substantivo havas la akcenton
 komence, la verbo fine: *a REcord* / *to reCORD*, *an INcrease* / *to inCREASE*,
-*a PREsent* / *to preSENT*, *an OBject* / *to obJECT*, *a PROgress* / *to proGRESS*.
+*a PREsent* / *to preSENT*, *an OBject* / *to obJECT*, *PROgress* (substantivo) / *to proGRESS*.
 
 - *We recorded a sharp increase.* — Ni registris akran kreskon.
 - ✗ *We need to REcord the interview.* → ✓ *We need to reCORD the interview.* — Ni devas registri la intervjuon.
 
 Por esperantisto la plej ofta eraro estas meti la akcenton laŭ Esperanto, sur la
-antaŭlastan silabon: ✗ *photoGRAphy*, ✗ *univerSIty* estas ĝusta nur hazarde. Lernu
-la akcenton kune kun la vorto, kaj aŭskultu ĝin en la vortaro.
+antaŭlastan silabon: ✗ *photoGRAphy*, ✗ *univerSIty*, ✗ *anaLYsis*. Foje tio hazarde
+estas ĝusta (*ecoNOmic*, *eduCAtion*), sed ne fidu je tio. Lernu la akcenton kune kun
+la vorto, kaj aŭskultu ĝin en la vortaro.

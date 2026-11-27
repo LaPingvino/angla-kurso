@@ -21,10 +21,13 @@ linked; secondary or aggregator pages are marked as weak.
   that the holder can "follow an academic course at university level" and
   "participate with confidence in workplace meetings or academic tutorials and
   seminars" ([Cambridge English, C1 Advanced for institutions](https://cambridgeenglish.org/why-choose-us/higher-education-institutions/our-exams-and-tests/c1-advanced)).
-  The CEFR's C1 writing descriptor: "Can produce clear, well-structured,
+  The CEFR's global scale at C1: "Can produce clear, well-structured,
   detailed text on complex subjects, showing controlled use of organisational
   patterns, connectors and cohesive devices"
-  ([Council of Europe, CEFR Companion Volume](https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4)).
+  ([Council of Europe, CEFR Companion Volume](https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4);
+  the site refused automated fetching, so the wording is checked against
+  the Council of Europe's overview of the scales as seen in search, not the
+  PDF itself).
 - **Research is in English.** In SciELO, the Latin American open-access
   index, 77% of articles in 2021 were in English, against 57% in 2014; only
   12% of Brazilian scientists published in Portuguese in 2020 (OEI report)
@@ -34,7 +37,8 @@ linked; secondary or aggregator pages are marked as weak.
 - **Graduation and scholarships at home.** In Iran the MSRT English test
   is required for postgraduate graduation, scholarships and some posts; a
   2024 review gives about 50/100 for doctoral candidates
-  ([Language Testing in Asia, 2024](https://link.springer.com/doi/10.1186/s40468-023-00270-0)).
+  ([Language Testing in Asia, 2024](https://link.springer.com/doi/10.1186/s40468-023-00270-0);
+  seen through a search summary only: weak).
   Scholarships such as Chevening ask for IELTS 6.5 overall (British Council
   Egypt page, seen in search only: weak).
 - **Professions.** Nursing registration in the UK asks for IELTS 7 or OET B,

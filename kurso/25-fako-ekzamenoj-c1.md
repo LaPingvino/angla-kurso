@@ -132,7 +132,7 @@ En IELTS la parola parto estas vizaĝ-al-vizaĝa intervjuo de 11–14 minutoj, e
 3. ***Part 3***: diskuto pri abstraktaj demandoj ligitaj al la temo (*Why do you think cities are growing so fast?*).
 
 Je C1 la tria parto estas la plej grava: tie vi montras, ke vi povas argumenti, kompari kaj
-spekulativi. Utilaj frazoj:
+supozi. Utilaj frazoj:
 
 - *That's an interesting question. I suppose it depends on...* — Tio estas interesa demando. Mi supozas, ke tio dependas de...
 - *I've never really thought about it, but I'd say...* — Mi neniam vere pripensis tion, sed mi dirus...
@@ -188,7 +188,7 @@ Por ĉiuj kvar la gramatiko de ĉi tiu kurso estas la preparo: [Vortfamilioj](29
 - *Had I known about the deadline, I would have applied.* — Se mi estus sciinta pri la limdato, mi estus kandidatiĝinta.
 
 **Atentu.** En *key word transformation* vi ne rajtas ŝanĝi la donitan vorton (*WISH* restas
-*wish*, ne *wished*), kaj kuntiraĵoj kiel *I'd* kalkuliĝas kiel du vortoj.
+*wish*, ne *wished*), kaj mallongigoj kiel *I'd* kalkuliĝas kiel du vortoj.
 
 - ✗ *I wished I studied.* → ✓ *I wish I had studied.* — Mi bedaŭras, ke mi ne studis.
 

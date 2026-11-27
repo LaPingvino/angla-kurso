@@ -9,7 +9,7 @@ etikedoj: []
 # Universitato: akademia skribado
 
 La dua parto de la universitata fako. Je C1 vi devas povi skribi, laŭ la vortoj de
-KER, «klarajn, bone strukturitajn, detalajn tekstojn pri kompleksaj temoj», kun bona
+la ĝenerala skalo de KER, «klarajn, bone strukturitajn, detalajn tekstojn pri kompleksaj temoj», kun bona
 regado de la organizaj ŝablonoj kaj la ligaj rimedoj
 ([Council of Europe, CEFR Companion Volume](https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4)).
 En la universitato tio estas la eseo, la raporto kaj, poste, la tezo; en la ekzamenoj
@@ -183,7 +183,7 @@ Akademia angla estas formala, preciza kaj singarda. Evitu:
 
 | Evitu | Skribu anstataŭe |
 |-------|------------------|
-| kuntiraĵojn: *don't*, *it's* | *do not*, *it is* |
+| mallongigojn: *don't*, *it's* | *do not*, *it is* |
 | ĉiutagajn vortojn: *a lot of*, *get*, *big* | *a great deal of*, *obtain*, *substantial* |
 | neprecizajn vortojn: *things*, *stuff*, *nice* | la precizan nomon |
 | retorikajn demandojn: *But is this really true?* | *This claim deserves closer examination.* |

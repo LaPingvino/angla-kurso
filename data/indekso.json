@@ -1099,7 +1099,7 @@
    "titolo": "Akcento en vortfamilioj: PHOtograph, phoTOgraphy, photoGRAPHic",
    "nivelo": "C1",
    "kontrasto": true,
-   "resumo": "En Esperanto la akcento ĉiam falas sur la antaŭlasta silabo, do ĝi movas sin memage, kiam vi aldonas sufikson:"
+   "resumo": "En Esperanto la akcento ĉiam falas sur la antaŭlasta silabo, do ĝi movas sin aŭtomate, kiam vi aldonas sufikson:"
   },
   {
    "id": "literoj-kaj-sonoj/alfabeto",
