@@ -9,8 +9,9 @@ needed and again after a page changes:
 
   exercises   every <$ekzerco> of every set tagged Ekzercoj, in [list[Ekzercoj]]
               order; its difficulty is the rating's (takso-starto.js)
-  vocabulary  the word lists of every sub-point of a topic whose slug is or ends
-              in "vortoj" (Vortoj B2, Vortoj C1, Fako - Akademiaj vortoj), and
+  vocabulary  the word lists of every sub-point of a topic tagged Vortaro or
+              whose slug has "vortoj" as a part (Vortoj B2, Vortoj C1, Fako -
+              Akademiaj vortoj), and
               of every sub-point "Vortoj" of a sector track; difficulty by the
               sub-point's level, place and direction, as for exercises.
               A word that has a <$prononcoj vorto="…"> anywhere gets that widget.
@@ -104,12 +105,13 @@ is Good (Bone), a miss Again (Ankoraŭ ne).
     var pron = pronunciations(wiki), pages = [];
     wiki.filterTiddlers("[has[angla-temo]has[angla-niveloj]sort[angla-fonto]]").forEach(function (topic) {
       var t = wiki.getTiddler(topic);
-      var whole = /(^|-)vortoj$/.test(t.fields["angla-temo"]);
+      var whole = t.hasTag("Vortaro") || /(^|-)vortoj(-|$)/.test(t.fields["angla-temo"]);
+      var fako = t.hasTag("Fakoj");
       var subs = wiki.getTiddlerList(topic);
       if (!subs.length) subs = wiki.filterTiddlers("[tag[" + topic + "]]");
       subs.forEach(function (title) {
         var s = wiki.getTiddler(title);
-        if (!s || (!whole && s.fields["angla-punkto"] !== "vortoj")) return;
+        if (!s || (!whole && !(fako && s.fields["angla-punkto"] === "vortoj"))) return;
         var entries = R.vocab(s.fields.text);
         if (entries.length) pages.push({ title: title, level: s.fields["angla-nivelo"], cards: R.vocabCards(s.fields["angla-temo"] + "/" + s.fields["angla-punkto"], entries) });
       });

@@ -260,8 +260,9 @@ or set needs nothing to get cards:
 - **Cards.** Every `<$ekzerco>` item is a card (`e:<id>`). Every word of a
   vocabulary list (a `- *English* — Esperanto` item that is not a sentence
   ending in `. ? !` and not a ✗/✓ pair) gives two cards, English → Esperanto
-  and Esperanto → English, in every sub-point of a topic whose slug ends in
-  `vortoj` (`vortoj-b2`, `vortoj-c1`, `fako-akademiaj-vortoj`) and in every
+  and Esperanto → English, in every sub-point of a topic tagged `Vortaro` or
+  whose slug has `vortoj` as a part (`vortoj-b2`, `vortoj-c1`,
+  `fako-akademiaj-vortoj`) and in every
   sub-point `{#vortoj}` of a sector track. Card ids are page + word, so
   inserting a word keeps everyone's progress. Notes in brackets on the
   Esperanto side are hidden on the Esperanto → English prompt; a word with a

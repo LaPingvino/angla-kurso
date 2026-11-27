@@ -76,7 +76,11 @@ exercises) as a file, one taking it back from such a file.
     this.sinceNew = 0;
     this.lastId = null;
     this.children = [];
-    this.keys = function (e) { if (self.onKey) self.onKey(e); };
+    // On the document, so keys work wherever the focus is; gone once the stage is.
+    this.keys = function (e) {
+      if (!self.stageEl.isConnected) { doc.removeEventListener("keydown", self.keys); return; }
+      if (self.onKey) self.onKey(e);
+    };
     doc.addEventListener("keydown", this.keys);
     parent.insertBefore(stage, nextSibling);
     this.domNodes.push(stage);
