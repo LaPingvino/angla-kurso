@@ -299,3 +299,40 @@ havas gramatikan sekson ĉe substantivoj, do la plej multaj profesiaj vortoj (*t
 - *Every student must bring their book.* — Ĉiu studento devas kunporti sian libron. (Hodiaŭ la normala formo.)
 - *Every student must bring his or her book.* — Same; pli formala kaj iom peza. *His* sola sonas malnove.
 - *My teacher is a woman.* — Mia instruisto estas virino. (ne necesas *instruistino*-formo: *teacher* jam estas neŭtrala)
+
+## Ĝentila malkonsento en diskuto {#malkonsenti nivelo=C1 kontrasto}
+
+En seminario, kunveno aŭ intervjuo vi devas povi malkonsenti, sen ke tio sonas
+kiel atako. La angla, precipe la brita, mildigas malkonsenton multe pli ol Esperanto aŭ
+multaj aliaj lingvoj: rekta *No, that's wrong* sonas malĝentile, eĉ inter kolegoj.
+
+**1. Agnosku antaŭ ol malkonsenti:**
+
+- *I see what you mean, but...* — Mi komprenas, kion vi celas, sed...
+- *That's a fair point. Having said that, ...* — Tio estas justa argumento. Tamen...
+- *I take your point, but I'm not sure it applies here.* — Mi akceptas vian argumenton, sed mi ne certas, ke ĝi validas ĉi tie.
+
+**2. Mildigu la aserton:**
+
+- *I'm not entirely convinced.* — Mi ne estas tute konvinkita.
+- *I wonder whether that's always the case.* — Mi demandas min, ĉu tio ĉiam validas.
+- *Couldn't it also be argued that...?* — Ĉu oni ne povus ankaŭ argumenti, ke...?
+
+**3. Demandu anstataŭ aserti:**
+
+- *What makes you say that?* — Kial vi diras tion?
+- *How would that work in a rural school?* — Kiel tio funkcius en kampara lernejo?
+
+**4. Plena malkonsento**, ankoraŭ ĝentila:
+
+- *I'm afraid I have to disagree with you there.* — Bedaŭrinde mi devas malkonsenti kun vi pri tio.
+- *With respect, I think the figures show the opposite.* — Kun respekto, mi pensas, ke la ciferoj montras la malon.
+
+Atentu la falsan ĝentilecon de ***with all due respect***: ĝi ofte anoncas fortan
+malkonsenton, kaj iuj aŭdas ĝin kiel ironian. Kaj ***I hear you*** (UA) signifas
+*mi komprenas vin*, ne *mi konsentas*.
+
+- ✗ *You are wrong, the data say other thing.* → ✓ *I'm not sure the data support that.* — Mi ne certas, ke la datumoj subtenas tion.
+
+Intonacio ankaŭ gravas: falanta-leviĝanta tono sur *I see what you mean* (vidu
+[Intonacio](01-sonsistemo.md#intonacio)) jam anoncas la *but*.

@@ -1,0 +1,18 @@
+title: Ekzercoj - Kondiĉoj kaj Inversio C1
+tags: Ekzercoj C1
+angla-temo: kondicionaloj
+caption: Kondiĉoj kaj inversio
+angla-priskribo: Had I known, should you need, supposing, otherwise, never have I. Vidu [[Gramatiko - Kondiĉaj Frazoj]] kaj [[Gramatiko - Frazstrukturo]].
+
+<$ekzercaro reen="Gramatiko - Kondiĉaj Frazoj">
+<$ekzerco id="ci-01" speco="elekto" demando="___ you need any further information, please contact the office." opcioj="Would|Should|Had" gusta="1" traduko="Se vi bezonos pliajn informojn, bonvolu kontakti la oficejon." klarigo="Should + subjekto = se okaze; tre ofta en formalaj leteroj."/>
+<$ekzerco id="ci-02" speco="plenigi" demando="___ I known about the strike, I would have taken the bus. (se mi estus sciinta)" respondoj="Had" traduko="Se mi estus sciinta pri la striko, mi estus preninta la buson." klarigo="Had + subjekto + participo = If I had known."/>
+<$ekzerco id="ci-03" speco="elekto" demando="___ the government to raise taxes, prices would rise too." opcioj="Were|Was|Should" gusta="0" traduko="Se la registaro altigus la impostojn, ankaŭ la prezoj altiĝus." klarigo="Were + subjekto + to-infinitivo: formala nereala kondiĉo."/>
+<$ekzerco id="ci-04" speco="elekto" demando="Take your passport with you; ___, they won't let you on the boat." opcioj="otherwise|unless|supposing" gusta="0" traduko="Prenu vian pasporton; alie oni ne lasos vin sur la ŝipon." klarigo="Otherwise = alie, se ne."/>
+<$ekzerco id="ci-05" speco="elekto" demando="___ the rain stops, will the match go ahead?" opcioj="Supposing|Unless|Otherwise" gusta="0" traduko="Supoze ke la pluvo ĉesos, ĉu la matĉo okazos?" klarigo="Supposing / assuming = supoze ke."/>
+<$ekzerco id="ci-06" speco="plenigi" demando="Never ___ I seen so many people in the square. (have)" respondoj="have" traduko="Neniam mi vidis tiom da homoj sur la placo." klarigo="Post never komence: inversio, helpverbo antaŭ la subjekto."/>
+<$ekzerco id="ci-07" speco="elekto" demando="Not until the results came out ___ how close the vote had been." opcioj="we realised|did we realise|we did realise" gusta="1" traduko="Nur kiam la rezultoj aperis, ni komprenis, kiel proksima estis la voĉdono." klarigo="Not until ... : la inversio venas en la ĉefa frazo."/>
+<$ekzerco id="ci-08" speco="elekto" demando="Little ___ that the letter would change her life." opcioj="she knew|knew she|did she know" gusta="2" traduko="Ŝi tute ne sciis, ke la letero ŝanĝos ŝian vivon." klarigo="Little komence = tute ne; inversio per did."/>
+<$ekzerco id="ci-09" speco="elekto" demando="But for the new well, the village ___ water every summer." opcioj="would have run out of|will run out of|would run out of" gusta="2" traduko="Sen la nova puto la vilaĝo restus sen akvo ĉiun someron." klarigo="Ĝenerala nuna situacio: would + verbo. Por unu pasinta okazo: would have."/>
+<$ekzerco id="ci-10" speco="ordigi" respondoj="Had it not been for her help, I would have failed." traduko="Sen ŝia helpo mi estus malsukcesinta."/>
+</$ekzercaro>

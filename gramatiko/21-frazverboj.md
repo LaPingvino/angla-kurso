@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Frazverboj
 slug: frazverboj
-niveloj: A2-B2
+niveloj: A2-C1
 etikedoj: [Verboj]
 aliasoj: [Gramatiko - Pri Esprimoj]
 ---
@@ -372,6 +372,42 @@ sed la anglaj idiomoj estas tre multaj kaj ofte uzataj en ĉiutaga parolado:
 Ne traduku idiomojn vorton post vorto, nek en la angla, nek el ĝi. Kaj ne tro uzu
 ilin mem: idiomo en malĝusta momento sonas pli strange ol simpla frazo. Por pliaj
 ekzemploj vidu [Oftaj Esprimoj](#Oftaj%20Esprimoj) en la retejo.
+
+## *Phrasal verbs* kun abstrakta senco: *bring about*, *account for*, *point out* {#abstraktaj nivelo=C1}
+
+*Phrasal verbs* ne estas nur por ĉiutaga parolo. Kelkaj estas tute normalaj en
+akademia kaj ĵurnalisma skribo, ĉar ili havas abstraktan sencon, kiun neniu
+unuvorta verbo same bone esprimas.
+
+| *Phrasal verb* | Senco | Formala alternativo |
+|----------------|-------|---------------------|
+| *bring about* | kaŭzi (ŝanĝon) | *cause* |
+| *account for* | klarigi; konsistigi (parton) | *explain*; *make up* |
+| *point out* | atentigi pri | *note*, *indicate* |
+| *carry out* | plenumi, fari (esploron) | *conduct* |
+| *set out* | prezenti; celi | *present*; *aim* |
+| *draw on* | uzi kiel fonton | *use* |
+| *rule out* | ekskludi | *exclude* |
+| *call for* | postuli | *demand* |
+| *give rise to* | kaŭzi | *cause* |
+| *put forward* | proponi (ideon) | *propose* |
+| *bear out* | konfirmi | *confirm* |
+
+- *The reform brought about a sharp fall in school fees.* — La reformo kaŭzis akran malaltiĝon de la lernejaj kotizoj.
+- *Women account for 60% of the market traders.* — Virinoj konsistigas 60 % de la bazaraj vendistoj.
+- *Lack of rain cannot fully account for the poor harvest.* — Manko de pluvo ne povas plene klarigi la malbonan rikolton.
+- *The survey was carried out in four districts.* — La enketo estis farita en kvar distriktoj.
+- *This chapter draws on interviews with nurses in Kumasi.* — Ĉi tiu ĉapitro baziĝas sur intervjuoj kun flegistoj en Kumasio.
+- *We cannot rule out other explanations.* — Ni ne povas ekskludi aliajn klarigojn.
+- *The data bear out this view.* — La datumoj konfirmas ĉi tiun vidpunkton.
+
+*Account for* havas du sencojn: kun kaŭzo (*explains*) aŭ kun proporcio (*makes up*).
+La kunteksto montras, kiu.
+
+- ✗ *The study carried on in 2022.* → ✓ *The study was carried out in 2022.* — La studo estis farita en 2022.
+
+*Carry on* signifas *daŭrigi*, *carry out* signifas *plenumi*. Vidu ankaŭ
+[Formala unuvorta verbo aŭ phrasal verb?](21-frazverboj.md#registro).
 
 ## Resumo de la tipaj eraroj {#eraroj nivelo=B1 kontrasto}
 

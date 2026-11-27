@@ -387,3 +387,32 @@ En formala kaj skriba angla aperas aliaj subjunkcioj kaj strukturoj:
 - *Had I known, I would have helped.* — Se mi estus sciinta, mi estus helpinta.
 - *The plan was successful, albeit expensive.* — La plano sukcesis, kvankam ĝi estis multekosta.
 - *Strange as it may seem, it's true.* — Kiom ajn strange tio ŝajnas, ĝi estas vera.
+
+## Kaŭzo kaj sekvo en akademia skribo: *owing to*, *hence*, *thereby*, *given that* {#kauzo-sekvo nivelo=C1}
+
+*Because* kaj *so* sufiĉas por parolo (vidu [Kialo, celo kaj sekvo](28-konjunkcioj.md#kialo-celo)).
+En akademia skribo vi bezonas pli da variado kaj, precipe, la ĝustan **gramatikan
+konstruon** post ĉiu vorto.
+
+| Vorto | Post ĝi venas | Ekzemplo |
+|-------|---------------|----------|
+| *because of*, *owing to*, *due to*, *as a result of* | substantivo | *owing to the strike* |
+| *given that*, *since*, *as* | tuta subfrazo | *given that prices rose* |
+| *therefore*, *consequently*, *as a result* | nova frazo | *... . Consequently, ...* |
+| *hence*, *thus* | substantivo, aŭ nova frazo | *hence the delay* |
+| *thereby* | *-ing*-formo | *thereby reducing costs* |
+| *so that*, *such that* | subfrazo de rezulto | *so high that ...* |
+
+- *Owing to the strike, all flights were cancelled.* — Pro la striko ĉiuj flugoj estis nuligitaj.
+- *Given that most students work, evening classes make sense.* — Ĉar la plej multaj studentoj laboras, vesperaj kursoj estas prudentaj.
+- *The bridge was closed for repairs, hence the long queues.* — La ponto estis fermita pro riparoj, de tie la longaj vicoj.
+- *The cooperative buys in bulk, thereby lowering prices for its members.* — La kooperativo aĉetas grandkvante kaj tiel malaltigas la prezojn por siaj membroj.
+- *Rainfall was low. Consequently, the harvest failed.* — La pluvokvanto estis malalta. Sekve la rikolto malsukcesis.
+
+Tipaj eraroj:
+
+- ✗ *Due to prices rose, people bought less.* → ✓ *Because prices rose, people bought less.* — Ĉar la prezoj altiĝis, homoj aĉetis malpli.
+- ✗ *Prices rose, therefore people bought less.* → ✓ *Prices rose; therefore, people bought less.* — La prezoj altiĝis; tial homoj aĉetis malpli.
+
+*Therefore* estas adverbo, ne konjunkcio: ĝi ne povas ligi du frazojn per komo. Uzu
+punkton, punktokomon aŭ *and therefore*. Vidu [Ligaj adverboj](28-konjunkcioj.md#ligaj-adverboj).

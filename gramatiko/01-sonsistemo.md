@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Sonsistemo
 slug: sonsistemo
-niveloj: A0-B2
+niveloj: A0-C1
 etikedoj: [Prononco]
 ---
 
@@ -435,3 +435,43 @@ Kelkaj konsiloj:
 - **Registru vin mem** kaj komparu kun modelo.
 - **Ne timu fremdan akcenton.** La celo estas esti klare komprenata, ne soni kiel denaska
   parolanto. Klara akcento kaj bonaj vokaloj gravas pli ol perfekta *r*.
+
+## Akcento en vortfamilioj: *PHOtograph*, *phoTOgraphy*, *photoGRAPHic* {#akcentsxovo nivelo=C1 kontrasto}
+
+En Esperanto la akcento ĉiam falas sur la antaŭlasta silabo, do ĝi movas sin
+memage, kiam vi aldonas sufikson: *FOto*, *foTOgrafo*, *fotograFIo*. En la angla
+la akcento ankaŭ moviĝas en vortfamilio, sed laŭ aliaj reguloj, kaj kun ĝi ŝanĝiĝas
+la vokaloj: la akcentita silabo havas plenan vokalon, la aliaj ofte la ŝvaon /ə/
+(vidu [La ŝvao](01-sonsistemo.md#svao)).
+
+| Vorto | Prononco (BA) |
+|-------|---------------|
+| *photograph* | /ˈfəʊtəɡrɑːf/ |
+| *photographer*, *photography* | /fəˈtɒɡrəfə/, /fəˈtɒɡrəfi/ |
+| *photographic* | /ˌfəʊtəˈɡræfɪk/ |
+| *economy* | /ɪˈkɒnəmi/ |
+| *economic* | /ˌiːkəˈnɒmɪk/ |
+| *analyse*, *analysis*, *analytical* | /ˈænəlaɪz/, /əˈnæləsɪs/, /ˌænəˈlɪtɪkl/ |
+
+Tri utilaj reguloj (kun esceptoj):
+
+- Antaŭ ***-ic***, ***-ical***, ***-ion*** kaj ***-ity*** la akcento falas sur la silabo
+  **tuj antaŭ** la sufikso: *eCOnomy* → *ecoNOmic*, *eduCAtion*, *univerSIty*.
+- Antaŭ ***-y***, ***-ate*** kaj ***-ize/-ise*** ĝi ofte falas sur la **tria silabo de
+  la fino**: *phoTOgraphy*, *deMOcracy*, *COMmunicate*.
+- Multaj sufiksoj ne movas ĝin: ***-ness***, ***-ment***, ***-ful***, ***-er***: *deVELop*,
+  *deVELopment*.
+
+- *She studies photography, but she doesn't like being photographed.* — Ŝi studas fotografion, sed ŝi ne ŝatas esti fotata.
+- *Economic growth does not always mean a better economy for the poor.* — Ekonomia kresko ne ĉiam signifas pli bonan ekonomion por la malriĉuloj.
+
+**Substantivo kaj verbo.** Ĉe ĉirkaŭ cent paroj la substantivo havas la akcenton
+komence, la verbo fine: *a REcord* / *to reCORD*, *an INcrease* / *to inCREASE*,
+*a PREsent* / *to preSENT*, *an OBject* / *to obJECT*, *a PROgress* / *to proGRESS*.
+
+- *We recorded a sharp increase.* — Ni registris akran kreskon.
+- ✗ *We need to REcord the interview.* → ✓ *We need to reCORD the interview.* — Ni devas registri la intervjuon.
+
+Por esperantisto la plej ofta eraro estas meti la akcenton laŭ Esperanto, sur la
+antaŭlastan silabon: ✗ *photoGRAphy*, ✗ *univerSIty* estas ĝusta nur hazarde. Lernu
+la akcenton kune kun la vorto, kaj aŭskultu ĝin en la vortaro.

@@ -19,7 +19,7 @@ explanations need that the course does not teach are listed in
 | Path | What |
 |------|------|
 | [gramatiko/](gramatiko/README.md) | A reference grammar of English written in Esperanto: one Markdown file per topic, each split into levelled sub-points, with contrasts and translated examples. |
-| [kurso/](kurso/README.md) | The rest of the course in the same format: vocabulary, readings and sector tracks (study, customer service, health, online work, tourism, humanitarian work), level by level. Why these tracks: [docs/B2-ESPLORO.md](docs/B2-ESPLORO.md). |
+| [kurso/](kurso/README.md) | The rest of the course in the same format: vocabulary, readings and sector tracks (B2: study, customer service, health, online work, tourism, humanitarian work; C1: the university-entry track), level by level. Why these tracks: [docs/B2-ESPLORO.md](docs/B2-ESPLORO.md), [docs/C1-ESPLORO.md](docs/C1-ESPLORO.md). |
 | [data/](data/) | Machine-readable data: `indekso.json` (topic → level → key points, generated), `neregulaj-verboj.json` (the irregular verbs), `kurso-radikoj.json` (the Esperanto roots esperanto-kurso.net shows). |
 | [wiki/](wiki/) | The site: a TiddlyWiki node edition. `plugins/angla-kurso/` holds the exercise widget, the grammar templates and the one stylesheet; `tiddlers/` the hand-written pages, the exercises and the imported old angla.org content. |
 | [tools/](tools/) | Converter (`md2tid`), checks (`kontroli`, `test-ekzerco`, `test-takso`, `kursvortoj`), the headless browser check (`ekrankopioj`), and the one-off imports of the old site. |

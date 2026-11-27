@@ -1,0 +1,18 @@
+title: Ekzercoj - Seminarioj
+tags: Ekzercoj C1
+angla-temo: fako-seminarioj
+caption: Fako: seminarioj kaj prelegoj
+angla-priskribo: Sekvi prelegon, demandi, konsenti kaj malkonsenti en seminario, prezenti. Vidu [[Fako - Seminarioj kaj prelegoj]].
+
+<$ekzercaro reen="Fako - Seminarioj kaj prelegoj">
+<$ekzerco id="se-01" speco="elekto" demando="La preleganto diras: Let me now turn to the second point. Kion tio signifas?" opcioj="She is starting a new part of the talk.|She is going to repeat the first point.|She wants a question." gusta="0" traduko="Ŝi komencas novan parton de la prelego." klarigo="Turn to = transiri al nova temo; tipa signalo en prelego."/>
+<$ekzerco id="se-02" speco="elekto" demando="Vi volas ĝentile malkonsenti. Kiu frazo taŭgas plej bone?" opcioj="You are wrong about that.|I see your point, but I'm not sure that follows.|No, that's not true." gusta="1" traduko="Mi komprenas vian argumenton, sed mi ne certas, ke tio sekvas." klarigo="En seminario oni unue agnoskas, poste malkonsentas."/>
+<$ekzerco id="se-03" speco="plenigi" demando="Could I just come ___ on that point? (enmiksiĝi en la diskuton)" respondoj="in" traduko="Ĉu mi povus diri ion pri tiu punkto?" klarigo="Come in = komenci paroli en diskuto."/>
+<$ekzerco id="se-04" speco="elekto" demando="Vi ne komprenis vorton de la preleganto. Kion vi diras?" opcioj="Sorry, could you explain what you mean by attrition?|Repeat!|What?" gusta="0" traduko="Pardonu, ĉu vi povus klarigi, kion vi celas per attrition?" klarigo="Nomu la vorton, kiun vi ne komprenis."/>
+<$ekzerco id="se-05" speco="elekto" demando="To build on what Kwame said, ... Kion faras la parolanto?" opcioj="He adds to Kwame's idea.|He rejects Kwame's idea.|He changes the subject." gusta="0" traduko="Li aldonas al la ideo de Kwame." klarigo="Build on = konstrui sur, plu disvolvi."/>
+<$ekzerco id="se-06" speco="elekto" demando="That's a fair point. ___, the figures only cover the cities." opcioj="Having said that|Because of that|So that" gusta="0" traduko="Tio estas justa argumento. Tamen la ciferoj koncernas nur la urbojn." klarigo="Having said that / That said = tamen, malgraŭ tio."/>
+<$ekzerco id="se-07" speco="plenigi" demando="In this presentation I'm going to ___ three questions. (trakti; verb with ad-)" respondoj="address" traduko="En ĉi tiu prezento mi traktos tri demandojn." klarigo="Address a question / a problem = trakti ĝin."/>
+<$ekzerco id="se-08" speco="elekto" demando="Kiel vi ĝentile petas daŭrigi vian parolon, kiam iu interrompas?" opcioj="If I could just finish my point...|Stop talking, please.|Wait, wait!" gusta="0" traduko="Se mi rajtus nur fini mian argumenton..." klarigo="If I could just + verbo: ĝentila peto."/>
+<$ekzerco id="se-09" speco="elekto" demando="To sum up, ... Kie en la prezento oni diras tion?" opcioj="at the end|at the start|in the middle of an example" gusta="0" traduko="por resumi" klarigo="To sum up / To conclude: la fino."/>
+<$ekzerco id="se-10" speco="ordigi" respondoj="I'm not entirely convinced by that argument." traduko="Tiu argumento ne tute konvinkas min."/>
+</$ekzercaro>

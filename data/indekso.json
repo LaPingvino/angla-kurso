@@ -4,7 +4,7 @@
    "temo": "sonsistemo",
    "tiddler": "Gramatiko - Sonsistemo",
    "titolo": "La sonoj de la angla",
-   "niveloj": "A0-B2",
+   "niveloj": "A0-C1",
    "dosiero": "gramatiko/01-sonsistemo.md",
    "punktoj": [
     "sonsistemo/modeloj",
@@ -22,7 +22,8 @@
     "sonsistemo/kunligado",
     "sonsistemo/intonacio",
     "sonsistemo/kunfandigoj",
-    "sonsistemo/lerni"
+    "sonsistemo/lerni",
+    "sonsistemo/akcentsxovo"
    ]
   },
   {
@@ -70,7 +71,7 @@
    "temo": "substantivoj",
    "tiddler": "Gramatiko - Substantivoj",
    "titolo": "Substantivoj",
-   "niveloj": "A1-B2",
+   "niveloj": "A1-C1",
    "dosiero": "gramatiko/04-substantivoj.md",
    "punktoj": [
     "substantivoj/multenombro",
@@ -83,7 +84,8 @@
     "substantivoj/posedo",
     "substantivoj/kunmetitaj",
     "substantivoj/genro",
-    "substantivoj/sen-akuzativo"
+    "substantivoj/sen-akuzativo",
+    "substantivoj/abstraktaj-a"
    ]
   },
   {
@@ -113,7 +115,7 @@
    "temo": "determinantoj",
    "tiddler": "Gramatiko - Determinantoj kaj Kvantoroj",
    "titolo": "Determiners kaj quantifiers",
-   "niveloj": "A1-B2",
+   "niveloj": "A1-C1",
    "dosiero": "gramatiko/06-determinantoj.md",
    "punktoj": [
     "determinantoj/tabelvortoj",
@@ -127,7 +129,8 @@
     "determinantoj/other",
     "determinantoj/aliaj-kvantoroj",
     "determinantoj/of",
-    "determinantoj/formalaj-kvantoroj"
+    "determinantoj/formalaj-kvantoroj",
+    "determinantoj/former-latter"
    ]
   },
   {
@@ -148,14 +151,15 @@
     "adjektivoj/substantivigo",
     "adjektivoj/komplemento",
     "adjektivoj/kunmetitaj",
-    "adjektivoj/grado"
+    "adjektivoj/grado",
+    "adjektivoj/postmetitaj"
    ]
   },
   {
    "temo": "adverboj",
    "tiddler": "Gramatiko - Adverboj",
    "titolo": "Adverboj",
-   "niveloj": "A1-B2",
+   "niveloj": "A1-C1",
    "dosiero": "gramatiko/08-adverboj.md",
    "punktoj": [
     "adverboj/ly",
@@ -168,14 +172,15 @@
     "adverboj/komparo",
     "adverboj/frazaj",
     "adverboj/loko-direkto",
-    "adverboj/ne-plu"
+    "adverboj/ne-plu",
+    "adverboj/gradaj-kolokacioj"
    ]
   },
   {
    "temo": "numeraloj",
    "tiddler": "Gramatiko - Numeraloj",
    "titolo": "Numeraloj: nombroj, datoj, horoj",
-   "niveloj": "A0-B2",
+   "niveloj": "A0-C1",
    "dosiero": "gramatiko/09-numeraloj.md",
    "punktoj": [
     "numeraloj/bazaj-nombroj",
@@ -187,7 +192,8 @@
     "numeraloj/horoj",
     "numeraloj/mono-mezuroj",
     "numeraloj/nombroj-en-frazoj",
-    "numeraloj/proksimumaj"
+    "numeraloj/proksimumaj",
+    "numeraloj/datumoj"
    ]
   },
   {
@@ -269,7 +275,7 @@
    "temo": "futuro",
    "tiddler": "Gramatiko - Verboj - Futuro",
    "titolo": "La futuro: will, going to kaj la aliaj",
-   "niveloj": "A1-B1",
+   "niveloj": "A1-C1",
    "dosiero": "gramatiko/14-futuro.md",
    "punktoj": [
     "futuro/will-formo",
@@ -281,14 +287,15 @@
     "futuro/subfrazoj",
     "futuro/about-to",
     "futuro/shall",
-    "futuro/elekto"
+    "futuro/elekto",
+    "futuro/will-supozo"
    ]
   },
   {
    "temo": "modalaj-verboj",
    "tiddler": "Gramatiko - Verboj - Modalaj Verboj",
    "titolo": "La modal verbs (can, must, should...)",
-   "niveloj": "A1-B2",
+   "niveloj": "A1-C1",
    "dosiero": "gramatiko/15-modalaj-verboj.md",
    "punktoj": [
     "modalaj-verboj/formo",
@@ -304,14 +311,15 @@
     "modalaj-verboj/need-dare",
     "modalaj-verboj/probableco",
     "modalaj-verboj/supposed-to",
-    "modalaj-verboj/superrigardo"
+    "modalaj-verboj/superrigardo",
+    "modalaj-verboj/may-well"
    ]
   },
   {
    "temo": "pasivo",
    "tiddler": "Gramatiko - Pasiva Voĉo",
    "titolo": "La pasivo (be + participo)",
-   "niveloj": "A2-B2",
+   "niveloj": "A2-C1",
    "dosiero": "gramatiko/16-pasivo.md",
    "punktoj": [
     "pasivo/formo",
@@ -322,7 +330,8 @@
     "pasivo/prepozicio",
     "pasivo/is-said",
     "pasivo/get",
-    "pasivo/have-done"
+    "pasivo/have-done",
+    "pasivo/akademia"
    ]
   },
   {
@@ -341,7 +350,8 @@
     "kondicionaloj/konjunkcioj",
     "kondicionaloj/wish",
     "kondicionaloj/inversio",
-    "kondicionaloj/gxentileco"
+    "kondicionaloj/gxentileco",
+    "kondicionaloj/sen-if"
    ]
   },
   {
@@ -363,7 +373,7 @@
    "temo": "infinitivo-kaj-gerundio",
    "tiddler": "Gramatiko - Gerundioj kaj Infinitivoj",
    "titolo": "Infinitivo kaj gerund (to do, doing)",
-   "niveloj": "A1-B2",
+   "niveloj": "A1-C1",
    "dosiero": "gramatiko/19-infinitivo-kaj-gerundio.md",
    "punktoj": [
     "infinitivo-kaj-gerundio/to-infinitivo",
@@ -383,7 +393,8 @@
     "infinitivo-kaj-gerundio/demandvorto",
     "infinitivo-kaj-gerundio/formoj",
     "infinitivo-kaj-gerundio/fiksaj-ing",
-    "infinitivo-kaj-gerundio/esperanto"
+    "infinitivo-kaj-gerundio/esperanto",
+    "infinitivo-kaj-gerundio/celo-rezulto"
    ]
   },
   {
@@ -410,7 +421,7 @@
    "temo": "frazverboj",
    "tiddler": "Gramatiko - Frazverboj",
    "titolo": "Phrasal verbs",
-   "niveloj": "A2-B2",
+   "niveloj": "A2-C1",
    "dosiero": "gramatiko/21-frazverboj.md",
    "punktoj": [
     "frazverboj/difino",
@@ -423,6 +434,7 @@
     "frazverboj/registro",
     "frazverboj/listo",
     "frazverboj/idiomoj",
+    "frazverboj/abstraktaj",
     "frazverboj/eraroj"
    ]
   },
@@ -447,7 +459,7 @@
    "temo": "demandoj-kaj-neado",
    "tiddler": "Gramatiko - Demandoj kaj Neado",
    "titolo": "Demandoj kaj neado",
-   "niveloj": "A1-B2",
+   "niveloj": "A1-C1",
    "dosiero": "gramatiko/23-demandoj-kaj-neado.md",
    "punktoj": [
     "demandoj-kaj-neado/do-subteno",
@@ -464,7 +476,8 @@
     "demandoj-kaj-neado/nerektaj",
     "demandoj-kaj-neado/emfazo",
     "demandoj-kaj-neado/imperativo",
-    "demandoj-kaj-neado/klarigaj"
+    "demandoj-kaj-neado/klarigaj",
+    "demandoj-kaj-neado/mildigita"
    ]
   },
   {
@@ -508,6 +521,7 @@
     "rilativaj-subfrazoj/where-when-why",
     "rilativaj-subfrazoj/of-which",
     "rilativaj-subfrazoj/mallongigitaj",
+    "rilativaj-subfrazoj/whereby",
     "rilativaj-subfrazoj/eraroj"
    ]
   },
@@ -526,6 +540,7 @@
     "nerekta-parolo/demandoj",
     "nerekta-parolo/ordonoj",
     "nerekta-parolo/subjunktivo",
+    "nerekta-parolo/fontoj",
     "nerekta-parolo/resumo"
    ]
   },
@@ -533,7 +548,7 @@
    "temo": "prepozicioj",
    "tiddler": "Gramatiko - Prepozicioj",
    "titolo": "Prepozicioj",
-   "niveloj": "A1-B2",
+   "niveloj": "A1-C1",
    "dosiero": "gramatiko/27-prepozicioj.md",
    "punktoj": [
     "prepozicioj/loko",
@@ -548,7 +563,8 @@
     "prepozicioj/fine",
     "prepozicioj/je",
     "prepozicioj/partikuloj",
-    "prepozicioj/kunmetitaj"
+    "prepozicioj/kunmetitaj",
+    "prepozicioj/akademiaj"
    ]
   },
   {
@@ -569,7 +585,8 @@
     "konjunkcioj/ajn",
     "konjunkcioj/dusencaj",
     "konjunkcioj/specoj",
-    "konjunkcioj/formalaj"
+    "konjunkcioj/formalaj",
+    "konjunkcioj/kauzo-sekvo"
    ]
   },
   {
@@ -590,7 +607,8 @@
     "vortfarado/mallongigoj",
     "vortfarado/duobla",
     "vortfarado/falsaj-amikoj",
-    "vortfarado/kial"
+    "vortfarado/kial",
+    "vortfarado/vortfamilioj"
    ]
   },
   {
@@ -615,7 +633,7 @@
    "temo": "interpunkcio",
    "tiddler": "Gramatiko - Interpunkcio kaj Majuskloj",
    "titolo": "Interpunkcio kaj majuskloj",
-   "niveloj": "A1-B2",
+   "niveloj": "A1-C1",
    "dosiero": "gramatiko/31-interpunkcio.md",
    "punktoj": [
     "interpunkcio/majuskloj",
@@ -625,7 +643,8 @@
     "interpunkcio/citiloj",
     "interpunkcio/apostrofo",
     "interpunkcio/dupunkto",
-    "interpunkcio/nombroj-skribo"
+    "interpunkcio/nombroj-skribo",
+    "interpunkcio/akademia"
    ]
   },
   {
@@ -643,7 +662,8 @@
     "registro/akademia",
     "registro/formalaj-leteroj",
     "registro/parola",
-    "registro/inkluziva"
+    "registro/inkluziva",
+    "registro/malkonsenti"
    ]
   },
   {
@@ -723,6 +743,46 @@
    ]
   },
   {
+   "temo": "vortoj-c1",
+   "tiddler": "Vortoj C1",
+   "titolo": "Vortoj por la nivelo C1",
+   "niveloj": "C1-C1",
+   "dosiero": "kurso/03-vortoj-c1.md",
+   "punktoj": [
+    "vortoj-c1/argumento",
+    "vortoj-c1/sxangxo",
+    "vortoj-c1/kauzo",
+    "vortoj-c1/lego",
+    "vortoj-c1/politiko",
+    "vortoj-c1/informoj",
+    "vortoj-c1/scienco",
+    "vortoj-c1/evoluigo",
+    "vortoj-c1/sentoj",
+    "vortoj-c1/idiomoj",
+    "vortoj-c1/formalaj",
+    "vortoj-c1/kolokacioj"
+   ]
+  },
+  {
+   "temo": "legado-c1",
+   "tiddler": "Legado C1",
+   "titolo": "Legaĵoj por la nivelo C1",
+   "niveloj": "C1-C1",
+   "dosiero": "kurso/04-legado-c1.md",
+   "punktoj": [
+    "legado-c1/kigalo",
+    "legado-c1/lagos",
+    "legado-c1/teherano",
+    "legado-c1/akrao",
+    "legado-c1/goma",
+    "legado-c1/lima",
+    "legado-c1/dako",
+    "legado-c1/adis",
+    "legado-c1/kinsxaso",
+    "legado-c1/cebuo"
+   ]
+  },
+  {
    "temo": "fako-studado",
    "tiddler": "Fako - Studado kaj ekzamenoj",
    "titolo": "Studado kaj ekzamenoj en la angla",
@@ -798,6 +858,92 @@
     "fako-humanitara/frazoj",
     "fako-humanitara/sceno",
     "fako-humanitara/sonoj"
+   ]
+  },
+  {
+   "temo": "fako-akademiaj-vortoj",
+   "tiddler": "Fako - Akademiaj vortoj",
+   "titolo": "Universitato: akademiaj vortoj",
+   "niveloj": "C1-C1",
+   "dosiero": "kurso/21-fako-akademiaj-vortoj.md",
+   "punktoj": [
+    "fako-akademiaj-vortoj/kiel",
+    "fako-akademiaj-vortoj/esplorado",
+    "fako-akademiaj-vortoj/argumento",
+    "fako-akademiaj-vortoj/kvanto",
+    "fako-akademiaj-vortoj/rilatoj",
+    "fako-akademiaj-vortoj/takso",
+    "fako-akademiaj-vortoj/falsaj",
+    "fako-akademiaj-vortoj/sceno",
+    "fako-akademiaj-vortoj/sonoj"
+   ]
+  },
+  {
+   "temo": "fako-akademia-skribado",
+   "tiddler": "Fako - Akademia skribado",
+   "titolo": "Universitato: akademia skribado",
+   "niveloj": "C1-C1",
+   "dosiero": "kurso/22-fako-akademia-skribado.md",
+   "punktoj": [
+    "fako-akademia-skribado/strukturo",
+    "fako-akademia-skribado/tezo",
+    "fako-akademia-skribado/alineo",
+    "fako-akademia-skribado/kontrauargumento",
+    "fako-akademia-skribado/citi",
+    "fako-akademia-skribado/konkludo",
+    "fako-akademia-skribado/stilo",
+    "fako-akademia-skribado/sceno"
+   ]
+  },
+  {
+   "temo": "fako-seminarioj",
+   "tiddler": "Fako - Seminarioj kaj prelegoj",
+   "titolo": "Universitato: seminarioj kaj prelegoj",
+   "niveloj": "C1-C1",
+   "dosiero": "kurso/23-fako-seminarioj.md",
+   "punktoj": [
+    "fako-seminarioj/prelegoj",
+    "fako-seminarioj/notoj",
+    "fako-seminarioj/demandi",
+    "fako-seminarioj/diskuti",
+    "fako-seminarioj/prezenti",
+    "fako-seminarioj/retposxto",
+    "fako-seminarioj/sceno",
+    "fako-seminarioj/sonoj"
+   ]
+  },
+  {
+   "temo": "fako-akademia-legado",
+   "tiddler": "Fako - Akademia legado",
+   "titolo": "Universitato: legi akademiajn tekstojn",
+   "niveloj": "C1-C1",
+   "dosiero": "kurso/24-fako-akademia-legado.md",
+   "punktoj": [
+    "fako-akademia-legado/artikolo",
+    "fako-akademia-legado/resumo",
+    "fako-akademia-legado/strategioj",
+    "fako-akademia-legado/certeco",
+    "fako-akademia-legado/kritike",
+    "fako-akademia-legado/figuroj",
+    "fako-akademia-legado/notoj",
+    "fako-akademia-legado/sceno"
+   ]
+  },
+  {
+   "temo": "fako-ekzamenoj-c1",
+   "tiddler": "Fako - Ekzamenoj C1",
+   "titolo": "Universitato: la ekzamenoj de la nivelo C1",
+   "niveloj": "C1-C1",
+   "dosiero": "kurso/25-fako-ekzamenoj-c1.md",
+   "punktoj": [
+    "fako-ekzamenoj-c1/elekti",
+    "fako-ekzamenoj-c1/poentoj",
+    "fako-ekzamenoj-c1/task1",
+    "fako-ekzamenoj-c1/task2",
+    "fako-ekzamenoj-c1/parolado",
+    "fako-ekzamenoj-c1/legado-auskultado",
+    "fako-ekzamenoj-c1/cambridge",
+    "fako-ekzamenoj-c1/sceno"
    ]
   }
  ],
@@ -945,6 +1091,15 @@
    "nivelo": "A0",
    "kontrasto": false,
    "resumo": "Kelkaj konsiloj:"
+  },
+  {
+   "id": "sonsistemo/akcentsxovo",
+   "temo": "sonsistemo",
+   "tiddler": "Gramatiko - Sonsistemo - Akcento en vortfamilioj: PHOtograph, phoTOgraphy, photoGRAPHic",
+   "titolo": "Akcento en vortfamilioj: PHOtograph, phoTOgraphy, photoGRAPHic",
+   "nivelo": "C1",
+   "kontrasto": true,
+   "resumo": "En Esperanto la akcento ĉiam falas sur la antaŭlasta silabo, do ĝi movas sin memage, kiam vi aldonas sufikson:"
   },
   {
    "id": "literoj-kaj-sonoj/alfabeto",
@@ -1253,6 +1408,15 @@
    "resumo": "Ĉar la angla substantivo ne havas finaĵon, ĝi ne povas montri sian rolon en la frazo."
   },
   {
+   "id": "substantivoj/abstraktaj-a",
+   "temo": "substantivoj",
+   "tiddler": "Gramatiko - Substantivoj - Abstraktaj substantivoj kun a: a good knowledge of, an understanding",
+   "titolo": "Abstraktaj substantivoj kun a: a good knowledge of, an understanding",
+   "nivelo": "C1",
+   "kontrasto": true,
+   "resumo": "Multaj abstraktaj substantivoj estas nekalkuleblaj (knowledge, education, understanding, experience), do ili ne havas multenombron."
+  },
+  {
    "id": "pronomoj/subjekto-objekto",
    "temo": "pronomoj",
    "tiddler": "Gramatiko - Pronomoj - Subjekto kaj objekto: la angla \"akuzativo\"",
@@ -1487,6 +1651,15 @@
    "resumo": "En raportoj, ekzamenoj kaj novaĵoj a lot of kaj lots of sonas tro parole."
   },
   {
+   "id": "determinantoj/former-latter",
+   "temo": "determinantoj",
+   "tiddler": "Gramatiko - Determinantoj kaj Kvantoroj - The former kaj the latter; such, the same, respectively",
+   "titolo": "The former kaj the latter; such, the same, respectively",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "En formala skribo, kiam vi ĵus nomis du aferojn, vi povas reveni al ili per the former (la unua el la du) kaj the latter (la dua el la du)."
+  },
+  {
    "id": "adjektivoj/sen-akordo",
    "temo": "adjektivoj",
    "tiddler": "Gramatiko - Adjektivoj - Neniu akordo",
@@ -1595,6 +1768,15 @@
    "resumo": "Ordinaraj adjektivoj (big, cold, good) estas gradigeblaj:"
   },
   {
+   "id": "adjektivoj/postmetitaj",
+   "temo": "adjektivoj",
+   "tiddler": "Gramatiko - Adjektivoj - Adjektivoj post la substantivo: the people involved",
+   "titolo": "Adjektivoj post la substantivo: the people involved",
+   "nivelo": "C1",
+   "kontrasto": true,
+   "resumo": "En Esperanto la adjektivo povas stari antaŭ aŭ post la substantivo laŭ plaĉo."
+  },
+  {
    "id": "adverboj/ly",
    "temo": "adverboj",
    "tiddler": "Gramatiko - Adverboj - Formado per -ly",
@@ -1694,6 +1876,15 @@
    "resumo": "Esperanto ne plu havas en la angla du oftajn formojn, kaj neniu el ili estas not more:"
   },
   {
+   "id": "adverboj/gradaj-kolokacioj",
+   "temo": "adverboj",
+   "tiddler": "Gramatiko - Adverboj - Kolokacioj de gradaj adverboj: highly unlikely, deeply concerned",
+   "titolo": "Kolokacioj de gradaj adverboj: highly unlikely, deeply concerned",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Je B1 vi lernis very, quite, rather (vidu Grado)."
+  },
+  {
    "id": "numeraloj/bazaj-nombroj",
    "temo": "numeraloj",
    "tiddler": "Gramatiko - Numeraloj - Bazaj nombroj 0–100",
@@ -1782,6 +1973,15 @@
    "nivelo": "B2",
    "kontrasto": false,
    "resumo": "Raportoj, novaĵoj kaj ekzamenoj (ekzemple IELTS) parolas multe pri proksimumaj nombroj kaj pri ŝanĝoj."
+  },
+  {
+   "id": "numeraloj/datumoj",
+   "temo": "numeraloj",
+   "tiddler": "Gramatiko - Numeraloj - Priskribi datumojn: proporcioj, tendencoj kaj komparoj",
+   "titolo": "Priskribi datumojn: proporcioj, tendencoj kaj komparoj",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Je B2 vi lernis roughly, just over, rose by (vidu Proksimumaj nombroj)."
   },
   {
    "id": "verboj/formoj",
@@ -2225,6 +2425,15 @@
    "resumo": "Resumo por la tradukado de -os:"
   },
   {
+   "id": "futuro/will-supozo",
+   "temo": "futuro",
+   "tiddler": "Gramatiko - Verboj - Futuro - Will por supozo kaj kutimo: That'll be Amani",
+   "titolo": "Will por supozo kaj kutimo: That'll be Amani",
+   "nivelo": "C1",
+   "kontrasto": true,
+   "resumo": "Will ne ĉiam rilatas al la futuro."
+  },
+  {
    "id": "modalaj-verboj/formo",
    "temo": "modalaj-verboj",
    "tiddler": "Gramatiko - Verboj - Modalaj Verboj - Formo: la reguloj de ĉiuj modal verbs",
@@ -2351,6 +2560,15 @@
    "resumo": ""
   },
   {
+   "id": "modalaj-verboj/may-well",
+   "temo": "modalaj-verboj",
+   "tiddler": "Gramatiko - Verboj - Modalaj Verboj - May well, might as well, could hardly: nuancoj de la modal verbs",
+   "titolo": "May well, might as well, could hardly: nuancoj de la modal verbs",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Je C1 la modal verbs aperas en fiksaj kombinoj, kiuj nuancigas la sencon."
+  },
+  {
    "id": "pasivo/formo",
    "temo": "pasivo",
    "tiddler": "Gramatiko - Pasiva Voĉo - Formo de la pasivo",
@@ -2430,6 +2648,15 @@
    "nivelo": "B1",
    "kontrasto": true,
    "resumo": "Have + objekto + participo signifas, ke oni lasas alian homon fari ion por si (ofte kontraŭ pago)."
+  },
+  {
+   "id": "pasivo/akademia",
+   "temo": "pasivo",
+   "tiddler": "Gramatiko - Pasiva Voĉo - La pasivo en akademia skribo",
+   "titolo": "La pasivo en akademia skribo",
+   "nivelo": "C1",
+   "kontrasto": true,
+   "resumo": "En sciencaj kaj akademiaj tekstoj la pasivo estas multe pli ofta ol en ĉiutaga lingvo."
   },
   {
    "id": "kondicionaloj/nula",
@@ -2520,6 +2747,15 @@
    "nivelo": "B2",
    "kontrasto": false,
    "resumo": "En ĝentilaj petoj la angla ja uzas would post if, kun la senco de voli:"
+  },
+  {
+   "id": "kondicionaloj/sen-if",
+   "temo": "kondicionaloj",
+   "tiddler": "Gramatiko - Kondiĉaj Frazoj - Kondiĉo sen if: supposing, assuming, otherwise, or else",
+   "titolo": "Kondiĉo sen if: supposing, assuming, otherwise, or else",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Krom if, unless kaj provided (vidu Unless, provided) la angla havas aliajn vojojn esprimi kondiĉon."
   },
   {
    "id": "subjunktivo/devig",
@@ -2738,6 +2974,15 @@
    "resumo": "Ĉe nova verbo, rigardu bonan vortaron:"
   },
   {
+   "id": "infinitivo-kaj-gerundio/celo-rezulto",
+   "temo": "infinitivo-kaj-gerundio",
+   "tiddler": "Gramatiko - Gerundioj kaj Infinitivoj - Celo kaj rezulto: so as to, in order not to, only to",
+   "titolo": "Celo kaj rezulto: so as to, in order not to, only to",
+   "nivelo": "C1",
+   "kontrasto": true,
+   "resumo": "La simpla to-infinitivo jam esprimas celon (vidu La infinitivo por celo)."
+  },
+  {
    "id": "participoj/formoj",
    "temo": "participoj",
    "tiddler": "Gramatiko - Participoj - La du anglaj participoj",
@@ -2925,6 +3170,15 @@
    "nivelo": "B2",
    "kontrasto": false,
    "resumo": "Kiel phrasal verbs, idiomoj estas esprimoj, kies signifo ne sekvas el la vortoj."
+  },
+  {
+   "id": "frazverboj/abstraktaj",
+   "temo": "frazverboj",
+   "tiddler": "Gramatiko - Frazverboj - Phrasal verbs kun abstrakta senco: bring about, account for, point out",
+   "titolo": "Phrasal verbs kun abstrakta senco: bring about, account for, point out",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Phrasal verbs ne estas nur por ĉiutaga parolo."
   },
   {
    "id": "frazverboj/eraroj",
@@ -3141,6 +3395,15 @@
    "nivelo": "B2",
    "kontrasto": true,
    "resumo": "En vera konversacio oni ofte ne aŭdas aŭ ne komprenas ĉion."
+  },
+  {
+   "id": "demandoj-kaj-neado/mildigita",
+   "temo": "demandoj-kaj-neado",
+   "tiddler": "Gramatiko - Demandoj kaj Neado - Mildigita kaj emfaza neado: not unlike, by no means, far from",
+   "titolo": "Mildigita kaj emfaza neado: not unlike, by no means, far from",
+   "nivelo": "C1",
+   "kontrasto": true,
+   "resumo": "Je A2 vi lernis, ke la angla ne havas duoblan neadon kun la senco de unu neado (vidu Duobla neado)."
   },
   {
    "id": "vortordo/svo",
@@ -3368,6 +3631,15 @@
    "resumo": "Rilativa subfrazo kun be aŭ kun aktiva verbo ofte mallongiĝas al participo, infinitivo aŭ prepozicia frazparto:"
   },
   {
+   "id": "rilativaj-subfrazoj/whereby",
+   "temo": "rilativaj-subfrazoj",
+   "tiddler": "Gramatiko - Relativaj Subpropozicioj - Whereby, in which case, at which point",
+   "titolo": "Whereby, in which case, at which point",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "En formala skribo kelkaj rilativaj formoj anstataŭas pli longajn konstruojn."
+  },
+  {
    "id": "rilativaj-subfrazoj/eraroj",
    "temo": "rilativaj-subfrazoj",
    "tiddler": "Gramatiko - Relativaj Subpropozicioj - Resumo de la tipaj eraroj",
@@ -3447,6 +3719,15 @@
    "nivelo": "C1",
    "kontrasto": false,
    "resumo": "Post verboj de postulo kaj propono (suggest, insist, recommend, demand, propose) la angla ofte uzas la bazan formon de la verbo en la subfrazo, sen -s kaj sen backshift (la subjunktivo, vidu Subjunktivo), aŭ, precipe en brita angla, should:"
+  },
+  {
+   "id": "nerekta-parolo/fontoj",
+   "temo": "nerekta-parolo",
+   "tiddler": "Gramatiko - Nerekta Parolo - Raporti fontojn: Mutua argues, according to, la elekto de la verbo",
+   "titolo": "Raporti fontojn: Mutua argues, according to, la elekto de la verbo",
+   "nivelo": "C1",
+   "kontrasto": true,
+   "resumo": "En eseo kaj tezo vi konstante raportas, kion aliaj skribis."
   },
   {
    "id": "nerekta-parolo/resumo",
@@ -3575,6 +3856,15 @@
    "resumo": "Multaj anglaj prepozicioj konsistas el pluraj vortoj, ofte en formala aŭ skriba lingvo:"
   },
   {
+   "id": "prepozicioj/akademiaj",
+   "temo": "prepozicioj",
+   "tiddler": "Gramatiko - Prepozicioj - Prepozicioj de akademiaj substantivoj: impact on, evidence for, in terms of",
+   "titolo": "Prepozicioj de akademiaj substantivoj: impact on, evidence for, in terms of",
+   "nivelo": "C1",
+   "kontrasto": true,
+   "resumo": "Akademiaj substantivoj havas fiksajn prepoziciojn, kiuj ofte ne respondas al la Esperantaj (vidu ankaŭ Fiksitaj prepozicioj)."
+  },
+  {
    "id": "konjunkcioj/konjunkcioj",
    "temo": "konjunkcioj",
    "tiddler": "Gramatiko - Konjunkcioj kaj Subfrazoj - Konjunkcioj: and, but, or, so",
@@ -3683,6 +3973,15 @@
    "resumo": "En formala kaj skriba angla aperas aliaj subjunkcioj kaj strukturoj:"
   },
   {
+   "id": "konjunkcioj/kauzo-sekvo",
+   "temo": "konjunkcioj",
+   "tiddler": "Gramatiko - Konjunkcioj kaj Subfrazoj - Kaŭzo kaj sekvo en akademia skribo: owing to, hence, thereby, given that",
+   "titolo": "Kaŭzo kaj sekvo en akademia skribo: owing to, hence, thereby, given that",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Because kaj so sufiĉas por parolo (vidu Kialo, celo kaj sekvo)."
+  },
+  {
    "id": "vortfarado/malo",
    "temo": "vortfarado",
    "tiddler": "Gramatiko - Vortfarado - Prefiksoj de malo kaj neado: un-, in-, dis- kontraŭ mal-",
@@ -3789,6 +4088,15 @@
    "nivelo": "C1",
    "kontrasto": false,
    "resumo": "La angla vortprovizo estas miksaĵo de pluraj lingvoj."
+  },
+  {
+   "id": "vortfarado/vortfamilioj",
+   "temo": "vortfarado",
+   "tiddler": "Gramatiko - Vortfarado - Vortfamilioj en akademia skribo: analyse, analysis, analytical",
+   "titolo": "Vortfamilioj en akademia skribo: analyse, analysis, analytical",
+   "nivelo": "C1",
+   "kontrasto": true,
+   "resumo": "En Esperanto vi faras ĉiujn vortojn el unu radiko per finaĵoj:"
   },
   {
    "id": "literumaj-reguloj/s-finajo",
@@ -3944,6 +4252,15 @@
    "resumo": "La angla uzas punkton kiel decimalan signon kaj komon por apartigi milojn, inverse ol multaj eŭropaj lingvoj kaj Esperanto en multaj landoj:"
   },
   {
+   "id": "interpunkcio/akademia",
+   "temo": "interpunkcio",
+   "tiddler": "Gramatiko - Interpunkcio kaj Majuskloj - Citaĵoj kaj referencoj en akademia teksto",
+   "titolo": "Citaĵoj kaj referencoj en akademia teksto",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Akademia teksto havas siajn proprajn konvenciojn de interpunkcio, kiuj diferencas laŭ la fako kaj la stilo (APA, Harvard, MLA...)."
+  },
+  {
    "id": "registro/niveloj",
    "temo": "registro",
    "tiddler": "Gramatiko - Formala kaj Neformala Lingvaĵo - Tri niveloj",
@@ -4023,6 +4340,15 @@
    "nivelo": "C1",
    "kontrasto": false,
    "resumo": "Moderna angla evitas formojn, kiuj nenecese montras sekson:"
+  },
+  {
+   "id": "registro/malkonsenti",
+   "temo": "registro",
+   "tiddler": "Gramatiko - Formala kaj Neformala Lingvaĵo - Ĝentila malkonsento en diskuto",
+   "titolo": "Ĝentila malkonsento en diskuto",
+   "nivelo": "C1",
+   "kontrasto": true,
+   "resumo": "En seminario, kunveno aŭ intervjuo vi devas povi malkonsenti, sen ke tio sonas kiel atako."
   },
   {
    "id": "brita-kaj-usona/literumo",
@@ -4385,6 +4711,204 @@
    "resumo": "Intervjuo kun junulo, kiu gvidas radiostacion en tendaro por rifuĝintoj."
   },
   {
+   "id": "vortoj-c1/argumento",
+   "temo": "vortoj-c1",
+   "tiddler": "Vortoj C1 - Argumento kaj opinio",
+   "titolo": "Argumento kaj opinio",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Atentu."
+  },
+  {
+   "id": "vortoj-c1/sxangxo",
+   "temo": "vortoj-c1",
+   "tiddler": "Vortoj C1 - Ŝanĝo kaj evoluo",
+   "titolo": "Ŝanĝo kaj evoluo",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Falsaj amikoj."
+  },
+  {
+   "id": "vortoj-c1/kauzo",
+   "temo": "vortoj-c1",
+   "tiddler": "Vortoj C1 - Kaŭzo kaj sekvo",
+   "titolo": "Kaŭzo kaj sekvo",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Atentu."
+  },
+  {
+   "id": "vortoj-c1/lego",
+   "temo": "vortoj-c1",
+   "tiddler": "Vortoj C1 - Leĝo kaj rajtoj",
+   "titolo": "Leĝo kaj rajtoj",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Falsaj amikoj."
+  },
+  {
+   "id": "vortoj-c1/politiko",
+   "temo": "vortoj-c1",
+   "tiddler": "Vortoj C1 - Politiko kaj regado",
+   "titolo": "Politiko kaj regado",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Atentu."
+  },
+  {
+   "id": "vortoj-c1/informoj",
+   "temo": "vortoj-c1",
+   "tiddler": "Vortoj C1 - Amaskomunikiloj kaj informoj",
+   "titolo": "Amaskomunikiloj kaj informoj",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Falsaj amikoj."
+  },
+  {
+   "id": "vortoj-c1/scienco",
+   "temo": "vortoj-c1",
+   "tiddler": "Vortoj C1 - Scienco kaj esplorado",
+   "titolo": "Scienco kaj esplorado",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Atentu."
+  },
+  {
+   "id": "vortoj-c1/evoluigo",
+   "temo": "vortoj-c1",
+   "tiddler": "Vortoj C1 - Evoluigo kaj ekonomio",
+   "titolo": "Evoluigo kaj ekonomio",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Atentu."
+  },
+  {
+   "id": "vortoj-c1/sentoj",
+   "temo": "vortoj-c1",
+   "tiddler": "Vortoj C1 - Nuancoj de sento",
+   "titolo": "Nuancoj de sento",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Falsaj amikoj."
+  },
+  {
+   "id": "vortoj-c1/idiomoj",
+   "temo": "vortoj-c1",
+   "tiddler": "Vortoj C1 - Idiomoj de diskuto",
+   "titolo": "Idiomoj de diskuto",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Ĉi tiuj idiomoj aperas ofte en gazetoj kaj diskutoj, ankaŭ en formala parolo:"
+  },
+  {
+   "id": "vortoj-c1/formalaj",
+   "temo": "vortoj-c1",
+   "tiddler": "Vortoj C1 - Formalaj sinonimoj",
+   "titolo": "Formalaj sinonimoj",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "La angla ofte havas ĉiutagan vorton (ofte ĝermanan aŭ phrasal verb) kaj formalan (ofte latinan)."
+  },
+  {
+   "id": "vortoj-c1/kolokacioj",
+   "temo": "vortoj-c1",
+   "tiddler": "Vortoj C1 - Kolokacioj de la publika vivo",
+   "titolo": "Kolokacioj de la publika vivo",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Je B2 vi lernis make a decision, do research."
+  },
+  {
+   "id": "legado-c1/kigalo",
+   "temo": "legado-c1",
+   "tiddler": "Legado C1 - Kigalo: en kiu lingvo studi?",
+   "titolo": "Kigalo: en kiu lingvo studi?",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Opinia artikolo de studentino pri la lingvo de instruado en Ruando, kiu en 2008 transiris de la franca al la angla."
+  },
+  {
+   "id": "legado-c1/lagos",
+   "temo": "legado-c1",
+   "tiddler": "Legado C1 - Lagos: la prezo de la vojaĝo al laboro",
+   "titolo": "Lagos: la prezo de la vojaĝo al laboro",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Raporto pri la trafiko en Lagos, kie la unua parto de la urba fervojo (Blue Line) malfermiĝis en 2023."
+  },
+  {
+   "id": "legado-c1/teherano",
+   "temo": "legado-c1",
+   "tiddler": "Legado C1 - Teherano: tagoj sen lernejo",
+   "titolo": "Teherano: tagoj sen lernejo",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Eseo de instruistino pri la vintraj tagoj, kiam la lernejoj de Teherano fermiĝas pro la poluita aero."
+  },
+  {
+   "id": "legado-c1/akrao",
+   "temo": "legado-c1",
+   "tiddler": "Legado C1 - Akrao: post Agbogbloshie",
+   "titolo": "Akrao: post Agbogbloshie",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Raporto pri la elektronika rubo en Akrao."
+  },
+  {
+   "id": "legado-c1/goma",
+   "temo": "legado-c1",
+   "tiddler": "Legado C1 - Goma: la nokto de la vulkano",
+   "titolo": "Goma: la nokto de la vulkano",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Memoraĵo pri la nokto de la 22-a de majo 2021, kiam la vulkano Nyiragongo erupciis kaj la lafo atingis la nordan parton de Goma."
+  },
+  {
+   "id": "legado-c1/lima",
+   "temo": "legado-c1",
+   "tiddler": "Legado C1 - Lima: akvo el la nebulo",
+   "titolo": "Lima: akvo el la nebulo",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Raporto pri la nebulkaptiloj sur la sekaj montetoj ĉirkaŭ Lima, unu el la plej sekaj ĉefurboj de la mondo."
+  },
+  {
+   "id": "legado-c1/dako",
+   "temo": "legado-c1",
+   "tiddler": "Legado C1 - Dako: maŝinoj en la kudrejo",
+   "titolo": "Dako: maŝinoj en la kudrejo",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Opinia artikolo pri la vestindustrio de Bangladeŝo, kie milionoj da homoj, plejparte virinoj, laboras en kudrejoj."
+  },
+  {
+   "id": "legado-c1/adis",
+   "temo": "legado-c1",
+   "tiddler": "Legado C1 - Adis-Abebo: alia horloĝo",
+   "titolo": "Adis-Abebo: alia horloĝo",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Humura eseo pri la etiopa maniero kalkuli horojn kaj jarojn."
+  },
+  {
+   "id": "legado-c1/kinsxaso",
+   "temo": "legado-c1",
+   "tiddler": "Legado C1 - Kinŝaso: la rumbo en la listo de Unesko",
+   "titolo": "Kinŝaso: la rumbo en la listo de Unesko",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Artikolo pri la kongola rumbo, kiun Unesko enskribis en sian liston de nemateria kultura heredaĵo en decembro 2021, laŭ peto de ambaŭ Kongoj."
+  },
+  {
+   "id": "legado-c1/cebuo",
+   "temo": "legado-c1",
+   "tiddler": "Legado C1 - Cebuo: instrui la anglan al la mondo",
+   "titolo": "Cebuo: instrui la anglan al la mondo",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Portreto de juna filipinanino, kiu instruas la anglan rete al lernantoj en aliaj landoj de Azio."
+  },
+  {
    "id": "fako-studado/vortoj",
    "temo": "fako-studado",
    "tiddler": "Fako - Studado kaj ekzamenoj - Vortoj",
@@ -4599,6 +5123,375 @@
    "nivelo": "B2",
    "kontrasto": false,
    "resumo": "Mobile (en mobile clinic, mobile phone) havas en Britio kaj Aŭstralio /aɪ/ en la lasta silabo; en Usono ĝi estas malforta."
+  },
+  {
+   "id": "fako-akademiaj-vortoj/kiel",
+   "temo": "fako-akademiaj-vortoj",
+   "tiddler": "Fako - Akademiaj vortoj - Kiel lerni akademiajn vortojn",
+   "titolo": "Kiel lerni akademiajn vortojn",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Tri konsiloj, kiuj ŝparas tempon:"
+  },
+  {
+   "id": "fako-akademiaj-vortoj/esplorado",
+   "temo": "fako-akademiaj-vortoj",
+   "tiddler": "Fako - Akademiaj vortoj - Vortoj de esplorado",
+   "titolo": "Vortoj de esplorado",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Atentu."
+  },
+  {
+   "id": "fako-akademiaj-vortoj/argumento",
+   "temo": "fako-akademiaj-vortoj",
+   "tiddler": "Fako - Akademiaj vortoj - Vortoj de argumento",
+   "titolo": "Vortoj de argumento",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Atentu."
+  },
+  {
+   "id": "fako-akademiaj-vortoj/kvanto",
+   "temo": "fako-akademiaj-vortoj",
+   "tiddler": "Fako - Akademiaj vortoj - Kvanto, grado kaj ŝanĝo",
+   "titolo": "Kvanto, grado kaj ŝanĝo",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Vidu ankaŭ Priskribi datumojn."
+  },
+  {
+   "id": "fako-akademiaj-vortoj/rilatoj",
+   "temo": "fako-akademiaj-vortoj",
+   "tiddler": "Fako - Akademiaj vortoj - Rilatoj kaj kaŭzoj",
+   "titolo": "Rilatoj kaj kaŭzoj",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Atentu."
+  },
+  {
+   "id": "fako-akademiaj-vortoj/takso",
+   "temo": "fako-akademiaj-vortoj",
+   "tiddler": "Fako - Akademiaj vortoj - Taksi: la vortoj de kritiko",
+   "titolo": "Taksi: la vortoj de kritiko",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Kiam vi legas aŭ skribas pri la laboro de aliaj, vi taksas ĝin."
+  },
+  {
+   "id": "fako-akademiaj-vortoj/falsaj",
+   "temo": "fako-akademiaj-vortoj",
+   "tiddler": "Fako - Akademiaj vortoj - Falsaj amikoj en la universitato",
+   "titolo": "Falsaj amikoj en la universitato",
+   "nivelo": "C1",
+   "kontrasto": true,
+   "resumo": "Multaj universitataj vortoj ekzistas ankaŭ en Esperanto, sed kun alia senco:"
+  },
+  {
+   "id": "fako-akademiaj-vortoj/sceno",
+   "temo": "fako-akademiaj-vortoj",
+   "tiddler": "Fako - Akademiaj vortoj - Sceno: vortkartoj en Kigalo",
+   "titolo": "Sceno: vortkartoj en Kigalo",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Diane studas magistran programon pri publika sano ĉe universitato en Kigalo; la kursoj estas en la angla."
+  },
+  {
+   "id": "fako-akademiaj-vortoj/sonoj",
+   "temo": "fako-akademiaj-vortoj",
+   "tiddler": "Fako - Akademiaj vortoj - Sonoj",
+   "titolo": "Sonoj",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "La akademiaj vortoj havas multajn silabojn, kaj la akcento ofte ne estas kie esperantisto atendas."
+  },
+  {
+   "id": "fako-akademia-skribado/strukturo",
+   "temo": "fako-akademia-skribado",
+   "tiddler": "Fako - Akademia skribado - La strukturo de eseo",
+   "titolo": "La strukturo de eseo",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Akademia eseo havas tri partojn:"
+  },
+  {
+   "id": "fako-akademia-skribado/tezo",
+   "temo": "fako-akademia-skribado",
+   "tiddler": "Fako - Akademia skribado - La tezo kaj la enkonduko",
+   "titolo": "La tezo kaj la enkonduko",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "La thesis statement (tezo) estas unu aŭ du frazoj, kiuj diras vian ĉefan aserton."
+  },
+  {
+   "id": "fako-akademia-skribado/alineo",
+   "temo": "fako-akademia-skribado",
+   "tiddler": "Fako - Akademia skribado - La alineo",
+   "titolo": "La alineo",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Ĉiu alineo de la korpo havas la saman formon (angle ofte nomatan PEEL):"
+  },
+  {
+   "id": "fako-akademia-skribado/kontrauargumento",
+   "temo": "fako-akademia-skribado",
+   "tiddler": "Fako - Akademia skribado - Kontraŭargumento kaj koncedo",
+   "titolo": "Kontraŭargumento kaj koncedo",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Forta eseo montras, ke vi konas la alian flankon."
+  },
+  {
+   "id": "fako-akademia-skribado/citi",
+   "temo": "fako-akademia-skribado",
+   "tiddler": "Fako - Akademia skribado - Citi kaj parafrazi",
+   "titolo": "Citi kaj parafrazi",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Akademia skribo baziĝas sur la laboro de aliaj, kaj vi devas ĉiam montri, kio venas de kiu."
+  },
+  {
+   "id": "fako-akademia-skribado/konkludo",
+   "temo": "fako-akademia-skribado",
+   "tiddler": "Fako - Akademia skribado - La konkludo",
+   "titolo": "La konkludo",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "La konkludo ne aldonas novajn argumentojn."
+  },
+  {
+   "id": "fako-akademia-skribado/stilo",
+   "temo": "fako-akademia-skribado",
+   "tiddler": "Fako - Akademia skribado - Akademia stilo: kion eviti",
+   "titolo": "Akademia stilo: kion eviti",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Akademia angla estas formala, preciza kaj singarda."
+  },
+  {
+   "id": "fako-akademia-skribado/sceno",
+   "temo": "fako-akademia-skribado",
+   "tiddler": "Fako - Akademia skribado - Sceno: skriba grupo en Bogoto",
+   "titolo": "Sceno: skriba grupo en Bogoto",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Valentina kaj Andrés studas ekonomikon en Bogoto; la kursoj estas en la hispana, sed ili kandidatiĝas por magistra programo, kiu petas anglalingvan eseon de 1500 vortoj."
+  },
+  {
+   "id": "fako-seminarioj/prelegoj",
+   "temo": "fako-seminarioj",
+   "tiddler": "Fako - Seminarioj kaj prelegoj - Sekvi prelegon: la signaloj",
+   "titolo": "Sekvi prelegon: la signaloj",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Bona preleganto diras, kie ŝi estas en sia prelego."
+  },
+  {
+   "id": "fako-seminarioj/notoj",
+   "temo": "fako-seminarioj",
+   "tiddler": "Fako - Seminarioj kaj prelegoj - Noti dum prelego",
+   "titolo": "Noti dum prelego",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Vi ne povas skribi ĉion:"
+  },
+  {
+   "id": "fako-seminarioj/demandi",
+   "temo": "fako-seminarioj",
+   "tiddler": "Fako - Seminarioj kaj prelegoj - Demandi kaj peti klarigon",
+   "titolo": "Demandi kaj peti klarigon",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "En la angla universitato demandi ne estas malĝentile; ĝi montras, ke vi pensas."
+  },
+  {
+   "id": "fako-seminarioj/diskuti",
+   "temo": "fako-seminarioj",
+   "tiddler": "Fako - Seminarioj kaj prelegoj - Partopreni en seminario",
+   "titolo": "Partopreni en seminario",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "En seminario oni atendas, ke vi kontribuu, eĉ per unu frazo."
+  },
+  {
+   "id": "fako-seminarioj/prezenti",
+   "temo": "fako-seminarioj",
+   "tiddler": "Fako - Seminarioj kaj prelegoj - Fari prezenton",
+   "titolo": "Fari prezenton",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Akademia prezento havas la saman strukturon kiel eseo, sed la aŭskultanto ne povas relegi:"
+  },
+  {
+   "id": "fako-seminarioj/retposxto",
+   "temo": "fako-seminarioj",
+   "tiddler": "Fako - Seminarioj kaj prelegoj - Retmesaĝo al instruisto",
+   "titolo": "Retmesaĝo al instruisto",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Multaj demandoj ne trovas lokon en la prelego:"
+  },
+  {
+   "id": "fako-seminarioj/sceno",
+   "temo": "fako-seminarioj",
+   "tiddler": "Fako - Seminarioj kaj prelegoj - Sceno: seminario en Akrao",
+   "titolo": "Sceno: seminario en Akrao",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Seminario de la magistra programo pri evoluigaj studoj en universitato en Akrao."
+  },
+  {
+   "id": "fako-seminarioj/sonoj",
+   "temo": "fako-seminarioj",
+   "tiddler": "Fako - Seminarioj kaj prelegoj - Sonoj",
+   "titolo": "Sonoj",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "En la prelego vi aŭdas la anglan de via instruisto, kaj tiu ofte ne estas BA aŭ UA."
+  },
+  {
+   "id": "fako-akademia-legado/artikolo",
+   "temo": "fako-akademia-legado",
+   "tiddler": "Fako - Akademia legado - La strukturo de artikolo",
+   "titolo": "La strukturo de artikolo",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "La plej multaj empiriaj artikoloj (tiuj, kiuj raportas propran esploron) sekvas la ŝablonon IMRaD:"
+  },
+  {
+   "id": "fako-akademia-legado/resumo",
+   "temo": "fako-akademia-legado",
+   "tiddler": "Fako - Akademia legado - Legi la resumon",
+   "titolo": "Legi la resumon",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "La resumo (abstract) respondas kvin demandojn, kutime en ĉi tiu ordo:"
+  },
+  {
+   "id": "fako-akademia-legado/strategioj",
+   "temo": "fako-akademia-legado",
+   "tiddler": "Fako - Akademia legado - Strategioj: skimming, scanning kaj intensa legado",
+   "titolo": "Strategioj: skimming, scanning kaj intensa legado",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Tri manieroj legi, por tri celoj:"
+  },
+  {
+   "id": "fako-akademia-legado/certeco",
+   "temo": "fako-akademia-legado",
+   "tiddler": "Fako - Akademia legado - Kiom certa estas la aserto?",
+   "titolo": "Kiom certa estas la aserto?",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Akademiaj verkantoj montras per precizaj vortoj, kiom certaj ili estas (vidu Hedging)."
+  },
+  {
+   "id": "fako-akademia-legado/kritike",
+   "temo": "fako-akademia-legado",
+   "tiddler": "Fako - Akademia legado - Legi kritike",
+   "titolo": "Legi kritike",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Kritika legado ne signifas trovi erarojn ĉie; ĝi signifas demandi, kiom forte la pruvoj subtenas la konkludon."
+  },
+  {
+   "id": "fako-akademia-legado/figuroj",
+   "temo": "fako-akademia-legado",
+   "tiddler": "Fako - Akademia legado - Figuroj kaj tabeloj",
+   "titolo": "Figuroj kaj tabeloj",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "La figuroj (figures:"
+  },
+  {
+   "id": "fako-akademia-legado/notoj",
+   "temo": "fako-akademia-legado",
+   "tiddler": "Fako - Akademia legado - Noti por literaturrevuo",
+   "titolo": "Noti por literaturrevuo",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Por tezo vi verkas literature review:"
+  },
+  {
+   "id": "fako-akademia-legado/sceno",
+   "temo": "fako-akademia-legado",
+   "tiddler": "Fako - Akademia legado - Sceno: literaturrevuo en Tabrizo",
+   "titolo": "Sceno: literaturrevuo en Tabrizo",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Mehdi faras doktoriĝon pri akvomastrumado ĉe universitato en Tabrizo; lia tezo estos en la persa, sed la ĉapitro pri la antaŭaj studoj citos preskaŭ nur anglajn artikolojn pri la malkreskanta lago Urmia."
+  },
+  {
+   "id": "fako-ekzamenoj-c1/elekti",
+   "temo": "fako-ekzamenoj-c1",
+   "tiddler": "Fako - Ekzamenoj C1 - Kiun ekzamenon elekti?",
+   "titolo": "Kiun ekzamenon elekti?",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Antaŭ ol elekti, kontrolu sur la retejo de via programo, kiun ekzamenon ĝi akceptas kaj kiun poentaron ĝi petas por ĉiu parto."
+  },
+  {
+   "id": "fako-ekzamenoj-c1/poentoj",
+   "temo": "fako-ekzamenoj-c1",
+   "tiddler": "Fako - Ekzamenoj C1 - La poentoj de C1",
+   "titolo": "La poentoj de C1",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "IELTS mem diras, ke la sojlo de C1 kuŝas inter la poentoj 6,5 kaj 7:"
+  },
+  {
+   "id": "fako-ekzamenoj-c1/task1",
+   "temo": "fako-ekzamenoj-c1",
+   "tiddler": "Fako - Ekzamenoj C1 - IELTS Writing Task 1: priskribi datumojn",
+   "titolo": "IELTS Writing Task 1: priskribi datumojn",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "En la akademia IELTS vi havas 20 minutojn por priskribi grafikaĵon, tabelon, diagramon de procezo aŭ mapon, en almenaŭ 150 vortoj."
+  },
+  {
+   "id": "fako-ekzamenoj-c1/task2",
+   "temo": "fako-ekzamenoj-c1",
+   "tiddler": "Fako - Ekzamenoj C1 - IELTS Writing Task 2 kaj la eseoj de aliaj ekzamenoj",
+   "titolo": "IELTS Writing Task 2 kaj la eseoj de aliaj ekzamenoj",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "En la dua tasko de IELTS vi havas 40 minutojn por eseo de almenaŭ 250 vortoj; ĝi kalkuliĝas duoble pli ol la unua tasko."
+  },
+  {
+   "id": "fako-ekzamenoj-c1/parolado",
+   "temo": "fako-ekzamenoj-c1",
+   "tiddler": "Fako - Ekzamenoj C1 - La parola parto",
+   "titolo": "La parola parto",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "En IELTS la parola parto estas vizaĝ-al-vizaĝa intervjuo de 11–14 minutoj, en tri partoj:"
+  },
+  {
+   "id": "fako-ekzamenoj-c1/legado-auskultado",
+   "temo": "fako-ekzamenoj-c1",
+   "tiddler": "Fako - Ekzamenoj C1 - Legado kaj aŭskultado: strategioj",
+   "titolo": "Legado kaj aŭskultado: strategioj",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "La legaj kaj aŭskultaj partoj de ĉiuj tri ekzamenoj testas la samajn kapablojn:"
+  },
+  {
+   "id": "fako-ekzamenoj-c1/cambridge",
+   "temo": "fako-ekzamenoj-c1",
+   "tiddler": "Fako - Ekzamenoj C1 - C1 Advanced: Reading and Use of English",
+   "titolo": "C1 Advanced: Reading and Use of English",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "La ekzameno de Cambridge havas apartan parton, kiu testas la gramatikon kaj la vortprovizon rekte."
+  },
+  {
+   "id": "fako-ekzamenoj-c1/sceno",
+   "temo": "fako-ekzamenoj-c1",
+   "tiddler": "Fako - Ekzamenoj C1 - Sceno: ekzerci en Kinŝaso",
+   "titolo": "Sceno: ekzerci en Kinŝaso",
+   "nivelo": "C1",
+   "kontrasto": false,
+   "resumo": "Grâce instruas francan literaturon en mezlernejo en Kinŝaso kaj kandidatiĝas por stipendio por reta magistra programo pri edukado, kiu petas IELTS 7,0."
   }
  ]
 }

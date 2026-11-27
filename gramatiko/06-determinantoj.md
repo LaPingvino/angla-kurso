@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Determinantoj kaj Kvantoroj
 slug: determinantoj
-niveloj: A1-B2
+niveloj: A1-C1
 etikedoj: [Substantivoj]
 ---
 
@@ -357,3 +357,30 @@ la subjekto estas la nombro mem:
 Same post *the majority of* kaj *a minority of*: la verbo akordiĝas kun la substantivo
 post *of* (*The majority of the money was lost*, *The majority of people were happy*).
 Pri nombroj kaj ŝanĝoj en raportoj vidu ankaŭ [Numeraloj](09-numeraloj.md#proksimumaj).
+
+## *The former* kaj *the latter*; *such*, *the same*, *respectively* {#former-latter nivelo=C1}
+
+En formala skribo, kiam vi ĵus nomis du aferojn, vi povas reveni al ili per ***the
+former*** (la unua el la du) kaj ***the latter*** (la dua el la du). Esperanto diras
+*la unua... la dua* aŭ *tiu... ĉi tiu*.
+
+- *Kenya and Tanzania both depend on tourism; the former, however, has a larger tech sector.* — Kenjo kaj Tanzanio ambaŭ dependas de turismo; la unua tamen havas pli grandan teknologian sektoron.
+- *We considered radio and SMS. The latter proved cheaper.* — Ni konsideris radion kaj SMS-ojn. La dua montriĝis pli malmultekosta.
+
+Uzu ilin nur por **du** aferoj; por pli ol du ripetu la nomon aŭ diru *the first*,
+*the last*. *The latter* (/ˈlætə/) ne estas *the later* (pli malfrua).
+
+***Such*** antaŭ substantivo signifas *tia* (kaj ne bezonas artikolon post si en
+multenombro): *such cases*, *such a decision*. En formala skribo *such* povas
+anstataŭi *this kind of*:
+
+- *Such measures are rarely popular.* — Tiaj rimedoj malofte estas popularaj.
+- ✗ *A such decision needs time.* → ✓ *Such a decision needs time.* — Tia decido bezonas tempon.
+
+***Respectively*** (respektive) iras fine de la frazo kaj ligas du listojn laŭ ilia ordo:
+
+- *Amina and Joseph scored 7.0 and 6.5 respectively.* — Amina kaj Joseph ricevis respektive 7,0 kaj 6,5.
+
+***The same*** ĉiam havas *the*, kaj la komparo sekvas per *as*:
+
+- ✗ *She chose same topic like me.* → ✓ *She chose the same topic as me.* — Ŝi elektis la saman temon kiel mi.

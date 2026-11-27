@@ -404,3 +404,38 @@ esperantisto la plej bona strategio estas:
 
 - ✗ *This is a very unfrequent word.* → ✓ *This is a very rare word.* / *infrequent word.* — Ĉi tio estas tre malofta vorto.
 - ✗ *He made a big mistakeness.* → ✓ *He made a big mistake.* — Li faris grandan eraron.
+
+## Vortfamilioj en akademia skribo: *analyse*, *analysis*, *analytical* {#vortfamilioj nivelo=C1 kontrasto}
+
+En Esperanto vi faras ĉiujn vortojn el unu radiko per finaĵoj: *analizi*, *analizo*,
+*analiza*, *analize*. En la angla ĉiu vortspeco havas sian propran formon, kaj la
+sufiksoj ne estas regulaj (vidu [Kial la angla vortfarado estas malpli regula](29-vortfarado.md#kial)).
+Je C1 vi devas scii la tutan familion de la akademiaj vortoj, ĉar bona skribo ofte
+ŝanĝas la vortspecon (vidu [Nominaligo](34-altnivela-stilo.md#nominaligo)).
+
+| Verbo | Substantivo | Adjektivo | Adverbo |
+|-------|-------------|-----------|---------|
+| *analyse* (UA *analyze*) | *analysis* (mn. *analyses*) | *analytical* | *analytically* |
+| *signify* | *significance* | *significant* | *significantly* |
+| *vary* | *variation*, *variety*, *variable* | *various*, *variable* | *variously* |
+| *depend* | *dependence* | *dependent* | — |
+| *emphasise* | *emphasis* | *emphatic* | *emphatically* |
+| *theorise* | *theory* | *theoretical* | *theoretically* |
+| *prove* | *proof* | — | — |
+| *succeed* | *success* | *successful* | *successfully* |
+| *contribute* | *contribution* | *contributory* | — |
+| *assume* | *assumption* | — | *presumably* (alia radiko) |
+
+- *Our analysis shows a significant variation between regions.* — Nia analizo montras signifan variadon inter la regionoj.
+- *The regions vary significantly.* — La regionoj signife diferencas.
+- *Women contribute most of the labour; their contribution is rarely counted.* — Virinoj kontribuas la plej grandan parton de la laboro; ilia kontribuo malofte estas kalkulata.
+
+Tipaj eraroj, kiam oni faras la anglan vorton laŭ la Esperanta modelo:
+
+- ✗ *We made an analyse of the data.* → ✓ *We made an analysis of the data.* — Ni faris analizon de la datumoj.
+- ✗ *This is a very signifying result.* → ✓ *This is a very significant result.* — Ĉi tio estas tre signifa rezulto.
+- ✗ *The results variate.* → ✓ *The results vary.* — La rezultoj varias.
+- ✗ *She succeeded the exam.* → ✓ *She passed the exam.* — Ŝi sukcesis en la ekzameno.
+
+En la ekzameno *C1 Advanced* tuta parto (*Word formation*) testas ĝuste ĉi tion: vi
+ricevas la radikon (*SUCCEED*) kaj devas skribi la ĝustan formon (*success*).

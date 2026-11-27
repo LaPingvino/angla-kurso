@@ -1,0 +1,20 @@
+title: Ekzercoj - Legado C1
+tags: Ekzercoj C1
+angla-temo: legado-c1
+caption: Legado C1
+angla-priskribo: Ĉu vi komprenis la dek legaĵojn kaj iliajn argumentojn? Vidu [[Legado C1]].
+
+<$ekzercaro reen="Legado C1">
+<$ekzerco id="lc-01" speco="elekto" demando="Kigali: What is Aline's main argument?" opcioj="Rwanda should stop teaching in English.|Students need a strong base in Kinyarwanda alongside English.|Engineering should be taught in French." gusta="1" traduko="La studentoj bezonas fortan bazon en la ruanda apud la angla." klarigo="Ŝi ne volas forlasi la anglan: None of this means turning our backs on English."/>
+<$ekzerco id="lc-02" speco="elekto" demando="Kigali: Why did her friend fail the mechanics exam?" opcioj="She did not know the formula.|She misunderstood a word in the question.|She arrived late." gusta="1" traduko="Ŝi miskomprenis vorton en la demando." klarigo="She misread neglect friction as calculate friction."/>
+<$ekzerco id="lc-03" speco="elekto" demando="Lagos: According to economists, who suffers most from long commutes?" opcioj="the poor|bank clerks|employers" gusta="0" traduko="La malriĉuloj." klarigo="Long commutes fall hardest on the poor, who cannot afford to live near their jobs."/>
+<$ekzerco id="lc-04" speco="elekto" demando="Tehran: What does the teacher think closing the schools does?" opcioj="It solves the problem.|It treats the symptom, not the cause.|It makes the air cleaner." gusta="1" traduko="Ĝi kuracas la simptomon, ne la kaŭzon."/>
+<$ekzerco id="lc-05" speco="plenigi" demando="Tehran: ___ the city invested in clean buses twenty years ago, my pupils would be in their classrooms. (= If the city had invested)" respondoj="Had" traduko="Se la urbo estus investinta en purajn busojn antaŭ dudek jaroj, miaj lernantoj nun estus en siaj klasĉambroj." klarigo="Inversio anstataŭ if: Had + subjekto + participo."/>
+<$ekzerco id="lc-06" speco="elekto" demando="Accra: Where does most of Ghana's electronic waste come from, according to the text?" opcioj="imports from Europe|the country's own growing use of phones and computers|ships from Asia" gusta="1" traduko="El la propra kreskanta uzo de telefonoj kaj komputiloj en la lando." klarigo="La teksto korektas oftan supozon: rather than from imports, as is often assumed."/>
+<$ekzerco id="lc-07" speco="elekto" demando="Goma: What does the writer remember most?" opcioj="the fear|the way strangers shared water and space|the radio news" gusta="1" traduko="La manieron, kiel fremduloj dividis akvon kaj lokon." klarigo="What stays with me is not the fear, but..."/>
+<$ekzerco id="lc-08" speco="elekto" demando="Lima: Is the water from the nets used for drinking?" opcioj="Yes, directly.|Not without treatment; it is used for gardens and trees.|No, it is sold to factories." gusta="1" traduko="Ne sen purigado; oni uzas ĝin por ĝardenoj kaj arboj."/>
+<$ekzerco id="lc-09" speco="elekto" demando="Dhaka: According to the writer, what matters more than predicting automation?" opcioj="training workers|building robots|closing factories" gusta="0" traduko="Trejni la laboristojn." klarigo="That is why training matters more than prediction."/>
+<$ekzerco id="lc-10" speco="elekto" demando="Addis Ababa: At what time on the international clock did the colleague wait for lunch at six?" opcioj="6 p.m.|noon|6 a.m." gusta="1" traduko="Tagmeze." klarigo="La etiopa tago komenciĝas je la sunleviĝo: la sesa horo estas tagmezo."/>
+<$ekzerco id="lc-11" speco="elekto" demando="Kinshasa: Why do some younger musicians feel ambivalent about the UNESCO listing?" opcioj="They fear it will turn a living music into a museum piece.|They do not like rumba.|They wanted Cuba to be included." gusta="0" traduko="Ili timas, ke ĝi faros el vivanta muziko muzean objekton."/>
+<$ekzerco id="lc-12" speco="elekto" demando="Cebu: The work is not without its drawbacks. What does this mean?" opcioj="The work has some disadvantages.|The work has no disadvantages.|The work is impossible." gusta="0" traduko="La laboro havas kelkajn malavantaĝojn." klarigo="Not without = mildigita duobla neado: ja havas."/>
+</$ekzercaro>

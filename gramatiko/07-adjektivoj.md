@@ -324,3 +324,38 @@ iras kun *very*, sed kun *absolutely*, *completely*, *really*, *totally*:
 Esperanto esprimas ekstremon per *-eg-* (*bongustega*, *grandega*, *malvarmega*); la
 angla per apartaj vortoj. *Really* kaj *pretty* iras kun ambaŭ specoj: *really cold*,
 *really freezing*.
+
+## Adjektivoj post la substantivo: *the people involved* {#postmetitaj nivelo=C1 kontrasto}
+
+En Esperanto la adjektivo povas stari antaŭ aŭ post la substantivo laŭ plaĉo. En la
+angla ĝi normale staras antaŭe (vidu [La loko de la adjektivo](07-adjektivoj.md#loko)),
+sed kelkaj adjektivoj kaj participoj staras **post** la substantivo, ofte kun alia
+senco:
+
+| Antaŭ | Post |
+|-------|------|
+| *the present members* (la nunaj membroj) | *the members present* (la ĉeestantaj membroj) |
+| *a concerned mother* (maltrankvila patrino) | *the people concerned* (la koncernataj homoj) |
+| *an involved story* (komplika rakonto) | *the people involved* (la koncernataj, partoprenantaj homoj) |
+| *the responsible person* (la respondecema homo) | *the person responsible* (la respondeculo) |
+
+- *All the members present voted for the plan.* — Ĉiuj ĉeestantaj membroj voĉdonis por la plano.
+- *The people involved will be contacted.* — Oni kontaktos la koncernatajn homojn.
+- *Who is the person responsible for the accounts?* — Kiu respondecas pri la kontoj?
+
+Ankaŭ post la substantivo venas:
+
+- adjektivoj je ***-able/-ible*** post superlativo aŭ *only*: *the best hotel available*,
+  *the only seat possible*;
+- *-ed*-participoj de mallongigita rilativa subfrazo (vidu
+  [Mallongigitaj rilativaj subfrazoj](25-rilativaj-subfrazoj.md#mallongigitaj)): *the
+  data collected*, *the methods used*;
+- adjektivoj kun propra komplemento: *a problem typical of large cities*, *a
+  student eager to learn*.
+
+- *The methods used in this study are described below.* — La metodoj uzitaj en ĉi tiu studo estas priskribitaj sube.
+- *We booked the cheapest room available.* — Ni rezervis la plej malmultekostan haveblan ĉambron.
+- ✗ *a typical of large cities problem* → ✓ *a problem typical of large cities* — problemo tipa de grandaj urboj
+
+En akademia skribo ĉi tiu ordo estas tre ofta: *the results obtained*, *the
+countries concerned*, *the sources cited*.

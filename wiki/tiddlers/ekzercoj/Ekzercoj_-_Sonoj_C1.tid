@@ -1,0 +1,18 @@
+title: Ekzercoj - Sonoj C1
+tags: Ekzercoj C1
+angla-temo: sonsistemo
+caption: Akcento en vortfamilioj
+angla-priskribo: Aŭskultu, kie falas la akcento: PHOtograph, phoTOgraphy, photoGRAPHic; REcord kaj reCORD. Vidu [[Gramatiko - Sonsistemo]].
+
+<$ekzercaro reen="Gramatiko - Sonsistemo">
+<$ekzerco id="sc-01" speco="auskulti" opcioj="PHOtograph|phoTOgraph" ipa="ˈfəʊtəɡrɑːf|fəˈtəʊɡrɑːf" teksto="photograph" gusta="0" traduko="photograph = foto" klarigo="La baza vorto: akcento sur la unua silabo."/>
+<$ekzerco id="sc-02" speco="auskulti" opcioj="PHOtography|phoTOgraphy" ipa="ˈfəʊtəɡrəfi|fəˈtɒɡrəfi" teksto="photography" gusta="1" traduko="photography = fotografio" klarigo="Antaŭ -y la akcento saltas al la tria silabo de la fino: pho-TO-gra-phy."/>
+<$ekzerco id="sc-03" speco="auskulti" opcioj="PHOtographic|photoGRAPHic" ipa="ˈfəʊtəɡræfɪk|ˌfəʊtəˈɡræfɪk" teksto="photographic" gusta="1" traduko="photographic = fotografia" klarigo="Antaŭ -ic la akcento falas sur la silabo tuj antaŭ la sufikso."/>
+<$ekzerco id="sc-04" speco="auskulti" opcioj="ANalyse|anALysis" ipa="ˈænəlaɪz|əˈnæləsɪs" teksto="analysis" gusta="1" traduko="analysis = analizo; analyse = analizi" klarigo="Analyse: A-na-lyse; analysis: a-NA-ly-sis."/>
+<$ekzerco id="sc-05" speco="auskulti" opcioj="ECOnomy|eCOnomy" ipa="ˈekənəmi|ɪˈkɒnəmi" teksto="economy" gusta="1" traduko="economy = ekonomio" klarigo="e-CO-no-my; sed e-co-NO-mic."/>
+<$ekzerco id="sc-06" speco="auskulti" opcioj="eCOnomic|ecoNOmic" ipa="ɪˈkɒnəmɪk|ˌiːkəˈnɒmɪk" teksto="economic" gusta="1" traduko="economic = ekonomia" klarigo="Antaŭ -ic: la silabo tuj antaŭe portas la akcenton."/>
+<$ekzerco id="sc-07" speco="auskulti" opcioj="REcord (substantivo)|reCORD (verbo)" ipa="ˈrekɔːd|rɪˈkɔːd" teksto="We need to record every interview." gusta="1" traduko="Ni devas registri ĉiun intervjuon." klarigo="Multaj paroj: substantivo kun akcento komence, verbo kun akcento fine."/>
+<$ekzerco id="sc-08" speco="auskulti" opcioj="PREsent (substantivo)|preSENT (verbo)" ipa="ˈpreznt|prɪˈzent" teksto="Each group will present its findings on Friday." gusta="1" traduko="Ĉiu grupo prezentos siajn rezultojn vendrede." klarigo="To present: pre-SENT. A present (donaco; la nuno): PRE-sent."/>
+<$ekzerco id="sc-09" speco="auskulti" opcioj="INcrease (substantivo)|inCREASE (verbo)" ipa="ˈɪŋkriːs|ɪnˈkriːs" teksto="There was a sharp increase in prices." gusta="0" traduko="Estis akra kresko de la prezoj." klarigo="An increase: IN-crease; to increase: in-CREASE."/>
+<$ekzerco id="sc-10" speco="auskulti" opcioj="comPEtitive|compeTItive" ipa="kəmˈpetətɪv|ˌkɒmpəˈtɪtɪv" teksto="competitive" gusta="0" traduko="competitive = konkurenca, konkurema" klarigo="Compete: com-PETE; competition: com-pe-TI-tion; competitive: com-PE-ti-tive."/>
+</$ekzercaro>

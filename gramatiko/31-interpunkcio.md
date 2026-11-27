@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Interpunkcio kaj Majuskloj
 slug: interpunkcio
-niveloj: A1-B2
+niveloj: A1-C1
 etikedoj: [Skribado]
 ---
 
@@ -239,3 +239,43 @@ Vidu [Numeraloj](09-numeraloj.md). Ĉe datoj ne metu punkton post la tago (*3 Ma
 *3. May*), kaj ĉe horoj uzu dupunkton (*10:30*; BA ankaŭ *10.30*).
 
 - ✗ *It costs 3,50 pounds.* → ✓ *It costs 3.50 pounds.* — Ĝi kostas 3,50 pundojn.
+
+## Citaĵoj kaj referencoj en akademia teksto {#akademia nivelo=C1}
+
+Akademia teksto havas siajn proprajn konvenciojn de interpunkcio, kiuj diferencas
+laŭ la fako kaj la stilo (APA, Harvard, MLA...). Ĉiam sekvu la regulojn de via
+universitato; jen la komunaj principoj.
+
+**Referenco en la teksto**: la nomo kaj la jaro en krampoj, antaŭ la punkto:
+
+- *Mobile money has reduced poverty in Kenya (Suri and Jack, 2016).* — La poŝtelefona mono malpliigis la malriĉecon en Kenjo (Suri kaj Jack, 2016).
+- *Achebe (1958) describes a village before colonial rule.* — Achebe (1958) priskribas vilaĝon antaŭ la kolonia regado.
+
+**Mallonga citaĵo** inter citiloj, kun la paĝo; la punkto venas post la krampo:
+
+- *She calls the market "the heart of the town" (Mwangi, 2006, p. 41).* — Ŝi nomas la bazaron "la koro de la urbo" (Mwangi, 2006, p. 41).
+
+**Longa citaĵo** (pli ol ĉirkaŭ 40 vortoj) staras en aparta alineo, enŝovita, **sen**
+citiloj.
+
+**Ŝanĝoj en citaĵo**: forlasitajn vortojn markas tri punktoj *...* (aŭ *[...]*);
+viajn aldonojn rektaj krampoj *[ ]*; eraron en la originalo *[sic]*:
+
+- *"The council [of elders] meets every month."* — "La konsilio [de la maljunuloj] kunvenas ĉiun monaton."
+
+**Mallongigoj**, kiujn vi legos kaj uzos:
+
+| Mallongigo | Latine / angle | Esperanto |
+|------------|----------------|-----------|
+| *e.g.* | *for example* | ekz. |
+| *i.e.* | *that is* | t.e. |
+| *et al.* | *and others* | kaj aliaj |
+| *cf.* | *compare* | komparu |
+| *ibid.* | *in the same place* | samloke |
+| *etc.* | *and so on* | ktp. |
+
+- ✗ *Many crops, i.e. maize, beans and cassava, ...* → ✓ *Many crops, e.g. maize, beans and cassava, ...* — Multaj kultivaĵoj, ekz. maizo, fazeoloj kaj manioko, ...
+
+*E.g.* donas ekzemplojn el pli granda grupo; *i.e.* klarigas aŭ precizigas (*the
+capital, i.e. Kigali*). En la eseo mem multaj instruistoj preferas la plenajn vortojn
+*for example* kaj *that is*.

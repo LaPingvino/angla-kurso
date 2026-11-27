@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Gerundioj kaj Infinitivoj
 slug: infinitivo-kaj-gerundio
-niveloj: A1-B2
+niveloj: A1-C1
 etikedoj: [Verboj]
 ---
 
@@ -440,3 +440,34 @@ seeing* (la filmo indas esti vidata), ne ✗ *worth being seen*. Ankaŭ eblas *I
 
 Ĉe nova verbo, rigardu bonan vortaron: ĝi montras, ĉu post la verbo venas *to do*,
 *doing*, aŭ ambaŭ.
+
+## Celo kaj rezulto: *so as to*, *in order not to*, *only to* {#celo-rezulto nivelo=C1 kontrasto}
+
+La simpla *to*-infinitivo jam esprimas celon (vidu [La infinitivo por celo](19-infinitivo-kaj-gerundio.md#celo)).
+En formala stilo kaj por klareco la angla havas pli longajn formojn.
+
+***In order to*** kaj ***so as to*** = *por* + *-i*, pli formale:
+
+- *Farmers formed a cooperative in order to get better prices.* — La kamparanoj fondis kooperativon por ricevi pli bonajn prezojn.
+- *We left early so as to avoid the traffic.* — Ni foriris frue por eviti la trafikon.
+
+**La nea celo**: *not* staras **antaŭ** *to*. La simpla *to* ne taŭgas por nea celo:
+
+- ✗ *Speak quietly to not wake the baby.* → ✓ *Speak quietly so as not to wake the baby.* — Parolu mallaŭte, por ne veki la bebon.
+- *She wrote everything down in order not to forget.* — Ŝi notis ĉion, por ne forgesi.
+
+***So that*** + subjekto + *can/could/will/would* — kiam la subjekto de la celo
+estas alia:
+
+- *I'll send the file now so that you can read it tonight.* — Mi sendos la dosieron nun, por ke vi povu legi ĝin ĉi-vespere.
+
+***Only to*** + verbo **ne** esprimas celon, sed **neatenditan, seniluziigan
+rezulton** (Esperanto: *nur por trovi, ke...*, aŭ *sed poste...*):
+
+- *He travelled to Dar es Salaam, only to find the office closed.* — Li veturis al Dar-es-Salamo, nur por trovi la oficejon fermita.
+- *They rebuilt the market, only to see it flooded again.* — Ili rekonstruis la bazaron, sed poste ĝi denove inundiĝis.
+
+Kaj ***too*** + adjektivo + ***to*** / adjektivo + ***enough to*** esprimas rezulton de
+grado:
+
+- *The text was too technical for most readers to follow.* — La teksto estis tro teknika, por ke la plej multaj legantoj sekvu ĝin.

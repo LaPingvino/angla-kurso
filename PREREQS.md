@@ -12,7 +12,8 @@ For the esperanto-kurso side to fill.
 How this list was made: `node tools/kursvortoj.mjs` lists every Esperanto word
 of the grammar whose root does not occur in esperanto-kurso-gae's seed
 (vocabulary cards and reading texts); since batch 1 (B2, 2026-11-27) it also
-reads `kurso/` (vocabulary, readings, sector tracks); the authors then kept what a course
+reads `kurso/` (vocabulary, readings, sector tracks), and batch 2 (C1, 2026-11-27)
+added the university-entry track; the authors then kept what a course
 should teach on purpose. The seed in the repo is smaller than the live course,
 so the tool also flags basic words (*kutime, laca, buso, diferenco, teksto,
 naĝi, bileto...*) that the live site may well teach already; those are left
@@ -194,6 +195,9 @@ out here. Rerun the tool after the course grows.
 | deĵoro, identeco, heziti | `kurso/12-fako-klientservo.md` | B2 |
 | imposto, norma | `07-adjektivoj.md#kunmetitaj`, `kurso/13#sceno` | B2 |
 | tribunalo, proceso, kompatema, rifuĝinto | `kurso/01-vortoj-b2.md#lego`, `#sentoj`, `kurso/02-legado-b2.md#radio` | B2 |
+| universitato, universitata, fakultato, magistra / doktora grado, prelego, seminario, studento | `kurso/21-25` (the university track), `kurso/11-fako-studado.md` | B2 |
+| eseo, tezo, alineo, resumo, konkludo, citaĵo | `kurso/22-fako-akademia-skribado.md`, `31-interpunkcio.md#akademia` | B2 |
+| argumento, argumenti, aserto, pruvo, vidpunkto, kritiko | `kurso/03-vortoj-c1.md#argumento`, `kurso/21#argumento` | B2 |
 | "ju ... des" not used; "kiom ajn ..." concessive | `28-konjunkcioj.md#formalaj` | C1 |
 | anstataŭigo (gramatika senco) | `34-altnivela-stilo.md#anstatauigo` | C1 |
 | inversio | `34-altnivela-stilo.md#antauenmeto` | C1 |
@@ -212,3 +216,11 @@ out here. Rerun the tool after the course grows.
 | registro (lingva) | `32-registro.md` | C1 |
 | ŝvao | `01-sonsistemo.md#svao` | C1 |
 | kolokacio (English *collocation*) | `kurso/01-vortoj-b2.md#make-do` | C1 |
+| akademia (stilo, vortoj) | `kurso/21-fako-akademiaj-vortoj.md`, `16-pasivo.md#akademia` | C1 |
+| koncedi, kontesti, valida, konvinka, sugesti | `kurso/03-vortoj-c1.md#argumento`, `kurso/22#kontrauargumento` | C1 |
+| specimeno, hipotezo, korelacio, variablo, procentpoento, tendenco | `kurso/21#esplorado`, `kurso/24-fako-akademia-legado.md`, `09-numeraloj.md#datumoj` | C1 |
+| plagiato, parafrazo, parafrazi | `kurso/22-fako-akademia-skribado.md#citi` | C1 |
+| sektoro (neformala / formala), subvencio, vivtenado, valorĉeno | `kurso/03-vortoj-c1.md#evoluigo` | C1 |
+| leĝaro, konstitucio, apelacii, travideblo, respondigeblo | `kurso/03-vortoj-c1.md#lego`, `#politiko` | C1 |
+| ambivalenta, rankora, indignita, konsternita | `kurso/03-vortoj-c1.md#sentoj` | C1 |
+| litoto / mildigita neado (term) | `23-demandoj-kaj-neado.md#mildigita` | C1 |

@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Numeraloj
 slug: numeraloj
-niveloj: A0-B2
+niveloj: A0-C1
 etikedoj: [Vortspecoj]
 ---
 
@@ -347,3 +347,44 @@ much as*, aŭ *twice the number of* (vidu [Egaleco](07-adjektivoj.md#as-as)):
 
 - *There are twice as many students as last year.* — Estas duoble pli da studentoj ol pasintjare.
 - ✗ *twice more students than last year* → ✓ *twice as many students as last year* — duoble pli da studentoj ol pasintjare
+
+## Priskribi datumojn: proporcioj, tendencoj kaj komparoj {#datumoj nivelo=C1}
+
+Je B2 vi lernis *roughly*, *just over*, *rose by* (vidu
+[Proksimumaj nombroj](09-numeraloj.md#proksimumaj)). En akademia skribo kaj en la
+ekzameno IELTS (Writing Task 1) vi priskribas tutajn grafikaĵojn. Tiam vi bezonas tri
+specojn de esprimoj.
+
+**1. Proporcioj.** *Percentage* kaj *proportion* havas *the... of*; la verbo akordas kun
+*the percentage* (ununombro):
+
+- *The proportion of girls in secondary school rose to 48%.* — La proporcio de knabinoj en mezlernejo kreskis ĝis 48 %.
+- *One in five households has no electricity.* — Unu el kvin domanaroj ne havas elektron.
+- *Nearly two-thirds of the respondents agreed.* — Preskaŭ du trionoj de la respondintoj konsentis.
+- *The figure for Ghana was twice that for Togo.* — La cifero por Ganao estis duoble pli granda ol tiu por Togolando.
+
+**2. Tendencoj.** Verbo + adverbo aŭ adjektivo + substantivo:
+
+| Verbo + adverbo | Adjektivo + substantivo |
+|-----------------|-------------------------|
+| *rose sharply* | *a sharp rise* |
+| *fell slightly* | *a slight fall* |
+| *increased steadily* | *a steady increase* |
+| *fluctuated* | *fluctuations* |
+| *levelled off*, *remained stable* | *a period of stability* |
+| *peaked at 70%* | *a peak of 70%* |
+
+- *Rainfall fluctuated between 2015 and 2018 and then fell sharply.* — La pluvokvanto variadis inter 2015 kaj 2018 kaj poste akre malkreskis.
+- *There was a steady increase in the number of mobile money users.* — Estis konstanta kresko de la nombro de uzantoj de poŝtelefona mono.
+
+**3. Komparo kaj resumo.** *Overall*, *in contrast*, *whereas*, *the highest
+figure*, *by a factor of three*, *a threefold increase*:
+
+- *Overall, urban areas grew much faster than rural ones.* — Entute la urbaj regionoj kreskis multe pli rapide ol la kamparaj.
+- *Exports to Asia saw a threefold increase, whereas exports to Europe fell.* — La eksporto al Azio triobliĝis, dum la eksporto al Eŭropo malkreskis.
+
+Atentu: *rise* kaj *fall* ne havas objekton (*prices rose*), *raise* kaj *reduce* havas
+(*the bank raised interest rates*).
+
+- ✗ *The number of students was risen.* → ✓ *The number of students rose.* — La nombro de studentoj kreskis.
+- ✗ *The percentage of farmers are falling.* → ✓ *The percentage of farmers is falling.* — La procento de kamparanoj malkreskas.

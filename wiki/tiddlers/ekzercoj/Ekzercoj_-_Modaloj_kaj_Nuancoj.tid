@@ -1,0 +1,18 @@
+title: Ekzercoj - Modaloj kaj Nuancoj
+tags: Ekzercoj C1
+angla-temo: modalaj-verboj
+caption: Modaloj kaj nuancoj
+angla-priskribo: May well, might as well, will por supozo, mildigita neado, gradaj adverboj. Vidu [[Gramatiko - Verboj - Modalaj Verboj]].
+
+<$ekzercaro reen="Gramatiko - Verboj - Modalaj Verboj">
+<$ekzerco id="mn-01" speco="elekto" demando="The bus is late again. We ___ as well walk." opcioj="might|should|must" gusta="0" traduko="La buso denove malfruas. Ni same bone povas piediri." klarigo="Might as well = ne estas pli bona elekto, do ni faru tion."/>
+<$ekzerco id="mn-02" speco="elekto" demando="Prices may ___ rise again next year; most experts expect it." opcioj="well|good|much" gusta="0" traduko="La prezoj tre eble denove altiĝos venontjare." klarigo="May well = tre eble, sufiĉe probable."/>
+<$ekzerco id="mn-03" speco="elekto" demando="Someone is at the door. That ___ be Amani; she said she'd come at six." opcioj="will|shall|would" gusta="0" traduko="Iu estas ĉe la pordo. Tio certe estas Amani." klarigo="Will por supozo pri la nuno."/>
+<$ekzerco id="mn-04" speco="elekto" demando="I could ___ believe it: the whole class had passed." opcioj="hardly|hard|nearly" gusta="0" traduko="Mi apenaŭ povis kredi tion." klarigo="Hardly = apenaŭ; hard = malfacile, forte."/>
+<$ekzerco id="mn-05" speco="elekto" demando="The result is ___ perfect, but it is a good start." opcioj="by no means|by all means|no means" gusta="0" traduko="La rezulto tute ne estas perfekta, sed ĝi estas bona komenco." klarigo="By no means = tute ne; by all means = kompreneble, certe."/>
+<$ekzerco id="mn-06" speco="elekto" demando="Her style is not unlike her teacher's. What does this mean?" opcioj="It is quite similar.|It is very different.|It is a copy." gusta="0" traduko="Ŝia stilo estas iom simila al tiu de ŝia instruisto." klarigo="Not unlike = mildigita maniero diri simila."/>
+<$ekzerco id="mn-07" speco="elekto" demando="It is ___ unlikely that the road will be finished this year." opcioj="highly|strongly|heavily" gusta="0" traduko="Estas tre malprobable, ke la vojo finiĝos ĉi-jare." klarigo="Highly unlikely / highly likely: fiksa kolokacio."/>
+<$ekzerco id="mn-08" speco="elekto" demando="We are ___ grateful for your support." opcioj="deeply|highly|bitterly" gusta="0" traduko="Ni estas profunde dankemaj pro via subteno." klarigo="Deeply grateful, deeply concerned."/>
+<$ekzerco id="mn-09" speco="plenigi" demando="He ___ be tired: he has been driving since five. (certe; modal verb)" respondoj="must" traduko="Li certe estas laca: li veturas ekde la kvina." klarigo="Must por logika konkludo."/>
+<$ekzerco id="mn-10" speco="ordigi" respondoj="The plan is far from perfect." traduko="La plano estas tute ne perfekta."/>
+</$ekzercaro>

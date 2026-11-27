@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Prepozicioj
 slug: prepozicioj
-niveloj: A1-B2
+niveloj: A1-C1
 etikedoj: [Prepozicioj]
 ---
 
@@ -464,3 +464,39 @@ Multaj anglaj prepozicioj konsistas el pluraj vortoj, ofte en formala aŭ skriba
 
 *Due to* estis origine nur post *be* (*The delay was due to fog*); hodiaŭ ĝi ofte
 anstataŭas *because of*. En formalaj tekstoj kelkaj legantoj ankoraŭ preferas *owing to*.
+
+## Prepozicioj de akademiaj substantivoj: *impact on*, *evidence for*, *in terms of* {#akademiaj nivelo=C1 kontrasto}
+
+Akademiaj substantivoj havas fiksajn prepoziciojn, kiuj ofte ne respondas al la
+Esperantaj (vidu ankaŭ [Fiksitaj prepozicioj](27-prepozicioj.md#dependaj)). Lernu ilin
+kune kun la vorto.
+
+| Substantivo + prepozicio | Esperanto |
+|--------------------------|-----------|
+| *an impact on*, *an effect on*, *an influence on* | efiko al, influo sur |
+| *evidence for* (subtenas), *evidence of* (montras) | pruvoj por / pri |
+| *a cause of*, *a reason for*, *a solution to* | kaŭzo de, kialo por, solvo de |
+| *an increase in*, *a decrease in*, *a rise in* | kresko de |
+| *access to* | aliro al |
+| *a demand for*, *a need for* | postulo je, bezono de |
+| *research into/on* | esplorado pri |
+| *an approach to* | aliro al |
+| *a relationship between X and Y* | rilato inter X kaj Y |
+| *the role of X in Y* | la rolo de X en Y |
+
+- *The new road had a strong impact on local prices.* — La nova vojo forte efikis al la lokaj prezoj.
+- *There is little evidence for this claim.* — Estas malmulte da pruvoj por ĉi tiu aserto.
+- *Lack of access to clean water is a major cause of disease.* — Manko de aliro al pura akvo estas grava kaŭzo de malsano.
+- *We found an increase in attendance after the meals programme began.* — Ni trovis kreskon de la ĉeesto post la komenco de la programo de manĝoj.
+- ✗ *a solution for the problem* → ✓ *a solution to the problem* — solvo de la problemo
+- ✗ *an increase of prices* → ✓ *an increase in prices* — kresko de la prezoj
+
+*An increase of 10%* tamen estas ĝusta: *of* + kvanto, *in* + tio, kio kreskas.
+
+**Kunmetitaj prepozicioj de akademia stilo**:
+
+- *in terms of* (rilate al, laŭ la vidpunkto de): *In terms of cost, radio is the best option.* — Rilate al la kosto, radio estas la plej bona elekto.
+- *with regard to*, *with respect to* (pri, rilate al)
+- *in the light of* (konsiderante): *In the light of these results, the plan was changed.* — Konsiderante ĉi tiujn rezultojn, oni ŝanĝis la planon.
+- *on the basis of* (surbaze de)
+- *in relation to* (rilate al)

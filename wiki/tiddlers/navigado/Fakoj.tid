@@ -2,6 +2,14 @@ title: Fakoj
 tags: Kursoj
 caption: Fakoj: la angla por via laboro
 
-La angla, kiun oni bezonas en certa laboro aŭ studado: la vortoj, la tipaj frazoj, mallonga sceno el la ĉiutaga vivo kaj la sonoj, kiuj diferencas laŭ regiono. Kial ĝuste ĉi tiuj fakoj: la plej oftaj kialoj kaj laboroj, por kiuj homoj lernas la anglan ĝis nivelo B2.
+La angla, kiun oni bezonas en certa laboro aŭ studado: la vortoj, la tipaj frazoj, mallonga sceno el la ĉiutaga vivo kaj la sonoj, kiuj diferencas laŭ regiono. Kial ĝuste ĉi tiuj fakoj: la plej oftaj kialoj kaj laboroj, por kiuj homoj lernas la anglan ĝis nivelo B2, kaj por C1 la universitato.
 
-<<list-links filter:"[tag[Fakoj]]">>
+!! B2: la angla por via laboro
+
+<<list-links filter:"[tag[Fakoj]field:angla-niveloj[B2-B2]]">>
+
+!! C1: la universitato
+
+Akademiaj vortoj, skribado, seminarioj, legado kaj la ekzamenoj de C1, en kvin partoj.
+
+<<list-links filter:"[tag[Fakoj]field:angla-niveloj[C1-C1]]">>

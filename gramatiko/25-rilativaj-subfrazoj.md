@@ -239,6 +239,35 @@ infinitivo aŭ prepozicia frazparto:
 
 Vidu [Participoj](20-participoj.md#loko).
 
+## *Whereby*, *in which case*, *at which point* {#whereby nivelo=C1}
+
+En formala skribo kelkaj rilativaj formoj anstataŭas pli longajn konstruojn.
+
+***Whereby*** = *per kiu*, *laŭ kiu*; ofte post *system*, *process*, *agreement*,
+*arrangement*, *method*:
+
+- *They set up a system whereby each family pays according to its income.* — Ili starigis sistemon, laŭ kiu ĉiu familio pagas laŭ siaj enspezoj.
+- *Photosynthesis is the process whereby plants make food from light.* — Fotosintezo estas la procezo, per kiu plantoj faras nutraĵon el lumo.
+
+**Prepozicio + *which*** komence de *non-defining relative clause* rilatas al la
+tuta antaŭa frazo aŭ al momento:
+
+- *The bus may be late, in which case we will start without you.* — La buso eble malfruos; tiukaze ni komencos sen vi.
+- *The power went off, at which point the meeting ended.* — La elektro estingiĝis, kaj tiumomente la kunveno finiĝis.
+- *The price rose to $40, by which time most buyers had left.* — La prezo altiĝis ĝis 40 dolaroj; antaŭ tiam la plej multaj aĉetantoj jam foriris.
+
+***Which*** + substantivo, tre formale:
+
+- *The court may refuse, in which event the case returns to the district.* — La tribunalo eble rifuzos; tiuokaze la afero revenas al la distrikto.
+
+***Wherein***, ***whereof*** kaj ***whereupon*** estas arkaikaj aŭ juraj; komprenu ilin,
+sed ne uzu ilin en eseo.
+
+- ✗ *The bus may be late, in this case we start without you.* → ✓ *The bus may be late, in which case we will start without you.* — La buso eble malfruos; tiukaze ni komencos sen vi.
+
+Esperanto diras simple *tiukaze*, *tiumomente*; la angla ligas la du frazojn en unu
+per *which*. Vidu ankaŭ [Which pri tuta frazo](25-rilativaj-subfrazoj.md#which-frazo).
+
 ## Resumo de la tipaj eraroj {#eraroj nivelo=B1 kontrasto}
 
 - ✗ *The book who I read...* → ✓ *The book (that) I read...* — La libro, kiun mi legis...

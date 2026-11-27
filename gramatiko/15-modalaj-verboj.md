@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Verboj - Modalaj Verboj
 slug: modalaj-verboj
-niveloj: A1-B2
+niveloj: A1-C1
 etikedoj: [Verboj]
 ---
 
@@ -422,3 +422,35 @@ Vidu ankaŭ [Pasivo](16-pasivo.md#is-said).
 | certa nea konkludo | *can't*, *couldn't* | *can't / couldn't have done* |
 | peto | *can*, *could*, *will*, *would* | — |
 | propono | *shall*, *should*, *can* | — |
+
+## *May well*, *might as well*, *could hardly*: nuancoj de la *modal verbs* {#may-well nivelo=C1}
+
+Je C1 la *modal verbs* aperas en fiksaj kombinoj, kiuj nuancigas la sencon. Ilin
+oni ne povas traduki vorton post vorto.
+
+| Esprimo | Senco | Ekzemplo |
+|---------|-------|----------|
+| *may/might well* | tre eble, sufiĉe probable | *Prices may well rise.* |
+| *may/might as well* | same bone; ne estas pli bona elekto | *We might as well walk.* |
+| *could/can hardly* | apenaŭ povi | *I could hardly hear her.* |
+| *can't help* + *-ing* | ne povi ne | *I couldn't help laughing.* |
+| *can't/couldn't possibly* | neniel povi | *I can't possibly finish today.* |
+| *would rather* | preferi | *I'd rather stay.* |
+| *should have known* | estis atendeble | *I should have known he'd be late.* |
+
+- *The rains may well come late this year.* — La pluvoj tre eble venos malfrue ĉi-jare.
+- *The last bus has gone, so we might as well stay the night.* — La lasta buso foriris, do ni same bone povas tranokti.
+- *I could hardly believe my eyes.* — Mi apenaŭ povis kredi al miaj okuloj.
+- *She couldn't help smiling.* — Ŝi ne povis ne rideti.
+- *You can't possibly carry all that alone.* — Vi neniel povas porti ĉion tion sola.
+
+Atentu du konfuzojn:
+
+- ✗ *I could hard believe it.* → ✓ *I could hardly believe it.* — Mi apenaŭ povis kredi tion.
+- ✗ *It may as well rain.* → ✓ *It may well rain.* — Tre eble pluvos.
+
+*May well* (probableco) kaj *may as well* (sama valoro) diferencas nur per *as*, sed
+havas tute malsamajn sencojn.
+
+En singarda akademia skribo *may well* kaj *could* ofte anstataŭas *will*, por ne
+aserti tro multe: *This may well explain the low turnout*. Vidu [Hedging](34-altnivela-stilo.md#singardo).

@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Verboj - Futuro
 slug: futuro
-niveloj: A1-B1
+niveloj: A1-C1
 etikedoj: [Verboj]
 aliasoj: [Gramatiko - Verboj - Simpla Futuro, Gramatiko - Verboj - Futuro Kontinua]
 ---
@@ -256,3 +256,34 @@ Kaj memoru, ke ĉe la futuro la angla ofte ne distingas klare: *I'll see him
 tomorrow*, *I'm going to see him tomorrow* kaj *I'm seeing him tomorrow* ĉiuj estas
 ĝustaj, kun iom alia nuanco (antaŭdiro aŭ decido; intenco; aranĝo). La sola vere
 malĝusta elekto estas *will* en subfrazo post *if* aŭ *when*.
+
+## *Will* por supozo kaj kutimo: *That'll be Amani* {#will-supozo nivelo=C1 kontrasto}
+
+*Will* ne ĉiam rilatas al la futuro. Kun nuna aŭ ĝenerala senco ĝi esprimas:
+
+**1. Certan supozon pri la nuno** (Esperanto: *certe*, *verŝajne* + *-as*):
+
+- *Someone's at the door. That'll be Amani.* — Iu estas ĉe la pordo. Certe estas Amani.
+- *You'll be tired after the journey.* — Vi certe estas laca post la vojaĝo.
+- *As you will know, the deadline has changed.* — Kiel vi certe scias, la limdato ŝanĝiĝis.
+
+Kun *will have* + participo, supozon pri la pasinteco:
+
+- *They will have arrived in Mombasa by now.* — Ili verŝajne jam alvenis en Mombasa.
+
+**2. Tipan konduton aŭ econ** (ofte de aferoj kaj homoj):
+
+- *Oil will float on water.* — Oleo flosas sur akvo.
+- *She'll sit for hours over a single page.* — Ŝi kutime sidas dum horoj super unu sola paĝo.
+- *Boys will be boys.* — Knaboj estas knaboj.
+
+**3. Volon aŭ rifuzon**, ofte nee:
+
+- *The car won't start.* — La aŭto ne volas ekfunkcii.
+- *He won't listen to anyone.* — Li volas aŭskulti neniun.
+
+Esperanto en ĉiuj ĉi kazoj uzas la prezencon kun adverbo, kaj tradukas *will* ne per
+*-os*. Kiu legas *That'll be the postman* kiel futuron, miskomprenas ĝin: la
+leterportisto estas jam ĉe la pordo. Komparu [Will: uzo](14-futuro.md#will-uzo).
+
+- ✗ *Somebody knocks. That is probably Amani, I think.* → ✓ *Somebody's knocking. That'll be Amani.* — Iu frapas. Certe estas Amani.

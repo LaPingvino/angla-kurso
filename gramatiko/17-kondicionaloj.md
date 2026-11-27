@@ -259,3 +259,38 @@ Ankaŭ por mildigi diron, la angla uzas *would*, kie Esperanto uzus simplan prez
 *I would think so* (Mi pensas, ke jes).
 
 - *I'd say she's about forty.* — Mi dirus, ke ŝi aĝas ĉirkaŭ kvardek jarojn.
+
+## Kondiĉo sen *if*: *supposing*, *assuming*, *otherwise*, *or else* {#sen-if nivelo=C1}
+
+Krom *if*, *unless* kaj *provided* (vidu [Unless, provided](17-kondicionaloj.md#konjunkcioj))
+la angla havas aliajn vojojn esprimi kondiĉon.
+
+**Supposing / suppose**, **assuming (that)**, **on condition that**, **given (that)**:
+
+- *Supposing the money doesn't arrive, what will we do?* — Supoze ke la mono ne alvenos, kion ni faros?
+- *Assuming the road is open, we'll be there by noon.* — Se la vojo estas malfermita, ni estos tie ĝis tagmezo.
+- *They lent us the hall on condition that we cleaned it.* — Ili pruntedonis al ni la salonon kondiĉe ke ni purigu ĝin.
+- *Given the cost, the plan is unlikely to be approved.* — Konsiderante la koston, la plano verŝajne ne estos aprobita.
+
+**Otherwise** kaj **or (else)** donas la sekvon de la *ne*-plenumita kondiĉo:
+
+- *Book early; otherwise, there won't be any seats.* — Rezervu frue; alie ne restos sidlokoj.
+- *Hurry up, or (else) we'll miss the ferry.* — Rapidu, alie ni maltrafos la pramon.
+
+***Imperative* + *and***, kun la senco *se ... tiam*:
+
+- *Ask her about the war, and she'll talk for hours.* — Se vi demandos ŝin pri la milito, ŝi parolos dum horoj.
+
+**Kondiĉo en substantiva frazparto**: *with*, *without*, *in case of*, *in the event
+of* (formala):
+
+- *Without your help, we would never have finished.* — Sen via helpo ni neniam estus finintaj.
+- *In the event of fire, use the stairs.* — Okaze de fajro uzu la ŝtuparon.
+
+Por la formalaj inversioj (*Had I known*, *Should you need*, *Were it not for*) vidu
+[Inversio](17-kondicionaloj.md#inversio).
+
+- ✗ *Supposing he will come, ...* → ✓ *Supposing he comes, ...* — Supoze ke li venos, ...
+
+Kiel post *if*, post *supposing*, *assuming* kaj *on condition that* venas la
+prezenco por la futuro, ne *will*.

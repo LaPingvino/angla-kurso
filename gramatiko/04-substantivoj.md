@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Substantivoj
 slug: substantivoj
-niveloj: A1-B2
+niveloj: A1-C1
 etikedoj: [Substantivoj]
 ---
 
@@ -372,3 +372,37 @@ por la Esperanta flanko, [Pronomoj](05-pronomoj.md#subjekto-objekto) por la nura
 Same la adjektivo ne akordiĝas:
 
 - ✗ *I saw olds friends.* → ✓ *I saw old friends.* — Mi vidis malnovajn amikojn.
+
+## Abstraktaj substantivoj kun *a*: *a good knowledge of*, *an understanding* {#abstraktaj-a nivelo=C1 kontrasto}
+
+Multaj abstraktaj substantivoj estas nekalkuleblaj (*knowledge*, *education*,
+*understanding*, *experience*), do ili ne havas multenombron. Sed kiam adjektivo aŭ
+subfrazo priskribas **specialan specon** de ĝi, la angla ofte metas *a/an*:
+
+- *Knowledge is power.* — Scio estas potenco.
+- *She has a good knowledge of Swahili.* — Ŝi bone scias la svahilan.
+- *Education is a right.* — Edukado estas rajto.
+- *He received an excellent education in Kampala.* — Li ricevis bonegan edukadon en Kampalo.
+- *We need a better understanding of the problem.* — Ni bezonas pli bonan komprenon de la problemo.
+
+Tiel funkcias ankaŭ *a deep respect for*, *a strong sense of*, *a love of*, *a
+fear of*, *a dislike of*, *a high level of*.
+
+Alia grupo havas du sencojn: nekalkulebla por la ĝenerala ideo, kalkulebla por unu
+okazo aŭ ero:
+
+| Nekalkulebla | Kalkulebla |
+|--------------|------------|
+| *experience* (sperto) | *an experience* (travivaĵo) |
+| *light* (lumo) | *a light* (lampo) |
+| *work* (laboro) | *a work* (verko) |
+| *research* (esplorado) | — (diru *a study*, *a piece of research*) |
+| *evidence* (pruvoj) | — (diru *a piece of evidence*) |
+
+- *I have no experience of teaching.* — Mi ne havas sperton pri instruado.
+- *Teaching in the camp was an experience I will never forget.* — Instrui en la tendaro estis travivaĵo, kiun mi neniam forgesos.
+- ✗ *She did a research on malaria.* → ✓ *She did some research on malaria.* — Ŝi esploris malarion.
+- ✗ *They found many evidences.* → ✓ *They found a lot of evidence.* — Ili trovis multajn pruvojn.
+
+Esperanto ne havas ĉi tiun dividon: *sciaro*, *pruvo*, *esploro* povas havi *-j*
+laŭvole. En la angla kontrolu en vortaro, ĉu la vorto estas [kalkulebla](04-substantivoj.md#kalkuleblaj).

@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Pasiva Voĉo
 slug: pasivo
-niveloj: A2-B2
+niveloj: A2-C1
 etikedoj: [Verboj]
 ---
 
@@ -268,3 +268,33 @@ bag stolen* (Oni ŝtelis ŝian sakon).
 
 Por *-igi* kun persono kiel objekto (*igi iun fari ion*), vidu *make*, *have*, *get*
 kaj *let* en [*Gerunds* kaj infinitivoj](19-infinitivo-kaj-gerundio.md).
+
+## La pasivo en akademia skribo {#akademia nivelo=C1 kontrasto}
+
+En sciencaj kaj akademiaj tekstoj la pasivo estas multe pli ofta ol en ĉiutaga
+lingvo. Ĝi metas la **agon kaj ĝian objekton** en la centron, kaj kaŝas la aganton,
+kiu ofte ne gravas (*the samples were analysed*: kiu analizis, ne gravas).
+
+Tipaj uzoj:
+
+- **Metodoj:** *Data were collected from 240 households.* — Datumoj estis kolektitaj el 240 domanaroj.
+- **Ĝeneralaj asertoj:** *It is widely accepted that early reading matters.* — Oni ĝenerale akceptas, ke frua legado gravas.
+- **Referencoj al la teksto:** *This point is discussed in Section 4.* — Ĉi tiu punkto estas diskutata en la 4-a sekcio.
+- **Raporti opiniojn sen nomi ilin:** *Mobile money has been described as a revolution.* — Oni priskribis la poŝtelefonan monon kiel revolucion.
+
+Esperanto ĉi tie preferas *oni* (*Oni kolektis datumojn...*), kio estas tute bona. Sed
+en la angla *one* ne taŭgas (✗ *One collected data*), kaj *we* aŭ *I* estas
+akceptataj en multaj fakoj, ne en ĉiuj.
+
+- ✗ *One collected the data in March.* → ✓ *The data were collected in March.* — Oni kolektis la datumojn en marto.
+
+**Kiam ne uzi la pasivon.** Moderna akademia stilo ne volas tekston plenan de pasivoj.
+Uzu la aktivon, kiam la aganto gravas aŭ kiam la frazo fariĝus konfuza:
+
+- ✗ *It was argued by Mutua (2018) that...* → ✓ *Mutua (2018) argued that...* — Mutua (2018) argumentis, ke...
+- *We interviewed the teachers ourselves.* — Ni mem intervjuis la instruistojn.
+
+Ankaŭ la strukturoj *it is said that* kaj *he is said to* (vidu
+[It is said that](16-pasivo.md#is-said)) estas ĉefe akademiaj kaj ĵurnalismaj:
+
+- *The method is thought to have been used first in Ethiopia.* — Oni pensas, ke la metodo estis uzita unue en Etiopio.

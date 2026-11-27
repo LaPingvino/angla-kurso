@@ -1,0 +1,18 @@
+title: Ekzercoj - Vortoj C1
+tags: Ekzercoj C1
+angla-temo: vortoj-c1
+caption: Vortoj C1
+angla-priskribo: Kolokacioj, falsaj amikoj kaj nuancoj de la nivelo C1. Vidu [[Vortoj C1]].
+
+<$ekzercaro reen="Vortoj C1">
+<$ekzerco id="vc-01" speco="elekto" demando="The report ___ serious concerns about the new dam." opcioj="raises|rises|lifts" gusta="0" traduko="La raporto vekas seriozajn zorgojn pri la nova digo." klarigo="Raise (transitiva) havas objekton; rise ne havas."/>
+<$ekzerco id="vc-02" speco="elekto" demando="The minister finally ___ responsibility for the delay." opcioj="took over|accepted|received" gusta="1" traduko="La ministro fine akceptis la respondecon pri la prokrasto." klarigo="Oni diras accept / take responsibility for."/>
+<$ekzerco id="vc-03" speco="elekto" demando="Which word means aktuala (de nun)?" opcioj="actual|current|eventual" gusta="1" traduko="current = aktuala, nuna; actual = vera, reala" klarigo="Actual estas falsa amiko: ĝi signifas vera, reala."/>
+<$ekzerco id="vc-04" speco="plenigi" demando="There is a growing ___ that the law must change. (konsento; noun from agree)" respondoj="consensus" traduko="Kreskas la konsento, ke la leĝo devas ŝanĝiĝi." klarigo="Consensus: ĝenerala konsento de multaj homoj."/>
+<$ekzerco id="vc-05" speco="elekto" demando="The two reports are ___ different: one says the opposite of the other." opcioj="slightly|fundamentally|barely" gusta="1" traduko="La du raportoj estas fundamente malsamaj." klarigo="Kontraŭaj tekstoj ne estas nur iom malsamaj."/>
+<$ekzerco id="vc-06" speco="elekto" demando="Which sentence is correct?" opcioj="The new road had a big influence on the prices.|The new road had a big impact to the prices.|The new road made a big effect on the prices." gusta="0" traduko="La nova vojo forte influis la prezojn." klarigo="influence on, impact on, have an effect on."/>
+<$ekzerco id="vc-07" speco="plenigi" demando="She was ___ disappointed when the scholarship went to someone else. (amare; adverb of bitter)" respondoj="bitterly" traduko="Ŝi estis amare seniluziigita, kiam la stipendio iris al alia homo." klarigo="Bitterly disappointed estas fiksa kolokacio."/>
+<$ekzerco id="vc-08" speco="elekto" demando="Let's not ___ the boat: the deal is almost signed." opcioj="shake|rock|turn" gusta="1" traduko="Ni ne ĝenu la aferon: la interkonsento estas preskaŭ subskribita." klarigo="Rock the boat = kaŭzi problemojn en trankvila situacio."/>
+<$ekzerco id="vc-09" speco="elekto" demando="The government plans to ___ the fuel subsidy over three years." opcioj="phase out|phase in|give in" gusta="0" traduko="La registaro planas iom post iom forigi la subvencion por brulaĵo dum tri jaroj." klarigo="Phase out = forigi paŝon post paŝo; phase in = enkonduki paŝon post paŝo."/>
+<$ekzerco id="vc-10" speco="ordigi" respondoj="The decision was met with widespread criticism." traduko="La decido renkontis vastan kritikon."/>
+</$ekzercaro>

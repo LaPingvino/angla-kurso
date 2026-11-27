@@ -239,6 +239,39 @@ en brita angla, *should*:
 Ĉi tie la angla estas pli proksima al la Esperanta u-modo (*ke li ripozu*) ol
 kutime.
 
+## Raporti fontojn: *Mutua argues*, *according to*, la elekto de la verbo {#fontoj nivelo=C1 kontrasto}
+
+En eseo kaj tezo vi konstante raportas, kion aliaj skribis. Por tio validas aliaj
+reguloj ol por la rakonta nerekta parolo (vidu [La tempa backshift](26-nerekta-parolo.md#retroiro)).
+
+**1. La tempo.** Pri libroj kaj artikoloj, kiuj ankoraŭ validas, oni kutime uzas la
+**prezencon**, eĉ se la teksto estas malnova; por unu konkreta esploro la
+**pasintecon**; por la stato de la esplorado la ***present perfect***:
+
+- *Nyerere argues that education must serve the village.* — Nyerere argumentas, ke la edukado servu la vilaĝon.
+- *Mutua (2018) interviewed forty nurses.* — Mutua (2018) intervjuis kvardek flegistinojn.
+- *Several studies have shown that early reading matters.* — Pluraj studoj montris, ke frua legado gravas.
+
+**2. La verbo montras vian sintenon.** Esperanto ofte diras simple *diras* aŭ
+*skribas*; la angla akademia stilo elektas la verbon laŭ tio, kion vi pensas pri la
+aserto:
+
+| Neŭtrala | La aŭtoro estas certa | Vi dubas | Vi konsentas |
+|----------|----------------------|----------|--------------|
+| *states*, *notes*, *describes*, *reports* | *argues*, *maintains*, *contends* | *claims*, *asserts* | *shows*, *demonstrates*, *points out* |
+
+- *Okafor claims that the market regulates itself.* — Okafor asertas, ke la merkato reguligas sin mem. (Vi ne nepre kredas.)
+- *Okafor shows that prices fell after the road opened.* — Okafor montras, ke la prezoj malaltiĝis post la malfermo de la vojo. (Vi akceptas.)
+
+**3. Aliaj formoj**: *According to X*, *In X's view*, *As X notes*, *X's study
+suggests*:
+
+- *According to the 2022 census, half the population is under twenty.* — Laŭ la censo de 2022, duono de la loĝantaro estas sub dudekjara.
+- ✗ *According to me, the policy failed.* → ✓ *In my view, the policy failed.* — Laŭ mi, la politiko malsukcesis.
+
+*According to* ne iras kun *me*, *I* aŭ *my opinion*: por via propra opinio diru *in my view*,
+*I would argue that*.
+
 ## Resumo: el Esperanto al la angla {#resumo nivelo=B1 kontrasto}
 
 Kiam vi tradukas nerektan parolon el Esperanto, demandu vin:

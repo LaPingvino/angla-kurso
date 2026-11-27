@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Adverboj
 slug: adverboj
-niveloj: A1-B2
+niveloj: A1-C1
 etikedoj: [Adjektivoj kaj Adverboj]
 ---
 
@@ -354,3 +354,32 @@ Esperanto *ankoraŭ* havas en la angla tri tradukojn:
 *Still* staras **antaŭ** nea helpverbo, se ĝi diras, ke la nea stato daŭras: *He still
 doesn't understand* (Li ankoraŭ ne komprenas). Pri *still* kaj *yet* kun la *perfect*
 vidu [*Perfect*](13-perfekto.md#adverboj).
+
+## Kolokacioj de gradaj adverboj: *highly unlikely*, *deeply concerned* {#gradaj-kolokacioj nivelo=C1}
+
+Je B1 vi lernis *very*, *quite*, *rather* (vidu [Grado](08-adverboj.md#grado)). Je C1
+la angla preferas pli precizajn adverbojn, kiuj iras kun certaj adjektivoj kaj
+participoj. Esperanto ĉi tie diras simple *tre*, *forte*, *profunde*; la angla
+elekto ofte estas fiksa:
+
+| Adverbo | Tipaj partneroj |
+|---------|-----------------|
+| *highly* | *likely*, *unlikely*, *effective*, *successful*, *qualified*, *recommended* |
+| *deeply* | *concerned*, *grateful*, *moved*, *divided*, *rooted* |
+| *bitterly* | *disappointed*, *cold*, *opposed* |
+| *fully* | *aware*, *understand*, *agree*, *booked* |
+| *widely* | *used*, *known*, *believed*, *accepted* |
+| *strongly* | *believe*, *recommend*, *oppose*, *agree* |
+| *utterly*, *completely* | *exhausted*, *impossible*, *different* (negradigeblaj adjektivoj) |
+
+- *It is highly unlikely that the bridge will open this year.* — Estas tre malprobable, ke la ponto malfermiĝos ĉi-jare.
+- *The community is deeply divided over the new mine.* — La komunumo estas profunde dividita pri la nova minejo.
+- *This method is widely used in East Africa.* — Ĉi tiu metodo estas vaste uzata en Orienta Afriko.
+- *I am fully aware of the risks.* — Mi plene konscias pri la riskoj.
+- ✗ *It is strongly unlikely.* → ✓ *It is highly unlikely.* — Estas tre malprobable.
+- ✗ *I am highly grateful.* → ✓ *I am deeply grateful.* — Mi estas profunde dankema.
+
+Kun negradigeblaj adjektivoj (*impossible*, *exhausted*) ne uzu *very*, sed
+*completely*, *utterly*, *absolutely* (vidu [Gradigeblaj kaj negradigeblaj
+adjektivoj](07-adjektivoj.md#grado)). Lernu la parojn kiel unu vorton: kolokacio estas
+afero de kutimo, ne de logiko.

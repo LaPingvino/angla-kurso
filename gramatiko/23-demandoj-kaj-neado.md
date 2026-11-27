@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Demandoj kaj Neado
 slug: demandoj-kaj-neado
-niveloj: A1-B2
+niveloj: A1-C1
 etikedoj: [Verboj, Frazoj]
 ---
 
@@ -400,3 +400,41 @@ demandon kun helpverbo (vidu [Mallongaj respondoj](#mallongaj-respondoj)):
 
 - *We're getting married. — You're getting married? That's wonderful!* — Ni geedziĝos. — Vi geedziĝos? Mirinde!
 - *I've been to Mongolia. — Have you? When?* — Mi estis en Mongolio. — Ĉu vere? Kiam?
+
+## Mildigita kaj emfaza neado: *not unlike*, *by no means*, *far from* {#mildigita nivelo=C1 kontrasto}
+
+Je A2 vi lernis, ke la angla ne havas duoblan neadon kun la senco de unu neado
+(vidu [Duobla neado](23-demandoj-kaj-neado.md#duobla)). En formala stilo tamen
+ekzistas **intenca** duobla neado, kiu **mildigas** la aserton (angle *litotes*):
+
+- *The result is not unlike what we expected.* — La rezulto estas iom simila al tio, kion ni atendis.
+- *Her proposal is not without merit.* — Ŝia propono havas ian valoron.
+- *It is not uncommon for students to work at night.* — Ne malofte studentoj laboras nokte.
+- *The task was not impossible.* — La tasko estis ja farebla, kvankam malfacila.
+
+*Not uncommon* estas pli singarda ol *common*: la verkanto ne volas troigi. Esperanto
+konas la saman: *ne malofte*, *ne sen valoro*.
+
+**Emfaza neado** per fiksaj esprimoj, en formala stilo:
+
+| Esprimo | Senco |
+|---------|-------|
+| *by no means*, *not by any means* | tute ne |
+| *far from* + adjektivo / *-ing* | tute ne, malproksime de |
+| *in no way* | neniel |
+| *not in the least* | tute ne |
+| *no longer* | ne plu |
+| *hardly any*, *scarcely any* | preskaŭ neniu |
+
+- *The problem is by no means solved.* — La problemo tute ne estas solvita.
+- *The report is far from complete.* — La raporto estas tute ne kompleta.
+- *This in no way changes our decision.* — Tio neniel ŝanĝas nian decidon.
+- *Hardly any of the students had a laptop.* — Preskaŭ neniu el la studentoj havis tekokomputilon.
+
+Komence de frazo kelkaj el ili kaŭzas inversion: *In no way does this change our
+decision* (vidu [Inversio](24-vortordo.md#inversio)).
+
+- ✗ *By all means the problem is solved.* → ✓ *By no means is the problem solved.* — La problemo tute ne estas solvita.
+
+*By all means* signifas *kompreneble*, *certe* (*By all means, come in!*): la malo de *by no
+means*.

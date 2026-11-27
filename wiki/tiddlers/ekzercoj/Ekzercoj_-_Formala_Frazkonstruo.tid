@@ -1,0 +1,18 @@
+title: Ekzercoj - Formala Frazkonstruo
+tags: Ekzercoj C1
+angla-temo: altnivela-stilo
+caption: Formala frazkonstruo
+angla-priskribo: Whereby, the former kaj the latter, the people involved, only to, hence, a knowledge of. Vidu [[Gramatiko - Altnivela Stilo]].
+
+<$ekzercaro reen="Gramatiko - Altnivela Stilo">
+<$ekzerco id="ff-01" speco="elekto" demando="They agreed on a system ___ each family pays according to its income." opcioj="whereby|whereas|wherever" gusta="0" traduko="Ili interkonsentis pri sistemo, laŭ kiu ĉiu familio pagas laŭ siaj enspezoj." klarigo="Whereby = per kiu, laŭ kiu."/>
+<$ekzerco id="ff-02" speco="elekto" demando="Kigali and Goma are both near the border; the former is in Rwanda, ___ in Congo." opcioj="the last|the latter|the later" gusta="1" traduko="Kigalo kaj Goma estas ambaŭ proksime de la limo; la unua estas en Ruando, la dua en Kongo." klarigo="The former = la unua el du; the latter = la dua el du."/>
+<$ekzerco id="ff-03" speco="elekto" demando="Which sentence means la koncernataj homoj?" opcioj="the involved people|the people involved|the involving people" gusta="1" traduko="la koncernataj homoj" klarigo="Kelkaj -ed-participoj staras post la substantivo: the people involved, the members present."/>
+<$ekzerco id="ff-04" speco="elekto" demando="She ran to the station, ___ that the train had already left." opcioj="only to find|so as to find|in order to find" gusta="0" traduko="Ŝi kuris al la stacio, nur por trovi, ke la trajno jam foriris." klarigo="Only to + verbo: neatendita, ofte seniluziiga rezulto."/>
+<$ekzerco id="ff-05" speco="plenigi" demando="Speak quietly so as ___ to wake the baby." respondoj="not" traduko="Parolu mallaŭte, por ne veki la bebon." klarigo="So as not to / in order not to: not venas antaŭ to."/>
+<$ekzerco id="ff-06" speco="elekto" demando="The bridge was closed for repairs, ___ the long queues in the city centre." opcioj="hence|therefore|thus that" gusta="0" traduko="La ponto estis fermita pro riparoj, de tie la longaj vicoj en la urbocentro." klarigo="Hence + substantivo, sen verbo. Therefore bezonas tutan frazon."/>
+<$ekzerco id="ff-07" speco="elekto" demando="The job requires ___ of French." opcioj="a good knowledge|good knowledges|a good knowing" gusta="0" traduko="La posteno postulas bonan scion de la franca." klarigo="Knowledge estas nekalkulebla, sed oni diras a good knowledge of."/>
+<$ekzerco id="ff-08" speco="elekto" demando="Forty students applied, ten ___ were accepted." opcioj="of which|of whom|of them" gusta="1" traduko="Kvardek studentoj kandidatiĝis, el kiuj dek estis akceptitaj." klarigo="Pri homoj: of whom. Of them bezonus and antaŭe."/>
+<$ekzerco id="ff-09" speco="elekto" demando="The new tax will reduce imports, ___ protecting local farmers." opcioj="thereby|whereby|hereby" gusta="0" traduko="La nova imposto malpliigos la importon, tiel protektante la lokajn kamparanojn." klarigo="Thereby + -ing = per tio, tiel."/>
+<$ekzerco id="ff-10" speco="ordigi" respondoj="Owing to the strike, all flights were cancelled." traduko="Pro la striko ĉiuj flugoj estis nuligitaj."/>
+</$ekzercaro>
