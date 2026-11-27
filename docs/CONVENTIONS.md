@@ -251,3 +251,38 @@ its place in the course. That is all a new set needs to count in the rating:
 
 Code: `takso.js` (arithmetic, tested by `tools/test-takso.mjs`),
 `takso-starto.js` (storage), `filtriloj.js` (`aktakso`, `aklaurtakso`).
+
+## Repetition (Ripetoj)
+
+Spaced repetition runs in the browser beside the rating, offline. A new page
+or set needs nothing to get cards:
+
+- **Cards.** Every `<$ekzerco>` item is a card (`e:<id>`). Every word of a
+  vocabulary list (a `- *English* — Esperanto` item that is not a sentence
+  ending in `. ? !` and not a ✗/✓ pair) gives two cards, English → Esperanto
+  and Esperanto → English, in every sub-point of a topic whose slug ends in
+  `vortoj` (`vortoj-b2`, `vortoj-c1`, `fako-akademiaj-vortoj`) and in every
+  sub-point `{#vortoj}` of a sector track. Card ids are page + word, so
+  inserting a word keeps everyone's progress. Notes in brackets on the
+  Esperanto side are hidden on the Esperanto → English prompt; a word with a
+  `<$prononcoj vorto="…">` anywhere shows that widget on the back.
+- **Scheduling** is FSRS-6, a port of py-fsrs 6.3.3 with its defaults
+  (retention 0.9, learning steps 1 and 10 min, relearning 10 min), tested
+  against py-fsrs's own expected values. Grades: Ankoraŭ ne / Malfacile /
+  Bone / Facile; an exercise answer, in its set or in a session, is Bone when
+  right and Ankoraŭ ne when wrong.
+- **New cards:** 10 a day (`$:/config/angla-kurso/ripetoj/novaj`; "+5 novaj"
+  at the end of a session). In each page or set a card opens once one of the
+  two before it has been seen; of the open cards the three nearest the
+  learner's rating form a window, one of which comes next. A word's other
+  direction waits for another day.
+- **Choices** of `elekto`/`auskulti` items are shown in a fixed shuffle per
+  item id, so authors need not vary the position of the answer.
+- **Storage:** localStorage `angla-kurso/ripetoj`; the counts in
+  `$:/temp/angla-kurso/ripetoj` (the header chip, the home page, Mia
+  progreso). "Forigi mian progreson" clears it; Mia progreso saves and restores
+  all progress (rating, repetition, exercises) as a JSON file.
+
+Code: `fsrs.js` (tested by `tools/test-fsrs.mjs`), `ripetoj.js` (cards and
+order, `tools/test-ripetoj.mjs`), `ripetoj-starto.js` (storage, the deck,
+backup), `ripetoj-vido.js` (`<$ripetoj>`, `<$sekurkopio>`).

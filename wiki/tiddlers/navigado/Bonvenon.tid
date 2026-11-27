@@ -16,6 +16,7 @@ ak-sen-kapo: jes
 </$list>
 <h2>Hodiaŭ</h2>
 <ul class="today">
+<$list filter="[[$:/temp/angla-kurso/ripetoj]get[nun]compare:number:gt[0]]" variable="nun"><li class="nun ak-ripetoj-vico"><$link to="Ripetoj"><span class="k"><<ak-ikono undo>></span><span class="t">Ripetoj<small><<nun>> por hodiaŭ</small></span><span class="s nun">Nun <<ak-ikono right>></span></$link></li></$list>
 <$list filter="[list[Ekzercoj]aknefinitaj[]aklaurtakso[]] :and[first[4]]" variable="aro" emptyMessage="""<li class="farita"><$link to="Ekzercoj"><span class="k"><<ak-ikono check>></span><span class="t">Ĉio farita<small>Vidu ĉiujn arojn</small></span><span class="s farita">Farita</span></$link></li>""">
 <$macrocall $name="ak-vico" aro=<<aro>>/>
 </$list>

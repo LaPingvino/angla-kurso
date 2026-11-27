@@ -11,7 +11,9 @@ that tiddler (Mia progreso → Forigi) forgets the rating.
 Exports for the widget and the filters:
   respondi(wiki, aro, id, ok, nivelo)  one answer to item `id` of set `aro`
   aroTakso(wiki, aro)                  the fixed difficulty of a set, or null
+  itemTakso(wiki, aro, id, nivelo)     the fixed difficulty of one item, or null
   stato(wiki)                          the current state {r, rd, vol, n, hist}
+  restarigi(wiki, s)                   take a state from a backup if it has more answers
 
 An item's level is its own nivelo="…" when given, else its set's level tag
 (A0 … C2); an item with neither does not count.
@@ -94,9 +96,20 @@ An item's level is its own nivelo="…" when given, else its set's level tag
     return s;
   }
 
+  // A rating from a backup (Mia progreso → Restarigi), kept when it has more answers.
+  function restarigi(wiki, s) {
+    var cur = stato(wiki), n = T.clean(s);
+    if (!s || n.n <= cur.n) return false;
+    store(n);
+    mirror(wiki, n);
+    return true;
+  }
+
   exports.respondi = respondi;
   exports.aroTakso = aroTakso;
+  exports.itemTakso = itemTakso;
   exports.stato = stato;
+  exports.restarigi = restarigi;
 
   exports.name = "angla-takso";
   exports.after = ["startup"];

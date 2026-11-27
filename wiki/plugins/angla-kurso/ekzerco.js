@@ -46,10 +46,11 @@ are ignored, and fill-in gaps may have alternatives (don't / do not).
   var ik = require("$:/plugins/angla-kurso/ekzercoj/ikonoj.js");
   var PREFIX = "$:/state/angla-kurso/progreso/";
   var takso = require("$:/plugins/angla-kurso/ekzercoj/takso-starto.js");
+  var ripetoj = require("$:/plugins/angla-kurso/ekzercoj/ripetoj-starto.js");
 
   var V = require("$:/plugins/angla-kurso/ekzercoj/vocoj.js");
   var R = require("$:/plugins/angla-kurso/ekzercoj/reguloj.js");
-  var splitList = R.splitList, parseAnswers = R.parseAnswers, matches = R.matches, seededShuffle = R.seededShuffle;
+  var splitList = R.splitList, parseAnswers = R.parseAnswers, matches = R.matches, seededShuffle = R.seededShuffle, fixedShuffle = R.fixedShuffle;
 
   var KINDS = {
     plenigi: { ico: "pen", word: "Plenigi", ask: "Skribu la mankantan parton" },
@@ -107,6 +108,7 @@ are ignored, and fill-in gaps may have alternatives (don't / do not).
       text: ""
     }, this.wiki.getModificationFields()));
     takso.respondi(this.wiki, this.getVariable("currentTiddler"), this.ekId, ok, this.nivelo);
+    ripetoj.ekzerco(this.wiki, this.ekId, ok);
   };
 
   EkzercoWidget.prototype.render = function (parent, nextSibling) {
@@ -224,9 +226,14 @@ are ignored, and fill-in gaps may have alternatives (don't / do not).
     var grid = this.el("div", "tiles", null, "en");
     this.tiles = [];
     this.picked = -1;
-    labels.forEach(function (label, i) {
+    // Authors tend to put the answer first: show the tiles in a fixed shuffle per item.
+    var order = labels.map(function (x, i) { return i; });
+    if (this.ekId) order = fixedShuffle(order, this.ekId);
+    order.forEach(function (i) {
+      var label = labels[i];
       var t = self.el("button", "tile", label);
       t.type = "button";
+      t.orig = i;
       if (ipas && ipas[i]) t.appendChild(self.el("small", null, "/" + ipas[i] + "/"));
       t.addEventListener("click", function () {
         if (self.answered) return;
@@ -349,7 +356,8 @@ are ignored, and fill-in gaps may have alternatives (don't / do not).
     var self = this;
     if (this.tiles && this.speco !== "ordigi") {
       var ok = this.picked === this.gusta;
-      this.tiles.forEach(function (t, i) {
+      this.tiles.forEach(function (t) {
+        var i = t.orig;
         t.disabled = true;
         if (i === self.picked) {
           t.setAttribute("data-s", ok ? "right" : "wrong");

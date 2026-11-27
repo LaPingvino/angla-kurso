@@ -4,7 +4,7 @@
   "description": "Angla kurso por esperantistoj: TiddlyWiki-eldono",
   "scripts": {
     "konverti": "node tools/md2tid.mjs",
-    "kontroli": "node tools/kontroli.mjs && node tools/test-ekzerco.mjs && node tools/test-takso.mjs && node tools/kontrasto.mjs",
+    "kontroli": "node tools/kontroli.mjs && node tools/test-ekzerco.mjs && node tools/test-takso.mjs && node tools/test-fsrs.mjs && node tools/test-ripetoj.mjs && node tools/kontrasto.mjs",
     "build": "node tools/md2tid.mjs && tiddlywiki wiki --build index && node -e \"require('fs').copyFileSync('wiki/files/_redirects','wiki/output/_redirects')\" && node tools/pwa.mjs && node tools/permalinkoj.mjs",
     "ekrankopioj": "node tools/ekrankopioj.mjs",
     "servi": "tiddlywiki wiki --listen port=8080",

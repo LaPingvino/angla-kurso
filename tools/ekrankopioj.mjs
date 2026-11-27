@@ -2,7 +2,8 @@
 // protocol. It answers activities of each kind on the stage, checks progress
 // survives a reload, reader mode for visitors and ?redakti for Joop, an old
 // permalink and the arrival from esperanto-kurso.net, the learner's rating
-// (stored, kept over a reload, shown in the header, steering the map), and saves screenshots on
+// (stored, kept over a reload, shown in the header, steering the map), a repetition
+// session (words and exercises, kept over a reload, a backup back after Forigi), and saves screenshots on
 // a phone and a desktop, in light and dark. Visitors leave a clean wiki (no
 // unsaved-changes prompt); a real edit under ?redakti still warns.
 //
@@ -126,7 +127,7 @@ try {
   // Reader mode: no editing tools for visitors.
   const hidden = await evaluate(`getComputedStyle(document.querySelector('.tc-tiddler-controls') || document.body).display === 'none' || !document.querySelector('.tc-tiddler-controls')`);
   check("legantoj ne vidas la redaktilojn", hidden);
-  const takso = `(() => { let s = null; try { s = JSON.parse(localStorage.getItem('angla-kurso/takso')); } catch (e) {} const t = $tw.wiki.getTiddler('$:/temp/angla-kurso/takso'); const c = document.querySelector('.sh .who .chip'); return { n: s ? s.n : 0, r: s ? Math.round(s.r) : 0, mirror: t ? t.fields.respondoj : '', chip: c ? c.textContent : '' }; })()`;
+  const takso = `(() => { let s = null; try { s = JSON.parse(localStorage.getItem('angla-kurso/takso')); } catch (e) {} const t = $tw.wiki.getTiddler('$:/temp/angla-kurso/takso'); const c = document.querySelector('.sh .who .chip.lvl'); return { n: s ? s.n : 0, r: s ? Math.round(s.r) : 0, mirror: t ? t.fields.respondoj : '', chip: c ? c.textContent : '' }; })()`;
   const tk0 = await evaluate(takso);
   if (!tk0.n) check(`sen respondoj la kapo montras A0 (${tk0.chip})`, tk0.chip === "A0");
 
@@ -208,6 +209,64 @@ try {
   const lv = await evaluate(`({ next: !!document.querySelector('.ak-por-vi'), sets: [...document.querySelectorAll('.tc-story-river a')].filter(a => decodeURIComponent(a.getAttribute('href') || '').includes('Ekzercoj - ')).length })`);
   check(`nivelpaĝo ${here}: sekva aro kaj ekzercoj`, lv.next && lv.sets > 0);
   await shot("12-nivelo");
+
+  // Repetition: the count in the header, a session of words and exercises,
+  // kept over a reload, and a backup that brings everything back after Forigi.
+  const srs = `$tw.modules.execute('$:/plugins/angla-kurso/ekzercoj/ripetoj-starto.js')`;
+  const rp = `(() => { let s = null; try { s = JSON.parse(localStorage.getItem('angla-kurso/ripetoj')); } catch (e) {} const t = $tw.wiki.getTiddler('$:/temp/angla-kurso/ripetoj'); const c = document.querySelector('.sh .ak-ripetoj-chip'); return { known: s ? Object.keys(s.c).length : 0, nun: t ? +t.fields.nun : -1, konataj: t ? +t.fields.konataj : -1, chip: c ? c.textContent : '', ex: $tw.wiki.filterTiddlers('[prefix[$:/state/angla-kurso/progreso/]]').length }; })()`;
+  await open("Bonvenon");
+  await sleep(300);
+  const rp0 = await evaluate(rp);
+  check(`ripetoj: la kapo montras ${rp0.chip}; ${rp0.known} kartoj el la ekzercoj`, rp0.nun > 0 && rp0.chip === String(rp0.nun) && rp0.known >= 5 && rp0.known === rp0.konataj);
+  // An advanced learner, so that the window brings C1 words as well as exercises.
+  await evaluate(`$tw.wiki.addTiddler({ title: '$:/temp/angla-kurso/takso', type: 'application/json', text: JSON.stringify({ r: 1900, rd: 60, vol: 0.06, n: 99, hist: [] }), takso: '1900', devio: '60', nivelo: 'C1', lokita: 'jes', respondoj: '99' }); true`);
+  await open("Ripetoj");
+  const card = () => evaluate(`(() => { const s = document.querySelector('.ak-ripetoj'); if (!s) return { none: true }; if (s.querySelector('.ak-fino')) return { end: true }; return { vorto: !!s.querySelector('.ak-vorto'), front: (s.querySelector('.ak-karto') || {}).textContent || '' }; })()`);
+  let words = 0, exercises = 0, shotWord = false;
+  for (let i = 0; i < 14; i++) {
+    const c = await card();
+    if (c.none || c.end) break;
+    if (c.vorto) {
+      if (!shotWord) await shot("13-ripeto-vorto", false);
+      await evaluate(`document.querySelector('.ak-ripetoj .ak-vorto .dock .btn.big').click(); true`);
+      await sleep(250);
+      const grades = await evaluate(`[...document.querySelectorAll('.ak-ripetoj .ak-notoj button')].map(b => b.textContent)`);
+      if (!shotWord) {
+        check(`ripeto de vorto: "${c.front}", kvar notoj (${grades.join(" · ")})`, grades.length === 4 && grades[0].startsWith("Ankoraŭ ne") && grades[3].startsWith("Facile"));
+        await shot("14-ripeto-notoj", false);
+        shotWord = true;
+      }
+      await evaluate(`document.querySelector('.ak-ripetoj .ak-n3').click(); true`);
+      words++;
+    } else {
+      await evaluate(`(() => { const cur = document.querySelector('.ak-ripetoj .ak-ero'); const inp = cur.querySelector('input'); if (inp) { inp.value = 'x'; inp.dispatchEvent(new Event('input', { bubbles: true })); } else { const t = cur.querySelector('.tiles .tile, .bank .tile'); if (t) t.click(); } cur.querySelector('.dock .btn.big').click(); return true; })()`);
+      await sleep(250);
+      await evaluate(`document.querySelector('.ak-ripetoj .ak-ero .dock .btn.big').click(); true`);
+      exercises++;
+    }
+    await sleep(250);
+  }
+  const rp1 = await evaluate(rp);
+  check(`ripetoj: ${words} vortoj kaj ${exercises} ekzercoj, ${rp1.known} kartoj konataj`, words >= 1 && exercises >= 1 && rp1.known > rp0.known && rp1.known === rp1.konataj);
+  await load(page);
+  const rp2 = await evaluate(rp);
+  check(`ripetoj post reŝargo: ${rp2.known} kartoj, ${rp2.nun} por hodiaŭ`, rp2.known === rp1.known && rp2.konataj === rp1.known && rp2.nun >= 0);
+  await open("Ripetoj");
+  const again = await card();
+  check("ripetoj post reŝargo: la sesio daŭras", !again.none);
+  await shot("15-ripetoj", false);
+  // Backup round trip: save, forget everything, take it back.
+  const backup = await evaluate(`${srs}.eksporti($tw.wiki)`);
+  await open("Mia progreso");
+  const sk = await evaluate(`document.querySelectorAll('.ak-sekurkopio button').length`);
+  await evaluate(`[...document.querySelectorAll('.tc-story-river button')].find(b => b.textContent.includes('Forigi mian progreson')).click(); true`);
+  await sleep(400);
+  const rp3 = await evaluate(rp);
+  check(`Forigi: ripetoj kaj ekzercoj forgesitaj (${rp3.known}, ${rp3.konataj}, ${rp3.ex})`, rp3.known === 0 && rp3.konataj === 0 && rp3.ex === 0);
+  const imp = await evaluate(`${srs}.importi($tw.wiki, ${JSON.stringify(backup)})`);
+  await sleep(300);
+  const rp4 = await evaluate(rp);
+  check(`kopio: ${sk} butonoj; restarigitaj ${imp.kartoj} kartoj kaj ${imp.ekzercoj} ekzercoj`, sk === 2 && rp4.known === rp2.known && rp4.ex === rp2.ex && imp.ekzercoj === rp2.ex);
 
   // An old permalink of a dropped page shows its replacement.
   await load(page + "#Lerni%20la%20alfabeton%20-%20A");

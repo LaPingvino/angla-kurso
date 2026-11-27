@@ -16,7 +16,18 @@ Via progreso restas en ĉi tiu retumilo (ne en servilo). Solvitaj ekzercoj: <$co
 Via takso: <$text text={{{ [ak.nivelo[]] }}}/> (<$text text={{{ [aktakso[]] }}}/> ± <$text text={{{ [aktakso[devio]] }}}/>, post <$text text={{$:/temp/angla-kurso/takso!!respondoj}}/> respondoj).
 </$list>
 
+<$list filter="[[$:/temp/angla-kurso/ripetoj]is[tiddler]]" variable="ignore">
+
+Ripetoj: <$text text={{$:/temp/angla-kurso/ripetoj!!konataj}}/> konataj kartoj; hodiaŭ <$text text={{$:/temp/angla-kurso/ripetoj!!ripetoj}}/> ripetoj kaj <$text text={{$:/temp/angla-kurso/ripetoj!!novaj}}/> novaj. <$link to="Ripetoj" class="btn">Ripeti <<ak-ikono right>></$link>
+</$list>
+
+!! Kopio
+
+La retumilo povas perdi sian memoron. Elŝutu kopion de via progreso (takso, ripetoj kaj ekzercoj) de tempo al tempo.
+
+<$sekurkopio/>
+
 <$button>
-<$action-deletetiddler $filter="[prefix[$:/state/angla-kurso/progreso/]] [[$:/temp/angla-kurso/takso]]"/>
+<$action-deletetiddler $filter="[prefix[$:/state/angla-kurso/progreso/]] [[$:/temp/angla-kurso/takso]] [[$:/temp/angla-kurso/ripetoj]]"/>
 Forigi mian progreson
 </$button>

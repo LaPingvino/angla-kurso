@@ -13,6 +13,7 @@ const plain = (f) => (...a) => JSON.parse(JSON.stringify(f(...a)));
 const { normalize, matches } = exports;
 const parseAnswers = plain(exports.parseAnswers);
 const seededShuffle = plain(exports.seededShuffle);
+const fixedShuffle = plain(exports.fixedShuffle);
 
 let n = 0;
 const t = (name, fn) => {
@@ -45,6 +46,33 @@ t("seededShuffle is stable and never returns the answer order", () => {
   assert.deepEqual(a, seededShuffle(w, "prez-05"));
   assert.notDeepEqual(a, w);
   assert.deepEqual([...a].sort(), [...w].sort());
+});
+
+t("fixedShuffle: stable, fair over many seeds", () => {
+  assert.deepEqual(fixedShuffle([0, 1, 2], "fh-03"), fixedShuffle([0, 1, 2], "fh-03"));
+  for (const k of [2, 3, 4]) {
+    const pos = Array(k).fill(0);
+    const N = 6000;
+    for (let i = 0; i < N; i++) pos[fixedShuffle([...Array(k).keys()], "x-" + i).indexOf(0)]++;
+    for (const c of pos) assert.ok(Math.abs(c - N / k) < N / k * 0.1, `${k} kaheloj: ${pos}`);
+  }
+});
+t("the choice tiles of the real sets: the answer is not stuck in one place", () => {
+  const dir = path.join(ROOT, "wiki", "tiddlers", "ekzercoj");
+  const by = {};
+  for (const f of fs.readdirSync(dir)) {
+    for (const m of fs.readFileSync(path.join(dir, f), "utf8").matchAll(/<\$ekzerco\b([^>]*?)\/>/g)) {
+      const id = m[1].match(/\bid="([^"]+)"/)?.[1], op = m[1].match(/\bopcioj="([^"]*)"/);
+      if (!id || !op) continue;
+      const k = op[1].split("|").filter((x) => x.trim()).length;
+      const g = +(m[1].match(/\bgusta="(\d+)"/)?.[1] || 0);
+      (by[k] ??= Array(k).fill(0))[fixedShuffle([...Array(k).keys()], id).indexOf(g)]++;
+    }
+  }
+  for (const [k, pos] of Object.entries(by)) {
+    const n = pos.reduce((a, b) => a + b, 0);
+    if (n >= 20) for (const c of pos) assert.ok(c / n < 1.6 / k, `${k} kaheloj: ${pos}`);
+  }
 });
 
 console.log(`test-ekzerco: ${n} testoj bone`);

@@ -155,6 +155,20 @@ body:has(.ak-stage) .tc-tiddler-body { max-width: none; }
 .dock .hint { font-size: var(--text-sm); color: var(--ink-muted); margin: 0 auto var(--space-3); display: flex; align-items: center; gap: var(--space-2); }
 .ak-fino { align-items: center; text-align: center; justify-content: center; }
 
+/* ── Repetition (<$ripetoj>) and the backup buttons ──────────────── */
+.ak-flanko { display: flex; flex-direction: column; align-items: center; gap: var(--space-3); padding: var(--space-4) 0; }
+.ak-dorso { border-block-start: var(--border) solid var(--line); }
+.ak-karto { font-size: var(--text-2xl); text-align: center; margin: 0; }
+.ak-notoj { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-2); }
+.ak-notoj .btn { flex-direction: column; gap: 2px; min-height: var(--tile-min); padding: 0 var(--space-1); font-size: var(--text-sm); line-height: 1.1; text-align: center; }
+.ak-notoj .btn small { font-weight: 400; font-size: var(--text-xs); }
+.ak-notoj .ak-n1 { background: var(--wrong-tint); border-color: var(--wrong-edge); color: var(--wrong-text) !important; }
+.ak-notoj .ak-n2 { background: var(--surface); border-color: var(--edge); color: var(--ink) !important; }
+.ak-notoj .ak-n4 { background: var(--right-tint); border-color: var(--right-edge); color: var(--right-text) !important; }
+.kind .ak-nova { margin-inline-start: var(--space-2); text-transform: none; letter-spacing: 0; }
+.ak-ripetoj-chip .ico { width: 1em; height: 1em; }
+.ak-sk-butonoj { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-block: var(--space-3); }
+
 /* ── Pages: home, map, arrival ────────────────────────────────────── */
 .ak-wrap { max-width: calc(var(--stage-max) + 2 * var(--space-5)); margin-inline: auto; }
 .ak-wrap h2 { font-size: var(--text-xl); margin: 0 0 var(--space-3); }
