@@ -1,0 +1,18 @@
+title: Ekzercoj - Fako Turismo
+tags: Ekzercoj B2
+angla-temo: fako-turismo
+caption: Fako: turismo
+angla-priskribo: Vortoj kaj frazoj el [[Fako - Turismo]]: rezervoj, ekskursoj, ĝentilaj respondoj al problemoj.
+
+<$ekzercaro reen="Fako - Turismo">
+<$ekzerco id="ft-01" speco="plenigi" demando="I'm afraid we're fully ___ on those dates." respondoj="booked" traduko="Bedaŭrinde ni ne havas liberajn lokojn en tiuj tagoj."/>
+<$ekzerco id="ft-02" speco="plenigi" demando="We require a ___ to confirm the booking." respondoj="deposit" traduko="Ni petas antaŭpagon por konfirmi la rezervon."/>
+<$ekzerco id="ft-03" speco="plenigi" demando="Breakfast is ___ from half past six." respondoj="served" traduko="La matenmanĝo estas servata ekde la sesa kaj duono."/>
+<$ekzerco id="ft-04" speco="elekto" demando="The ___ from Musanze to Kigali takes about two hours." opcioj="voyage|drive" gusta="1" traduko="La vojaĝo de Musanze al Kigalo daŭras ĉirkaŭ du horojn." klarigo="Voyage estas longa vojaĝo, ofte per ŝipo. Per aŭto: drive, journey aŭ trip."/>
+<$ekzerco id="ft-05" speco="elekto" demando="We stayed in a small ___ near the lake." opcioj="pension|guesthouse" gusta="1" traduko="Ni loĝis en malgranda pensiono apud la lago." klarigo="Pension estas la mono, kiun maljunuloj ricevas."/>
+<$ekzerco id="ft-06" speco="elekto" demando="Could we have the ___, please? (in a British restaurant)" opcioj="bill|invoice|count" gusta="0" traduko="Ĉu ni povus ricevi la kalkulon, mi petas?" klarigo="En restoracio BA diras the bill, UA the check. Invoice estas fakturo por firmao."/>
+<$ekzerco id="ft-07" speco="ordigi" respondoj="Is there anything else I can help you with?" traduko="Ĉu mi povas helpi vin pri io alia?"/>
+<$ekzerco id="ft-08" speco="ordigi" respondoj="I'm sorry for the inconvenience." traduko="Pardonu la ĝenon."/>
+<$ekzerco id="ft-09" speco="auskulti" opcioj="trail|trial" ipa="treɪl|ˈtraɪəl" gusta="0" traduko="trail = pado; trial = provo, juĝa proceso" klarigo="Trail havas unu silabon kun /eɪ/; trial havas du silabojn kun /aɪ/."/>
+<$ekzerco id="ft-10" speco="auskulti" opcioj="fill|feel" ipa="fɪl|fiːl" gusta="0" traduko="fill = plenigi; feel = senti" klarigo="/ɪ/ estas mallonga kaj malstreĉa; /iː/ estas longa. Please fill in the form = bonvolu plenigi la formularon."/>
+</$ekzercaro>

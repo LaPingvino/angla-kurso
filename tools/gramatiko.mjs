@@ -5,13 +5,20 @@ import { fileURLToPath } from "node:url";
 
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 export const GRAMATIKO = path.join(ROOT, "gramatiko");
+// kurso/: the rest of the course in the same format (vocabulary, readings,
+// sector tracks). Its topics carry "sekcio" (the hub tiddler they are tagged
+// with) instead of being grammar. File names are unique across both folders,
+// so a link like (13-perfekto.md#x) works from either.
+export const KURSO = path.join(ROOT, "kurso");
+export const DIRS = [GRAMATIKO, KURSO];
 export const LEVELS = ["A0", "A1", "A2", "B1", "B2", "C1", "C2"];
 export const CONTRAST_TAG = "Kontrasto kun Esperanto";
 
 // topicFiles lists gramatiko/NN-slug.md in reading order.
-export function topicFiles() {
+export function topicFiles(dir = GRAMATIKO) {
+  if (!fs.existsSync(dir)) return [];
   return fs
-    .readdirSync(GRAMATIKO)
+    .readdirSync(dir)
     .filter((f) => /^\d\d-[a-z0-9-]+\.md$/.test(f))
     .sort();
 }
@@ -52,8 +59,8 @@ function parseHeading(line, file) {
 }
 
 // parseTopic splits one file into the topic and its sub-points.
-export function parseTopic(file) {
-  const src = fs.readFileSync(path.join(GRAMATIKO, file), "utf8");
+export function parseTopic(file, dir = GRAMATIKO) {
+  const src = fs.readFileSync(path.join(dir, file), "utf8");
   const { fm, body } = parseFrontMatter(src, file);
   const lines = body.split("\n");
   let caption = "";
@@ -78,6 +85,9 @@ export function parseTopic(file) {
   const trim = (ls) => ls.join("\n").replace(/^\n+|\n+$/g, "");
   return {
     file,
+    dir,
+    source: `${path.basename(dir)}/${file}`,
+    section: fm.sekcio || "Gramatiko",
     slug: fm.slug,
     title: fm.titolo,
     caption,
@@ -97,8 +107,13 @@ export function parseTopic(file) {
   };
 }
 
-export function allTopics() {
-  return topicFiles().map(parseTopic);
+export function allTopics(dir = GRAMATIKO) {
+  return topicFiles(dir).map((f) => parseTopic(f, dir));
+}
+
+// courseTopics: the grammar, then kurso/.
+export function courseTopics() {
+  return DIRS.flatMap((d) => allTopics(d));
 }
 
 // summary returns the first sentence of a text, without Markdown markup.

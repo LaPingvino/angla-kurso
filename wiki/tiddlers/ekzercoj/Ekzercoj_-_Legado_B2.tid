@@ -1,0 +1,28 @@
+title: Ekzercoj - Legado B2
+tags: Ekzercoj B2
+angla-temo: legado-b2
+caption: Legado B2
+angla-priskribo: Ĉu vi komprenis la dek legaĵojn? Vidu [[Legado B2]].
+
+<$ekzercaro reen="Legado B2">
+<$ekzerco id="lb-01" speco="elekto" demando="Nairobi: Grace says a real company will never ask for your ___." opcioj="name|phone number|PIN" gusta="2" traduko="Grace diras, ke vera firmao neniam petos vian PIN-kodon."/>
+<$ekzerco id="lb-02" speco="elekto" demando="Nairobi: What do some economists say about the fees?" opcioj="They should be lower for the poorest users|They should be paid in cash|They should be higher in the villages" gusta="0" traduko="Ili devus esti pli malaltaj por la plej malriĉaj uzantoj."/>
+<$ekzerco id="lb-03" speco="elekto" demando="Bujumbura: Why did the four friends start the cooperative?" opcioj="They wanted to move to Kigali|Working alone, they paid more for cloth and had no help|A shop in Belgium asked them to" gusta="1" traduko="Laborante sole, ili pagis pli por ŝtofo kaj havis neniun helpon."/>
+<$ekzerco id="lb-04" speco="plenigi" demando="Bujumbura: Since then, the cooperative ___ (grow) slowly." respondoj="has grown / has been growing" traduko="Ekde tiam la kooperativo malrapide kreskas." klarigo="since + present perfect."/>
+<$ekzerco id="lb-05" speco="elekto" demando="Sahel: Why did the village train four young people?" opcioj="To repair the system themselves|To sell panels in the capital|To teach at the school" gusta="0" traduko="Por ke ili mem riparu la sistemon."/>
+<$ekzerco id="lb-06" speco="elekto" demando="Sahel: If we had not trained our own technicians, we ___ be waiting for someone from the capital." opcioj="will|had|would" gusta="2" traduko="Se ni ne estus trejnintaj niajn proprajn teknikistojn, ni nun atendus iun el la ĉefurbo." klarigo="Miksita kondiĉa frazo: had + participo, poste would + verbo."/>
+<$ekzerco id="lb-07" speco="elekto" demando="Kampala to Kigali: What did the officer take from the old man?" opcioj="his plastic bag|his hat|his passion fruit" gusta="0" traduko="La oficisto prenis lian plastan sakon."/>
+<$ekzerco id="lb-08" speco="elekto" demando="Kampala to Kigali: Esther had a good seat because she ___ her ticket two days earlier." opcioj="has bought|buys|had bought" gusta="2" traduko="Esther havis bonan sidlokon, ĉar ŝi aĉetis sian bileton du tagojn pli frue." klarigo="past perfect: io pli frua ol la rakonto."/>
+<$ekzerco id="lb-09" speco="elekto" demando="El Alto: Who keeps the accounts on a laptop?" opcioj="Doña Rosa|Rosa's mother|Rosa's daughter" gusta="2" traduko="La filino de Rosa tenas la kontojn per tekokomputilo."/>
+<$ekzerco id="lb-10" speco="elekto" demando="El Alto: Which sentence is correct?" opcioj="Doña Rosa, that sells vegetables, is busy today.|Doña Rosa, who sells vegetables, is busy today." gusta="1" traduko="Doña Rosa, kiu vendas legomojn, estas okupata hodiaŭ." klarigo="Inter komoj oni ne uzas that."/>
+<$ekzerco id="lb-11" speco="elekto" demando="Isfahan: What was the grandfather's job?" opcioj="teacher|poet|watch repairer" gusta="2" traduko="Li riparis horloĝojn."/>
+<$ekzerco id="lb-12" speco="plenigi" demando="Isfahan: My grandfather ___ to hold a poetry evening every month." respondoj="used" traduko="Mia avo kutimis okazigi vesperon de poezio ĉiumonate."/>
+<$ekzerco id="lb-13" speco="elekto" demando="Manila: How long will the schools stay closed?" opcioj="today and tomorrow|only this morning|several weeks" gusta="0" traduko="Hodiaŭ kaj morgaŭ."/>
+<$ekzerco id="lb-14" speco="elekto" demando="Manila: She said that the water ___ her house just after midnight." opcioj="had entered|has entered|enters" gusta="0" traduko="Ŝi diris, ke la akvo eniris ŝian domon tuj post noktomezo." klarigo="Post said la pasinteco iras al had + participo."/>
+<$ekzerco id="lb-15" speco="elekto" demando="Congo river: Why did Jean-Pierre choose a place on the roof?" opcioj="It was cheaper|It was closer to the engine|It was cooler" gusta="2" traduko="Ĉar tie estis pli malvarme."/>
+<$ekzerco id="lb-16" speco="plenigi" demando="Congo river: ___ (wake) by the sudden silence, the passengers sat up." respondoj="Woken" traduko="Vekite de la subita silento, la pasaĝeroj eksidis." klarigo="Participa frazo kun -ed-participo (ĉi tie neregula: woken)."/>
+<$ekzerco id="lb-17" speco="elekto" demando="Lake Kivu coffee: What does the writer want?" opcioj="To sell only raw cherries|To roast more coffee at home and sell it to neighbours|To move to another continent" gusta="1" traduko="Rosti pli da kafo hejme kaj vendi ĝin al la najbaroj."/>
+<$ekzerco id="lb-18" speco="elekto" demando="Lake Kivu coffee: Some of this is true. ___, there is a growing market in our own cities." opcioj="Therefore|However|Moreover" gusta="1" traduko="Parto de tio estas vera. Tamen estas kreskanta merkato en niaj propraj urboj."/>
+<$ekzerco id="lb-19" speco="elekto" demando="Radio in the camp: Which programme is the most popular?" opcioj="greetings to relatives|the news|music from abroad" gusta="0" traduko="Salutoj al parencoj."/>
+<$ekzerco id="lb-20" speco="plenigi" demando="Radio in the camp: At first I kept ___ (forget) to switch on the microphone." respondoj="forgetting" traduko="Komence mi ofte forgesis ŝalti la mikrofonon." klarigo="keep + -ing."/>
+</$ekzercaro>

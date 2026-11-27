@@ -1,0 +1,16 @@
+title: Ekzercoj - Probableco kaj Atendoj
+tags: Ekzercoj B2
+angla-temo: modalaj-verboj
+caption: Probableco kaj atendoj
+angla-priskribo: Be likely to, be bound to, be sure to, be supposed to, be expected to. Vidu [[Gramatiko - Verboj - Modalaj Verboj]].
+
+<$ekzercaro reen="Gramatiko - Verboj - Modalaj Verboj">
+<$ekzerco id="mv-01" speco="elekto" demando="He ___ to come; he never misses a meeting." opcioj="is probable|is likely|likes" gusta="1" traduko="Li verŝajne venos; li neniam maltrafas kunvenon." klarigo="Probable ne havas la konstruon kun to; diru is likely to aŭ will probably."/>
+<$ekzerco id="mv-02" speco="plenigi" demando="The bus ___ leave at six, but it is late again. (suppose)" respondoj="is supposed to / 's supposed to" traduko="La buso devus ekveturi je la sesa, sed ĝi denove malfruas." klarigo="Be supposed to: kio devus okazi laŭ la plano."/>
+<$ekzerco id="mv-03" speco="plenigi" demando="I ___ call him yesterday, but I forgot. (suppose)" respondoj="was supposed to" traduko="Mi devis telefoni al li hieraŭ, sed mi forgesis." klarigo="Was supposed to: planita, sed ne okazinta. Ne forgesu la -d."/>
+<$ekzerco id="mv-04" speco="elekto" demando="There ___ be a long wait at the border." opcioj="is bound to|is bound|bounds to" gusta="0" traduko="Certe ni longe atendos ĉe la limo."/>
+<$ekzerco id="mv-05" speco="elekto" demando="She ___ win; she has trained for months. (mi certas)" opcioj="is sure to|is sure that|sures to" gusta="0" traduko="Ŝi certe venkos; ŝi trejnis dum monatoj." klarigo="Sure to: la parolanto certas. Sure that: la subjekto mem certas."/>
+<$ekzerco id="mv-06" speco="plenigi" demando="All visitors ___ (expect) to sign the book." respondoj="are expected" traduko="Oni atendas, ke ĉiuj vizitantoj subskribu la libron."/>
+<$ekzerco id="mv-07" speco="ordigi" respondoj="You are not supposed to park here." traduko="Vi ne rajtas parki ĉi tie (laŭ la regulo)."/>
+<$ekzerco id="mv-08" speco="ordigi" respondoj="The new road is unlikely to be ready before June." traduko="La nova vojo verŝajne ne estos preta antaŭ junio." klarigo="Be unlikely to: verŝajne ne. La subjekto estas la afero mem, ne it."/>
+</$ekzercaro>

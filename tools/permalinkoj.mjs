@@ -3,7 +3,7 @@
 // tiddlers may share a file name.
 import fs from "node:fs";
 import path from "node:path";
-import { ROOT, allTopics } from "./gramatiko.mjs";
+import { ROOT, courseTopics } from "./gramatiko.mjs";
 
 const store = (file) => {
   const html = fs.readFileSync(file, "utf8");
@@ -18,7 +18,7 @@ const built = new Set(store(path.join(ROOT, "wiki", "output", "index.html")).map
 const skip = new Set(["tiddlers.zip", "Export tiddlers as Zip file"]);
 const missing = old.map((t) => t.title).filter((t) => !t.startsWith("$:/") && !skip.has(t) && !built.has(t));
 
-const topics = allTopics();
+const topics = courseTopics();
 const aliases = JSON.parse(fs.readFileSync(path.join(ROOT, "wiki", "aliasoj.json"), "utf8"));
 const expected = topics.reduce((n, t) => n + 1 + t.points.length + t.aliases.length, 1) + Object.keys(aliases).length;
 const badTargets = Object.entries(aliases).filter(([, to]) => !built.has(to));

@@ -1,0 +1,18 @@
+title: Ekzercoj - Fako Sano
+tags: Ekzercoj B2
+angla-temo: fako-sano
+caption: Fako: sano
+angla-priskribo: La vortoj kaj frazoj de kliniko: simptomoj, testoj kaj kuracado. Vidu [[Fako - Sano]].
+
+<$ekzercaro reen="Fako - Sano">
+<$ekzerco id="fh-01" speco="plenigi" demando="I have ___ a fever since Tuesday. (havi)" respondoj="had" traduko="Mi havas febron ekde mardo." klarigo="Post since: la present perfect (have had)."/>
+<$ekzerco id="fh-02" speco="plenigi" demando="The doctor gave me a ___ for the tablets. (recepto)" respondoj="prescription" traduko="La kuracisto donis al mi recepton por la tablojdoj." klarigo="Recipe = kuirrecepto; receipt = kvitanco."/>
+<$ekzerco id="fh-03" speco="elekto" demando="My stomach ___. (doloras)" opcioj="makes pain|hurts|does pain" gusta="1" traduko="Mia stomako doloras."/>
+<$ekzerco id="fh-04" speco="elekto" demando="Take two tablets twice a day, ___ food. (post)" opcioj="after|behind|past" gusta="0" traduko="Prenu du tablojdojn dufoje tage, post manĝo."/>
+<$ekzerco id="fh-05" speco="elekto" demando="The malaria test is positive. Kion tio signifas?" opcioj="La paciento havas malarion.|La paciento ne havas malarion.|La rezulto estas bona novaĵo." gusta="0" traduko="La testo pri malario estas pozitiva." klarigo="Positive ĉe testo: la testo trovis la malsanon."/>
+<$ekzerco id="fh-06" speco="plenigi" demando="Make sure you finish the whole ___, even if you feel better. (kuraca serio)" respondoj="course" traduko="Nepre finu la tutan kuracan serion, eĉ se vi fartas pli bone."/>
+<$ekzerco id="fh-07" speco="ordigi" respondoj="Can you show me where it hurts?" traduko="Ĉu vi povas montri al mi, kie doloras?" klarigo="En nerekta demando (where it hurts) la subjekto staras antaŭ la verbo."/>
+<$ekzerco id="fh-08" speco="ordigi" respondoj="Are you allergic to any medicine?" traduko="Ĉu vi estas alergia al iu medikamento?"/>
+<$ekzerco id="fh-09" speco="auskulti" opcioj="pill|peel" ipa="pɪl|piːl" gusta="1" traduko="peel = ŝelo, senŝeligi; pill = pilolo" klarigo="Mallonga malstreĉa /ɪ/ kontraŭ longa /iː/."/>
+<$ekzerco id="fh-10" speco="auskulti" opcioj="chest|chess" ipa="tʃest|tʃes" gusta="0" traduko="chest = brusto; chess = ŝako" klarigo="Chest finiĝas per /st/: la fina /t/ estas malforta, sed ĝi sonas."/>
+</$ekzercaro>

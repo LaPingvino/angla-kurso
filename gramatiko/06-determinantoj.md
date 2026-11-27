@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Determinantoj kaj Kvantoroj
 slug: determinantoj
-niveloj: A1-B1
+niveloj: A1-B2
 etikedoj: [Substantivoj]
 ---
 
@@ -319,3 +319,41 @@ sen *of*:
 
 Esperanto uzas *el* (*kelkaj el miaj amikoj*); la angla *of*. Ĉe pronomoj *of* estas
 deviga: ✗ *all us* → *all of us*; ✗ *some them* → *some of them*.
+
+## Kvantoj en skriba stilo: *a great deal of*, *a large number of* {#formalaj-kvantoroj nivelo=B2}
+
+En raportoj, ekzamenoj kaj novaĵoj *a lot of* kaj *lots of* sonas tro parole. La skriba
+angla uzas aliajn esprimojn, kaj ĉe ili la diferenco inter kalkuleblaj kaj
+nekalkuleblaj substantivoj (vidu [Substantivoj](04-substantivoj.md#kalkuleblaj)) estas
+tre grava. Esperanto diras simple *multe da* por ĉio.
+
+| Kun nekalkuleblaj | Kun kalkuleblaj (multenombro) | Esperanto |
+|-------------------|-------------------------------|-----------|
+| *a great deal of*, *a large amount of* | *a large number of*, *a great many* | multe da |
+| *a small amount of* | *a small number of* | malmulte da |
+| *the majority of* | *the majority of*, *a minority of* | la plimulto de, malplimulto de |
+| *hardly any* | *hardly any* | preskaŭ neniom da, preskaŭ neniu |
+
+- *The project needs a great deal of money.* — La projekto bezonas multe da mono.
+- *A large number of farmers in Uganda grow coffee.* — Multaj kamparanoj en Ugando kreskigas kafon.
+- *The majority of the workers are women.* — La plimulto de la laboristoj estas virinoj.
+- *There was hardly any rain in March.* — En marto preskaŭ ne pluvis.
+
+- ✗ *a great deal of people* → ✓ *a great many people* / *a large number of people* — multe da homoj
+- ✗ *a large amount of students* → ✓ *a large number of students* — multe da studentoj
+- ✗ *There was hardly no water.* → ✓ *There was hardly any water.* — Estis preskaŭ neniom da akvo.
+
+*Hardly* jam estas nea vorto, do post ĝi venas *any*, ne *no* (vidu
+[Duobla neado](23-demandoj-kaj-neado.md#duobla)).
+
+**La verbo post *number*.** *A number of* (kelkaj, multaj) havas multenombran verbon, ĉar
+la senco estas multenombra. *The number of* (la nombro de) havas ununombran verbon, ĉar
+la subjekto estas la nombro mem:
+
+- *A number of students have complained.* — Pluraj studentoj plendis.
+- *The number of students has doubled.* — La nombro de studentoj duobliĝis.
+- ✗ *The number of tourists have grown.* → ✓ *The number of tourists has grown.* — La nombro de turistoj kreskis.
+
+Same post *the majority of* kaj *a minority of*: la verbo akordiĝas kun la substantivo
+post *of* (*The majority of the money was lost*, *The majority of people were happy*).
+Pri nombroj kaj ŝanĝoj en raportoj vidu ankaŭ [Numeraloj](09-numeraloj.md#proksimumaj).

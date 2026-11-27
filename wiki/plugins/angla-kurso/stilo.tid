@@ -224,6 +224,10 @@ body:has(.ak-stage) .tc-tiddler-body { max-width: none; }
 .ak-subpunkto > h2 { font-size: var(--text-xl); margin: 0 0 var(--space-1); }
 .ak-subpunkto > h2 a { color: var(--ink) !important; text-decoration: none; }
 .tc-tiddler-body h2, .tc-tiddler-body h3 { font-family: var(--font-ui); }
+/* Readings and scenes in kurso/: <div lang="en" class="legajxo">. */
+div.legajxo { padding: var(--space-3) var(--space-4); border-inline-start: 3px solid var(--accent-line); background: var(--surface); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; margin: 0 0 var(--space-4); }
+div.legajxo p { margin: 0 0 var(--space-3); }
+div.legajxo p:last-child { margin-bottom: 0; }
 ul.examples { list-style: none; padding: 0; margin: 0 0 var(--space-4); }
 ul.examples li { padding: var(--space-2) var(--space-3) var(--space-2) var(--space-4); border-inline-start: 3px solid var(--accent-line); margin-block-end: var(--space-2); background: var(--surface); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; }
 ul.examples .src { display: block; font-style: italic; }

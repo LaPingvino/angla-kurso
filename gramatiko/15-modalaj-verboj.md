@@ -331,6 +331,82 @@ La fiksaj esprimoj *How dare you!* kaj *I dare say* (mi supozas) estas tre oftaj
 
 - *I dare say you're right.* — Mi supozas, ke vi pravas.
 
+## Probableco: *be likely to*, *be bound to*, *be sure to* {#probableco nivelo=B2 kontrasto}
+
+Krom la *modal verbs* (*may*, *might*, *must*), la angla havas esprimojn kun *be* +
+adjektivo + *to*-infinitivo, kiuj diras, kiom probabla estas io. Esperanto ĉi tie
+kutime uzas adverbon: *verŝajne*, *certe*.
+
+| Angla | Senco | Esperanto |
+|-------|-------|-----------|
+| *be bound to* | la parolanto estas tute certa | certe, nepre |
+| *be sure to*, *be certain to* | certe | certe |
+| *be likely to* | verŝajne | verŝajne |
+| *be unlikely to* | verŝajne ne | verŝajne ne |
+
+- *The rains are likely to start early this year.* — La pluvoj verŝajne komenciĝos frue ĉi-jare.
+- *Prices in Tehran are bound to rise again.* — La prezoj en Teherano certe denove altiĝos.
+- *She's sure to pass; she has studied for months.* — Ŝi certe sukcesos; ŝi lernis dum monatoj.
+- *The new road is unlikely to be ready before June.* — La nova vojo verŝajne ne estos preta antaŭ junio.
+- *There's bound to be a long wait at the border.* — Certe ni longe atendos ĉe la limo.
+
+La subjekto de la angla frazo estas la persono aŭ afero mem, ne *it*: *He is likely to
+come* (Li verŝajne venos). Ankaŭ eblas *It is likely that he will come*, pli formale.
+*Probable* ne havas la konstruon kun *to*:
+
+- ✗ *He is probable to come.* → ✓ *He is likely to come.* / *He will probably come.* — Li verŝajne venos.
+- ✗ *Likely he will come.* → ✓ *He is likely to come.* — Li verŝajne venos.
+
+*Likely* estas adjektivo, ne adverbo (vidu [Adverboj](08-adverboj.md#sen-ly)). Usona
+angla tamen ankaŭ diras *He will likely come*.
+
+Atentu la diferencon inter *sure to* kaj *sure that*. Kun *to* la parolanto estas certa;
+kun *that* la subjekto mem estas certa:
+
+- *She is sure to win.* — Ŝi certe venkos. (mi certas)
+- *She is sure that she will win.* — Ŝi certas, ke ŝi venkos. (ŝi mem certas)
+
+*Be bound to* parolas ĉefe pri la futuro (vidu ankaŭ [Futuro](14-futuro.md#about-to));
+por konkludo pri nun uzu *must* (vidu [Konkludo](#konkludo)). Nee oni ne diras *bound
+not to*, sed *unlikely to* aŭ *sure not to*.
+
+## *Be supposed to* kaj *be expected to* {#supposed-to nivelo=B2 kontrasto}
+
+***Be supposed to*** + baza formo diras, kio devus okazi laŭ regulo, plano, interkonsento
+aŭ laŭ tio, kion homoj diras. Esperanto: *devus*, *laŭ la plano*, *oni diras, ke*.
+
+**1. Regulo aŭ plano:**
+
+- *The bus is supposed to leave at six.* — La buso devus ekveturi je la sesa (laŭ la horaro).
+- *You're supposed to take your shoes off here.* — Ĉi tie oni devas demeti la ŝuojn (tia estas la kutimo).
+- *You're not supposed to park here.* — Vi ne rajtas parki ĉi tie.
+
+**2. En la pasinteco: planita, sed ne okazinta:**
+
+- *I was supposed to call him yesterday, but I forgot.* — Mi devis telefoni al li hieraŭ, sed mi forgesis.
+
+**3. Laŭ tio, kion oni diras:**
+
+- *This film is supposed to be very good.* — Oni diras, ke ĉi tiu filmo estas tre bona.
+
+*Supposed to* ne signifas *supozi*. La formo estas pasiva (*be* + participo), kaj la *-d*
+ne aŭdiĝas en parolado (BA /səˈpəʊs tə/, UA /səˈpoʊs tə/), do esperantistoj ofte forgesas ĝin:
+
+- ✗ *The meeting supposes to start at nine.* → ✓ *The meeting is supposed to start at nine.* — La kunveno devus komenciĝi je la naŭa.
+- ✗ *I'm suppose to work today.* → ✓ *I'm supposed to work today.* — Mi devas labori hodiaŭ.
+
+*Should* donas konsilon aŭ opinion; *be supposed to* nomas regulon de ekstere, ofte kun
+la ideo, ke oni ne sekvas ĝin:
+
+- *You should rest.* — Vi devus ripozi. (mia konsilo)
+- *You're supposed to be resting!* — Vi ja devus ripozi! (tion diris la kuracisto, sed vi ne faras)
+
+***Be expected to*** estas pli formala: kion oni (homoj, organizo) atendas aŭ antaŭvidas.
+Vidu ankaŭ [Pasivo](16-pasivo.md#is-said).
+
+- *All students are expected to attend.* — Oni atendas, ke ĉiuj studentoj ĉeestu.
+- *The new hospital in Kigali is expected to open next year.* — Oni atendas, ke la nova hospitalo en Kigalo malfermiĝos venontjare.
+
 ## Superrigardo de la *modal verbs* {#superrigardo nivelo=B1}
 
 | Senco | Prezenco / futuro | Pasinteco |

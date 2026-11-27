@@ -4,6 +4,16 @@ The grammar is written in Markdown, one file per topic, and converted one-to-one
 into TiddlyWiki tiddlers by `tools/md2tid.mjs` (`npm run konverti`). Keep to the
 format below exactly: the converter and the checker (`npm run kontroli`) rely on it.
 
+## kurso/
+
+Vocabulary, readings and sector tracks live in `kurso/NN-slug.md`, in the same
+format, with one more front-matter key: `sekcio` (`Vortaro`, `Legado` or
+`Fakoj`), the hub page the topic is tagged with instead of `Gramatiko`. File
+names are unique across both folders. English running text (a reading, a
+scene) goes in `<div lang="en" class="legajxo">`, with blank lines after the
+opening tag and before `</div>`, not in italics; the tools skip that block as
+English. See [kurso/README.md](../kurso/README.md).
+
 ## Files and slugs
 
 `gramatiko/NN-slug.md`, NN giving the reading order. The slug is stable: it is the

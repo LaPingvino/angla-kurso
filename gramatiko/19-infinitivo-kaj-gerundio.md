@@ -386,6 +386,42 @@ Ambaŭ, la infinitivo kaj la *gerund*, havas formon de *perfect* kaj pasivan for
 Kiam la tempo estas klara el la kunteksto, la simpla *gerund* sufiĉas: *He admitted
 taking the money* = *He admitted having taken the money*.
 
+## Fiksaj esprimoj kun *-ing*: *it's no use*, *be worth*, *have difficulty* {#fiksaj-ing nivelo=B2 kontrasto}
+
+Post kelkaj fiksaj esprimoj venas ĉiam la *gerund*. Esperanto uzas tie la infinitivon
+(*ne utilas plendi*, *indas viziti*), do la eraro estas tre natura:
+
+| Angla | Esperanto |
+|-------|-----------|
+| *It's no use* + *-ing* | ne utilas + *-i* |
+| *There's no point (in)* + *-ing* | ne havas sencon + *-i* |
+| *be worth* + *-ing* | indas + *-i* |
+| *have difficulty / trouble (in)* + *-ing* | malfacile + verbo |
+| *spend / waste* + tempo aŭ mono + *-ing* | pasigi / perdi tempon + *-ante* |
+| *prevent / stop* + objekto + *from* + *-ing* | malhelpi, ke |
+| *be busy* + *-ing* | esti okupata pri |
+| *feel like* + *-ing* | emi + *-i* |
+
+- *It's no use complaining; the office is closed.* — Ne utilas plendi; la oficejo estas fermita.
+- *There's no point in waiting for the bus in this traffic.* — Ne havas sencon atendi la buson en tiu trafiko.
+- *The old city of Yazd is worth visiting.* — Indas viziti la malnovan urbon Jazdo.
+- *She spent two years building the school.* — Ŝi pasigis du jarojn konstruante la lernejon.
+- *The rain stopped the children from playing outside.* — La pluvo malhelpis, ke la infanoj ludu ekstere.
+- *I don't feel like going out tonight.* — Mi ne emas eliri ĉi-vespere.
+
+- ✗ *It's no use to complain.* → ✓ *It's no use complaining.* — Ne utilas plendi.
+- ✗ *This book is worth to read.* → ✓ *This book is worth reading.* — Indas legi ĉi tiun libron.
+- ✗ *I have difficulty to understand him.* → ✓ *I have difficulty understanding him.* — Mi malfacile komprenas lin.
+- ✗ *We spent the evening to talk.* → ✓ *We spent the evening talking.* — Ni pasigis la vesperon babilante.
+- ✗ *The rain prevented that we left.* → ✓ *The rain prevented us from leaving.* — La pluvo malhelpis, ke ni foriru.
+
+Rimarku: *be worth* + *-ing* havas pasivan sencon sen pasiva formo: *The film is worth
+seeing* (la filmo indas esti vidata), ne ✗ *worth being seen*. Ankaŭ eblas *It's worth*
++ *-ing*: *It's worth asking* (Indas demandi).
+
+*Spend* + tempo + *-ing* tre similas al Esperanto *pasigi* + *-ante*. Vidu ankaŭ
+[*Verboj kun gerund*](#verboj-ing) kaj [Post prepozicioj](#post-prepozicio).
+
 ## Infinitivo kaj *-ado* en Esperanto: resumo {#esperanto nivelo=B2 kontrasto}
 
 | Esperanto | Angla | Ekzemplo |

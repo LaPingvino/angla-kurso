@@ -11,7 +11,8 @@ For the esperanto-kurso side to fill.
 
 How this list was made: `node tools/kursvortoj.mjs` lists every Esperanto word
 of the grammar whose root does not occur in esperanto-kurso-gae's seed
-(vocabulary cards and reading texts); the authors then kept what a course
+(vocabulary cards and reading texts); since batch 1 (B2, 2026-11-27) it also
+reads `kurso/` (vocabulary, readings, sector tracks); the authors then kept what a course
 should teach on purpose. The seed in the repo is smaller than the live course,
 so the tool also flags basic words (*kutime, laca, buso, diferenco, teksto,
 naĝi, bileto...*) that the live site may well teach already; those are left
@@ -70,6 +71,7 @@ out here. Rerun the tool after the course grows.
 | ĝentila / ĝentileco | `32-registro.md#gentileco` | A2 |
 | ĵus | `13-perfekto.md#adverboj` | A2 |
 | ŝteli, ŝtelita | `20`, `25#whose` | A2 |
+| everyday words of kurso/ and the new B2 grammar not in the seed: universitato, hospitalo, restoracio, oficejo, prezo, ŝoforo, ĵurnalo, vilaĝo, merkato, rizo, kilogramo, piedpilko, turisto, ponto, paŭzo | `kurso/ (various)`, `05#it-objekto`, `09#proksimumaj`, `28#dusencaj` | A2 |
 | "kvankam ... (ne kun sed)" construction | `28-konjunkcioj.md#kondico-koncedo` | B1 |
 | "tiel ... ke / tia ... ke" | `28-konjunkcioj.md#kialo-celo` | B1 |
 | -ebla with facile (facile lernebla) | `07-adjektivoj.md#komplemento` | B1 |
@@ -140,6 +142,14 @@ out here. Rerun the tool after the course grows.
 | voĉa / senvoĉa konsonanto | `04-substantivoj.md#multenombro` | B1 |
 | ĝermana / latina (lingva deveno) | `32-registro.md#vortoj` | B1 |
 | ĵus + -inta (la ĵus alveninta letero) | `34-altnivela-stilo.md#tradukado` | B1 |
+| kliento, servo, programo, programisto, ekrano, konfirmi, solvi, solvo | `kurso/12-fako-klientservo.md`, `kurso/14-fako-reta-laboro.md` | B1 |
+| rezervi, rezervo, gvidisto, permesilo, sperta, sperto | `kurso/15-fako-turismo.md`, `kurso/01-vortoj-b2.md#laboro` | B1 |
+| organizo, organizaĵo, tasko, kolego, protekti, dungi, firmao | `kurso/12`, `kurso/13`, `kurso/16`, `15-modalaj-verboj.md#supposed-to` | B1 |
+| kliniko, flegisto, flegistino, paciento | `kurso/13-fako-sano.md`, `07-adjektivoj.md#kunmetitaj` | B1 |
+| gazeto, revuo, partio, gimnazio, humuro, kultivi, intervjuo | `kurso/01-vortoj-b2.md`, `kurso/02-legado-b2.md` | B1 |
+| kvartalo, landlimo, limdato, valoro, trafiko, kontakti | `kurso/11`, `kurso/13#sceno`, `09#proksimumaj`, `19#fiksaj-ing`, `32#formalaj-leteroj` | B1 |
+| probabla, probableco | `15-modalaj-verboj.md#probableco` | B1 |
+| akurate | `27-prepozicioj.md#tempaj-paroj` | B1 |
 | akademia, ĵurnalista, oficiala | `34-altnivela-stilo.md#nominaligo` | B2 |
 | aktuale (vs fakte) | `34-altnivela-stilo.md#kohero` | B2 |
 | analizo, tendenco | `34-altnivela-stilo.md#nominaligo` | B2 |
@@ -178,6 +188,12 @@ out here. Rerun the tool after the course grows.
 | subjunktivo | `17-kondicionaloj#were`, `18-subjunktivo`, `26-nerekta-parolo.md#subjunktivo` | B2 |
 | varianto | `22#variantoj` | B2 |
 | verboj de percepto (percepto) | `19-infinitivo-kaj-gerundio.md#percepto` | B2 |
+| templimo, servilo, kodo, konekto, prokrasti, fiksita (horaro) | `kurso/14-fako-reta-laboro.md`, `kurso/11#frazoj` | B2 |
+| tagordo, resumi, konfidenca, kunordigo, loĝistiko, vivresumo | `kurso/16-fako-humanitara.md`, `32-registro.md#formalaj-leteroj` | B2 |
+| kandidatiĝi, kandidatiĝo, stipendio, kotizo, skalo | `kurso/11-fako-studado.md`, `32-registro.md#formalaj-leteroj` | B2 |
+| deĵoro, identeco, heziti | `kurso/12-fako-klientservo.md` | B2 |
+| imposto, norma | `07-adjektivoj.md#kunmetitaj`, `kurso/13#sceno` | B2 |
+| tribunalo, proceso, kompatema, rifuĝinto | `kurso/01-vortoj-b2.md#lego`, `#sentoj`, `kurso/02-legado-b2.md#radio` | B2 |
 | "ju ... des" not used; "kiom ajn ..." concessive | `28-konjunkcioj.md#formalaj` | C1 |
 | anstataŭigo (gramatika senco) | `34-altnivela-stilo.md#anstatauigo` | C1 |
 | inversio | `34-altnivela-stilo.md#antauenmeto` | C1 |
@@ -195,3 +211,4 @@ out here. Rerun the tool after the course grows.
 | paralelismo, ritmo, retoriko | `34-altnivela-stilo.md#paralelismo` | C1 |
 | registro (lingva) | `32-registro.md` | C1 |
 | ŝvao | `01-sonsistemo.md#svao` | C1 |
+| kolokacio (English *collocation*) | `kurso/01-vortoj-b2.md#make-do` | C1 |

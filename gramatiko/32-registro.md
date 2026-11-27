@@ -207,6 +207,56 @@ En sciencaj kaj profesiaj tekstoj validas aliaj kutimoj ol en parolo:
 metas ĝin antaŭen: *To whom are you speaking? the house in which I grew up*. La
 malnova "regulo", ke prepozicio neniam staru fine, ne estas vera regulo de la angla.
 
+## Formalaj retleteroj: komenco, peto, fino {#formalaj-leteroj nivelo=B2}
+
+Formala retletero (al universitato, al nova laborejo, al oficejo) havas en la angla
+fiksan formon kaj fiksajn frazojn. Pri la saluto kaj la adiaŭo (*Dear...*, *Yours...*)
+vidu [Alparolo, salutoj kaj leteroj](#alparolo). Ĉi tie: la frazoj inter ili.
+
+**1. La kialo de la letero**, en la unua frazo:
+
+- *I am writing to apply for the post of nurse advertised on your website.* — Mi skribas por kandidatiĝi por la posteno de flegistino, anoncita en via retejo.
+- *Thank you for your email of 3 May.* — Dankon pro via retletero de la 3-a de majo.
+
+**2. La peto**, nerekte kaj ĝentile (vidu [Ĝentileco](#gentileco)):
+
+- *I would be grateful if you could send me more information.* — Mi dankus vin, se vi povus sendi al mi pliajn informojn.
+- *Could you please confirm the date of the interview?* — Bonvolu konfirmi la daton de la intervjuo.
+
+**3. Aldonaĵoj:**
+
+- *Please find attached my CV and two references.* — Kun ĉi tiu letero mi sendas mian vivresumon kaj du rekomendojn.
+
+**4. La fino**, antaŭ la adiaŭo:
+
+- *I look forward to hearing from you.* — Mi atendas vian respondon.
+- *Please do not hesitate to contact me if you need any further information.* — Se vi bezonas pliajn informojn, bonvolu kontakti min.
+
+Uzu plenajn formojn (*I am*, *do not*), unu temon en ĉiu alineo, kaj klaran temlinion
+(*Subject: Application for the nursing post*).
+
+**Tipaj eraroj de esperantistoj:**
+
+- ✗ *Dear Sir Okafor,* → ✓ *Dear Mr Okafor,* — Estimata sinjoro Okafor,
+- ✗ *I ask you to send me the form.* → ✓ *I would be grateful if you could send me the form.* — Mi petas vin sendi al mi la formularon.
+- ✗ *I look forward to hear from you.* → ✓ *I look forward to hearing from you.* — Mi atendas vian respondon.
+- ✗ *With friendly greetings,* → ✓ *Kind regards,* — Amikajn salutojn,
+
+Pri *look forward to* + *-ing* vidu [*To* kiel prepozicio](19-infinitivo-kaj-gerundio.md#to-prepozicio);
+pri *I would appreciate it if...* vidu [Pronomoj](05-pronomoj.md#it-objekto).
+
+**BA kaj UA:**
+
+| | BA | UA |
+|--|----|----|
+| saluto | *Dear Mr Okafor,* | *Dear Mr. Okafor:* (tre formale) aŭ *,* |
+| adiaŭo | *Yours sincerely* / *Yours faithfully* | *Sincerely* / *Sincerely yours* |
+| dato | *3 May 2026* | *May 3, 2026* |
+| vivresumo | *CV* | *résumé* (*CV* por akademia) |
+| demandi | *enquire* | *inquire* |
+
+Vidu ankaŭ [Datoj](09-numeraloj.md#datoj) kaj [Brita kaj usona angla](33-brita-kaj-usona.md).
+
 ## Neformala parola angla {#parola nivelo=B2}
 
 Parola angla havas trajtojn, kiujn skribaj gramatikoj ofte ne montras:

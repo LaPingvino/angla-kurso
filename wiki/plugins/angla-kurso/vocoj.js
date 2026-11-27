@@ -32,7 +32,11 @@ it never lets the browser fall back to another accent behind the learner's back
     { key: "sk", nomo: "Skotlando", mallonga: "SK", tags: ["en-gb-scotland", "en-gb-x-sco"], name: /scot/i },
     { key: "na", nomo: "Norda Anglio", mallonga: "NA", tags: ["en-gb-x-gbclan"], name: /lancaster|yorkshire|geordie|northern|manchester/i },
     { key: "in", nomo: "Barato", mallonga: "IN", prefix: "en-in" },
-    { key: "za", nomo: "Sudafriko", mallonga: "ZA", prefix: "en-za" }
+    { key: "za", nomo: "Sudafriko", mallonga: "ZA", prefix: "en-za" },
+    { key: "ng", nomo: "Niĝerio", mallonga: "NG", prefix: "en-ng" },
+    { key: "gh", nomo: "Ganao", mallonga: "GH", prefix: "en-gh" },
+    { key: "ke", nomo: "Kenjo", mallonga: "KE", prefix: "en-ke" },
+    { key: "ph", nomo: "Filipinoj", mallonga: "PH", prefix: "en-ph" }
   ];
   var SPECIAL = REGIONOJ.filter(function (r) { return r.name; });
 

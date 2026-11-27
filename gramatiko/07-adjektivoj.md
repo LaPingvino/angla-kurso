@@ -261,6 +261,47 @@ Kaj infinitivo: *easy to learn*, *happy to help*, *ready to go*, *sorry to hear 
 
 Rimarku la anglan konstruon *easy to learn*, kie Esperanto uzas *-ebla* (*facile lernebla*).
 
+## Kunmetitaj adjektivoj: *well-paid*, *English-speaking* {#kunmetitaj nivelo=B2 kontrasto}
+
+Esperanto kunmetas adjektivojn per unu vorto: *anglalingva*, *kvinjara*, *bluokula*. La
+angla faras la samon per du (aŭ pli da) vortoj kun streketo (vidu ankaŭ
+[Kunmetado](29-vortfarado.md#kunmetado)). La ĉefaj tipoj:
+
+| Tipo | Angla | Esperanto |
+|------|-------|-----------|
+| adverbo + *-ed*-participo | *well-paid*, *well-known*, *well-dressed* | bone pagata, konata, bone vestita |
+| adjektivo aŭ substantivo + *-ing* | *English-speaking*, *good-looking*, *hard-working* | anglalingva, belaspekta, diligenta |
+| adjektivo + substantivo + *-ed* | *blue-eyed*, *left-handed*, *kind-hearted* | bluokula, maldekstramana, bonkora |
+| nombro + substantivo | *five-year-old*, *ten-minute*, *two-day* | kvinjara, dekminuta, dutaga |
+| substantivo + adjektivo | *world-famous*, *sugar-free*, *duty-free* | mondfama, sen sukero, sen imposto |
+| aliaj | *full-time*, *part-time*, *long-term*, *last-minute* | plentempa, partatempa, longdaŭra, lastmomenta |
+
+- *She found a well-paid job in Accra.* — Ŝi trovis bone pagatan laboron en Akrao.
+- *Kenya has a large English-speaking population.* — Kenjo havas grandan anglalingvan loĝantaron.
+- *It's a two-hour drive from Kigali to Lake Kivu.* — De Kigalo ĝis la lago Kivu oni veturas du horojn.
+- *The clinic needs a part-time nurse.* — La kliniko bezonas partatempan flegistinon.
+- *He is a hard-working student.* — Li estas diligenta studento.
+
+**Neniu *-s* en la nombra tipo.** Kiel ĉe la kunmetitaj substantivoj (vidu
+[Substantivoj](04-substantivoj.md#kunmetitaj)), la substantivo en la kunmetaĵo restas
+ununombra, ankaŭ post nombro pli granda ol unu:
+
+- ✗ *a three-days meeting* → ✓ *a three-day meeting* — tritaga kunveno
+- ✗ *a twenty-minutes walk* → ✓ *a twenty-minute walk* — dudekminuta promeno
+
+**Streketo antaŭ la substantivo**, sed post *be* ofte sen streketo (vidu
+[Interpunkcio](31-interpunkcio.md)): *a well-paid job*, sed *The job is well paid*.
+
+**Antaŭ la substantivo, ne post ĝi.** Esperantistoj ofte evitas la kunmetaĵon per
+rilativa subfrazo aŭ per *of*. Tio ne estas malĝusta, sed sonas peze; ofte la
+kunmetaĵo estas la natura formo:
+
+- ✗ *a job well paid* → ✓ *a well-paid job* — bone pagata laboro
+- ✗ *a child of five years* → ✓ *a five-year-old child* — kvinjara infano
+
+La kunmetita adjektivo ne akordiĝas: *two English-speaking doctors* (du anglalingvaj
+kuracistoj).
+
 ## Gradigeblaj kaj negradigeblaj adjektivoj {#grado nivelo=C1}
 
 Ordinaraj adjektivoj (*big*, *cold*, *good*) estas gradigeblaj: oni diras *very cold*,

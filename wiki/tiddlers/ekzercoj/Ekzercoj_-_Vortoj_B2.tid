@@ -1,0 +1,22 @@
+title: Ekzercoj - Vortoj B2
+tags: Ekzercoj B2
+angla-temo: vortoj-b2
+caption: Vortoj B2
+angla-priskribo: Falsaj amikoj kaj kolokacioj. Vidu [[Vortoj B2]].
+
+<$ekzercaro reen="Vortoj B2">
+<$ekzerco id="vb-01" speco="elekto" demando="I ___ a mistake in the last sentence." opcioj="did|made|took" gusta="1" traduko="Mi faris eraron en la lasta frazo." klarigo="make a mistake, ne do a mistake."/>
+<$ekzerco id="vb-02" speco="plenigi" demando="Can you ___ me some money until Friday? (borrow / lend)" respondoj="lend" traduko="Ĉu vi povas pruntedoni al mi iom da mono ĝis vendredo?" klarigo="lend = pruntedoni; borrow = pruntepreni."/>
+<$ekzerco id="vb-03" speco="elekto" demando="The doctor gave me a ___ for the medicine." opcioj="recipe|receipt|prescription" gusta="2" traduko="La kuracisto donis al mi recepton por la medikamento." klarigo="recipe = kuirrecepto; receipt = kvitanco."/>
+<$ekzerco id="vb-04" speco="elekto" demando="Clean water is a very ___ problem in our city." opcioj="current|actual|eventual" gusta="0" traduko="Pura akvo estas tre aktuala problemo en nia urbo." klarigo="actual = reala; aktuala = current."/>
+<$ekzerco id="vb-05" speco="elekto" demando="I got a good ___ in the history exam." opcioj="note|mark|lecture" gusta="1" traduko="Mi ricevis bonan noton en la ekzameno pri historio." klarigo="La noto por ekzameno estas mark (BA) aŭ grade (UA)."/>
+<$ekzerco id="vb-06" speco="plenigi" demando="The meeting will ___ place in the town hall. (make / do / take / have)" respondoj="take" traduko="La kunsido okazos en la urbodomo." klarigo="take place = okazi."/>
+<$ekzerco id="vb-07" speco="elekto" demando="The traffic was very ___ this morning." opcioj="strong|heavy|big" gusta="1" traduko="La trafiko estis tre densa ĉi-matene."/>
+<$ekzerco id="vb-08" speco="elekto" demando="The government has a new ___ on clean water." opcioj="politic|politics|policy" gusta="2" traduko="La registaro havas novan politikon pri pura akvo." klarigo="policy = plano de registaro; politics = la agado de partioj."/>
+<$ekzerco id="vb-09" speco="elekto" demando="Two men ___ the bank last night." opcioj="stole|robbed" gusta="1" traduko="Du viroj rabis la bankon hieraŭ nokte." klarigo="rob + persono aŭ loko; steal + la aĵo."/>
+<$ekzerco id="vb-10" speco="plenigi" demando="I need some ___ about the course. (inform)" respondoj="information" traduko="Mi bezonas informojn pri la kurso." klarigo="information estas nekalkulebla: neniu -s, neniu an."/>
+<$ekzerco id="vb-11" speco="elekto" demando="My new neighbour is very ___: she is friendly and easy to like." opcioj="sympathetic|nice|sensible" gusta="1" traduko="Mia nova najbaro estas tre simpatia: ŝi estas afabla, kaj oni facile ŝatas ŝin." klarigo="sympathetic = kompatema; sensible = prudenta."/>
+<$ekzerco id="vb-12" speco="elekto" demando="We waited for hours, but ___ the bus came." opcioj="possibly|actually|eventually" gusta="2" traduko="Ni atendis dum horoj, sed fine la buso venis." klarigo="eventually = fine; eventuale = possibly."/>
+<$ekzerco id="vb-13" speco="plenigi" demando="Could you ___ me a favour? (make / do / take / have)" respondoj="do" traduko="Ĉu vi povus fari al mi servon?"/>
+<$ekzerco id="vb-14" speco="ordigi" respondoj="We cannot afford a new car this year." traduko="Ĉi-jare ni ne havas sufiĉe da mono por nova aŭto."/>
+</$ekzercaro>

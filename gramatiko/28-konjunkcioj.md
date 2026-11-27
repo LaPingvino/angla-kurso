@@ -264,6 +264,88 @@ La angla *do* ne estas liga vorto! Por la emfaza *do* la angla uzas intonacion a
 
 - ✗ *I was tired, do I went home.* → ✓ *I was tired, so I went home.* — Mi estis laca, do mi iris hejmen.
 
+## *Whatever*, *whoever*, *wherever*, *however*: la anglaj *-ajn* {#ajn nivelo=B2 kontrasto}
+
+Esperanto aldonas *ajn* al la tabelvortoj: *kio ajn*, *kiu ajn*, *kie ajn*, *kiam ajn*,
+*kiel ajn*, *kiom ajn* (vidu
+[Tabelvortoj ĉe esperanto-kurso.net](https://esperanto-kurso.net/ekzerco/pmeg-tabelvortoj)).
+La angla aldonas *-ever* al la demandvortoj:
+
+| Esperanto | Angla |
+|-----------|-------|
+| kio ajn, ĉio, kio | *whatever* |
+| kiu ajn (homo) | *whoever* |
+| kiu ajn (el elekto) | *whichever* |
+| kie ajn, kien ajn | *wherever* |
+| kiam ajn, ĉiufoje kiam | *whenever* |
+| kiom ajn, kiel ajn + adjektivo aŭ adverbo | *however* + adjektivo aŭ adverbo |
+
+Ili havas du uzojn. **1. Kiel parto de la frazo** (subjekto, objekto, loko):
+
+- *Take whatever you need.* — Prenu kion ajn vi bezonas. / Prenu ĉion, kion vi bezonas.
+- *Whoever finishes first can go home.* — Kiu unua finos, tiu rajtos iri hejmen.
+- *Sit wherever you like.* — Sidiĝu kie ajn vi volas.
+- *Whenever I visit Isfahan, I eat at the same restaurant.* — Kiam ajn mi vizitas Isfahanon, mi manĝas en la sama restoracio.
+
+**2. Por koncedo** (= *ne gravas, kio / kiu / kiel*), ofte komence de la frazo. Same
+eblas ***no matter*** + demandvorto:
+
+- *Whatever happens, call me.* — Kio ajn okazos, telefonu al mi.
+- *However hard I try, I can't open it.* — Kiom ajn mi penas, mi ne povas malfermi ĝin.
+- *No matter what you say, I'm going.* — Kion ajn vi diros, mi iros.
+
+Post ĉi tiuj vortoj, same kiel post *when* kaj *if*, la angla uzas la prezencon por la
+futuro (vidu [Futuro](14-futuro.md#subfrazoj)):
+
+- ✗ *Whatever will happen, call me.* → ✓ *Whatever happens, call me.* — Kio ajn okazos, telefonu al mi.
+
+***However* + adjektivo** staras rekte antaŭ la adjektivo aŭ adverbo, kiel *kiom ajn
+laca*. Ne konfuzu ĝin kun la liga *However,* (tamen), kiu havas komon (vidu
+[Ligaj adverboj](#ligaj-adverboj)):
+
+- ✗ *However I am tired, I will finish.* → ✓ *However tired I am, I will finish.* — Kiom ajn laca mi estas, mi finos.
+- ✗ *How hard I try, it doesn't work.* → ✓ *However hard I try, it doesn't work.* — Kiom ajn mi penas, ĝi ne funkcias.
+
+***Whatever* kaj *anything*:** *anything* estas nur *io ajn*; *whatever* enkondukas
+subfrazon. Antaŭ subfrazo de koncedo nur *whatever* eblas:
+
+- *You can eat anything.* — Vi povas manĝi ion ajn.
+- ✗ *Anything you do, don't tell her.* → ✓ *Whatever you do, don't tell her.* — Kion ajn vi faros, ne diru al ŝi.
+
+## *Since*, *as*, *while*: subjunkcioj kun du sencoj {#dusencaj nivelo=B2 kontrasto}
+
+Esperanto havas apartajn vortojn por tempo kaj kialo: *de kiam* kaj *ĉar*, *dum* kaj
+*kvankam*. La angla ofte uzas unu vorton por du aŭ tri sencoj, kaj la kunteksto decidas.
+Ĉiu senco aperas jam supre ([tempo](#tempo), [kialo](#kialo-celo),
+[koncedo](#kondico-koncedo), [maniero](#komparo-maniero)); ĉi tie temas pri tio, kiel
+distingi ilin.
+
+| Angla | Tempo | Alia senco |
+|-------|-------|------------|
+| *since* | de kiam | ĉar (la kialo estas konata) |
+| *as* | dum, kiam (samtempe) | ĉar; kiel (maniero) |
+| *while* | dum | dum kontraste; kvankam |
+
+- *I've lived in Lagos since I was a child.* — Mi loĝas en Lagoso, de kiam mi estis infano.
+- *Since you're here, can you help me?* — Ĉar vi estas ĉi tie, ĉu vi povas helpi min?
+- *As I was leaving, the phone rang.* — Dum mi foriris, la telefono sonoris.
+- *As the road was closed, we went by boat.* — Ĉar la vojo estis fermita, ni iris per boato.
+- *Do it as I showed you.* — Faru ĝin tiel, kiel mi montris al vi.
+- *While I was cooking, the children played outside.* — Dum mi kuiris, la infanoj ludis ekstere.
+- *While my brother loves football, I prefer music.* — Dum mia frato amas piedpilkon, mi preferas muzikon.
+- *While I understand your point, I can't agree.* — Kvankam mi komprenas vian vidpunkton, mi ne povas konsenti.
+
+Kiel rekoni la sencon? *Since* pri tempo kutime havas *perfect* en la ĉeffrazo (*I've
+lived...*); alie ĝi kutime estas kialo. *As* pri tempo ofte havas *progressive* (*As I
+was leaving*). *While* kun kontrasto komparas du aferojn aŭ koncedas ion.
+
+Same kiel post *because*, post kaŭza *since* aŭ *as* ne venas *so* en la ĉeffrazo:
+
+- ✗ *Since it was raining, so we stayed in.* → ✓ *Since it was raining, we stayed in.* — Ĉar pluvis, ni restis interne.
+
+Kaŭza *as* estas ofta en BA, malpli en UA. Kiam la senco povus esti duba (*As she was
+ill...* = dum aŭ ĉar?), en skribo uzu *because* aŭ *when*.
+
 ## Specoj de subfrazoj {#specoj nivelo=B2}
 
 Subfrazoj povas havi la rolojn de frazpartoj, kiel en Esperanto:

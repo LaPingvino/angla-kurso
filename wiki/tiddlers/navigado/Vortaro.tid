@@ -1,10 +1,22 @@
 title: Vortaro
 tags: Enhavtabelo
-caption: Vortaro
+caption: Vortoj
 
-La vortaro de la kurso venos el la vortkartoj de [[esperanto-kurso.net|https://esperanto-kurso.net]]: anglaj vortoj, nivelo post nivelo (KER A0–C2), kun Esperanta signifo kaj ekzemplo, por ripeti per kartoj.
+Vortoj, legaĵoj kaj fakaj vortoj, nivelo post nivelo (KER A0–C2). La klarigoj estas en Esperanto; la anglaj vortoj havas Esperantan signifon kaj ekzemplon. Poste venos ankaŭ vortkartoj el [[esperanto-kurso.net|https://esperanto-kurso.net]], por ripeti.
 
-Ĝis tiam:
+!! Vortoj laŭ temo
+
+<<list-links filter:"[tag[Vortaro]]">>
+
+!! Legado
+
+<<list-links filter:"[tag[Legado]]">>
+
+!! Fakoj: la angla por via laboro
+
+<<list-links filter:"[tag[Fakoj]]">>
+
+!! Aliloke
 
 * [[Gramatiko - Numeraloj]]: nombroj, datoj kaj horoj
 * [[Saluti]]: la unuaj vortoj kaj frazoj

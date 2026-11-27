@@ -5,12 +5,12 @@
 //   node tools/kursvortoj.mjs --konstrui [path/to/esperanto-kurso-gae/seed]
 //       reads the course's seed (vocabulary cards and every reading text) and
 //       writes data/kurso-radikoj.json (the roots the course shows);
-//   node tools/kursvortoj.mjs [gramatiko/NN-x.md ...]
-//       lists the Esperanto words of the grammar (explanations and
+//   node tools/kursvortoj.mjs [gramatiko/NN-x.md | kurso/NN-x.md ...]
+//       lists the Esperanto words of the grammar and of kurso/ (explanations and
 //       translations; not the English in italics) whose roots are not in it.
 import fs from "node:fs";
 import path from "node:path";
-import { ROOT, GRAMATIKO, topicFiles } from "./gramatiko.mjs";
+import { ROOT, GRAMATIKO, KURSO, topicFiles } from "./gramatiko.mjs";
 
 const ROOTS_FILE = path.join(ROOT, "data", "kurso-radikoj.json");
 
@@ -67,13 +67,17 @@ function makeKnown(roots) {
 }
 
 // esperantoText keeps the Esperanto of a grammar file: drops front matter,
-// italics (English), code, IPA, link targets and tables' English columns.
+// italics (English), English blocks (<div lang="en">: readings, scenes),
+// pronunciation widgets, code, IPA, link targets and tables' English columns.
 function esperantoText(src) {
   return src
     .replace(/^---\n[\s\S]*?\n---\n/, "")
     .replace(/```[\s\S]*?```/g, " ")
+    .replace(/<div lang="en"[^>]*>[\s\S]*?<\/div>/g, " ")
+    .replace(/<\$prononcoj[^>]*>/g, " ")
     .replace(/\{#[^}]*\}/g, " ")
     .replace(/\]\([^)]*\)/g, "]")
+    .replace(/\*\*/g, "")
     .replace(/\*[^*\n]+\*/g, " ")
     .replace(/`[^`]*`/g, " ")
     .replace(/\/[^/\n]{1,40}\//g, " ")
@@ -105,7 +109,9 @@ function report(files) {
   const known = makeKnown(new Set(JSON.parse(fs.readFileSync(ROOTS_FILE, "utf8"))));
   const unknown = new Map();
   for (const file of files) {
-    const src = fs.readFileSync(path.isAbsolute(file) ? file : path.join(GRAMATIKO, path.basename(file)), "utf8");
+    const inDir = (d) => path.join(d, path.basename(file));
+    const p = path.isAbsolute(file) ? file : fs.existsSync(inDir(GRAMATIKO)) ? inDir(GRAMATIKO) : inDir(KURSO);
+    const src = fs.readFileSync(p, "utf8");
     esperantoText(src)
       .split("\n")
       .forEach((line, i) => {
@@ -127,5 +133,5 @@ const args = process.argv.slice(2);
 if (args[0] === "--konstrui") {
   build(args[1] || path.join(ROOT, "..", "esperanto-kurso-gae", "seed"));
 } else {
-  report(args.length ? args : topicFiles());
+  report(args.length ? args : [...topicFiles(), ...topicFiles(KURSO).map((f) => path.join(KURSO, f))]);
 }

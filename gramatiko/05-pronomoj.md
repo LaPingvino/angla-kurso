@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Pronomoj
 slug: pronomoj
-niveloj: A1-B1
+niveloj: A1-B2
 etikedoj: [Substantivoj]
 ---
 
@@ -230,6 +230,37 @@ multenombro (parole ofte *there's* ankaŭ antaŭ multenombro).
 *It* kaj *there* ne estas interŝanĝeblaj: *it* rilatas al io jam konata, *there*
 enkondukas ion novan. *There's a letter for you. It's from your mother.* Pli en
 [Frazstrukturo](24-vortordo.md).
+
+## *It* kiel antaŭa objekto: *I find it hard to...* {#it-objekto nivelo=B2 kontrasto}
+
+Vi jam konas *it* kiel antaŭan subjekton: *It's hard to learn Chinese* (vidu
+[supre](#it-there)). La angla uzas *it* ankaŭ kiel antaŭan **objekton**. Tio okazas,
+kiam la vera objekto estas infinitivo aŭ *that*-subfrazo, kaj inter la verbo kaj ĝi staras
+adjektivo aŭ substantivo. La ordo estas: verbo + *it* + adjektivo + *to* / *that*.
+Oftaj verboj: *find*, *make*, *consider*, *think*, *feel*.
+
+Esperanto ne bezonas tian vorton: *Mi trovas malfacile...*, *Ŝi klare diris, ke...*.
+Tial esperantistoj ofte forgesas *it*:
+
+- *I find it hard to understand his accent.* — Mi malfacile komprenas lian prononcon.
+- *The noise made it impossible to sleep.* — Pro la bruo ne eblis dormi.
+- *She made it clear that she wouldn't come.* — Ŝi klare diris, ke ŝi ne venos.
+- *The new bridge makes it easier to reach the market.* — Danke al la nova ponto estas pli facile atingi la bazaron.
+- *We consider it important that every child can read.* — Ni opinias, ke gravas, ke ĉiu infano povu legi.
+
+- ✗ *I find difficult to speak in public.* → ✓ *I find it difficult to speak in public.* — Al mi estas malfacile paroli antaŭ multaj homoj.
+- ✗ *The rain made difficult to travel.* → ✓ *The rain made it difficult to travel.* — Pro la pluvo estis malfacile vojaĝi.
+- ✗ *I consider important to learn English.* → ✓ *I consider it important to learn English.* — Mi opinias, ke estas grave lerni la anglan.
+
+Kelkaj fiksaj esprimoj havas *it* antaŭ *if* aŭ *when*. La unua estas tre ofta en
+formalaj leteroj (vidu [Registro](32-registro.md#formalaj-leteroj)):
+
+- *I would appreciate it if you could reply soon.* — Mi dankus vin, se vi povus respondi baldaŭ.
+- *I hate it when the power goes off.* — Mi malamas, kiam mankas elektro.
+- ✗ *I would appreciate if you could help.* → ✓ *I would appreciate it if you could help.* — Mi dankus vin, se vi povus helpi.
+
+Sen adjektivo aŭ substantivo, la *that*-subfrazo sekvas la verbon rekte, sen *it*: *I
+think that he's right*, ne ✗ *I think it that he's right*.
 
 ## *It*, *he*, *she* por bestoj kaj aĵoj {#it-genro nivelo=A2}
 

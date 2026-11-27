@@ -1,0 +1,18 @@
+title: Ekzercoj - Fako Reta laboro
+tags: Ekzercoj B2
+angla-temo: fako-reta-laboro
+caption: Fako: reta laboro kaj IT
+angla-priskribo: Vortoj kaj frazoj el [[Fako - Reta laboro kaj IT]]: video-vokoj, templimoj, eraroj en la kodo.
+
+<$ekzercaro reen="Fako - Reta laboro kaj IT">
+<$ekzerco id="fi-01" speco="plenigi" demando="Sorry, you're on ___. We can't hear you." respondoj="mute" traduko="Pardonu, via mikrofono estas malŝaltita. Ni ne aŭdas vin."/>
+<$ekzerco id="fi-02" speco="plenigi" demando="Can we push the deadline ___ to Tuesday?" respondoj="back" traduko="Ĉu ni povas prokrasti la templimon ĝis mardo?" klarigo="Push back a deadline = prokrasti templimon."/>
+<$ekzerco id="fi-03" speco="plenigi" demando="Please find ___ the invoice for March." respondoj="attached" traduko="Aldonite vi trovos la fakturon por marto." klarigo="Ne in attachment: la fiksita formo estas Please find attached."/>
+<$ekzerco id="fi-04" speco="plenigi" demando="I can't ___ the bug on my side." respondoj="reproduce" traduko="Mi ne sukcesas ripetigi la eraron ĉe mi."/>
+<$ekzerco id="fi-05" speco="elekto" demando="Tomas will ___ the code before we deploy it." opcioj="control|review|command" gusta="1" traduko="Tomas kontrolos la kodon, antaŭ ol ni instalos ĝin." klarigo="Control signifas regi, estri. Por kontroli kodon diru review aŭ check."/>
+<$ekzerco id="fi-06" speco="elekto" demando="Let me know if you have ___ questions." opcioj="eventual|any" gusta="1" traduko="Sciigu min, se vi havas eventualajn demandojn." klarigo="Eventual signifas fina, venonta post longa tempo. Por eventuala diru any aŭ possible."/>
+<$ekzerco id="fi-07" speco="elekto" demando="Thanks for the ___ about the server." opcioj="informations|information" gusta="1" traduko="Dankon pro la informoj pri la servilo." klarigo="Information estas nekalkulebla: neniam -s."/>
+<$ekzerco id="fi-08" speco="ordigi" respondoj="I'll send you an updated plan within the hour." traduko="Mi sendos al vi novan planon antaŭ ol pasos unu horo."/>
+<$ekzerco id="fi-09" speco="auskulti" opcioj="bug|bag" ipa="bʌɡ|bæɡ" gusta="0" traduko="bug = eraro en programo; bag = sako" klarigo="/ʌ/ (bug) estas mallonga kaj malfermita, kiel mallonga a; /æ/ (bag) estas inter a kaj e."/>
+<$ekzerco id="fi-10" speco="auskulti" opcioj="test|text" ipa="test|tekst" gusta="1" traduko="text = teksto; test = testo" klarigo="Text havas /ks/ antaŭ la fina t."/>
+</$ekzercaro>

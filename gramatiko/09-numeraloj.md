@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Numeraloj
 slug: numeraloj
-niveloj: A0-B1
+niveloj: A0-B2
 etikedoj: [Vortspecoj]
 ---
 
@@ -301,3 +301,49 @@ first three chapters* (la unuaj tri ĉapitroj: la orda numeralo staras antaŭ la
 Esperanto).
 
 - ✗ *the three first chapters* → ✓ *the first three chapters* — la unuaj tri ĉapitroj
+
+## Proksimumaj nombroj kaj ŝanĝoj: *roughly*, *just over*, *rose by* {#proksimumaj nivelo=B2}
+
+Raportoj, novaĵoj kaj ekzamenoj (ekzemple IELTS) parolas multe pri
+proksimumaj nombroj kaj pri ŝanĝoj. La angla havas por tio fiksajn esprimojn.
+
+**Proksimume:**
+
+| Angla | Esperanto |
+|-------|-----------|
+| *about*, *around*, *roughly*, *approximately* (formala) | ĉirkaŭ, proksimume |
+| *just over*, *slightly more than* | iom pli ol |
+| *just under*, *nearly*, *almost* | iom malpli ol, preskaŭ |
+| *well over* | multe pli ol |
+| *up to* | ĝis (plej multe) |
+| *at least* | almenaŭ |
+
+- *Just over a third of the villages have electricity.* — Iom pli ol triono de la vilaĝoj havas elektron.
+- *Roughly 60% of the workers are farmers.* — Ĉirkaŭ 60 % de la laboristoj estas kamparanoj.
+- *One in five children does not go to school.* — Unu el kvin infanoj ne iras al lernejo.
+
+Post frakcio aŭ procento la verbo akordiĝas kun la substantivo post *of*: *A third of the
+money was lost*, sed *A third of the students were absent*. Vidu ankaŭ
+[Frakcioj](#frakcioj) kaj [Kvantoj en skriba stilo](06-determinantoj.md#formalaj-kvantoroj).
+
+**Ŝanĝoj:** *rise*, *increase*, *grow*, *go up* (kreski, altiĝi); *fall*, *drop*,
+*decrease*, *go down* (fali, malkreski); *double* (duobliĝi), *halve* (duoniĝi).
+
+- ***by*** + la diferenco (Esperanto: *je*);
+- ***to*** + la nova valoro (Esperanto: *ĝis*);
+- ***from*** ... ***to*** (de ... ĝis).
+
+- *The price of rice rose by 20%.* — La prezo de rizo kreskis je 20 %.
+- *The price of rice rose to two dollars a kilo.* — La prezo de rizo kreskis ĝis du dolaroj por kilogramo.
+- *Unemployment fell from 12% to 9%.* — La senlaboreco falis de 12 % ĝis 9 %.
+- ✗ *Prices rose with 20%.* → ✓ *Prices rose by 20%.* — La prezoj kreskis je 20 %.
+
+Kiel substantivoj: *a rise of 20%* (la grandeco), *a rise in prices* (kio kreskis):
+
+- ✗ *a rise of prices* → ✓ *a rise in prices* — kresko de la prezoj
+
+**Komparo per nombroj:** *twice as many / much as*, *three times as many as*, *half as
+much as*, aŭ *twice the number of* (vidu [Egaleco](07-adjektivoj.md#as-as)):
+
+- *There are twice as many students as last year.* — Estas duoble pli da studentoj ol pasintjare.
+- ✗ *twice more students than last year* → ✓ *twice as many students as last year* — duoble pli da studentoj ol pasintjare

@@ -359,3 +359,44 @@ Ordono sen *please* aŭ demanda formo ofte sonas malĝentila en la angla. Pli ku
 *Could you close the door, please?* aŭ *Would you mind closing the door?*
 
 - *Could you pass the salt, please?* — Bonvolu doni al mi la salon.
+
+## Peti klarigon kaj *echo questions*: *Sorry?*, *You did what?* {#klarigaj nivelo=B2 kontrasto}
+
+En vera konversacio oni ofte ne aŭdas aŭ ne komprenas ĉion. La angla havas fiksajn,
+ĝentilajn formojn por peti ripeton aŭ klarigon:
+
+| Angla | Esperanto |
+|-------|-----------|
+| *Sorry?* / *Pardon?* (BA) / *Excuse me?* (UA) | Kion vi diris? |
+| *Sorry, could you say that again?* | Ĉu vi povus ripeti? |
+| *Could you speak a bit more slowly, please?* | Ĉu vi povus paroli iom pli malrapide? |
+| *Sorry, I didn't catch your name.* | Pardonu, mi ne bone aŭdis vian nomon. |
+| *What do you mean by "..."?* | Kion vi celas per "..."? |
+| *So you're saying that...?* / *Do you mean...?* | Ĉu vi volas diri, ke...? |
+
+- *Sorry, could you say that again? The line is bad.* — Pardonu, ĉu vi povus ripeti? Mi malbone aŭdas vin.
+- *What do you mean by "soon"?* — Kion vi celas per "baldaŭ"?
+
+Tri eraroj venas rekte el Esperanto:
+
+- ✗ *How?* → ✓ *Sorry?* / *Pardon?* — Kiel? (kiam oni ne aŭdis)
+- ✗ *What do you want to say?* → ✓ *What do you mean?* — Kion vi volas diri?
+- ✗ *Repeat, please.* → ✓ *Sorry, could you repeat that, please?* — Bonvolu ripeti.
+
+Simpla *What?* sonas malĝentile, krom inter amikoj. *Repeat, please* sonas kiel ordono
+(vidu [Registro](32-registro.md#gentileco)).
+
+***Echo questions*** (ripetaj demandoj) ripetas la frazon de la alia persono, sed metas
+demandvorton anstataŭ la parton, kiun oni ne aŭdis aŭ kiu surprizas. La ordo restas tiu
+de jesa frazo, **sen *do***, kaj la demandvorto estas forte akcentita:
+
+- *I've sold the car. — You've sold what?* — Mi vendis la aŭton. — Vi vendis kion?
+- *She's moving to Bujumbura. — She's moving where?* — Ŝi translokiĝos al Buĵumburo. — Kien?
+- *He paid five hundred dollars. — He paid how much?* — Li pagis kvincent dolarojn. — Kiom li pagis?
+- *I quit my job. — You did what?* — Mi forlasis mian laboron. — Vi faris kion?
+
+Por surprizo pri la tuta frazo oni ripetas ĝin kun leviĝanta tono, aŭ uzas mallongan
+demandon kun helpverbo (vidu [Mallongaj respondoj](#mallongaj-respondoj)):
+
+- *We're getting married. — You're getting married? That's wonderful!* — Ni geedziĝos. — Vi geedziĝos? Mirinde!
+- *I've been to Mongolia. — Have you? When?* — Mi estis en Mongolio. — Ĉu vere? Kiam?

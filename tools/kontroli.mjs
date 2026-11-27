@@ -6,10 +6,12 @@
 //   - gramatiko/README.md links every topic file;
 //   - data/neregulaj-verboj.json: no duplicates, three forms each, and the
 //     same verbs as the table in 22-neregulaj-verboj.md.
+//   - the same for kurso/ (vocabulary, readings, sector tracks): each topic has
+//     a "sekcio", and file names are unique across both folders;
 // Exit status 1 when anything fails. Pass file names to check only those.
 import fs from "node:fs";
 import path from "node:path";
-import { ROOT, GRAMATIKO, LEVELS, topicFiles, parseTopic } from "./gramatiko.mjs";
+import { ROOT, GRAMATIKO, KURSO, DIRS, LEVELS, topicFiles, parseTopic } from "./gramatiko.mjs";
 
 const errors = [];
 const err = (msg) => errors.push(msg);
@@ -17,11 +19,14 @@ const err = (msg) => errors.push(msg);
 const only = process.argv.slice(2).map((f) => path.basename(f));
 const files = topicFiles();
 const topics = new Map();
-for (const f of files) {
-  try {
-    topics.set(f, parseTopic(f));
-  } catch (e) {
-    err(e.message);
+for (const dir of DIRS) {
+  for (const f of topicFiles(dir)) {
+    if (topics.has(f)) err(`${f}: the same file name in gramatiko/ and kurso/`);
+    try {
+      topics.set(f, parseTopic(f, dir));
+    } catch (e) {
+      err(e.message);
+    }
   }
 }
 
@@ -31,6 +36,7 @@ for (const [f, t] of topics) {
   if (t.slug && !f.endsWith(`-${t.slug}.md`)) err(`${f}: slug ${t.slug} does not match the file name`);
   if (!t.caption) err(`${f}: no "# " title`);
   if (!t.points.length) err(`${f}: no sub-points`);
+  if (t.dir === KURSO && t.section === "Gramatiko") err(`${f}: kurso/ topics need a sekcio (Vortaro, Legado, Fakoj)`);
   const ids = new Set();
   for (const p of t.points) {
     if (!/^[a-z0-9-]+$/.test(p.id)) err(`${f}:${p.line}: bad or missing id "${p.id}"`);
@@ -41,7 +47,7 @@ for (const [f, t] of topics) {
   const idx = t.points.map((p) => LEVELS.indexOf(p.level)).filter((i) => i >= 0);
   const range = idx.length ? `${LEVELS[Math.min(...idx)]}-${LEVELS[Math.max(...idx)]}` : "";
   if (range && t.levels !== range) err(`${f}: niveloj ${t.levels}, but the sub-points span ${range}`);
-  const src = fs.readFileSync(path.join(GRAMATIKO, f), "utf8").split("\n");
+  const src = fs.readFileSync(path.join(t.dir, f), "utf8").split("\n");
   src.forEach((line, i) => {
     // An example: a list item whose first italic span is a sentence.
     if (/^\s*- (✗ )?\*[^*]+[.?!]\*/.test(line) && !/ — \S/.test(line)) {
@@ -70,6 +76,13 @@ if (!only.length) {
   else {
     const r = fs.readFileSync(readme, "utf8");
     for (const f of files) if (!r.includes(`(${f})`)) err(`gramatiko/README.md does not link ${f}`);
+  }
+  const kr = path.join(KURSO, "README.md");
+  const kfiles = topicFiles(KURSO);
+  if (kfiles.length && !fs.existsSync(kr)) err("kurso/README.md missing");
+  else if (kfiles.length) {
+    const r = fs.readFileSync(kr, "utf8");
+    for (const f of kfiles) if (!r.includes(`(${f})`)) err(`kurso/README.md does not link ${f}`);
   }
 }
 

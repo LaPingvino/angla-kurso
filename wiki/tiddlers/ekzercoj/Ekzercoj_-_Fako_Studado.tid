@@ -1,0 +1,18 @@
+title: Ekzercoj - Fako Studado
+tags: Ekzercoj B2
+angla-temo: fako-studado
+caption: Fako: studado kaj ekzamenoj
+angla-priskribo: La vortoj kaj frazoj de kandidatiĝo, ekzameno kaj studado. Vidu [[Fako - Studado kaj ekzamenoj]].
+
+<$ekzercaro reen="Fako - Studado kaj ekzamenoj">
+<$ekzerco id="fs-01" speco="plenigi" demando="I am going to ___ the IELTS test in March. (fari)" respondoj="take / sit" traduko="Mi faros la ekzamenon IELTS en marto." klarigo="Oni diras take an exam (BA ankaŭ sit an exam), ne make an exam."/>
+<$ekzerco id="fs-02" speco="plenigi" demando="The ___ for applications is 15 May. (limdato)" respondoj="deadline" traduko="La limdato por kandidatiĝoj estas la 15-a de majo."/>
+<$ekzerco id="fs-03" speco="elekto" demando="I need a ___ to pay my tuition fees. (stipendio)" opcioj="stipendium|recipe|scholarship" gusta="2" traduko="Mi bezonas stipendion por pagi la kotizon de miaj studoj." klarigo="Stipendio por studado estas scholarship."/>
+<$ekzerco id="fs-04" speco="elekto" demando="We have a ___ on climate change every Tuesday in the big hall. (prelego)" opcioj="lecture|lection|lesson" gusta="0" traduko="Ni havas prelegon pri la klimata ŝanĝo ĉiun mardon en la granda salono." klarigo="Lecture = prelego en universitato; lesson = leciono en lernejo."/>
+<$ekzerco id="fs-05" speco="plenigi" demando="I ___ (be) interested in water since I was a child." respondoj="have been" traduko="Mi interesiĝas pri akvo ekde mia infaneco." klarigo="Post since: la present perfect, kie Esperanto uzas la prezencon."/>
+<$ekzerco id="fs-06" speco="elekto" demando="Formala retpoŝto al oficejo, kies laborantojn vi ne konas. Kiel vi finas ĝin?" opcioj="Cheers,|Yours faithfully,|See you soon," gusta="1" traduko="Kun estimo," klarigo="Yours faithfully post Dear Sir or Madam; Yours sincerely, se vi konas la nomon."/>
+<$ekzerco id="fs-07" speco="ordigi" respondoj="I am writing to ask about the entry requirements." traduko="Mi skribas por demandi pri la kondiĉoj por akcepto."/>
+<$ekzerco id="fs-08" speco="ordigi" respondoj="Could you please confirm that my application has been received?" traduko="Ĉu vi bonvolus konfirmi, ke mia kandidatiĝo alvenis?"/>
+<$ekzerco id="fs-09" speco="auskulti" opcioj="essay|easy" ipa="ˈeseɪ|ˈiːzi" gusta="0" traduko="essay = eseo; easy = facila" klarigo="Essay havas mallongan /e/ kaj la akcenton sur la unua silabo."/>
+<$ekzerco id="fs-10" speco="auskulti" opcioj="grade|great" ipa="ɡreɪd|ɡreɪt" gusta="1" traduko="great = grandioza; grade = noto (UA)" klarigo="La fina konsonanto: voĉa /d/ aŭ senvoĉa /t/. Antaŭ /t/ la vokalo sonas pli mallonga."/>
+</$ekzercaro>

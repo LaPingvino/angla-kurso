@@ -90,7 +90,7 @@
    "temo": "pronomoj",
    "tiddler": "Gramatiko - Pronomoj",
    "titolo": "Pronomoj",
-   "niveloj": "A1-B1",
+   "niveloj": "A1-B2",
    "dosiero": "gramatiko/05-pronomoj.md",
    "punktoj": [
     "pronomoj/subjekto-objekto",
@@ -100,6 +100,7 @@
     "pronomoj/mem",
     "pronomoj/reciproko",
     "pronomoj/it-there",
+    "pronomoj/it-objekto",
     "pronomoj/it-genro",
     "pronomoj/generalaj",
     "pronomoj/one",
@@ -112,7 +113,7 @@
    "temo": "determinantoj",
    "tiddler": "Gramatiko - Determinantoj kaj Kvantoroj",
    "titolo": "Determiners kaj quantifiers",
-   "niveloj": "A1-B1",
+   "niveloj": "A1-B2",
    "dosiero": "gramatiko/06-determinantoj.md",
    "punktoj": [
     "determinantoj/tabelvortoj",
@@ -125,7 +126,8 @@
     "determinantoj/both-either",
     "determinantoj/other",
     "determinantoj/aliaj-kvantoroj",
-    "determinantoj/of"
+    "determinantoj/of",
+    "determinantoj/formalaj-kvantoroj"
    ]
   },
   {
@@ -145,6 +147,7 @@
     "adjektivoj/ed-ing",
     "adjektivoj/substantivigo",
     "adjektivoj/komplemento",
+    "adjektivoj/kunmetitaj",
     "adjektivoj/grado"
    ]
   },
@@ -159,18 +162,20 @@
     "adverboj/adjektivo-adverbo",
     "adverboj/sen-ly",
     "adverboj/loko",
+    "adverboj/fokusaj",
     "adverboj/ofteco",
     "adverboj/grado",
     "adverboj/komparo",
     "adverboj/frazaj",
-    "adverboj/loko-direkto"
+    "adverboj/loko-direkto",
+    "adverboj/ne-plu"
    ]
   },
   {
    "temo": "numeraloj",
    "tiddler": "Gramatiko - Numeraloj",
    "titolo": "Numeraloj: nombroj, datoj, horoj",
-   "niveloj": "A0-B1",
+   "niveloj": "A0-B2",
    "dosiero": "gramatiko/09-numeraloj.md",
    "punktoj": [
     "numeraloj/bazaj-nombroj",
@@ -181,7 +186,8 @@
     "numeraloj/jaroj",
     "numeraloj/horoj",
     "numeraloj/mono-mezuroj",
-    "numeraloj/nombroj-en-frazoj"
+    "numeraloj/nombroj-en-frazoj",
+    "numeraloj/proksimumaj"
    ]
   },
   {
@@ -296,6 +302,8 @@
     "modalaj-verboj/modalo-have",
     "modalaj-verboj/will-would",
     "modalaj-verboj/need-dare",
+    "modalaj-verboj/probableco",
+    "modalaj-verboj/supposed-to",
     "modalaj-verboj/superrigardo"
    ]
   },
@@ -374,6 +382,7 @@
     "infinitivo-kaj-gerundio/objekto-to",
     "infinitivo-kaj-gerundio/demandvorto",
     "infinitivo-kaj-gerundio/formoj",
+    "infinitivo-kaj-gerundio/fiksaj-ing",
     "infinitivo-kaj-gerundio/esperanto"
    ]
   },
@@ -454,7 +463,8 @@
     "demandoj-kaj-neado/vostoj",
     "demandoj-kaj-neado/nerektaj",
     "demandoj-kaj-neado/emfazo",
-    "demandoj-kaj-neado/imperativo"
+    "demandoj-kaj-neado/imperativo",
+    "demandoj-kaj-neado/klarigaj"
    ]
   },
   {
@@ -532,6 +542,7 @@
     "prepozicioj/movo",
     "prepozicioj/tempo",
     "prepozicioj/dauro",
+    "prepozicioj/tempaj-paroj",
     "prepozicioj/aliaj-signifoj",
     "prepozicioj/dependaj",
     "prepozicioj/fine",
@@ -555,6 +566,8 @@
     "konjunkcioj/kondico-koncedo",
     "konjunkcioj/komparo-maniero",
     "konjunkcioj/ligaj-adverboj",
+    "konjunkcioj/ajn",
+    "konjunkcioj/dusencaj",
     "konjunkcioj/specoj",
     "konjunkcioj/formalaj"
    ]
@@ -628,6 +641,7 @@
     "registro/gentileco",
     "registro/alparolo",
     "registro/akademia",
+    "registro/formalaj-leteroj",
     "registro/parola",
     "registro/inkluziva"
    ]
@@ -666,6 +680,124 @@
     "altnivela-stilo/paralelismo",
     "altnivela-stilo/tradukado",
     "altnivela-stilo/kalkoj"
+   ]
+  },
+  {
+   "temo": "vortoj-b2",
+   "tiddler": "Vortoj B2",
+   "titolo": "Vortoj por la nivelo B2",
+   "niveloj": "B2-B2",
+   "dosiero": "kurso/01-vortoj-b2.md",
+   "punktoj": [
+    "vortoj-b2/laboro",
+    "vortoj-b2/mono",
+    "vortoj-b2/sano",
+    "vortoj-b2/medio",
+    "vortoj-b2/teknologio",
+    "vortoj-b2/socio",
+    "vortoj-b2/edukado",
+    "vortoj-b2/novajoj",
+    "vortoj-b2/sentoj",
+    "vortoj-b2/lego",
+    "vortoj-b2/urbo",
+    "vortoj-b2/make-do"
+   ]
+  },
+  {
+   "temo": "legado-b2",
+   "tiddler": "Legado B2",
+   "titolo": "Legaĵoj por la nivelo B2",
+   "niveloj": "B2-B2",
+   "dosiero": "kurso/02-legado-b2.md",
+   "punktoj": [
+    "legado-b2/nairobi",
+    "legado-b2/bujumbura",
+    "legado-b2/sahel",
+    "legado-b2/kampala",
+    "legado-b2/el-alto",
+    "legado-b2/isfahan",
+    "legado-b2/manila",
+    "legado-b2/kongo",
+    "legado-b2/kafo",
+    "legado-b2/radio"
+   ]
+  },
+  {
+   "temo": "fako-studado",
+   "tiddler": "Fako - Studado kaj ekzamenoj",
+   "titolo": "Studado kaj ekzamenoj en la angla",
+   "niveloj": "B2-B2",
+   "dosiero": "kurso/11-fako-studado.md",
+   "punktoj": [
+    "fako-studado/vortoj",
+    "fako-studado/frazoj",
+    "fako-studado/sceno",
+    "fako-studado/sonoj"
+   ]
+  },
+  {
+   "temo": "fako-klientservo",
+   "tiddler": "Fako - Klientservo",
+   "titolo": "Klientservo kaj vokcentroj",
+   "niveloj": "B2-B2",
+   "dosiero": "kurso/12-fako-klientservo.md",
+   "punktoj": [
+    "fako-klientservo/vortoj",
+    "fako-klientservo/frazoj",
+    "fako-klientservo/sceno",
+    "fako-klientservo/sonoj"
+   ]
+  },
+  {
+   "temo": "fako-sano",
+   "tiddler": "Fako - Sano",
+   "titolo": "Sano kaj flegado",
+   "niveloj": "B2-B2",
+   "dosiero": "kurso/13-fako-sano.md",
+   "punktoj": [
+    "fako-sano/vortoj",
+    "fako-sano/frazoj",
+    "fako-sano/sceno",
+    "fako-sano/sonoj"
+   ]
+  },
+  {
+   "temo": "fako-reta-laboro",
+   "tiddler": "Fako - Reta laboro kaj IT",
+   "titolo": "Reta laboro kaj IT",
+   "niveloj": "B2-B2",
+   "dosiero": "kurso/14-fako-reta-laboro.md",
+   "punktoj": [
+    "fako-reta-laboro/vortoj",
+    "fako-reta-laboro/frazoj",
+    "fako-reta-laboro/sceno",
+    "fako-reta-laboro/sonoj"
+   ]
+  },
+  {
+   "temo": "fako-turismo",
+   "tiddler": "Fako - Turismo",
+   "titolo": "Turismo",
+   "niveloj": "B2-B2",
+   "dosiero": "kurso/15-fako-turismo.md",
+   "punktoj": [
+    "fako-turismo/vortoj",
+    "fako-turismo/frazoj",
+    "fako-turismo/sceno",
+    "fako-turismo/sonoj"
+   ]
+  },
+  {
+   "temo": "fako-humanitara",
+   "tiddler": "Fako - Humanitara laboro",
+   "titolo": "Humanitara laboro",
+   "niveloj": "B2-B2",
+   "dosiero": "kurso/16-fako-humanitara.md",
+   "punktoj": [
+    "fako-humanitara/vortoj",
+    "fako-humanitara/frazoj",
+    "fako-humanitara/sceno",
+    "fako-humanitara/sonoj"
    ]
   }
  ],
@@ -1184,6 +1316,15 @@
    "resumo": "Angla frazo preskaŭ ĉiam bezonas subjekton."
   },
   {
+   "id": "pronomoj/it-objekto",
+   "temo": "pronomoj",
+   "tiddler": "Gramatiko - Pronomoj - It kiel antaŭa objekto: I find it hard to...",
+   "titolo": "It kiel antaŭa objekto: I find it hard to...",
+   "nivelo": "B2",
+   "kontrasto": true,
+   "resumo": "Vi jam konas it kiel antaŭan subjekton:"
+  },
+  {
    "id": "pronomoj/it-genro",
    "temo": "pronomoj",
    "tiddler": "Gramatiko - Pronomoj - It, he, she por bestoj kaj aĵoj",
@@ -1337,6 +1478,15 @@
    "resumo": "Quantifier + of + difinita grupo (the, my, these, pronomo)."
   },
   {
+   "id": "determinantoj/formalaj-kvantoroj",
+   "temo": "determinantoj",
+   "tiddler": "Gramatiko - Determinantoj kaj Kvantoroj - Kvantoj en skriba stilo: a great deal of, a large number of",
+   "titolo": "Kvantoj en skriba stilo: a great deal of, a large number of",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "En raportoj, ekzamenoj kaj novaĵoj a lot of kaj lots of sonas tro parole."
+  },
+  {
    "id": "adjektivoj/sen-akordo",
    "temo": "adjektivoj",
    "tiddler": "Gramatiko - Adjektivoj - Neniu akordo",
@@ -1427,6 +1577,15 @@
    "resumo": "Multaj adjektivoj havas fiksitan prepozicion (vidu Prepozicioj):"
   },
   {
+   "id": "adjektivoj/kunmetitaj",
+   "temo": "adjektivoj",
+   "tiddler": "Gramatiko - Adjektivoj - Kunmetitaj adjektivoj: well-paid, English-speaking",
+   "titolo": "Kunmetitaj adjektivoj: well-paid, English-speaking",
+   "nivelo": "B2",
+   "kontrasto": true,
+   "resumo": "Esperanto kunmetas adjektivojn per unu vorto:"
+  },
+  {
    "id": "adjektivoj/grado",
    "temo": "adjektivoj",
    "tiddler": "Gramatiko - Adjektivoj - Gradigeblaj kaj negradigeblaj adjektivoj",
@@ -1472,6 +1631,15 @@
    "resumo": "La plej grava regulo:"
   },
   {
+   "id": "adverboj/fokusaj",
+   "temo": "adverboj",
+   "tiddler": "Gramatiko - Adverboj - La loko de only, even, also, just",
+   "titolo": "La loko de only, even, also, just",
+   "nivelo": "B2",
+   "kontrasto": true,
+   "resumo": "En Esperanto nur, eĉ kaj ankaŭ staras rekte antaŭ la vorto, al kiu ili rilatas:"
+  },
+  {
    "id": "adverboj/ofteco",
    "temo": "adverboj",
    "tiddler": "Gramatiko - Adverboj - Adverboj de ofteco",
@@ -1515,6 +1683,15 @@
    "nivelo": "A2",
    "kontrasto": true,
    "resumo": "Esperanto montras direkton per -n ĉe adverboj:"
+  },
+  {
+   "id": "adverboj/ne-plu",
+   "temo": "adverboj",
+   "tiddler": "Gramatiko - Adverboj - No longer, not any more, still: ne plu kaj ankoraŭ",
+   "titolo": "No longer, not any more, still: ne plu kaj ankoraŭ",
+   "nivelo": "B2",
+   "kontrasto": true,
+   "resumo": "Esperanto ne plu havas en la angla du oftajn formojn, kaj neniu el ili estas not more:"
   },
   {
    "id": "numeraloj/bazaj-nombroj",
@@ -1596,6 +1773,15 @@
    "nivelo": "B1",
    "kontrasto": false,
    "resumo": "Ciferoj aŭ vortoj?"
+  },
+  {
+   "id": "numeraloj/proksimumaj",
+   "temo": "numeraloj",
+   "tiddler": "Gramatiko - Numeraloj - Proksimumaj nombroj kaj ŝanĝoj: roughly, just over, rose by",
+   "titolo": "Proksimumaj nombroj kaj ŝanĝoj: roughly, just over, rose by",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Raportoj, novaĵoj kaj ekzamenoj (ekzemple IELTS) parolas multe pri proksimumaj nombroj kaj pri ŝanĝoj."
   },
   {
    "id": "verboj/formoj",
@@ -2138,6 +2324,24 @@
    "resumo": "Need kaj dare povas esti aŭ ordinaraj verboj aŭ modal verbs."
   },
   {
+   "id": "modalaj-verboj/probableco",
+   "temo": "modalaj-verboj",
+   "tiddler": "Gramatiko - Verboj - Modalaj Verboj - Probableco: be likely to, be bound to, be sure to",
+   "titolo": "Probableco: be likely to, be bound to, be sure to",
+   "nivelo": "B2",
+   "kontrasto": true,
+   "resumo": "Krom la modal verbs (may, might, must), la angla havas esprimojn kun be + adjektivo + to-infinitivo, kiuj diras, kiom probabla estas io."
+  },
+  {
+   "id": "modalaj-verboj/supposed-to",
+   "temo": "modalaj-verboj",
+   "tiddler": "Gramatiko - Verboj - Modalaj Verboj - Be supposed to kaj be expected to",
+   "titolo": "Be supposed to kaj be expected to",
+   "nivelo": "B2",
+   "kontrasto": true,
+   "resumo": "Be supposed to + baza formo diras, kio devus okazi laŭ regulo, plano, interkonsento aŭ laŭ tio, kion homoj diras."
+  },
+  {
    "id": "modalaj-verboj/superrigardo",
    "temo": "modalaj-verboj",
    "tiddler": "Gramatiko - Verboj - Modalaj Verboj - Superrigardo de la modal verbs",
@@ -2514,6 +2718,15 @@
    "nivelo": "B2",
    "kontrasto": false,
    "resumo": "Ambaŭ, la infinitivo kaj la gerund, havas formon de perfect kaj pasivan formon:"
+  },
+  {
+   "id": "infinitivo-kaj-gerundio/fiksaj-ing",
+   "temo": "infinitivo-kaj-gerundio",
+   "tiddler": "Gramatiko - Gerundioj kaj Infinitivoj - Fiksaj esprimoj kun -ing: it's no use, be worth, have difficulty",
+   "titolo": "Fiksaj esprimoj kun -ing: it's no use, be worth, have difficulty",
+   "nivelo": "B2",
+   "kontrasto": true,
+   "resumo": "Post kelkaj fiksaj esprimoj venas ĉiam la gerund."
   },
   {
    "id": "infinitivo-kaj-gerundio/esperanto",
@@ -2921,6 +3134,15 @@
    "resumo": "La angla imperative (en Esperanto:"
   },
   {
+   "id": "demandoj-kaj-neado/klarigaj",
+   "temo": "demandoj-kaj-neado",
+   "tiddler": "Gramatiko - Demandoj kaj Neado - Peti klarigon kaj echo questions: Sorry?, You did what?",
+   "titolo": "Peti klarigon kaj echo questions: Sorry?, You did what?",
+   "nivelo": "B2",
+   "kontrasto": true,
+   "resumo": "En vera konversacio oni ofte ne aŭdas aŭ ne komprenas ĉion."
+  },
+  {
    "id": "vortordo/svo",
    "temo": "vortordo",
    "tiddler": "Gramatiko - Frazstrukturo - La baza ordo: subjekto – verbo – objekto",
@@ -3290,6 +3512,15 @@
    "resumo": "Esperanto dum havas tri anglajn tradukojn (for, during, while), kaj antaŭ + daŭro iĝas ago post la daŭro."
   },
   {
+   "id": "prepozicioj/tempaj-paroj",
+   "temo": "prepozicioj",
+   "tiddler": "Gramatiko - Prepozicioj - Tempaj paroj: on time kaj in time, at the end kaj in the end, not until",
+   "titolo": "Tempaj paroj: on time kaj in time, at the end kaj in the end, not until",
+   "nivelo": "B2",
+   "kontrasto": true,
+   "resumo": "Kelkaj tempaj esprimoj aspektas preskaŭ samaj, sed havas malsaman sencon."
+  },
+  {
    "id": "prepozicioj/aliaj-signifoj",
    "temo": "prepozicioj",
    "tiddler": "Gramatiko - Prepozicioj - Aliaj signifoj: with, by, for, of, about",
@@ -3414,6 +3645,24 @@
    "nivelo": "B1",
    "kontrasto": true,
    "resumo": "Ligaj adverboj montras la rilaton inter du frazoj, sed ne kunigas ilin gramatike."
+  },
+  {
+   "id": "konjunkcioj/ajn",
+   "temo": "konjunkcioj",
+   "tiddler": "Gramatiko - Konjunkcioj kaj Subfrazoj - Whatever, whoever, wherever, however: la anglaj -ajn",
+   "titolo": "Whatever, whoever, wherever, however: la anglaj -ajn",
+   "nivelo": "B2",
+   "kontrasto": true,
+   "resumo": "Esperanto aldonas ajn al la tabelvortoj:"
+  },
+  {
+   "id": "konjunkcioj/dusencaj",
+   "temo": "konjunkcioj",
+   "tiddler": "Gramatiko - Konjunkcioj kaj Subfrazoj - Since, as, while: subjunkcioj kun du sencoj",
+   "titolo": "Since, as, while: subjunkcioj kun du sencoj",
+   "nivelo": "B2",
+   "kontrasto": true,
+   "resumo": "Esperanto havas apartajn vortojn por tempo kaj kialo:"
   },
   {
    "id": "konjunkcioj/specoj",
@@ -3749,6 +3998,15 @@
    "resumo": "En sciencaj kaj profesiaj tekstoj validas aliaj kutimoj ol en parolo:"
   },
   {
+   "id": "registro/formalaj-leteroj",
+   "temo": "registro",
+   "tiddler": "Gramatiko - Formala kaj Neformala Lingvaĵo - Formalaj retleteroj: komenco, peto, fino",
+   "titolo": "Formalaj retleteroj: komenco, peto, fino",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Formala retletero (al universitato, al nova laborejo, al oficejo) havas en la angla fiksan formon kaj fiksajn frazojn."
+  },
+  {
    "id": "registro/parola",
    "temo": "registro",
    "tiddler": "Gramatiko - Formala kaj Neformala Lingvaĵo - Neformala parola angla",
@@ -3927,6 +4185,420 @@
    "nivelo": "C2",
    "kontrasto": true,
    "resumo": "Iuj esprimoj estas gramatike ĝustaj, sed troe uzataj de ne-denaskuloj, ĉar ili estas laŭvortaj tradukoj el Esperanto aŭ el aliaj Eŭropaj lingvoj."
+  },
+  {
+   "id": "vortoj-b2/laboro",
+   "temo": "vortoj-b2",
+   "tiddler": "Vortoj B2 - Laboro kaj kariero",
+   "titolo": "Laboro kaj kariero",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Falsaj amikoj."
+  },
+  {
+   "id": "vortoj-b2/mono",
+   "temo": "vortoj-b2",
+   "tiddler": "Vortoj B2 - Mono kaj ekonomio",
+   "titolo": "Mono kaj ekonomio",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Atentu."
+  },
+  {
+   "id": "vortoj-b2/sano",
+   "temo": "vortoj-b2",
+   "tiddler": "Vortoj B2 - Sano kaj korpo",
+   "titolo": "Sano kaj korpo",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Falsaj amikoj."
+  },
+  {
+   "id": "vortoj-b2/medio",
+   "temo": "vortoj-b2",
+   "tiddler": "Vortoj B2 - Medio kaj klimato",
+   "titolo": "Medio kaj klimato",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Atentu."
+  },
+  {
+   "id": "vortoj-b2/teknologio",
+   "temo": "vortoj-b2",
+   "tiddler": "Vortoj B2 - Teknologio kaj interreto",
+   "titolo": "Teknologio kaj interreto",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Falsaj amikoj."
+  },
+  {
+   "id": "vortoj-b2/socio",
+   "temo": "vortoj-b2",
+   "tiddler": "Vortoj B2 - Socio kaj politiko",
+   "titolo": "Socio kaj politiko",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Atentu."
+  },
+  {
+   "id": "vortoj-b2/edukado",
+   "temo": "vortoj-b2",
+   "tiddler": "Vortoj B2 - Edukado",
+   "titolo": "Edukado",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Falsaj amikoj."
+  },
+  {
+   "id": "vortoj-b2/novajoj",
+   "temo": "vortoj-b2",
+   "tiddler": "Vortoj B2 - Novaĵoj kaj amaskomunikiloj",
+   "titolo": "Novaĵoj kaj amaskomunikiloj",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Falsaj amikoj."
+  },
+  {
+   "id": "vortoj-b2/sentoj",
+   "temo": "vortoj-b2",
+   "tiddler": "Vortoj B2 - Sentoj kaj karaktero",
+   "titolo": "Sentoj kaj karaktero",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Falsaj amikoj."
+  },
+  {
+   "id": "vortoj-b2/lego",
+   "temo": "vortoj-b2",
+   "tiddler": "Vortoj B2 - Leĝo kaj krimo",
+   "titolo": "Leĝo kaj krimo",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Falsaj amikoj."
+  },
+  {
+   "id": "vortoj-b2/urbo",
+   "temo": "vortoj-b2",
+   "tiddler": "Vortoj B2 - Urbo, loĝado kaj transporto",
+   "titolo": "Urbo, loĝado kaj transporto",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Atentu."
+  },
+  {
+   "id": "vortoj-b2/make-do",
+   "temo": "vortoj-b2",
+   "tiddler": "Vortoj B2 - Kolokacioj kun make, do, take kaj have",
+   "titolo": "Kolokacioj kun make, do, take kaj have",
+   "nivelo": "B2",
+   "kontrasto": true,
+   "resumo": "Esperanto diras ofte simple fari."
+  },
+  {
+   "id": "legado-b2/nairobi",
+   "temo": "legado-b2",
+   "tiddler": "Legado B2 - Mono en la poŝo: telefonoj en Najrobo",
+   "titolo": "Mono en la poŝo: telefonoj en Najrobo",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Artikolo pri tio, kiel homoj en Kenjo pagas kaj sendas monon per telefono."
+  },
+  {
+   "id": "legado-b2/bujumbura",
+   "temo": "legado-b2",
+   "tiddler": "Legado B2 - La kooperativo de tajloroj en Buĵumburo",
+   "titolo": "La kooperativo de tajloroj en Buĵumburo",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Portreto de virinoj, kiuj kune kudras vestojn en la ĉefurbo de Burundo."
+  },
+  {
+   "id": "legado-b2/sahel",
+   "temo": "legado-b2",
+   "tiddler": "Legado B2 - Suno super la vilaĝo",
+   "titolo": "Suno super la vilaĝo",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Parolado de instruisto en vilaĝo en la Sahelo, dum festo por la nova sunenergia sistemo."
+  },
+  {
+   "id": "legado-b2/kampala",
+   "temo": "legado-b2",
+   "tiddler": "Legado B2 - La buso de Kampalo al Kigalo",
+   "titolo": "La buso de Kampalo al Kigalo",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Rakonto pri longa vojaĝo per buso inter Ugando kaj Ruando."
+  },
+  {
+   "id": "legado-b2/el-alto",
+   "temo": "legado-b2",
+   "tiddler": "Legado B2 - La merkato de El Alto",
+   "titolo": "La merkato de El Alto",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Artikolo pri granda merkato en Bolivio, alte en la Andoj."
+  },
+  {
+   "id": "legado-b2/isfahan",
+   "temo": "legado-b2",
+   "tiddler": "Legado B2 - Vespero de poezio en Isfahano",
+   "titolo": "Vespero de poezio en Isfahano",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Rememoro de virino pri la poeziaj vesperoj de sia avo en Irano."
+  },
+  {
+   "id": "legado-b2/manila",
+   "temo": "legado-b2",
+   "tiddler": "Legado B2 - Tajfuno super Manilo",
+   "titolo": "Tajfuno super Manilo",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Raporto de radio-novaĵoj post forta ŝtormo en Filipinoj."
+  },
+  {
+   "id": "legado-b2/kongo",
+   "temo": "legado-b2",
+   "tiddler": "Legado B2 - Boato sur la rivero Kongo",
+   "titolo": "Boato sur la rivero Kongo",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Rakonto pri vojaĝo per rivera boato en Kongo."
+  },
+  {
+   "id": "legado-b2/kafo",
+   "temo": "legado-b2",
+   "tiddler": "Legado B2 - Kafo, kiu restas hejme",
+   "titolo": "Kafo, kiu restas hejme",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Opinia teksto de virino, kiu kultivas kafon ĉe la lago Kivuo."
+  },
+  {
+   "id": "legado-b2/radio",
+   "temo": "legado-b2",
+   "tiddler": "Legado B2 - Radio en la tendaro",
+   "titolo": "Radio en la tendaro",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Intervjuo kun junulo, kiu gvidas radiostacion en tendaro por rifuĝintoj."
+  },
+  {
+   "id": "fako-studado/vortoj",
+   "temo": "fako-studado",
+   "tiddler": "Fako - Studado kaj ekzamenoj - Vortoj",
+   "titolo": "Vortoj",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Kelkaj vortoj aspektas kiel Esperantaj, sed signifas ion alian:"
+  },
+  {
+   "id": "fako-studado/frazoj",
+   "temo": "fako-studado",
+   "tiddler": "Fako - Studado kaj ekzamenoj - Tipaj frazoj",
+   "titolo": "Tipaj frazoj",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "En formala retpoŝto skribu la plenajn formojn (I am, ne I'm)."
+  },
+  {
+   "id": "fako-studado/sceno",
+   "temo": "fako-studado",
+   "tiddler": "Fako - Studado kaj ekzamenoj - Sceno: prepari kandidatiĝon en Ŝirazo",
+   "titolo": "Sceno: prepari kandidatiĝon en Ŝirazo",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Parisa loĝas en Ŝirazo kaj volas studi magistran programon pri akvo."
+  },
+  {
+   "id": "fako-studado/sonoj",
+   "temo": "fako-studado",
+   "tiddler": "Fako - Studado kaj ekzamenoj - Sonoj",
+   "titolo": "Sonoj",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Kelkaj vortoj de la studado sonas malsame laŭ la regiono."
+  },
+  {
+   "id": "fako-klientservo/vortoj",
+   "temo": "fako-klientservo",
+   "tiddler": "Fako - Klientservo - Vortoj",
+   "titolo": "Vortoj",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "To control signifas regi aŭ direkti, ne kontroli."
+  },
+  {
+   "id": "fako-klientservo/frazoj",
+   "temo": "fako-klientservo",
+   "tiddler": "Fako - Klientservo - Tipaj frazoj",
+   "titolo": "Tipaj frazoj",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Ĉe telefono la kliento ne vidas vian vizaĝon, do la vortoj portas la tutan ĝentilecon."
+  },
+  {
+   "id": "fako-klientservo/sceno",
+   "temo": "fako-klientservo",
+   "tiddler": "Fako - Klientservo - Sceno: malfacila voko en Manilo",
+   "titolo": "Sceno: malfacila voko en Manilo",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Joy laboras en la nokta deĵoro de vokcentro en Makati, en Manilo."
+  },
+  {
+   "id": "fako-klientservo/sonoj",
+   "temo": "fako-klientservo",
+   "tiddler": "Fako - Klientservo - Sonoj",
+   "titolo": "Sonoj",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "En vokcentro vi aŭdas klientojn el multaj landoj."
+  },
+  {
+   "id": "fako-sano/vortoj",
+   "temo": "fako-sano",
+   "tiddler": "Fako - Sano - Vortoj",
+   "titolo": "Vortoj",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Recipe estas kuirrecepto, kaj receipt estas kvitanco; la recepto de kuracisto estas prescription."
+  },
+  {
+   "id": "fako-sano/frazoj",
+   "temo": "fako-sano",
+   "tiddler": "Fako - Sano - Tipaj frazoj",
+   "titolo": "Tipaj frazoj",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Kun pacientoj parolu per simplaj vortoj:"
+  },
+  {
+   "id": "fako-sano/sceno",
+   "temo": "fako-sano",
+   "tiddler": "Fako - Sano - Sceno: en kliniko en Lomeo",
+   "titolo": "Sceno: en kliniko en Lomeo",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Afi estas togolanda flegistino en kliniko en la kvartalo Bè, en Lomeo."
+  },
+  {
+   "id": "fako-sano/sonoj",
+   "temo": "fako-sano",
+   "tiddler": "Fako - Sano - Sonoj",
+   "titolo": "Sonoj",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Kelkaj medicinaj vortoj sonas malsame laŭ la regiono."
+  },
+  {
+   "id": "fako-reta-laboro/vortoj",
+   "temo": "fako-reta-laboro",
+   "tiddler": "Fako - Reta laboro kaj IT - Vortoj",
+   "titolo": "Vortoj",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Push havas du sencojn ĉi tie:"
+  },
+  {
+   "id": "fako-reta-laboro/frazoj",
+   "temo": "fako-reta-laboro",
+   "tiddler": "Fako - Reta laboro kaj IT - Tipaj frazoj",
+   "titolo": "Tipaj frazoj",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "En retletero al kliento oni salutas (Hi Lena, aŭ pli formale Dear Ms Weber,) kaj finas per Best regards aŭ Kind regards."
+  },
+  {
+   "id": "fako-reta-laboro/sceno",
+   "temo": "fako-reta-laboro",
+   "tiddler": "Fako - Reta laboro kaj IT - Sceno: video-voko el Lagos",
+   "titolo": "Sceno: video-voko el Lagos",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Chidinma estas programistino en Yaba, parto de Lagos."
+  },
+  {
+   "id": "fako-reta-laboro/sonoj",
+   "temo": "fako-reta-laboro",
+   "tiddler": "Fako - Reta laboro kaj IT - Sonoj",
+   "titolo": "Sonoj",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Router sonas malsame en Britio kaj Usono."
+  },
+  {
+   "id": "fako-turismo/vortoj",
+   "temo": "fako-turismo",
+   "tiddler": "Fako - Turismo - Vortoj",
+   "titolo": "Vortoj",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": ""
+  },
+  {
+   "id": "fako-turismo/frazoj",
+   "temo": "fako-turismo",
+   "tiddler": "Fako - Turismo - Tipaj frazoj",
+   "titolo": "Tipaj frazoj",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Ĉe la akcepto oni parolas ĝentile kaj iom formale:"
+  },
+  {
+   "id": "fako-turismo/sceno",
+   "temo": "fako-turismo",
+   "tiddler": "Fako - Turismo - Sceno: problemo kun permesilo",
+   "titolo": "Sceno: problemo kun permesilo",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Gastejo apud Musanze, en norda Ruando, proksime al la Nacia Parko de la Vulkanoj."
+  },
+  {
+   "id": "fako-turismo/sonoj",
+   "temo": "fako-turismo",
+   "tiddler": "Fako - Turismo - Sonoj",
+   "titolo": "Sonoj",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Route (vojo, itinero) en Britio ĉiam sonas kiel root."
+  },
+  {
+   "id": "fako-humanitara/vortoj",
+   "temo": "fako-humanitara",
+   "tiddler": "Fako - Humanitara laboro - Vortoj",
+   "titolo": "Vortoj",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": ""
+  },
+  {
+   "id": "fako-humanitara/frazoj",
+   "temo": "fako-humanitara",
+   "tiddler": "Fako - Humanitara laboro - Tipaj frazoj",
+   "titolo": "Tipaj frazoj",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "En kunveno la gvidanto (chair) ofte resumas, kontrolas, ĉu ĉiuj komprenis, kaj fine legas la taskojn."
+  },
+  {
+   "id": "fako-humanitara/sceno",
+   "temo": "fako-humanitara",
+   "tiddler": "Fako - Humanitara laboro - Sceno: kunordiga kunveno en Goma",
+   "titolo": "Sceno: kunordiga kunveno en Goma",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "La semajna kunveno en la kampa oficejo de helporganizo en Goma."
+  },
+  {
+   "id": "fako-humanitara/sonoj",
+   "temo": "fako-humanitara",
+   "tiddler": "Fako - Humanitara laboro - Sonoj",
+   "titolo": "Sonoj",
+   "nivelo": "B2",
+   "kontrasto": false,
+   "resumo": "Mobile (en mobile clinic, mobile phone) havas en Britio kaj Aŭstralio /aɪ/ en la lasta silabo; en Usono ĝi estas malforta."
   }
  ]
 }

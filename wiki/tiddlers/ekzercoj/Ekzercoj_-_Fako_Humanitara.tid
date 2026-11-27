@@ -1,0 +1,18 @@
+title: Ekzercoj - Fako Humanitara
+tags: Ekzercoj B2
+angla-temo: fako-humanitara
+caption: Fako: humanitara laboro
+angla-priskribo: Vortoj kaj frazoj el [[Fako - Humanitara laboro]]: kunvenoj, raportoj, laboro surloke.
+
+<$ekzercaro reen="Fako - Humanitara laboro">
+<$ekzerco id="fu-01" speco="plenigi" demando="Can we stick to the ___, please?" respondoj="agenda" traduko="Ĉu ni povas resti ĉe la tagordo, mi petas?"/>
+<$ekzerco id="fu-02" speco="plenigi" demando="Please send your figures by Monday at the ___." respondoj="latest" traduko="Bonvolu sendi viajn nombrojn plej malfrue lundon."/>
+<$ekzerco id="fu-03" speco="plenigi" demando="We need your ___ before we take a photo." respondoj="consent / permission" traduko="Ni bezonas vian permeson, antaŭ ol ni fotos."/>
+<$ekzerco id="fu-04" speco="elekto" demando="Twelve partners ___ the meeting." opcioj="assisted|attended" gusta="1" traduko="Dek du partneroj ĉeestis la kunvenon." klarigo="Esperante asisti povas signifi ĉeesti, sed angle assist signifas helpi. Ĉeesti kunvenon = attend a meeting."/>
+<$ekzerco id="fu-05" speco="elekto" demando="The ___ situation at the sites is calm." opcioj="actual|current" gusta="1" traduko="La aktuala situacio ĉe la lokoj estas trankvila." klarigo="Actual signifas reala, vera. Aktuala = current."/>
+<$ekzerco id="fu-06" speco="elekto" demando="Who will take the ___ of the meeting?" opcioj="protocol|minutes" gusta="1" traduko="Kiu skribos la protokolon de la kunveno?" klarigo="Protocol signifas regulojn aŭ ordon de agoj. La skribita raporto de kunveno estas the minutes (ĉiam multenombre)."/>
+<$ekzerco id="fu-07" speco="ordigi" respondoj="The distribution was postponed due to heavy rain." traduko="La disdonado estis prokrastita pro forta pluvo."/>
+<$ekzerco id="fu-08" speco="ordigi" respondoj="Let me summarise for those on the phone." traduko="Mi resumos por tiuj, kiuj partoprenas telefone."/>
+<$ekzerco id="fu-09" speco="auskulti" opcioj="aid|add" ipa="eɪd|æd" gusta="0" traduko="aid = helpo; add = aldoni" klarigo="Aid havas la diftongon /eɪ/; add havas la mallongan vokalon /æ/."/>
+<$ekzerco id="fu-10" speco="auskulti" opcioj="rice|rise" ipa="raɪs|raɪz" gusta="0" traduko="rice = rizo; rise = leviĝi" klarigo="Rice finiĝas per senvoĉa /s/, rise per voĉa /z/; antaŭ /z/ la vokalo estas iom pli longa."/>
+</$ekzercaro>

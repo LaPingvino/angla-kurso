@@ -238,6 +238,44 @@ plej malfrue je la momento:
 - *I'll be here until six.* — Mi estos ĉi tie ĝis la sesa.
 - *I'll be back by six.* — Mi revenos ĝis la sesa (plej malfrue).
 
+## Tempaj paroj: *on time* kaj *in time*, *at the end* kaj *in the end*, *not until* {#tempaj-paroj nivelo=B2 kontrasto}
+
+Kelkaj tempaj esprimoj aspektas preskaŭ samaj, sed havas malsaman sencon. Pri *for*,
+*during*, *until* kaj *by* vidu [supre](#dauro).
+
+***On time*** = akurate, je la planita horo. ***In time*** = sufiĉe frue (por io), ne tro
+malfrue; ofte *in time for* + substantivo aŭ *in time to* + verbo:
+
+- *The bus from Arusha left on time.* — La buso el Aruŝo ekveturis akurate.
+- *We got to the airport just in time.* — Ni alvenis al la flughaveno ĝuste antaŭ la lasta momento.
+- *Will the doctor arrive in time to help?* — Ĉu la kuracisto alvenos sufiĉe frue por helpi?
+- ✗ *The train arrived in time, at nine exactly.* → ✓ *The train arrived on time, at nine exactly.* — La trajno alvenis akurate, ĝuste je la naŭa.
+
+***At the end (of)*** = ĉe la fino de io. ***In the end*** = finfine, post ĉio (la rezulto):
+
+- *At the end of the film everyone cried.* — Ĉe la fino de la filmo ĉiuj ploris.
+- *We discussed it for hours, and in the end we stayed at home.* — Ni diskutis dum horoj, kaj finfine ni restis hejme.
+- ✗ *in the end of the month* → ✓ *at the end of the month* — fine de la monato
+
+***At last*** = finfine (post longa atendo, kun ĝojo). ***Finally*** = fine; ankaŭ por la
+lasta punkto de listo, kiel ***lastly***:
+
+- *At last the rains have come!* — Finfine venis la pluvoj!
+- *Finally, I would like to thank my family.* — Fine mi volas danki mian familion.
+
+***Not ... until*** = ne antaŭ, nur (je). Esperanto *Mi ne alvenos ĝis la sesa* povas
+esti duba. En la angla *not until* ĉiam signifas, ke la afero okazos, sed ne pli frue:
+
+- *The shop doesn't open until ten.* — La vendejo malfermiĝas nur je la deka.
+- *I didn't learn to swim until I was twenty.* — Mi lernis naĝi nur kiam mi estis dudekjara.
+- *It wasn't until I left home that I understood my parents.* — Nur kiam mi forlasis la hejmon, mi komprenis miajn gepatrojn.
+
+La lasta frazo estas *cleft sentence* (emfaza frazo en du partoj; vidu
+[Frazstrukturo](24-vortordo.md#fendaj)). Kaj memoru, ke por limo de ago la angla uzas
+*by*, ne *until*:
+
+- ✗ *I'll finish the report until Friday.* → ✓ *I'll finish the report by Friday.* — Mi finos la raporton ĝis vendredo.
+
 ## Aliaj signifoj: *with*, *by*, *for*, *of*, *about* {#aliaj-signifoj nivelo=A2 kontrasto}
 
 | Esperanto | Angla | Ekzemplo |

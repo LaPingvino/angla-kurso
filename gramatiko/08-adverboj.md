@@ -147,6 +147,44 @@ La angla havas tri ĉefajn lokojn por adverboj:
 - ✗ *I go always to school by bus.* → ✓ *I always go to school by bus.* — Mi ĉiam iras al la lernejo per buso.
 - ✗ *He never is late.* → ✓ *He is never late.* — Li neniam malfruas.
 
+## La loko de *only*, *even*, *also*, *just* {#fokusaj nivelo=B2 kontrasto}
+
+En Esperanto *nur*, *eĉ* kaj *ankaŭ* staras rekte antaŭ la vorto, al kiu ili rilatas:
+*Nur mi vidis lin*, *Mi vidis nur lin*. En la angla ili kutime staras en la **meza
+loko**, kiel la adverboj de ofteco (antaŭ la ĉefverbo, post *be* kaj post la unua
+helpverbo). En parolado la akcento montras, al kiu vorto ili rilatas.
+
+- *I only saw him once.* — Mi vidis lin nur unufoje.
+- *She even speaks Swahili.* — Ŝi eĉ parolas la svahilan.
+- *We have also invited the teachers.* — Ni invitis ankaŭ la instruistojn.
+- *He is only twenty.* — Li aĝas nur dudek jarojn.
+
+Esperantistoj metas ilin kiel en Esperanto, ofte inter la verbon kaj la objekton, kaj
+tio rompas la regulon de la [loko de la adverbo](#loko):
+
+- ✗ *I speak also French.* → ✓ *I also speak French.* / *I speak French too.* — Mi parolas ankaŭ la francan.
+- ✗ *We visited also the museum.* → ✓ *We also visited the museum.* — Ni vizitis ankaŭ la muzeon.
+
+Ĉe *only* ambaŭ lokoj eblas: *She only drinks tea* estas la parola formo, *She drinks
+only tea* pli zorga skribo. En skribo metu *only* rekte antaŭ la vorton, se alie la
+senco estus duba: *I lent the car only to him* (al neniu alia).
+
+*Only* kaj *even* povas ankaŭ stari antaŭ la subjekto, se ili rilatas al ĝi:
+
+- *Only Amina knew the answer.* — Nur Amina sciis la respondon.
+- *Even the teacher didn't know.* — Eĉ la instruisto ne sciis.
+
+**Ankaŭ en nea frazo.** *Also* kaj *too* estas por jesaj frazoj; en nea frazo la angla
+uzas ***either*** fine:
+
+- ✗ *I don't speak French too.* → ✓ *I don't speak French either.* — Ankaŭ mi ne parolas la francan.
+
+***Just*** havas plurajn sencojn, ĉiuj en la meza loko aŭ antaŭ la vorto: *ĵus* (*She's
+just left*, vidu [*Perfect*](13-perfekto.md#adverboj)), *nur* (*It's just a cold*),
+*ĝuste* (*That's just right*), *simple* (*Just call me*).
+
+- *It's just a small problem.* — Ĝi estas nur malgranda problemo.
+
 ## Adverboj de ofteco {#ofteco nivelo=A1}
 
 | Angla | Esperanto |
@@ -285,3 +323,34 @@ angla ofte uzas la saman vorton por loko kaj direkto, aŭ apartan vorton:
 La direkton de movo esprimas ofte **partikulo** post la verbo (*go up*, *come in*, *run
 away*, *fall down*): vidu [*Phrasal verbs*](21-frazverboj.md) kaj
 [Prepozicioj](27-prepozicioj.md#direkto).
+
+## *No longer*, *not any more*, *still*: ne plu kaj ankoraŭ {#ne-plu nivelo=B2 kontrasto}
+
+Esperanto *ne plu* havas en la angla du oftajn formojn, kaj neniu el ili estas *not
+more*:
+
+- ***not ... any more*** (BA; UA *anymore*), fine de la frazo; parole;
+- ***no longer***, en la meza loko; pli formale. Ankaŭ *not ... any longer*.
+
+- ✗ *I don't live there more.* → ✓ *I don't live there any more.* / *I no longer live there.* — Mi ne plu loĝas tie.
+- ✗ *She doesn't work more here.* → ✓ *She doesn't work here anymore.* — Ŝi ne plu laboras ĉi tie.
+- *Many young people in the village no longer speak the old language.* — Multaj junuloj en la vilaĝo ne plu parolas la malnovan lingvon.
+
+Antaŭ substantivo eblas ***no more***: *There's no more bread* (Ne plu estas pano).
+
+Esperanto *ankoraŭ* havas en la angla tri tradukojn:
+
+| Esperanto | Angla | Ekzemplo |
+|-----------|-------|----------|
+| ankoraŭ (daŭras) | *still* | *It's still raining.* |
+| ankoraŭ ne | *not ... yet* | *He hasn't arrived yet.* |
+| ankoraŭ unu | *another*, *one more* | *another cup*, *one more day* |
+
+- *It's still raining.* — Ankoraŭ pluvas.
+- *He hasn't arrived yet.* — Li ankoraŭ ne alvenis.
+- *Can we stay one more day?* — Ĉu ni povas resti ankoraŭ unu tagon?
+- ✗ *Can I have still one coffee?* → ✓ *Can I have another coffee?* — Ĉu mi povas havi ankoraŭ unu kafon?
+
+*Still* staras **antaŭ** nea helpverbo, se ĝi diras, ke la nea stato daŭras: *He still
+doesn't understand* (Li ankoraŭ ne komprenas). Pri *still* kaj *yet* kun la *perfect*
+vidu [*Perfect*](13-perfekto.md#adverboj).

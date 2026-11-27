@@ -1,0 +1,18 @@
+title: Ekzercoj - Fako Klientservo
+tags: Ekzercoj B2
+angla-temo: fako-klientservo
+caption: Fako: klientservo
+angla-priskribo: La vortoj kaj ĝentilaj frazoj de vokcentro kaj klientservo. Vidu [[Fako - Klientservo]].
+
+<$ekzercaro reen="Fako - Klientservo">
+<$ekzerco id="fk-01" speco="plenigi" demando="Would you mind if I put you on ___ for two minutes? (atendi sur la linio)" respondoj="hold" traduko="Ĉu ĝenus vin, se mi lasus vin atendi du minutojn sur la linio?"/>
+<$ekzerco id="fk-02" speco="plenigi" demando="The ___ should appear on your statement within five working days. (repago)" respondoj="refund" traduko="La repago devus aperi en via konta raporto ene de kvin labortagoj."/>
+<$ekzerco id="fk-03" speco="elekto" demando="I want to make a ___ about my bill. (plendo)" opcioj="reclamation|complaint|claim form" gusta="1" traduko="Mi volas plendi pri mia fakturo." klarigo="Reklamacio = complaint; reclamation signifas ion alian (regajno de tero)."/>
+<$ekzerco id="fk-04" speco="elekto" demando="Please ___ your account number. (kontroli)" opcioj="control|revise|check" gusta="2" traduko="Bonvolu kontroli vian kontonumeron." klarigo="To control = regi, direkti; kontroli = check."/>
+<$ekzerco id="fk-05" speco="elekto" demando="Kiu frazo estas la plej ĝentila ĉe telefono?" opcioj="You must wait.|Would you mind holding for a moment?|Wait a minute." gusta="1" traduko="Ĉu ĝenus vin atendi momenton?" klarigo="Would you mind...? petas, ne ordonas."/>
+<$ekzerco id="fk-06" speco="elekto" demando="Kliento demandas, kiam venos teknikisto. Kio signifas «eble, se necese»?" opcioj="We will eventually send a technician.|We may send a technician if needed.|We actually send a technician." gusta="1" traduko="Ni eventuale sendos teknikiston." klarigo="Eventually = fine, post longa tempo; ne eventuale."/>
+<$ekzerco id="fk-07" speco="plenigi" demando="I can't cancel the charge myself, but I can ___ it to my supervisor. (transdoni al pli alta nivelo)" respondoj="escalate" traduko="Mi mem ne povas nuligi la pagon, sed mi povas transdoni la aferon al mia estro."/>
+<$ekzerco id="fk-08" speco="ordigi" respondoj="Is there anything else I can help you with?" traduko="Ĉu mi povas helpi vin pri io alia?"/>
+<$ekzerco id="fk-09" speco="ordigi" respondoj="Let me look into that for you." traduko="Mi tuj esploros tion por vi."/>
+<$ekzerco id="fk-10" speco="auskulti" opcioj="account|amount" ipa="əˈkaʊnt|əˈmaʊnt" gusta="0" traduko="account = konto; amount = sumo" klarigo="La du vortoj diferencas nur per /k/ kaj /m/; ĉe telefono petu ripeton, se vi ne certas."/>
+</$ekzercaro>

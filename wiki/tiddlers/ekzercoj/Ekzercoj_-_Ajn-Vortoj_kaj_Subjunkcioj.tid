@@ -1,0 +1,16 @@
+title: Ekzercoj - Ajn-Vortoj kaj Subjunkcioj
+tags: Ekzercoj B2
+angla-temo: konjunkcioj
+caption: Whatever, since, as, while
+angla-priskribo: La anglaj -ajn (whatever, however...) kaj subjunkcioj kun du sencoj (since, as, while). Vidu [[Gramatiko - Konjunkcioj kaj Subfrazoj]].
+
+<$ekzercaro reen="Gramatiko - Konjunkcioj kaj Subfrazoj">
+<$ekzerco id="kj-01" speco="plenigi" demando="Take ___ you need. (kio ajn)" respondoj="whatever" traduko="Prenu kion ajn vi bezonas."/>
+<$ekzerco id="kj-02" speco="plenigi" demando="___ tired I am, I will finish." respondoj="However" traduko="Kiom ajn laca mi estas, mi finos." klarigo="However + adjektivo = kiom ajn; la adjektivo staras rekte post however."/>
+<$ekzerco id="kj-03" speco="elekto" demando="___, call me." opcioj="Whatever happens|Whatever will happen|Anything happens" gusta="0" traduko="Kio ajn okazos, telefonu al mi." klarigo="Post whatever la angla uzas la prezencon por la futuro."/>
+<$ekzerco id="kj-04" speco="plenigi" demando="___ I visit Isfahan, I eat at the same restaurant. (kiam ajn)" respondoj="Whenever" traduko="Kiam ajn mi vizitas Isfahanon, mi manĝas en la sama restoracio."/>
+<$ekzerco id="kj-05" speco="elekto" demando="I have lived in Lagos ___ I was a child." opcioj="since|as|while" gusta="0" traduko="Mi loĝas en Lagoso, de kiam mi estis infano." klarigo="Since kun perfect en la ĉeffrazo: de kiam."/>
+<$ekzerco id="kj-06" speco="elekto" demando="___ my brother loves football, I prefer music." opcioj="While|Since|During" gusta="0" traduko="Dum mia frato amas piedpilkon, mi preferas muzikon." klarigo="While ĉi tie komparas du aferojn: dum kontraste. During staras nur antaŭ substantivo."/>
+<$ekzerco id="kj-07" speco="ordigi" respondoj="Whatever you do, don't tell her." traduko="Kion ajn vi faros, ne diru al ŝi." klarigo="Antaŭ subfrazo de koncedo: whatever, ne anything."/>
+<$ekzerco id="kj-08" speco="ordigi" respondoj="As the road was closed, we went by boat." traduko="Ĉar la vojo estis fermita, ni iris per boato." klarigo="As ĉi tie signifas ĉar."/>
+</$ekzercaro>

@@ -1,14 +1,15 @@
-// md2tid: converts gramatiko/*.md into tiddlers under wiki/tiddlers/generated/
+// md2tid: converts gramatiko/*.md and kurso/*.md into tiddlers under wiki/tiddlers/generated/
 // and writes the machine-readable index data/indekso.json.
 //
-// One topic file  -> one topic tiddler (its introduction) tagged Gramatiko,
+// One topic file  -> one topic tiddler (its introduction) tagged Gramatiko
+// (kurso/: tagged with its "sekcio", e.g. Vortaro, Legado, Fakoj),
 // each "##" sub-point -> its own tiddler, tagged with its topic, its level
 // (A0..C2) and, for contrast points, "Kontrasto kun Esperanto".
 // Old angla.org titles listed under "aliasoj" become small tiddlers that show
 // the new one, so old #Title permalinks keep working.
 import fs from "node:fs";
 import path from "node:path";
-import { ROOT, allTopics, summary, CONTRAST_TAG } from "./gramatiko.mjs";
+import { ROOT, courseTopics, summary, CONTRAST_TAG } from "./gramatiko.mjs";
 
 const OUT = path.join(ROOT, "wiki", "tiddlers", "generated");
 
@@ -108,7 +109,8 @@ function examples(text) {
 }
 
 export function build() {
-  const topics = allTopics();
+  const topics = courseTopics();
+  const grammar = topics.filter((t) => t.section === "Gramatiko");
   // file -> topic, file#id -> sub-point title, for link rewriting.
   const byFile = new Map(topics.map((t) => [t.file, t]));
   const rewrite = (text, from) =>
@@ -139,11 +141,11 @@ export function build() {
       t.title,
       {
         caption: plain(t.caption),
-        tags: tagList(["Gramatiko", ...t.tags]),
+        tags: tagList([t.section, ...t.tags]),
         list: tagList(t.points.map((p) => p.title)),
         "angla-temo": t.slug,
         "angla-niveloj": t.levels,
-        "angla-fonto": `gramatiko/${t.file}`,
+        "angla-fonto": t.source,
         type: "text/x-markdown",
       },
       examples(rewrite(t.intro, t)),
@@ -159,7 +161,7 @@ export function build() {
           "angla-temo": t.slug,
           "angla-punkto": p.id,
           "angla-nivelo": p.level,
-          "angla-fonto": `gramatiko/${t.file}`,
+          "angla-fonto": t.source,
           type: "text/x-markdown",
         },
         examples(rewrite(p.text, t)),
@@ -202,7 +204,7 @@ export function build() {
         title: "Gramatiko",
         caption: "Gramatiko",
         tags: "Enhavtabelo Kursoj",
-        list: tagList(topics.map((t) => t.title)),
+        list: tagList(grammar.map((t) => t.title)),
         type: "text/vnd.tiddlywiki",
       },
       [
@@ -223,7 +225,7 @@ export function build() {
     tiddler: t.title,
     titolo: plain(t.caption),
     niveloj: t.levels,
-    dosiero: `gramatiko/${t.file}`,
+    dosiero: t.source,
     punktoj: t.points.map((p) => `${t.slug}/${p.id}`),
   }));
   fs.mkdirSync(path.join(ROOT, "data"), { recursive: true });
