@@ -1,0 +1,18 @@
+title: Ekzercoj - Fiziko
+tags: Ekzercoj C2
+angla-temo: fako-fiziko
+caption: Fako: fiziko
+angla-priskribo: Legi matematikon laŭte, unuoj kaj grandordoj, la eksperimento, modeloj kaj proksimumoj, kaj vortoj kun alia senco en fiziko. Vidu [[Fako - Fiziko]].
+
+<$ekzercaro reen="Fako - Fiziko">
+<$ekzerco id="fz-01" speco="elekto" demando="Kiel laŭte legi x²?" opcioj="x two|x squared|x double" gusta="1" traduko="x kvadratita" klarigo="x squared, x cubed, x to the power of n."/>
+<$ekzerco id="fz-02" speco="plenigi" demando="The force is inversely proportional ___ the square of the distance. (al)" respondoj="to" traduko="La forto estas inverse proporcia al la kvadrato de la distanco." klarigo="Proportional to: la fiksa prepozicio."/>
+<$ekzerco id="fz-03" speco="elekto" demando="The signal is two orders of magnitude weaker than the noise. Kiom pli malforta?" opcioj="two times|twenty times|a hundred times" gusta="2" traduko="cent fojojn" klarigo="Unu grandordo = dek fojojn; du = cent fojojn."/>
+<$ekzerco id="fz-04" speco="elekto" demando="Kiu formo estas ĝusta?" opcioj="The sample was cooled to 4 degrees kelvin.|The sample was cooled to 4 kelvin.|The sample was cooled to 4 kelvins degrees." gusta="1" traduko="La specimeno estis malvarmigita ĝis 4 kelvinoj." klarigo="Kelvin ne havas degrees."/>
+<$ekzerco id="fz-05" speco="elekto" demando="We neglect air resistance. Kion tio signifas?" opcioj="We forgot about air resistance.|We decided not to include air resistance, to simplify.|Air resistance was measured carelessly." gusta="1" traduko="Ni decidis ne konsideri la aerreziston, por simpligi." klarigo="Neglect en fiziko estas konscia simpligo."/>
+<$ekzerco id="fz-06" speco="plenigi" demando="To first ___, the energy is independent of temperature. (proksimumo)" respondoj="order" traduko="En la unua proksimumo la energio ne dependas de la temperaturo." klarigo="To first order = en la unua proksimumo."/>
+<$ekzerco id="fz-07" speco="elekto" demando="En fiziko, power estas..." opcioj="the rate at which work is done|the total energy|the force on an object" gusta="0" traduko="la rapido, laŭ kiu laboro estas farata (povumo)" klarigo="Power, mezurata en vatoj."/>
+<$ekzerco id="fz-08" speco="elekto" demando="Kiel la angla prononcas la grekan literon π?" opcioj="like pea /piː/|like pie /paɪ/|like pay /peɪ/" gusta="1" traduko="pi = /paɪ/" klarigo="Ankaŭ phi /faɪ/, psi /saɪ/, chi /kaɪ/."/>
+<$ekzerco id="fz-09" speco="auskulti" opcioj="aluminium|aluminum" ipa="ˌæljəˈmɪniəm|əˈluːmənəm" teksto="aluminium" voco="ba" gusta="0" traduko="aluminio" klarigo="BA aluminium, kvin silaboj; UA aluminum, kvar."/>
+<$ekzerco id="fz-10" speco="ordigi" respondoj="The results agree with theory to within two per cent." traduko="La rezultoj kongruas kun la teorio ĝis du procentoj."/>
+</$ekzercaro>

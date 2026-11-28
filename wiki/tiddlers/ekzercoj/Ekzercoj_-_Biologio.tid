@@ -1,0 +1,18 @@
+title: Ekzercoj - Biologio
+tags: Ekzercoj C2
+angla-temo: fako-biologio
+caption: Fako: biologio
+angla-priskribo: Priskribi procezojn, nomoj de specioj, la kampa raporto, ekologia argumento kaj molekula biologio. Vidu [[Fako - Biologio]].
+
+<$ekzercaro reen="Fako - Biologio">
+<$ekzerco id="bi-01" speco="elekto" demando="Kiu nomo estas ĝuste skribita?" opcioj="anopheles Gambiae|Anopheles gambiae|Anopheles Gambiae" gusta="1" traduko="Anopheles gambiae" klarigo="Genro kun majusklo, specio kun minusklo, ambaŭ kursive."/>
+<$ekzerco id="bi-02" speco="elekto" demando="A new ___ of frog was discovered in the forest." opcioj="specie|species|specy" gusta="1" traduko="Nova specio de rano estis malkovrita en la arbaro." klarigo="Species estas sama en ununombro kaj multenombro."/>
+<$ekzerco id="bi-03" speco="elekto" demando="The population ___ by 40% over ten years." opcioj="was decreased|decreased|was decreasing by" gusta="1" traduko="La populacio malkreskis je 40 % dum dek jaroj." klarigo="Decrease ĉi tie estas netransitiva: neniu malkreskigis ĝin."/>
+<$ekzerco id="bi-04" speco="plenigi" demando="Nearly all lemur species are endemic ___ Madagascar. (en)" respondoj="to" traduko="Preskaŭ ĉiuj specioj de lemuroj estas endemiaj en Madagaskaro." klarigo="Endemic to (specio), endemic in (malsano)."/>
+<$ekzerco id="bi-05" speco="elekto" demando="La nombro de specioj en loko:" opcioj="abundance|species richness|biomass" gusta="1" traduko="riĉeco de specioj" klarigo="Abundance estas la nombro de individuoj."/>
+<$ekzerco id="bi-06" speco="elekto" demando="Specio, sen kiu la tuta ekosistemo ŝanĝiĝus multe:" opcioj="an invasive species|a keystone species|an indicator species" gusta="1" traduko="ŝlosila specio" klarigo="Indicator species montras la staton de la medio; invasive species estas fremda kaj disvastiĝas."/>
+<$ekzerco id="bi-07" speco="elekto" demando="Once the seed has absorbed enough water, the embryo ___ to grow." opcioj="begins|is begun|has began" gusta="0" traduko="Kiam la semo absorbis sufiĉe da akvo, la embrio komencas kreski." klarigo="Ĝenerala procezo: prezenco."/>
+<$ekzerco id="bi-08" speco="elekto" demando="A resistant ___ of the parasite: kio mankas?" opcioj="strain|stain|strand" gusta="0" traduko="rezista linio de la parazito" klarigo="Strain en mikrobiologio = linio, varianto."/>
+<$ekzerco id="bi-09" speco="auskulti" opcioj="zebra kun /e/|zebra kun /iː/" ipa="ˈzebrə|ˈziːbrə" teksto="zebra" voco="ba" gusta="0" traduko="zebra = zebro" klarigo="BA: mallonga /e/; UA: longa /iː/."/>
+<$ekzerco id="bi-10" speco="ordigi" respondoj="Individuals were marked and released at the point of capture." traduko="La individuoj estis markitaj kaj liberigitaj en la loko de kaptado."/>
+</$ekzercaro>

@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Adverboj
 slug: adverboj
-niveloj: A1-C1
+niveloj: A1-C2
 etikedoj: [Adjektivoj kaj Adverboj]
 ---
 
@@ -383,3 +383,32 @@ Kun negradigeblaj adjektivoj (*impossible*, *exhausted*) ne uzu *very*, sed
 *completely*, *utterly*, *absolutely* (vidu [Gradigeblaj kaj negradigeblaj
 adjektivoj](07-adjektivoj.md#grado)). Lernu la parojn kiel unu vorton: kolokacio estas
 afero de kutimo, ne de logiko.
+
+## Frazaj adverboj de sinteno: *admittedly*, *presumably*, *ostensibly* {#sintenaj nivelo=C2}
+
+Frazaj adverboj ne priskribas la verbon, sed la sintenon de la verkanto al la tuta
+frazo. Ili staras komence (kun komo), aŭ post la helpverbo.
+
+| Adverbo | Senco | Esperanto |
+|---------|-------|-----------|
+| *admittedly* | mi koncedas | koncedite, verdire |
+| *arguably* | oni povas argumenti | eble, laŭ iuj argumentoj |
+| *presumably* | mi supozas tion racie | supozeble |
+| *conceivably* | estas pensebla | penseble |
+| *ostensibly* | laŭ la ŝajno, ne vere | ŝajne, laŭdire |
+| *invariably* | ĉiam, sen escepto | senescepte |
+| *inevitably* | ne eviteble | neeviteble |
+| *understandably* | kun bona kialo | kompreneble |
+| *regrettably* | bedaŭrinde (formala) | bedaŭrinde |
+| *crucially* | kaj tio estas la ŝlosilo | decide, ŝlosile |
+
+- *Admittedly, the sample was small.* — Koncedite, la specimeno estis malgranda.
+- *The visit was ostensibly about trade.* — La vizito ŝajne temis pri komerco (sed vere pri io alia).
+- *Crucially, none of the patients had been vaccinated.* — Decide gravas, ke neniu el la pacientoj estis vakcinita.
+- *He will presumably resign.* — Supozeble li eksiĝos.
+
+**Atentu.** *Hopefully* kiel fraza adverbo (*Hopefully, it will rain*) estas nun normala,
+sed iuj redaktoroj ankoraŭ evitas ĝin en formala skribo; *Eventually* signifas *fine*,
+post longa tempo, ne *eventuale* (vidu [Falsaj amikoj](03-vortoj-c1.md#sxangxo)).
+
+- ✗ *Eventually we will need more money* (por diri: eble) → ✓ *We may need more money.* — Eventuale ni bezonos pli da mono.

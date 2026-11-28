@@ -1,0 +1,18 @@
+title: Ekzercoj - Ekzamenoj C2
+tags: Ekzercoj C2
+angla-temo: fako-ekzamenoj-c2
+caption: Fako: ekzamenoj C2
+angla-priskribo: La poentoj de C2, la formo de C2 Proficiency, la skriba parto, key word transformation kaj la parola parto. Vidu [[Fako - Ekzamenoj C2]].
+
+<$ekzercaro reen="Fako - Ekzamenoj C2">
+<$ekzerco id="e2-01" speco="elekto" demando="Laŭ IELTS, kiu poentaro estas C2?" opcioj="7.0|8.5|7.5" gusta="1" traduko="8,5 kaj pli" klarigo="Band scores of 8.5 and higher are recognised as C2; 8 estas ĉe la limo."/>
+<$ekzerco id="e2-02" speco="elekto" demando="C2 Proficiency, Writing Part 1: kion vi skribas?" opcioj="a story of your choice|a discursive essay based on two short texts|a letter to a friend" gusta="1" traduko="diskutan eseon bazitan sur du mallongaj tekstoj" klarigo="240–280 vortoj; resumu kaj taksu ambaŭ tekstojn per viaj propraj vortoj."/>
+<$ekzerco id="e2-03" speco="plenigi" demando="Without your help, I would have failed. → ___ for your help, I would have failed. (BUT)" respondoj="But" traduko="Sen via helpo mi estus malsukcesinta." klarigo="But for + substantivo = se ne estus."/>
+<$ekzerco id="e2-04" speco="plenigi" demando="They haven't published the results yet. → The results have yet ___ published. (YET)" respondoj="to be" traduko="La rezultoj ankoraŭ ne estas publikigitaj." klarigo="Has/have yet to be + participo."/>
+<$ekzerco id="e2-05" speco="plenigi" demando="It was unnecessary for us to book, but we did. → We needn't ___ booked. (NEEDN'T)" respondoj="have" traduko="Ni vane rezervis." klarigo="Needn't have + participo: farita, sed nenecesa."/>
+<$ekzerco id="e2-06" speco="elekto" demando="Writing Part 1: kio malaltigas la poentojn?" opcioj="paraphrasing the two texts|copying whole sentences from the texts|giving your own opinion at the end" gusta="1" traduko="kopii tutajn frazojn el la tekstoj" klarigo="Parafrazu kaj komparu; la opinio estas tie, kie la poentoj estas."/>
+<$ekzerco id="e2-07" speco="elekto" demando="Parola parto: kiu respondo montras C2-nuancon?" opcioj="I agree.|Yes, yes, I agree.|I'd go along with that up to a point, but it overlooks the cost." gusta="2" traduko="Mi konsentas pri tio ĝis certa grado, sed ĝi preteratentas la koston." klarigo="Nuancita konsento kun kialo."/>
+<$ekzerco id="e2-08" speco="elekto" demando="Kiom da partoj havas Reading and Use of English en C2 Proficiency?" opcioj="4|7|2" gusta="1" traduko="7 partoj, 53 demandoj" klarigo="1 h 30 por la tuta parto."/>
+<$ekzerco id="e2-09" speco="elekto" demando="Laŭ Cambridge, kiu poento sur la Cambridge English Scale estas la komenco de C2?" opcioj="180|200|220" gusta="1" traduko="200" klarigo="200–212 grado C, 213–219 B, 220–230 A."/>
+<$ekzerco id="e2-10" speco="ordigi" respondoj="It was not until the second scandal that the minister resigned." traduko="Nur post la dua skandalo la ministro eksiĝis."/>
+</$ekzercaro>

@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Gerundioj kaj Infinitivoj
 slug: infinitivo-kaj-gerundio
-niveloj: A1-C1
+niveloj: A1-C2
 etikedoj: [Verboj]
 ---
 
@@ -471,3 +471,29 @@ Kaj ***too*** + adjektivo + ***to*** / adjektivo + ***enough to*** esprimas rezu
 grado:
 
 - *The text was too technical for most readers to follow.* — La teksto estis tro teknika, por ke la plej multaj legantoj sekvu ĝin.
+
+## *To have done*, *having done*: la perfekta infinitivo kaj gerundio en uzo {#perfekta-formo nivelo=C2}
+
+La formoj *to have done* kaj *having done* (vidu la tabelon en
+[Formoj](19-infinitivo-kaj-gerundio.md)) metas agon **antaŭ** la tempon de la ĉefverbo. Je C2
+ili estas necesaj en kvar lokoj:
+
+1. **Post *seem*, *appear*, *be said*, *be thought*** (pri la pasinteco): *He seems to
+   have left* (ŝajnas, ke li foriris).
+2. **Post *would like*, *would prefer*, *would have liked***: nerealigita deziro. *I would
+   like to have seen the exhibition* (sed mi ne vidis ĝin).
+3. **Post verboj kun gerundio**, por emfazi la pli fruan tempon: *She denied having
+   taken the money*; *He regrets having said it*. Ofte la simpla gerundio sufiĉas (*She
+   denied taking the money*), ĉar la verbo mem montras la tempon.
+4. **Komence de frazo**, kiel participa frazo: *Having finished the analysis, we wrote
+   the report* (post kiam ni finis...). Vidu [Participoj](20-participoj.md).
+
+- *The manuscript appears to have been written in the 17th century.* — Ŝajnas, ke la manuskripto estis verkita en la 17-a jarcento.
+- *I would prefer to have been told earlier.* — Mi preferus, ke oni estus dirinta tion al mi pli frue.
+- *Having lived in Bukavu for years, she knew the risks.* — Ĉar ŝi jam vivis en Bukavu dum jaroj, ŝi konis la riskojn.
+
+- ✗ *He seems to leave yesterday.* → ✓ *He seems to have left yesterday.* — Ŝajnas, ke li foriris hieraŭ.
+- ✗ *After to have finished, we left.* → ✓ *Having finished, we left.* — Fininte, ni foriris.
+
+Esperanto ofte faras la samon per *-int-*: *fininte* = *having finished*, *ŝajnas
+esti foririnta* = *seems to have left*.

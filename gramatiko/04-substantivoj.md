@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Substantivoj
 slug: substantivoj
-niveloj: A1-C1
+niveloj: A1-C2
 etikedoj: [Substantivoj]
 ---
 
@@ -406,3 +406,40 @@ okazo aŭ ero:
 
 Esperanto ne havas ĉi tiun dividon: *sciaro*, *pruvo*, *esploro* povas havi *-j*
 laŭvole. En la angla kontrolu en vortaro, ĉu la vorto estas [kalkulebla](04-substantivoj.md#kalkuleblaj).
+
+## Latinaj kaj grekaj multenombroj de la scienco {#latinaj-multenombroj nivelo=C2 kontrasto}
+
+Multaj sciencaj vortoj konservas sian latinan aŭ grekan multenombron. Esperanto
+simple aldonas *-j* (*fenomenoj*, *kriterioj*), kaj esperantistoj tial ofte skribas
+✗ *phenomenons* aŭ, pli ofte, uzas la multenombron kiel ununombron.
+
+| Ununombro | Multenombro | Esperanto |
+|-----------|-------------|-----------|
+| *phenomenon* | *phenomena* | fenomeno |
+| *criterion* | *criteria* | kriterio |
+| *hypothesis* | *hypotheses* | hipotezo |
+| *analysis* | *analyses* | analizo |
+| *nucleus* | *nuclei* | kerno, nukleo |
+| *bacterium* | *bacteria* | bakterio |
+| *stimulus* | *stimuli* | stimulo |
+| *matrix* | *matrices* | matrico |
+| *appendix* | *appendices* (libro) / *appendixes* (korpo) | aldono / apendico |
+| *formula* | *formulae* (scienca) / *formulas* | formulo |
+| *datum* | *data* | datumo |
+| *medium* | *media* (komunikiloj) / *mediums* (kulturaj) | medio, komunikilo |
+
+***Data*** estas speciala: en scienco ofte multenombro (*the data are*), en ĉiutaga kaj
+komputika angla nekalkulebla ununombro (*the data is*). Ambaŭ estas akceptataj;
+sekvu la stilon de via revuo kaj restu konsekvenca. ***Media*** kiel *amaskomunikiloj*
+ofte havas ununombran verbon.
+
+- *These criteria were applied to all samples.* — Ĉi tiuj kriterioj estis aplikitaj al ĉiuj specimenoj.
+- *Two hypotheses were tested.* — Du hipotezoj estis testitaj.
+- *The bacteria were grown at 37 °C.* — La bakterioj estis kultivitaj je 37 °C.
+
+- ✗ *This phenomena is common.* → ✓ *This phenomenon is common.* — Ĉi tiu fenomeno estas ofta.
+- ✗ *One criteria was age.* → ✓ *One criterion was age.* — Unu kriterio estis la aĝo.
+- ✗ *a bacteria* → ✓ *a bacterium* — bakterio
+
+La prononco ŝanĝiĝas kun la formo: *hypothesis* /haɪˈpɒθəsɪs/, *hypotheses*
+/haɪˈpɒθəsiːz/; *nucleus* /ˈnjuːkliəs/, *nuclei* /ˈnjuːkliaɪ/.

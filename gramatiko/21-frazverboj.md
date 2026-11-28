@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Frazverboj
 slug: frazverboj
-niveloj: A2-C1
+niveloj: A2-C2
 etikedoj: [Verboj]
 aliasoj: [Gramatiko - Pri Esprimoj]
 ---
@@ -416,3 +416,36 @@ La kunteksto montras, kiu.
 - ✗ *He out ran of the house.* → ✓ *He ran out of the house.* — Li elkuris el la domo.
 - ✗ *We have finished the milk out.* → ✓ *We have run out of milk.* — Ni ne plu havas lakton.
 - ✗ *Please fill this form.* → ✓ *Please fill in this form.* — Bonvolu plenigi ĉi tiun formularon.
+
+## Frazverboj kaj iliaj latinaj sinonimoj {#latinaj-sinonimoj nivelo=C2}
+
+La formo de la tripartaj *phrasal verbs* estas en [Tripartaj phrasal verbs](21-frazverboj.md#tripartaj):
+ili ne disiĝas, kaj la objekto venas post la prepozicio. Je C2 la demando estas la registro. En parolo ili estas la
+normala formo; en formala skribo oni ofte elektas unuvortan latinan sinonimon (vidu
+[Ĝermanaj kaj latinaj vortoj](32-registro.md#vortoj)).
+
+| Frazverbo | Senco | Formala sinonimo |
+|-----------|-------|------------------|
+| *come up with* | elpensi | *devise*, *propose* |
+| *come up against* | renkonti (obstaklon) | *encounter* |
+| *face up to* | akcepti kaj alfronti | *confront* |
+| *get round to* | fine trovi tempon por | (neniu bona) |
+| *live up to* | plenumi (atendojn) | *fulfil*, *meet* |
+| *make up for* | kompensi | *compensate for* |
+| *do away with* | forigi, abolicii | *abolish*, *eliminate* |
+| *put up with* | toleri | *tolerate* |
+| *look down on* | malestimi | *disdain* |
+| *cut down on* | malpliigi | *reduce* |
+| *catch up with* | atingi, egaliĝi kun | *draw level with* |
+| *stand up for* | defendi | *defend*, *advocate* |
+
+- *The team came up with a cheaper design.* — La teamo elpensis malpli multekostan dizajnon.
+- *The results did not live up to expectations.* — La rezultoj ne plenumis la atendojn.
+- *The new law does away with the old licence fee.* — La nova leĝo abolicias la malnovan licencan kotizon.
+- *We came up against serious resistance from the ministry.* — Ni renkontis seriozan reziston de la ministerio.
+
+- ✗ *We came up a new idea with.* → ✓ *We came up with a new idea.* — Ni elpensis novan ideon.
+- ✗ *I can't put up it with any longer.* → ✓ *I can't put up with it any longer.* — Mi ne plu povas toleri ĝin.
+
+Kontrolu la registron: en artikolo *The study devised a new method* estas pli
+taŭga ol *came up with*; en seminario aŭ retmesaĝo la frazverbo sonas pli nature.

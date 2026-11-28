@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Vortfarado
 slug: vortfarado
-niveloj: A2-C1
+niveloj: A2-C2
 etikedoj: [Vortprovizo]
 ---
 
@@ -439,3 +439,44 @@ Tipaj eraroj, kiam oni faras la anglan vorton laŭ la Esperanta modelo:
 
 En la ekzameno *C1 Advanced* tuta parto (*Word formation*) testas ĝuste ĉi tion: vi
 ricevas la radikon (*SUCCEED*) kaj devas skribi la ĝustan formon (*success*).
+
+## Grekaj kaj latinaj elementoj de la scienco {#sciencaj-elementoj nivelo=C2 kontrasto}
+
+Sciencaj vortoj estas konstruitaj el grekaj kaj latinaj elementoj, kaj ĉi tie esperantisto
+havas grandan avantaĝon: Esperanto prenis multajn el la samaj radikoj. Se vi konas la
+elementon, vi povas diveni la vorton, kiun vi neniam vidis.
+
+| Elemento | Senco | Ekzemploj |
+|----------|-------|-----------|
+| *hyper-* / *hypo-* | super / sub la normalo | *hypertension*, *hypoglycaemia* |
+| *-itis* | inflamo | *hepatitis*, *meningitis* |
+| *-ectomy* / *-otomy* | eltranĉo / tranĉo | *appendectomy*, *tracheotomy* |
+| *-logy*, *-logist* | scienco, sciencisto | *virology*, *virologist* |
+| *-cide* | mortigilo, mortigo | *pesticide*, *insecticide* |
+| *-genic*, *-genesis* | kaŭzanta, naskiĝo | *carcinogenic*, *pathogenesis* |
+| *iso-*, *homo-*, *hetero-* | sama, sama, malsama | *isotope*, *homogeneous*, *heterogeneous* |
+| *micro-*, *macro-*, *nano-* | malgranda, granda, miliardona | *microbe*, *macroeconomic*, *nanometre* |
+| *poly-*, *mono-*, *multi-* | multaj, unu, multaj | *polymer*, *monoculture*, *multicellular* |
+| *trans-*, *inter-*, *intra-* | trans, inter, interne | *transmission*, *interaction*, *intravenous* |
+| *-phobia*, *-philic* | timo, amanta | *hydrophobic*, *hydrophilic* |
+| *-scope*, *-metry* | vidilo, mezurado | *microscope*, *spectrometry* |
+
+**Kie la angla kaj Esperanto diferencas:**
+
+- La angla skribo konservas la grekan literumon: *ph* (/f/), *ch* (/k/), *y* (/ɪ/ aŭ
+  /aɪ/), *rh*: *physics*, *chemistry*, *psychology*, *rhythm*. La komenca *p* de *ps-* kaj
+  *pn-* ne sonas: *psychology* /saɪˈkɒlədʒi/, *pneumonia* /njuːˈməʊniə/.
+- La akcento ne estas sur la antaŭlasta silabo: *biOLogy*, *eCOlogy*, *PHYsics*,
+  *anaLYtical* (vidu [Akcento en vortfamilioj](01-sonsistemo.md#akcentsxovo)).
+- BA kaj UA literumas iujn alie: BA *haemoglobin*, *oesophagus*, *anaemia*; UA *hemoglobin*,
+  *esophagus*, *anemia* (vidu [Literumo en publikaĵoj](33-brita-kaj-usona.md#publikigi)).
+
+- *Hypertension is a major risk factor for stroke.* — Hipertensio estas grava riskofaktoro por apopleksio.
+- *The polymer is hydrophobic: it repels water.* — La polimero estas hidrofoba: ĝi forpuŝas akvon.
+
+- ✗ *the hepatite B virus* → ✓ *the hepatitis B virus* — la viruso de hepatito B
+- ✗ *a pesticid* → ✓ *a pesticide* — pesticido
+
+**Atentu la finaĵojn**: Esperanta *-ito* respondas al *-itis* (*apendicito* = *appendicitis*,
+*bronkito* = *bronchitis*), *-ologio* al *-ology*, *-ismo* al *-ism*. *Physician* estas
+kuracisto, ne fizikisto (*physicist*).

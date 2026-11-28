@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Verboj - Modalaj Verboj
 slug: modalaj-verboj
-niveloj: A1-C1
+niveloj: A1-C2
 etikedoj: [Verboj]
 ---
 
@@ -454,3 +454,27 @@ havas tute malsamajn sencojn.
 
 En singarda akademia skribo *may well* kaj *could* ofte anstataŭas *will*, por ne
 aserti tro multe: *This may well explain the low turnout*. Vidu [Hedging](34-altnivela-stilo.md#singardo).
+
+## *Needn't have* kaj *didn't need to*; la *should* de reago {#neednt-have nivelo=C2 kontrasto}
+
+***Needn't have* + participo** diras, ke vi faris ion, kio ne estis necesa.
+***Didn't need to* + infinitivo** diras nur, ke ĝi ne estis necesa; ofte vi do ne faris ĝin.
+
+- *I needn't have brought an umbrella: it didn't rain.* — Mi ne bezonis porti ombrelon (sed mi portis): ne pluvis.
+- *I didn't need to bring an umbrella, so I left it at home.* — Mi ne bezonis porti ombrelon, do mi lasis ĝin hejme.
+
+Esperanto ne distingas: *mi ne bezonis porti* kovras ambaŭ. Por la unua aldonu
+*vane* aŭ *tamen*: *mi vane portis ombrelon*.
+
+- ✗ *We needn't have to book; there were free seats.* → ✓ *We needn't have booked; there were free seats.* — Ni vane rezervis; estis liberaj seĝoj.
+
+**La *should* de reago** (*putative should*): post adjektivoj kaj substantivoj de surprizo,
+juĝo aŭ sento, formala angla uzas *should* por fakto, kiun oni komentas, ne por devo.
+
+- *It is surprising that so few patients should have complained.* — Estas surprize, ke tiel malmultaj pacientoj plendis.
+- *It is only natural that she should feel angry.* — Estas tute nature, ke ŝi koleras.
+- *That he should have kept the letter for forty years is remarkable.* — Estas rimarkinde, ke li konservis la leteron dum kvardek jaroj.
+
+Ĉi tiu *should* ne signifas *devus*. Esperantisto, kiu tradukas *ke li devus koleri*,
+miskomprenas la frazon. En malpli formala stilo oni simple diras *It is surprising
+that so few patients complained*.

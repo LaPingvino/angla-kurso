@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Pasiva Voĉo
 slug: pasivo
-niveloj: A2-C1
+niveloj: A2-C2
 etikedoj: [Verboj]
 ---
 
@@ -298,3 +298,27 @@ Ankaŭ la strukturoj *it is said that* kaj *he is said to* (vidu
 [It is said that](16-pasivo.md#is-said)) estas ĉefe akademiaj kaj ĵurnalismaj:
 
 - *The method is thought to have been used first in Ethiopia.* — Oni pensas, ke la metodo estis uzita unue en Etiopio.
+
+## *Has yet to be*, *remains to be seen*, *was made to*: pasivo kun infinitivo {#pasivo-infinitivo nivelo=C2}
+
+Je C2 la pasivo aperas en kunmetitaj ŝablonoj, kiujn Esperanto diras tute alie.
+
+- ***Has yet to be* + participo**: ankoraŭ ne, sed oni atendas. *The vaccine has yet to be
+  approved* (ankoraŭ ne estas aprobita). Formala kaj ofta en novaĵoj kaj sciencaj tekstoj.
+- ***Remains to be* + participo**: io restas farenda. *Much remains to be done*; *It
+  remains to be seen whether...* (ankoraŭ ne eblas scii, ĉu...).
+- ***Be made to*, *be seen to*, *be heard to***: en la aktivo sen *to* (*They made him
+  wait*, *We saw her leave*), en la pasivo kun *to*: *He was made to wait*, *She was
+  seen to leave*.
+- ***Be* + *-ing* + *-ed*** (pasivo progresiva) kaj perfekta progresiva: *The bridge is
+  being repaired*; tre malofte *has been being repaired*, kion oni evitas.
+- ***Need* + *-ing*** kun pasiva senco (BA ankaŭ *want*): *The roof needs repairing* =
+  *needs to be repaired*.
+
+- *The cause of the outbreak has yet to be identified.* — La kaŭzo de la epidemio ankoraŭ ne estas identigita.
+- *It remains to be seen whether the ceasefire will hold.* — Ankoraŭ ne eblas scii, ĉu la paŭzo de batalado daŭros.
+- *The prisoners were made to work without pay.* — La malliberuloj estis devigitaj labori sen salajro.
+- *The minister was heard to say that the plan had failed.* — Oni aŭdis la ministron diri, ke la plano malsukcesis.
+
+- ✗ *He was made wait for hours.* → ✓ *He was made to wait for hours.* — Oni igis lin atendi dum horoj.
+- ✗ *The results have still not to be published.* → ✓ *The results have yet to be published.* — La rezultoj ankoraŭ ne estas publikigitaj.

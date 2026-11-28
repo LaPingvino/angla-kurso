@@ -1,0 +1,18 @@
+title: Ekzercoj - Medicino
+tags: Ekzercoj C2
+angla-temo: fako-medicino
+caption: Fako: medicino
+angla-priskribo: La kaza prezento, klinikaj provoj, gvidlinioj, klarigi al pacientoj, mallongigoj kaj la akcento de medicinaj vortoj. Vidu [[Fako - Medicino]].
+
+<$ekzercaro reen="Fako - Medicino">
+<$ekzerco id="md-01" speco="plenigi" demando="Mr K is a 54-year-old farmer who presented ___ a three-day history of fever. (kun)" respondoj="with" traduko="S-ro K estas 54-jara kamparano, kiu venis kun febro de tri tagoj." klarigo="Present with = veni kun (simptomoj)."/>
+<$ekzerco id="md-02" speco="elekto" demando="In a case presentation, He denies chest pain means..." opcioj="he is lying about chest pain|he says he has no chest pain|he refuses treatment for chest pain" gusta="1" traduko="li diras, ke li ne havas brustan doloron" klarigo="Denies en kaza prezento estas neŭtrala, ne akuzo."/>
+<$ekzerco id="md-03" speco="elekto" demando="Gvidlinio: kiu vorto signifas fortan rekomendon?" opcioj="should|consider|may" gusta="0" traduko="should: forta rekomendo" klarigo="En gvidlinio should = we recommend; consider estas kondiĉa rekomendo."/>
+<$ekzerco id="md-04" speco="elekto" demando="Nek la pacientoj nek la kuracistoj sciis, kiu ricevis la medikamenton. La provo estis..." opcioj="placebo-free|double-blind|open-label" gusta="1" traduko="duoble blinda" klarigo="Double-blind: ambaŭ flankoj ne scias. Open-label: ĉiuj scias."/>
+<$ekzerco id="md-05" speco="elekto" demando="The drug halved the risk, from 2% to 1%. What was the absolute risk reduction?" opcioj="50%|1 percentage point|2%" gusta="1" traduko="unu procenta poento" klarigo="Relativa: duono (50 %). Absoluta: 2 % − 1 % = 1 procenta poento."/>
+<$ekzerco id="md-06" speco="elekto" demando="Al paciento: kiel diri myocardial infarction?" opcioj="a cardiac event|a heart attack|an MI" gusta="1" traduko="korinfarkto" klarigo="Al pacientoj: mallongaj ĝermanaj vortoj."/>
+<$ekzerco id="md-07" speco="elekto" demando="Kion signifas bd (BA) aŭ bid (UA) en recepto?" opcioj="once a day|twice a day|at bedtime" gusta="1" traduko="dufoje tage" klarigo="bd/bid dufoje, tds/tid trifoje, qds/qid kvarfoje."/>
+<$ekzerco id="md-08" speco="auskulti" opcioj="PAtient|paTIENT" ipa="ˈpeɪʃnt|peɪˈʃent" teksto="patient" gusta="0" traduko="patient = paciento" klarigo="PA-tient, du silaboj, akcento sur la unua."/>
+<$ekzerco id="md-09" speco="plenigi" demando="We need to rule ___ cryptococcal meningitis. (ekskludi)" respondoj="out" traduko="Ni devas ekskludi kriptokokan meningiton." klarigo="Rule out = ekskludi diagnozon."/>
+<$ekzerco id="md-10" speco="ordigi" respondoj="She improved for three days and then deteriorated." traduko="Ŝi pliboniĝis dum tri tagoj kaj poste malpliboniĝis."/>
+</$ekzercaro>

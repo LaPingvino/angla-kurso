@@ -8,7 +8,8 @@ The course beside the grammar, in the same Markdown format as `gramatiko/`
 such as `(13-perfekto.md#since-for)` work from here too.
 
 Why these tracks, and in this order: [docs/B2-ESPLORO.md](../docs/B2-ESPLORO.md)
-(B2) and [docs/C1-ESPLORO.md](../docs/C1-ESPLORO.md) (C1, the university-entry track).
+(B2), [docs/C1-ESPLORO.md](../docs/C1-ESPLORO.md) (C1, the university-entry track)
+and [docs/C2-ESPLORO.md](../docs/C2-ESPLORO.md) (C2, the science and specialist track).
 
 | File | Tiddler | Level |
 |------|---------|-------|
@@ -27,6 +28,16 @@ Why these tracks, and in this order: [docs/B2-ESPLORO.md](../docs/B2-ESPLORO.md)
 | [23-fako-seminarioj.md](23-fako-seminarioj.md) | Fako - Seminarioj kaj prelegoj | C1 |
 | [24-fako-akademia-legado.md](24-fako-akademia-legado.md) | Fako - Akademia legado | C1 |
 | [25-fako-ekzamenoj-c1.md](25-fako-ekzamenoj-c1.md) | Fako - Ekzamenoj C1 | C1 |
+| [05-vortoj-c2.md](05-vortoj-c2.md) | Vortoj C2 | C2 |
+| [06-legado-c2.md](06-legado-c2.md) | Legado C2 | C2 |
+| [31-fako-scienca-sinteno.md](31-fako-scienca-sinteno.md) | Fako - Scienca sinteno | C2 |
+| [32-fako-metodo.md](32-fako-metodo.md) | Fako - Metodo kaj statistiko | C2 |
+| [33-fako-publikigi.md](33-fako-publikigi.md) | Fako - Publikigi kaj prezenti | C2 |
+| [34-fako-medicino.md](34-fako-medicino.md) | Fako - Medicino | C2 |
+| [35-fako-biologio.md](35-fako-biologio.md) | Fako - Biologio | C2 |
+| [36-fako-fiziko.md](36-fako-fiziko.md) | Fako - Fiziko | C2 |
+| [37-fako-komputiko.md](37-fako-komputiko.md) | Fako - Komputiko | C2 |
+| [38-fako-ekzamenoj-c2.md](38-fako-ekzamenoj-c2.md) | Fako - Ekzamenoj C2 | C2 |
 
 Each sector track has the sub-points *Vortoj*, *Tipaj frazoj*, *Sceno: ...*
 and *Sonoj* (the regional pronunciation widget, where the words differ by
@@ -38,3 +49,9 @@ The C1 files 21–25 are one track in five parts, the university-entry track
 Their sub-points are not the four of the B2 tracks; each part has its own
 scene, and an exercise set `Ekzercoj - Akademia/Akademiaj ...`, `Ekzercoj -
 Seminarioj` or `Ekzercoj - Ekzamenoj C1`.
+
+The C2 files 31–38 are the science and specialist track: three field-neutral
+parts (stance and *hedging*; method and statistics; publishing and
+presenting), four fields (medicine, biology, physics, computing) and the C2
+exams. Every part has a `{#vortoj}` word list (cards in Ripetoj) and a scene;
+the fields also have *Sonoj*. Each has its exercise set at C2.

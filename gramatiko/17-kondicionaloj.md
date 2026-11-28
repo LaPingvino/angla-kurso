@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Kondiĉaj Frazoj
 slug: kondicionaloj
-niveloj: A2-C1
+niveloj: A2-C2
 etikedoj: [Verboj]
 ---
 
@@ -294,3 +294,28 @@ Por la formalaj inversioj (*Had I known*, *Should you need*, *Were it not for*) 
 
 Kiel post *if*, post *supposing*, *assuming* kaj *on condition that* venas la
 prezenco por la futuro, ne *will*.
+
+## *If anything*, *if at all*, *if not*, *but for*: idiomoj kun *if* {#if-idiomoj nivelo=C2}
+
+Kelkaj mallongaj esprimoj kun *if* ne estas plenaj kondiĉaj frazoj, sed tre oftaj en
+argumento kaj recenzo. Ili ŝanĝas la forton de aserto.
+
+| Esprimo | Senco | Ekzemplo |
+|---------|-------|----------|
+| *if anything* | se io, tiam male | *The new drug is no better; if anything, it is worse.* |
+| *if at all* | eble tute ne | *The effect is small, if it exists at all.* |
+| *if not* | eble eĉ | *It took months, if not years.* (monatojn, eble eĉ jarojn) |
+| *if so* / *if not* | se jes / se ne | *Is the data public? If so, where?* |
+| *if only* | se nur (deziro) | *If only we had started earlier.* |
+| *but for* + substantivo | se ne estus | *But for the rain, the harvest would have failed.* |
+| *if it weren't for*, *were it not for* | se ne estus | *Were it not for her help, I would have given up.* |
+| *as if*, *even if* | kvazaŭ, eĉ se | vidu [As if](18-subjunktivo.md#nereala-pasinteco) |
+
+- *Rents have not fallen; if anything, they have risen.* — La lupagoj ne malaltiĝis; male, ili eble eĉ altiĝis.
+- *The policy changed little, if at all.* — La politiko ŝanĝiĝis malmulte, eble tute ne.
+- *Hundreds, if not thousands, of families were affected.* — Centoj, eble eĉ miloj, da familioj estis trafitaj.
+- *But for the new road, the clinic would still be cut off in the rainy season.* — Sen la nova vojo la kliniko ankoraŭ estus izolita en la pluva sezono.
+
+**Atentu la dusencan *if not***: *It was a good, if not brilliant, talk* signifas
+*bona, kvankam ne brila*, ne *bona, eble eĉ brila*. La kunteksto decidas; en via propra
+skribo preferu la klaran formon: *good but not brilliant* aŭ *good, perhaps even brilliant*.

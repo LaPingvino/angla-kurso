@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Verboj - Futuro
 slug: futuro
-niveloj: A1-C1
+niveloj: A1-C2
 etikedoj: [Verboj]
 aliasoj: [Gramatiko - Verboj - Simpla Futuro, Gramatiko - Verboj - Futuro Kontinua]
 ---
@@ -287,3 +287,29 @@ Esperanto en ĉiuj ĉi kazoj uzas la prezencon kun adverbo, kaj tradukas *will* 
 leterportisto estas jam ĉe la pordo. Komparu [Will: uzo](14-futuro.md#will-uzo).
 
 - ✗ *Somebody knocks. That is probably Amani, I think.* → ✓ *Somebody's knocking. That'll be Amani.* — Iu frapas. Certe estas Amani.
+
+## *Be to*, *be due to*, *be on the verge of* {#be-to nivelo=C2}
+
+Krom *will* kaj *going to* la angla havas formalajn futurojn, oftajn en novaĵoj,
+oficialaj tekstoj kaj rakontoj.
+
+- ***Be to* + infinitivo**: oficiala plano aŭ ordono. *The minister is to visit Goma
+  next week* (estas planite, ke...). *You are not to leave the building* (vi ne rajtas).
+  En ĵurnalaj titoloj sen *is*: *Minister to visit Goma*.
+- ***Be due to***: laŭ horaro. *The report is due to be published in March.*
+- ***Be about to***, ***be on the verge of***, ***be on the point of***: tuj okazos.
+- **Futuro en pasinteco**: *was to* / *was going to*. *He was to become the first
+  doctor in his village* (kaj tio poste okazis). *We were to meet at six, but...* (la
+  plano ne realiĝis).
+- **Kondiĉe**: *If we are to finish on time, we need more staff* (se ni volas...).
+
+- *The new hospital is to open in 2027.* — La nova hospitalo malfermiĝos en 2027 (laŭ la plano).
+- *The two sides are on the verge of an agreement.* — La du flankoj estas tuj antaŭ interkonsento.
+- *She was to regret that decision for years.* — Ŝi bedaŭros tiun decidon dum jaroj (kaj tiel okazis).
+- *If the project is to succeed, the community must be involved.* — Por ke la projekto sukcesu, la komunumo devas partopreni.
+
+Esperanto esprimas ĉi tion per *-os* kaj vortoj (*laŭplane*, *tuj*), aŭ per *por ke* + u-modo
+(*Por ke la projekto sukcesu*). *Was to* havas en rakonto sencon de destino, kiun la
+Esperanta *estis -onta* ofte bone redonas: *li estis fariĝonta la unua kuracisto*.
+
+- ✗ *If we will succeed, we need help.* → ✓ *If we are to succeed, we need help.* — Por ke ni sukcesu, ni bezonas helpon.

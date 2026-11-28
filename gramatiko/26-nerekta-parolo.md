@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Nerekta Parolo
 slug: nerekta-parolo
-niveloj: A2-C1
+niveloj: A2-C2
 etikedoj: [Frazoj, Verboj]
 aliasoj: [Gramatiko - Nerektaj Demandoj]
 ---
@@ -288,3 +288,35 @@ Kiam vi tradukas nerektan parolon el Esperanto, demandu vin:
 - *She told me she would come.* — Ŝi diris al mi, ke ŝi venos.
 - *He asked me to help him.* — Li petis, ke mi helpu lin.
 - *They asked if we had eaten yet.* — Ili demandis, ĉu ni jam manĝis.
+
+## Libera nerekta stilo en literaturo {#libera-nerekta nivelo=C2}
+
+En romanoj kaj rakontoj vi trovos frazojn, kiuj havas la tempon kaj la pronomojn de
+nerekta parolo, sed sen *she said* aŭ *he thought*: la rakontanto parolas per la voĉo de
+la persono. Ĉi tio nomiĝas *free indirect speech* (libera nerekta parolo).
+
+| Rekta | Nerekta | Libera nerekta |
+|-------|---------|----------------|
+| *She thought: "Will he come tomorrow?"* | *She wondered whether he would come the next day.* | *Would he come tomorrow?* |
+| *He thought: "I can't do this any more."* | *He thought that he couldn't do it any more.* | *He couldn't do this any more.* |
+
+Signoj de la libera nerekta stilo:
+
+- la tempo de la rakonto (pasinteco, *would*), sed demandoj, krioj kaj vortoj de la persono
+  (*Oh God*, *well*, *surely*);
+- vortoj de tempo kaj loko el la vidpunkto de la persono: *tomorrow*, *now*, *here* (ne
+  *the next day*, *then*, *there*);
+- neniu *she said* aŭ *he thought*.
+
+<div lang="en" class="legajxo">
+
+Amina put down the phone. So that was it. Twelve years of work, and the board had needed ten minutes. Well, she would not beg. Tomorrow she would clear her desk, and on Monday — on Monday she would think of something.
+
+</div>
+
+- *So that was it.* — Do jen ĉio. (ŝia penso, ne la rakontanto)
+- *Tomorrow she would clear her desk.* — Morgaŭ ŝi malplenigos sian skribotablon. (ŝia plano, en la tempo de la rakonto)
+
+Esperanta literaturo konas la saman teknikon, sed ĉar Esperanto ne ŝovas la tempon en
+nerekta parolo, ĝi ofte uzas la prezencon aŭ futuron (*Morgaŭ ŝi malplenigos...*). En
+traduko el la angla ne lasu la *would*: ĝi estas futuro el la vidpunkto de la persono.

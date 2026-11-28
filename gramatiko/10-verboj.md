@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Verboj
 slug: verboj
-niveloj: A0-B1
+niveloj: A0-C2
 etikedoj: [Verboj]
 ---
 
@@ -304,3 +304,32 @@ Kaj inverse: kelkaj paroj havas du malsamajn verbojn, kie Esperanto uzas *-ig-*:
 
 - *Prices rose.* — La prezoj altiĝis.
 - *They raised the prices.* — Ili altigis la prezojn.
+
+## Verbo + objekto + priskribo: *deem it necessary*, *render it useless* {#objekta-priskribo nivelo=C2}
+
+Iuj verboj havas post la objekto ankoraŭ adjektivon aŭ substantivon, kiu diras, kia
+la objekto estas aŭ fariĝas. Esperanto faras same: *Ili elektis lin prezidanto*,
+*La pluvo igis la vojon neuzebla*. En la angla la ordo estas fiksa: verbo + objekto +
+priskribo, sen *as* post la plej multaj el ili.
+
+| Verbo | Ekzemplo | Esperanto |
+|-------|----------|-----------|
+| *make* | *The rain made the road impassable.* | igi |
+| *render* (formala) | *The update rendered the old files unreadable.* | igi (ofte negative) |
+| *deem* (formala) | *The committee deemed the proposal too costly.* | juĝi, konsideri |
+| *consider* | *We consider the matter closed.* | konsideri |
+| *find* | *Reviewers found the argument unconvincing.* | trovi |
+| *elect*, *appoint*, *name* | *They appointed her director.* | elekti, nomumi |
+| *leave* | *The war left the region poor.* | lasi |
+
+Kun *regard*, *see*, *describe*, *view* venas *as*: *We regard this as essential*.
+
+**Kun subfrazo aŭ infinitivo** kiel vera objekto, metu *it* en la lokon de la objekto
+kaj la longan parton al la fino (vidu [End weight](34-altnivela-stilo.md#fina-pezo)):
+
+- *The board deemed it necessary to close the clinic.* — La estraro juĝis necese fermi la klinikon.
+- *The new rules make it difficult for small farms to export.* — La novaj reguloj malfaciligas al malgrandaj bienoj eksporti.
+- *I find it hard to believe that nobody noticed.* — Mi trovas malfacile kredi, ke neniu rimarkis.
+
+- ✗ *The rules make difficult to export.* → ✓ *The rules make it difficult to export.* — La reguloj malfaciligas eksporti.
+- ✗ *They considered him as a traitor.* → ✓ *They considered him a traitor.* — Ili konsideris lin perfidulo.

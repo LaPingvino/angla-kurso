@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Interpunkcio kaj Majuskloj
 slug: interpunkcio
-niveloj: A1-C1
+niveloj: A1-C2
 etikedoj: [Skribado]
 ---
 
@@ -279,3 +279,37 @@ viajn aldonojn rektaj krampoj *[ ]*; eraron en la originalo *[sic]*:
 *E.g.* donas ekzemplojn el pli granda grupo; *i.e.* klarigas aŭ precizigas (*the
 capital, i.e. Kigali*). En la eseo mem multaj instruistoj preferas la plenajn vortojn
 *for example* kaj *that is*.
+
+## Interpunkcio de longaj akademiaj frazoj {#longaj-frazoj nivelo=C2}
+
+La bazaj uzoj de dupunkto, punktokomo kaj streko estas en [Dupunkto, punktokomo kaj
+streketoj](31-interpunkcio.md#dupunkto). Je C2 vi skribas frazojn kun listoj, klarigoj kaj
+enŝovoj, kaj la interpunkcio tenas ilin legeblaj.
+
+**Punktokomo en listo kun komoj**: kiam la eroj mem enhavas komojn, apartigu ilin per
+punktokomo.
+
+- *Participants came from Goma, in North Kivu; Bukavu, in South Kivu; and Uvira.* — La partoprenantoj venis el Goma en Norda Kivuo, Bukavu en Suda Kivuo kaj Uvira.
+
+**La seria komo** (*Oxford comma*) antaŭ *and* en listo de tri aŭ pli: *rice, beans, and
+maize*. Usonaj kaj multaj sciencaj stiloj uzas ĝin, britaj ĵurnaloj ofte ne. Ĝi forigas
+dusencecon: *We thanked our supervisors, Dr Ali and Dr Mensah* povas signifi, ke la du
+doktoroj **estas** la gvidantoj; *We thanked our supervisors, Dr Ali, and Dr Mensah* nomas
+kvar homojn.
+
+**Dupunkto antaŭ klarigo aŭ listo**: post plena frazo. ✗ *The samples were: water, soil
+and air* → ✓ *Three kinds of samples were taken: water, soil and air.*
+
+**La longa streko** (— aŭ – kun spacoj) por enŝovo aŭ subita turno, pli forta ol komoj, malpli
+formala ol krampoj. Multaj revuoj preferas krampojn aŭ komojn.
+
+- *The effect — if there is one — is small.* — La efiko (se ĝi ekzistas) estas malgranda.
+
+**Krampoj por referencoj, mallongigoj kaj nombroj**: *body mass index (BMI)*, *(n = 240)*,
+*(p < 0.05)*, *(Mutua, 2021)*. La punkto venas post la krampo, se la krampo estas parto de
+la frazo.
+
+- ✗ *The method is cheap, it is also fast.* → ✓ *The method is cheap; it is also fast.* — La metodo estas malmultekosta; ĝi ankaŭ estas rapida.
+
+Ĉi tiu eraro (*comma splice*, du frazoj kunigitaj per komo) estas la plej ofta en eseoj de C1 kaj C2. Esperanto toleras
+du frazojn kun komo; la angla skriba normo ne.

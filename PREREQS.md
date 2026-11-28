@@ -12,8 +12,9 @@ For the esperanto-kurso side to fill.
 How this list was made: `node tools/kursvortoj.mjs` lists every Esperanto word
 of the grammar whose root does not occur in esperanto-kurso-gae's seed
 (vocabulary cards and reading texts); since batch 1 (B2, 2026-11-27) it also
-reads `kurso/` (vocabulary, readings, sector tracks), and batch 2 (C1, 2026-11-27)
-added the university-entry track; the authors then kept what a course
+reads `kurso/` (vocabulary, readings, sector tracks), batch 2 (C1, 2026-11-27)
+added the university-entry track, and batch 3 (C2, 2026-11-28) the science and
+specialist track; the authors then kept what a course
 should teach on purpose. The seed in the repo is smaller than the live course,
 so the tool also flags basic words (*kutime, laca, buso, diferenco, teksto,
 naĝi, bileto...*) that the live site may well teach already; those are left
@@ -224,3 +225,21 @@ out here. Rerun the tool after the course grows.
 | leĝaro, konstitucio, apelacii, travideblo, respondigeblo | `kurso/03-vortoj-c1.md#lego`, `#politiko` | C1 |
 | ambivalenta, rankora, indignita, konsternita | `kurso/03-vortoj-c1.md#sentoj` | C1 |
 | litoto / mildigita neado (term) | `23-demandoj-kaj-neado.md#mildigita` | C1 |
+| elizio, asimilado (fonetikaj) | `01-sonsistemo.md#rapida-parolo` | C2 |
+| intonacio, tono (falanta-leviĝanta) | `01-sonsistemo.md#intonacio-sinteno` | C2 |
+| libera nerekta parolo (term) | `26-nerekta-parolo.md#libera-nerekta` | C2 |
+| amplekso de neado (term) | `23-demandoj-kaj-neado.md#amplekso` | C2 |
+| perverba priskribo de objekto (*igi ion facila*) | `10-verboj.md#objekta-priskribo` | C2 |
+| fiksaj juraj vortoj: ĉi-ene, ĉi-poste, la subskribinto, konforme al | `32-registro.md#juraj` | C2 |
+| grekaj/latinaj elementoj: hipertensio, -ito (inflamo), -cido, hidrofoba | `29-vortfarado.md#sciencaj-elementoj` | C2 |
+| aserti, pruvo, kongrui kun, ĝeneraligebla, fortika (rezulto), konfuziga faktoro | `kurso/31-fako-scienca-sinteno.md` | C2 |
+| meznombro, mediano, norma devio, fidintervalo, ŝancoproporcio, statistike signifa | `kurso/32-fako-metodo.md#statistiko` | C2 |
+| kaŭzeco, inversa kaŭzeco, asocio; ĝusteco kontraŭ precizeco | `kurso/32-fako-metodo.md#kauzeco`, `#necerteco` | C2 |
+| recenzisto, recenzado, revuo (scienca), manuskripto, antaŭpresaĵo, subvencio, farebleco | `kurso/33-fako-publikigi.md` | C2 |
+| kaza prezento, gvidlinio, kontraŭindiko, kromefiko, hazardigita provo, placebo | `kurso/34-fako-medicino.md` | C2 |
+| specio, genro, endemia, enpenetra (specio), vivejo, sekvenci, esprimo de geno | `kurso/35-fako-biologio.md` | C2 |
+| proporcia al, derivaĵo, integralo, grandordo, proksimumo, povumo, movokvanto | `kurso/36-fako-fiziko.md` | C2 |
+| cimo, regreso, kodrevizio, enmeto, tirpeto, dependaĵo, retrokongrua | `kurso/37-fako-komputiko.md` | C2 |
+| malinformo kontraŭ misinformo, eŭfemismo, kromsenco, alterni lingvojn | `kurso/05-vortoj-c2.md#teknologio`, `#lingvo` | C2 |
+| mildigo kontraŭ adaptiĝo (klimato), rezisteco, renversiĝa punkto | `kurso/05-vortoj-c2.md#klimato` | C2 |
+| informita konsento, konflikto de interesoj, miskonduto | `kurso/05-vortoj-c2.md#etiko` | C2 |

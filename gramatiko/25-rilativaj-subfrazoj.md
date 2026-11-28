@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Relativaj Subpropozicioj
 slug: rilativaj-subfrazoj
-niveloj: A2-C1
+niveloj: A2-C2
 etikedoj: [Frazoj]
 ---
 
@@ -276,3 +276,26 @@ per *which*. Vidu ankaŭ [Which pri tuta frazo](25-rilativaj-subfrazoj.md#which-
 - ✗ *Everything what I have...* → ✓ *Everything (that) I have...* — Ĉio, kion mi havas...
 - ✗ *The girl who her bike was stolen...* → ✓ *The girl whose bike was stolen...* — La knabino, kies biciklo estis ŝtelita...
 - ✗ *the town in that I live* → ✓ *the town I live in* — la urbo, en kiu mi loĝas
+
+## *As* kiel rilativo: *as is often the case*, *as noted above* {#as-rilativa nivelo=C2}
+
+En formala skribo *as* povas komenci subfrazon, kiu rilatas al la **tuta** ĉefa frazo,
+kiel *kio* en Esperanto. Ĝi povas stari antaŭ aŭ post la ĉefa frazo.
+
+- *As is often the case, the poorest districts were hit hardest.* — Kiel ofte okazas, la plej malriĉaj kvartaloj estis plej forte trafitaj.
+- *As noted above, the sample was small.* — Kiel menciite supre, la specimeno estis malgranda.
+- *The figures, as you will see, tell a different story.* — La ciferoj, kiel vi vidos, rakontas alian historion.
+- *As was expected, turnout was low.* — Kiel atendite, la partopreno estis malalta.
+
+Kun *such ... as* kaj *the same ... as* *as* funkcias kiel *kiu*:
+
+- *Such evidence as exists suggests a small effect.* — La malmultaj pruvoj, kiuj ekzistas, sugestas malgrandan efikon.
+- *We used the same method as was used in 2015.* — Ni uzis la saman metodon, kiu estis uzita en 2015.
+
+**Kompare kun *which***: *which* post komo ankaŭ rilatas al tuta frazo (*Turnout was low,
+which was expected*), sed ne povas stari antaŭe. *As* povas.
+
+- ✗ *Which is often the case, the poor suffer most.* → ✓ *As is often the case, the poor suffer most.* — Kiel ofte, la malriĉuloj suferas plej multe.
+- ✗ *As it was expected, turnout was low.* → ✓ *As was expected, turnout was low.* — Kiel atendite, la partopreno estis malalta.
+
+En la dua eraro la *it* estas troa: *as* mem estas la subjekto de la subfrazo.

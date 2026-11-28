@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Frazstrukturo
 slug: vortordo
-niveloj: A1-C1
+niveloj: A1-C2
 etikedoj: [Frazoj]
 ---
 
@@ -299,3 +299,30 @@ vidu [Interpunkcio](31-interpunkcio.md). Pri la konjunkcioj vidu
 - ✗ *He speaks fluently three languages.* → ✓ *He speaks three languages fluently.* — Li flue parolas tri lingvojn.
 - ✗ *Explain me this.* → ✓ *Explain this to me.* — Klarigu tion al mi.
 - ✗ *The letter wrote my sister.* → ✓ *My sister wrote the letter.* — La leteron skribis mia fratino.
+
+## Fendaj frazoj por korekto: *It is not X but Y that*, *It was only when* {#fendaj-korekto nivelo=C2}
+
+La bazo de la *cleft sentence* estas en [Cleft sentences](24-vortordo.md#fendaj). Je C2 ĝi
+servas ankaŭ por korekti aŭ precizigi alies aserton, kaj por meti la gravan momenton de
+rakonto en la fokuson.
+
+- ***It is not X but Y that...***: *It is not the price but the distance that keeps
+  patients away* (ne la prezo, sed la distanco).
+- ***It was only when / only after... that...***: *It was only when the river flooded that
+  the council acted* (nur kiam...).
+- ***It is X, not Y, that...***: *It is the method, not the result, that I question.*
+- ***What... is not X but Y***: *What matters is not how much you read but how carefully.*
+- ***It is precisely / largely / partly because... that...***: *It is precisely because the
+  sample is small that we must be cautious.*
+
+- *It was not until 2019 that the first results were published.* — Nur en 2019 aperis la unuaj rezultoj.
+- *It is not the lack of doctors but the lack of roads that is the main problem.* — La ĉefa problemo estas ne la manko de kuracistoj, sed la manko de vojoj.
+- *It was only after the third trial that the effect became clear.* — Nur post la tria provo la efiko fariĝis klara.
+
+Esperanto faras tion per vortordo kaj *ja*, *nur*, *ĝuste*: *Ĝuste ĉar la specimeno estas
+malgranda, ni devas esti singardaj*. En la angla tia vortordo ne eblas, do venas la fendo.
+
+- ✗ *Only when the river flooded the council acted.* → ✓ *It was only when the river flooded that the council acted.* — Nur kiam la rivero inundis, la konsilio agis.
+
+(La formo kun inversio, *Only when the river flooded did the council act*, ankaŭ estas
+ĝusta; vidu [Inversio](24-vortordo.md#inversio).)

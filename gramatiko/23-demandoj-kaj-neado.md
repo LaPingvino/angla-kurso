@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Demandoj kaj Neado
 slug: demandoj-kaj-neado
-niveloj: A1-C1
+niveloj: A1-C2
 etikedoj: [Verboj, Frazoj]
 ---
 
@@ -438,3 +438,32 @@ decision* (vidu [Inversio](24-vortordo.md#inversio)).
 
 *By all means* signifas *kompreneble*, *certe* (*By all means, come in!*): la malo de *by no
 means*.
+
+## La amplekso de neado: *no evidence of* kaj *evidence of no* {#amplekso nivelo=C2 kontrasto}
+
+Kie staras *not* aŭ *no*, tie komenciĝas la neado. En scienca kaj jura teksto malgranda
+movo de la nea vorto ŝanĝas la tutan aserton.
+
+- *There is no evidence of an effect.* — Mankas pruvoj, ke ekzistas efiko. (Eble ekzistas, sed ni ne trovis ĝin.)
+- *There is evidence of no effect.* — Estas pruvoj, ke ne ekzistas efiko. (Ni serĉis kaj montris la mankon.)
+
+La dua aserto estas multe pli forta. Fama regulo de statistiko: *absence of evidence is
+not evidence of absence*.
+
+**Ĉiuj kaj ne**: *All the samples were not contaminated* estas dusenca (ĉu neniu, ĉu ne
+ĉiuj?). Skribu klare:
+
+- *None of the samples were contaminated.* — Neniu el la specimenoj estis poluita.
+- *Not all the samples were contaminated.* — Ne ĉiuj specimenoj estis poluitaj.
+
+**Ne + kaŭzo**: *The drug did not reduce pain because it is cheap* povas signifi du
+aferojn. Movu la nean parton aŭ disigu la frazon:
+
+- *The drug reduced pain, but not because it is cheap.* — La medikamento malpliigis la doloron, sed ne pro tio, ke ĝi estas malmultekosta.
+- *Because it is cheap, the drug was not tested properly.* — Ĉar ĝi estas malmultekosta, la medikamento ne estis bone testita.
+
+**Ne + grado**: *The difference was not significant* (statistike) ne signifas *The
+difference was insignificant* (sensignifa, ĉiutage). Vidu la fakon
+[Metodo kaj statistiko](32-fako-metodo.md).
+
+- ✗ *All patients did not respond.* (por diri, ke iuj respondis) → ✓ *Not all patients responded.* — Ne ĉiuj pacientoj respondis.

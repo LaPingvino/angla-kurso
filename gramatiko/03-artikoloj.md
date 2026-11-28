@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Artikoloj
 slug: artikoloj
-niveloj: A1-C1
+niveloj: A1-C2
 etikedoj: [Substantivoj]
 ---
 
@@ -307,3 +307,33 @@ En altnivela lingvo la artikolo portas nuancojn:
 - ✗ *I need an advice.* → ✓ *I need some advice.* — Mi bezonas konsilon.
 - ✗ *What nice day!* → ✓ *What a nice day!* — Kia bela tago!
 - ✗ *We went to the home.* → ✓ *We went home.* — Ni iris hejmen.
+
+## Artikoloj en titoloj, difinoj kaj ĝeneralaj asertoj {#c2 nivelo=C2}
+
+Je C2 restas la artikoloj de tekstoj kun propraj reguloj.
+
+**Titoloj kaj ĵurnalaj titoloj** forlasas la artikolojn:
+*Minister resigns over water contract*; *Effect of altitude on sleep in children*.
+En la teksto mem ili revenas.
+
+**Ĝenerala ununombro kun *the***: en scienca kaj enciklopedia teksto *the* + ununombro
+nomas tutan klason, ofte specion, organon aŭ inventon:
+
+- *The liver filters the blood.* — La hepato filtras la sangon.
+- *The mosquito transmits the parasite.* — La moskito transdonas la paraziton.
+- *The telephone changed rural life.* — La telefono ŝanĝis la kamparan vivon.
+
+Ĉi tie *the* ne signifas *tiu konata*; ĝi signifas *ĉiu ano de la klaso*. Same eblas la
+multenombro sen artikolo (*Mosquitoes transmit...*); *a mosquito* estas ĝenerala nur en
+difinoj (*A mosquito is an insect that...*).
+
+**Malsanoj**: plej multaj sen artikolo (*malaria*, *diabetes*, *cancer*), kelkaj kun
+*the* (*the flu*, *the measles*, en BA ofte sen ĝi), kelkaj kalkuleblaj (*a cold*,
+*a headache*, *a heart attack*).
+
+**Unikaj ideoj kaj institucioj**: *in theory* sed *the theory of evolution*; *in
+practice*; *at university* (BA) / *in college* (UA) por studado, *the university* por
+la konstruaĵo aŭ institucio.
+
+- ✗ *The malaria is still common.* → ✓ *Malaria is still common.* — La malario ankoraŭ estas ofta.
+- ✗ *The theory of the evolution* → ✓ *the theory of evolution* — la teorio de evoluo

@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Sonsistemo
 slug: sonsistemo
-niveloj: A0-C1
+niveloj: A0-C2
 etikedoj: [Prononco]
 ---
 
@@ -476,3 +476,57 @@ Por esperantisto la plej ofta eraro estas meti la akcenton laŭ Esperanto, sur l
 antaŭlastan silabon: ✗ *photoGRAphy*, ✗ *univerSIty*, ✗ *anaLYsis*. Foje tio hazarde
 estas ĝusta (*ecoNOmic*, *eduCAtion*), sed ne fidu je tio. Lernu la akcenton kune kun
 la vorto, kaj aŭskultu ĝin en la vortaro.
+
+## Rapida parolo: elizio, asimilado kaj reduktitaj formoj {#rapida-parolo nivelo=C2}
+
+En prelego, en filmo aŭ en reta kunveno inter denaskaj parolantoj vi ne aŭdas la
+vortojn unu post la alia, kiel en lernolibro. La bazoj estas en [Malfortaj
+formoj](01-sonsistemo.md#malfortaj-formoj) kaj [Kunligita parolo](01-sonsistemo.md#kunligado);
+je C2 vi devas kompreni ankaŭ la plej rapidan formon. Tri procezoj okazas ĉiam:
+
+- **Elizio**: sono malaperas, precipe /t/ kaj /d/ inter du konsonantoj kaj
+  neakcentita /ə/: *next week* [neks wiːk], *last year* [lɑːs jɪə], *probably*
+  [ˈprɒbli], *camera* [ˈkæmrə].
+- **Asimilado**: sono similiĝas al la sekva: *ten people* [tem ˈpiːpl], *that person*
+  [ðæp ˈpɜːsn], *good boy* [ɡʊb bɔɪ]; kaj /t/, /d/ + /j/ fariĝas /tʃ/, /dʒ/: *don't you*
+  [ˈdəʊntʃu], *would you* [ˈwʊdʒu].
+- **Reduktitaj formoj**: *going to* → *gonna*, *want to* → *wanna*, *got to* → *gotta*,
+  *I don't know* → *dunno*, *let me* → *lemme*, *kind of* → *kinda*. Ili estas normalaj
+  en parolo de ĉiuj klasoj; skribu ilin nur en dialogo.
+
+| Vi aŭdas | Oni diris |
+|----------|-----------|
+| *[ˈwɒtʃə ˈɡɒnə du]* | *What are you going to do?* |
+| *[aɪ ˈdʌnəʊ]* | *I don't know.* |
+| *[ʃʊdə tɒld miː]* | *You should have told me.* |
+| *[ɪts ˈkaɪndə ˈhɑːd]* | *It's kind of hard.* |
+
+- *We should have checked the data first.* — Ni devus esti kontrolintaj la datumojn unue. (rapide: [wi ʃʊdəv ˈtʃekt])
+- *I'm going to present the results next week.* — Mi prezentos la rezultojn venontsemajne.
+
+**Atentu.** En Esperanto ĉiu litero sonas, kaj esperantistoj ofte aŭskultas ĉiun
+silabon. Je C2 aŭskultu la akcentitajn silabojn: ili portas la sencon, kaj la resto
+estas rapida ponto inter ili. Ne imitu *gonna* en formala prelego, sed komprenu ĝin.
+
+## Intonacio de sinteno: kion la tono diras {#intonacio-sinteno nivelo=C2 kontrasto}
+
+La samaj vortoj povas esti konsento, dubo aŭ ironio: la tono decidas. En Esperanto
+la intonacio estas pli ebena, kaj la vortoj mem portas la sencon; en la angla
+parolanto ofte diras *ne* nur per la tono. La bazoj estas en [Intonacio](01-sonsistemo.md#intonacio).
+
+- **Falanta-leviĝanta tono** (↘↗) sur unu vorto: rezervo, *sed...* ne dirita.
+  *The method is ↘↗interesting* = ĝi estas interesa, sed mi havas dubojn.
+- **Kontrasta akcento**: la akcento movas sin al la vorto, kiun vi kontrastas.
+  *I didn't say SHE took it* (iu alia diris) / *I didn't say she TOOK it* (ŝi pruntis ĝin).
+- **Ebena aŭ tro alta tono** sur ĝentilaĵo (*Oh, how lovely*) povas signifi
+  ironion aŭ malintereson.
+
+- *Well, it's a ↘↗start.* — Nu, ĝi estas komenco (sed ne sufiĉas).
+- *I'm not saying the data are WRONG.* — Mi ne diras, ke la datumoj estas malĝustaj (eble nur nekompletaj).
+- *That's one way of doing it.* — Tio estas unu maniero fari ĝin. (kun falanta-leviĝanta tono: ne la plej bona)
+
+En seminario aŭ en recenzo parola, la plej ofta kaŝita kritiko estas falanta-leviĝanta
+tono sur laŭdo: *The introduction is ↘↗very clear*. Kiam vi aŭdas ĝin, demandu, kio
+ne estas klara.
+
+- ✗ *I don't think it's wrong* (kun ebena tono, por esprimi dubon) → ✓ *I don't think it's ↘↗wrong, exactly...* — Mi ne opinias, ke ĝi estas ĝuste malĝusta...

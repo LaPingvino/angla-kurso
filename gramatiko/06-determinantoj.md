@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Determinantoj kaj Kvantoroj
 slug: determinantoj
-niveloj: A1-C1
+niveloj: A1-C2
 etikedoj: [Substantivoj]
 ---
 
@@ -384,3 +384,33 @@ anstataŭi *this kind of*:
 ***The same*** ĉiam havas *the*, kaj la komparo sekvas per *as*:
 
 - ✗ *She chose same topic like me.* → ✓ *She chose the same topic as me.* — Ŝi elektis la saman temon kiel mi.
+
+## Nuancaj kvantoj: *the odd*, *a good many*, *next to no* {#nuancaj-kvantoj nivelo=C2}
+
+Je C2 vi bezonas ne nur *many* kaj *few*, sed la gradojn inter ili, kaj la vortojn, kiuj
+montras vian sintenon al la kvanto.
+
+| Esprimo | Senco | Esperanto |
+|---------|-------|-----------|
+| *the vast majority of* | preskaŭ ĉiuj | la granda plimulto de |
+| *a good many*, *a great many* | sufiĉe multaj (pli formala) | multaj, sufiĉe multaj |
+| *quite a few* | pli multaj ol atendite | ne malmultaj |
+| *not a few* | (formala) ja multaj | ne malmultaj |
+| *a handful of* | tre malmultaj | kelkaj, manpleno da |
+| *the odd* + ununombro | iam kaj tiam unu | kelkfoja, sporada |
+| *next to no*, *virtually no* | preskaŭ neniu | preskaŭ neniu |
+| *scarcely any*, *hardly any* | preskaŭ neniu | apenaŭ iu |
+| *a fraction of* | malgranda parto de | ero, malgranda parto de |
+| *no fewer than*, *no less than* | emfazo: multaj | ne malpli ol |
+
+- *A good many of the farmers had already left.* — Sufiĉe multaj el la kamparanoj jam foriris.
+- *Apart from the odd shower, the weather was dry.* — Krom kelkfoja pluvero, la vetero estis seka.
+- *The new method costs a fraction of the old one.* — La nova metodo kostas malgrandan parton de la malnova.
+- *No fewer than forty schools took part.* — Ne malpli ol kvardek lernejoj partoprenis.
+
+**Atentu.** *Quite a few* ŝajnas diri *iom malmultaj*, sed signifas *sufiĉe multaj*.
+*Few* sen *a* estas negativa (*Few people came* = malmultaj, malpli ol esperite), *a few*
+neŭtrala (vidu [Few kaj a few](06-determinantoj.md#few-little)).
+
+- ✗ *Quite a few people came, so the room was almost empty.* → ✓ *Very few people came, so the room was almost empty.* — Tre malmultaj homoj venis, do la ĉambro estis preskaŭ malplena.
+- ✗ *no less than forty students* (en zorga skribo) → ✓ *no fewer than forty students* — ne malpli ol kvardek studentoj

@@ -1,0 +1,20 @@
+title: Ekzercoj - Gramatiko C2
+tags: Ekzercoj C2
+angla-temo: altnivela-stilo
+caption: Gramatiko C2
+angla-priskribo: Has yet to be, but for, if anything, be to, needn't have, la perfekta infinitivo, fendaj frazoj, as kiel rilativo, latinaj multenombroj kaj kompleksaj prepozicioj. Vidu [[Gramatiko - Altnivela Stilo]] kaj la gramatikajn temojn.
+
+<$ekzercaro reen="Gramatiko - Altnivela Stilo">
+<$ekzerco id="g2-01" speco="plenigi" demando="The cause of the outbreak has ___ to be identified. (ankoraŭ ne)" respondoj="yet" traduko="La kaŭzo de la epidemio ankoraŭ ne estas identigita." klarigo="Has yet to be + participo = ankoraŭ ne, sed oni atendas."/>
+<$ekzerco id="g2-02" speco="elekto" demando="___ the new road, the clinic would still be cut off in the rainy season." opcioj="If not|But for|Unless" gusta="1" traduko="Sen la nova vojo la kliniko ankoraŭ estus izolita en la pluva sezono." klarigo="But for + substantivo = se ne estus. Unless bezonas subfrazon."/>
+<$ekzerco id="g2-03" speco="elekto" demando="I ___ an umbrella: it didn't rain, and I carried it all day for nothing." opcioj="needn't bring|needn't have brought|mustn't have brought" gusta="1" traduko="Mi vane portis ombrelon: ne pluvis." klarigo="Needn't have + participo: vi faris ion nenecesan."/>
+<$ekzerco id="g2-04" speco="elekto" demando="These ___ were applied to all samples." opcioj="criteria|criterion|criterias" gusta="0" traduko="Ĉi tiuj kriterioj estis aplikitaj al ĉiuj specimenoj." klarigo="Criterion (ununombro), criteria (multenombro)."/>
+<$ekzerco id="g2-05" speco="elekto" demando="___ is often the case, the poorest districts were hit hardest." opcioj="Which|As|What" gusta="1" traduko="Kiel ofte okazas, la plej malriĉaj kvartaloj estis plej forte trafitaj." klarigo="As povas rilati al tuta frazo kaj stari antaŭe; which ne."/>
+<$ekzerco id="g2-06" speco="plenigi" demando="The manuscript is thought to ___ written in the 17th century. (estis verkita)" respondoj="have been" traduko="Oni pensas, ke la manuskripto estis verkita en la 17-a jarcento." klarigo="Is thought + perfekta infinitivo (to have been) por la pasinteco."/>
+<$ekzerco id="g2-07" speco="elekto" demando="The land was bought with a view to ___ a school." opcioj="build|building|be built" gusta="1" traduko="La tero estis aĉetita kun la celo konstrui lernejon." klarigo="With a view to: to estas prepozicio, do sekvas -ing."/>
+<$ekzerco id="g2-08" speco="elekto" demando="Rents have not fallen; ___, they have risen." opcioj="if anything|if at all|if not" gusta="0" traduko="La lupagoj ne malaltiĝis; male, ili eble eĉ altiĝis." klarigo="If anything = se io, tiam la malo."/>
+<$ekzerco id="g2-09" speco="elekto" demando="The new hospital ___ open in 2027, according to the ministry's plan." opcioj="is to|is about|was to have" gusta="0" traduko="La nova hospitalo malfermiĝos en 2027 laŭ la plano." klarigo="Be to + infinitivo: oficiala plano."/>
+<$ekzerco id="g2-10" speco="elekto" demando="Ne ĉiuj pacientoj respondis (iuj jes). Kiu frazo diras tion klare?" opcioj="All patients did not respond.|Not all patients responded.|No patients responded." gusta="1" traduko="Ne ĉiuj pacientoj respondis." klarigo="All ... not estas dusenca; not all estas klara."/>
+<$ekzerco id="g2-11" speco="ordigi" respondoj="It was only when the river flooded that the council acted." traduko="Nur kiam la rivero inundis, la konsilio agis."/>
+<$ekzerco id="g2-12" speco="elekto" demando="Kiu frazo estas ĝusta en zorga skribo?" opcioj="The mean was 2,5 kg.|The mean was 2.5 kg.|The mean was 2.5 kgs." gusta="1" traduko="La mezumo estis 2,5 kg." klarigo="En la angla la decimala signo estas punkto, kaj simboloj ne havas -s."/>
+</$ekzercaro>

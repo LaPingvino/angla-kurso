@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Formala kaj Neformala Lingvaĵo
 slug: registro
-niveloj: A2-C1
+niveloj: A2-C2
 etikedoj: [Uzo]
 ---
 
@@ -336,3 +336,38 @@ malkonsenton, kaj iuj aŭdas ĝin kiel ironian. Kaj ***I hear you*** (UA) signif
 
 Intonacio ankaŭ gravas: falanta-leviĝanta tono sur *I see what you mean* (vidu
 [Intonacio](01-sonsistemo.md#intonacio)) jam anoncas la *but*.
+
+## Juraj kaj oficialaj formuloj: *shall*, *hereby*, *thereof* {#juraj nivelo=C2}
+
+Kontraktoj, leĝoj, regularoj kaj oficialaj leteroj havas propran lingvon. Vi ne skribos
+ĝin ofte, sed vi devos legi ĝin: stipendiaj kontraktoj, permesiloj por esploro, la
+reguloj de revuo, la kondiĉoj de financado.
+
+| Formulo | Senco | Esperanto |
+|---------|-------|-----------|
+| *shall* | devo (ne futuro!) | devas |
+| *shall not* | malpermeso | ne rajtas |
+| *may* | permeso | rajtas |
+| *hereby* | per ĉi tio (la dokumento mem agas) | per ĉi tio |
+| *herein*, *hereinafter* | en ĉi tiu dokumento, ĉi-poste | ĉi-ene, ĉi-poste |
+| *thereof*, *therein*, *thereto* | de ĝi, en ĝi, al ĝi | ties, en ĝi, al ĝi |
+| *the aforementioned* | la supre menciita | la supre menciita |
+| *the undersigned* | mi/ni, kiu(j) subskribas | la subskribinto(j) |
+| *subject to* | kondiĉe ke, laŭ | kondiĉe de |
+| *provided that* | kondiĉe ke | kondiĉe ke |
+| *notwithstanding* | malgraŭ | malgraŭ |
+| *in accordance with* | laŭ | konforme al |
+
+- *The grantee shall submit a report within thirty days.* — La ricevanto de la subvencio devas sendi raporton ene de tridek tagoj.
+- *Data shall not be shared with third parties.* — La datumoj ne rajtas esti donitaj al triaj personoj.
+- *I hereby confirm that the information above is correct.* — Per ĉi tio mi konfirmas, ke la supraj informoj estas ĝustaj.
+- *The funds, and any interest thereof, remain the property of the foundation.* — La mono kaj ĉiu ties interezo restas la posedaĵo de la fondaĵo.
+
+**Atentu.** En ĉi tiuj tekstoj *shall* signifas *devas*, ne *-os*: *The tenant shall pay*
+estas ordono, ne antaŭdiro. Modernaj leĝaj stilgvidiloj ofte rekomendas *must*, sed
+vi trovos *shall* en preskaŭ ĉiu kontrakto.
+
+- ✗ *Hereby I send you my application.* (en ordinara letero) → ✓ *Please find my application attached.* — Bonvolu trovi mian kandidatiĝon aldonita.
+
+*Hereby* faras agon per la dokumento mem (*I hereby resign*); en ordinara letero ĝi sonas
+malnovece.

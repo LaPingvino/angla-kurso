@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Brita kaj Usona Angla
 slug: brita-kaj-usona
-niveloj: A2-B2
+niveloj: A2-C2
 etikedoj: [Uzo]
 ---
 
@@ -233,3 +233,34 @@ celo estas klara, komprenebla angla, ne iu "perfekta" nacia varianto. Ĉi tio es
 proksima al la ideo de Esperanto: lingvo por ĉiuj, ne la posedaĵo de unu popolo.
 
 - *English belongs to everyone who speaks it.* — La angla apartenas al ĉiuj, kiuj parolas ĝin.
+
+## Literumo kaj stilo en publikaĵoj {#publikigi nivelo=C2}
+
+Kiam vi sendas artikolon al revuo aŭ tezon al universitato, la demando ne estas *ĉu
+brita aŭ usona angla*, sed *kiun stilon la revuo postulas*, kaj *ĉu vi estas konsekvenca*.
+
+- **Unu literumo en la tuta teksto.** *Analyse* kaj *analyze* ambaŭ estas ĝustaj; ambaŭ en
+  sama artikolo estas eraro.
+- **Oksforda literumo** (*Oxford spelling*): brita literumo kun *-ize* (*organize*,
+  *recognize*) sed *-yse* (*analyse*). Ĝin uzas kelkaj britaj eldonejoj kaj internaciaj
+  organizaĵoj.
+- **La revua stilgvidilo** (*style guide*, *author guidelines*) decidas pri literumo, citado,
+  majuskloj en titoloj, la seria komo, la formato de datoj kaj nombroj. Legu ĝin antaŭ
+  ol skribi, ne post la rifuzo.
+- **Kontrolilo de literumo**: agordu ĝin al unu varianto (*English (UK)* aŭ *English (US)*)
+  por la tuta dokumento; citaĵoj konservas sian originalan literumon.
+
+| Afero | BA | UA |
+|-------|----|----|
+| -ise/-ize | *analyse*, *organise* (aŭ *organize*) | *analyze*, *organize* |
+| ae/oe | *haemoglobin*, *oestrogen*, *paediatric* | *hemoglobin*, *estrogen*, *pediatric* |
+| -re/-er | *centre*, *litre*, *metre* | *center*, *liter*, *meter* |
+| -ogue/-og | *catalogue*, *analogue* | *catalog*, *analog* (komputike ankaŭ BA) |
+| citiloj | ofte unuoblaj: ‘...’ | duoblaj: “...” |
+| decimala signo | punkto: *2.5* | punkto: *2.5* |
+
+**Atentu la decimalan signon.** Esperanto kaj multaj landoj skribas *2,5*; en angla
+teksto ĉiam *2.5*, kaj *2,500* estas dumil kvincent. Vidu [Nombroj en skribo](31-interpunkcio.md#nombroj-skribo).
+
+- ✗ *The mean was 2,5 kg.* → ✓ *The mean was 2.5 kg.* — La mezumo estis 2,5 kg.
+- ✗ *We analysed the data and then organized it.* (en unu teksto) → ✓ *We analysed the data and then organised it.* — Ni analizis la datumojn kaj poste ordigis ilin.

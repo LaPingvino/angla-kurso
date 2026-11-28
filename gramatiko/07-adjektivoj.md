@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Adjektivoj
 slug: adjektivoj
-niveloj: A1-C1
+niveloj: A1-C2
 etikedoj: [Adjektivoj kaj Adverboj]
 aliasoj: [Gramatiko - Adjektivoj kaj Adverboj]
 ---
@@ -359,3 +359,35 @@ Ankaŭ post la substantivo venas:
 
 En akademia skribo ĉi tiu ordo estas tre ofta: *the results obtained*, *the
 countries concerned*, *the sources cited*.
+
+## Kunmetitaj adjektivoj en scienca stilo: *evidence-based*, *drug-resistant* {#streketaj nivelo=C2 kontrasto}
+
+La bazo estas en [Kunmetitaj adjektivoj](07-adjektivoj.md#kunmetitaj). Esperanto kunmetas
+per radikoj (*longdaŭra*, *trijara*); la angla kunmetas tutajn vortojn per streketo,
+antaŭ la substantivo. En scienca kaj ĵurnalisma teksto ĉi tiuj adjektivoj estas tre
+oftaj, ĉar ili pakas tutan frazon en du vortojn, kaj je C2 vi devas regi ankaŭ la
+streketon.
+
+| Ŝablono | Ekzemploj |
+|---------|-----------|
+| substantivo + *-ed*-participo | *evidence-based*, *drought-affected*, *state-owned* |
+| adjektivo/adverbo + *-ed*-participo | *well-established*, *widely-used* (aŭ *widely used*), *poorly understood* |
+| adjektivo + substantivo | *long-term*, *high-risk*, *low-income*, *full-time* |
+| nombro + substantivo (ununombre!) | *a three-year study*, *a 20-minute walk*, *a five-page report* |
+| substantivo + adjektivo | *cost-effective*, *drug-resistant*, *world-famous* |
+| substantivo + *-ing*-participo | *time-consuming*, *life-threatening*, *peace-keeping* |
+
+- *a cost-effective treatment for drug-resistant infections* — malmultekosta kaj efika kuracado de infektoj rezistaj al medikamentoj
+- *a three-year study of low-income households* — trijara studo de domanaroj kun malaltaj enspezoj
+
+**La streketo** staras antaŭ la substantivo, sed ofte ne post la verbo: *a well-known
+author*, sed *The author is well known*. Adverboj je *-ly* ne ricevas streketon:
+*a widely used method*.
+
+- ✗ *a three-years study* → ✓ *a three-year study* — trijara studo
+- ✗ *a highly-cited paper* → ✓ *a highly cited paper* — ofte citita artikolo
+- ✗ *The results are well-known.* (laŭ multaj stilgvidiloj) → ✓ *The results are well known.* — La rezultoj estas bone konataj.
+
+Ne stakigu tro multajn: *a low-cost community-based malaria-prevention programme* estas
+korekta, sed peza. Kiam la vico fariĝas longa, uzu *for* aŭ *of*: *a low-cost programme
+for preventing malaria in the community*.

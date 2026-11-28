@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Prepozicioj
 slug: prepozicioj
-niveloj: A1-C1
+niveloj: A1-C2
 etikedoj: [Prepozicioj]
 ---
 
@@ -500,3 +500,33 @@ kune kun la vorto.
 - *in the light of* (konsiderante): *In the light of these results, the plan was changed.* — Konsiderante ĉi tiujn rezultojn, oni ŝanĝis la planon.
 - *on the basis of* (surbaze de)
 - *in relation to* (rilate al)
+
+## Kompleksaj prepozicioj: *by virtue of*, *in the wake of*, *with a view to* {#kompleksaj nivelo=C2}
+
+Formala angla havas multajn prepoziciojn el du aŭ tri vortoj. Ili estas fiksaj: ne
+ŝanĝu la artikolon aŭ la prepozicion.
+
+| Prepozicio | Senco | Ekzemplo |
+|------------|-------|----------|
+| *by virtue of* | pro, danke al (rajto, eco) | *by virtue of her position* |
+| *in the wake of* | tuj post (ofte malbona okazaĵo) | *in the wake of the floods* |
+| *with a view to* + *-ing* | celante | *with a view to reducing costs* |
+| *in the event of* | okaze de | *in the event of fire* |
+| *irrespective of*, *regardless of* | sendepende de | *irrespective of age* |
+| *at the expense of* | je la kosto de | *growth at the expense of the environment* |
+| *on the part of* | flanke de | *a lack of interest on the part of donors* |
+| *in lieu of* | anstataŭ (formala) | *a payment in lieu of notice* |
+| *pursuant to* | laŭ (jura) | *pursuant to Article 5* |
+| *vis-à-vis* | rilate al, kompare kun | *our position vis-à-vis the government* |
+| *notwithstanding* | malgraŭ (ankaŭ post la substantivo) | *notwithstanding the risks* / *the risks notwithstanding* |
+| *in keeping with* | konforme al | *in keeping with tradition* |
+
+- *In the wake of the crisis, several banks closed.* — Tuj post la krizo pluraj bankoj fermiĝis.
+- *Membership is open to all, irrespective of nationality.* — La membreco estas malfermita al ĉiuj, sendepende de nacieco.
+- *The land was bought with a view to building a school.* — La tero estis aĉetita kun la celo konstrui lernejon.
+
+- ✗ *with a view to build a school* → ✓ *with a view to building a school* — kun la celo konstrui lernejon
+- ✗ *in the event that of fire* → ✓ *in the event of fire* — okaze de fajro
+
+*With a view to*, kiel *look forward to*, finiĝas per la prepozicio *to*, do sekvas
+*-ing* (vidu [Prepozicio + gerundio](19-infinitivo-kaj-gerundio.md)).

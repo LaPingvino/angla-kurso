@@ -1,0 +1,18 @@
+title: Ekzercoj - Metodo kaj Statistiko
+tags: Ekzercoj C2
+angla-temo: fako-metodo
+caption: Fako: metodo kaj statistiko
+angla-priskribo: Skribi la metodojn, la lingvo de statistiko, korelacio kaj kaŭzo, necerteco kaj la argumento de artikolo. Vidu [[Fako - Metodo kaj statistiko]].
+
+<$ekzercaro reen="Fako - Metodo kaj statistiko">
+<$ekzerco id="ms-01" speco="elekto" demando="La metodoj: kiu tempo? Samples ___ between March and June 2025." opcioj="are collected|were collected|have been collecting" gusta="1" traduko="La specimenoj estis kolektitaj inter marto kaj junio 2025." klarigo="Tio, kion vi faris: pasinteco (ofte pasiva)."/>
+<$ekzerco id="ms-02" speco="elekto" demando="A survey found that families who own a radio have healthier children. Which sentence does not overclaim?" opcioj="Radio ownership improves child health.|Radio ownership was associated with better child health.|The impact of radios on child health is large." gusta="1" traduko="Posedo de radio estis asociita kun pli bona sano de infanoj." klarigo="Observa enketo montras asocion, ne kaŭzon. Impact kaj improves estas kaŭzaj."/>
+<$ekzerco id="ms-03" speco="elekto" demando="The difference was statistically significant (p = 0.003). Kion tio diras?" opcioj="The difference is large and important.|The difference is unlikely to be due to chance alone.|The difference was proved beyond doubt." gusta="1" traduko="La diferenco verŝajne ne estas nur hazarda." klarigo="Significant en statistiko ne signifas grava aŭ granda."/>
+<$ekzerco id="ms-04" speco="plenigi" demando="After adjusting ___ income, the association was no longer significant. (korekti laŭ)" respondoj="for" traduko="Post korekto laŭ la enspezoj la asocio ne plu estis signifa." klarigo="Adjust for: la fiksa prepozicio."/>
+<$ekzerco id="ms-05" speco="elekto" demando="Tria faktoro kaŭzas ambaŭ variablojn. Kiel tio nomiĝas?" opcioj="an outlier|a confounder|a baseline" gusta="1" traduko="konfuziga faktoro" klarigo="A confounder: ekzemple la enspezo, kiu kaŭzas kaj la fiŝmanĝadon kaj la lernejajn rezultojn."/>
+<$ekzerco id="ms-06" speco="elekto" demando="The method gives the same wrong answer every time. It is ___." opcioj="accurate but not precise|precise but not accurate|neither precise nor repeatable" gusta="1" traduko="Ĝi estas preciza, sed ne ĝusta." klarigo="Precision: simileco de ripetitaj mezuroj. Accuracy: proksimeco al la vera valoro."/>
+<$ekzerco id="ms-07" speco="elekto" demando="Kiel laŭte legi 95% CI?" opcioj="ninety-five per cent confidence interval|ninety-five C I per cent|ninety-five per cent of cases included" gusta="0" traduko="95-procenta fidintervalo" klarigo="CI = confidence interval."/>
+<$ekzerco id="ms-08" speco="elekto" demando="Kiu frazo montras la breĉon (the gap) en enkonduko?" opcioj="Malaria remains a leading cause of death.|Few studies have examined the role of altitude in transmission.|These findings have implications for policy." gusta="1" traduko="Malmultaj studoj esploris la rolon de alteco en la transdono." klarigo="La unua estas la teritorio, la tria la implico."/>
+<$ekzerco id="ms-09" speco="plenigi" demando="Households were selected at ___ from the district register. (hazarde)" respondoj="random" traduko="La domanaroj estis hazarde elektitaj el la distrikta registro." klarigo="At random: ĉiu havis la saman ŝancon esti elektita."/>
+<$ekzerco id="ms-10" speco="ordigi" respondoj="We cannot rule out reverse causation." traduko="Ni ne povas ekskludi inversan kaŭzecon."/>
+</$ekzercaro>
