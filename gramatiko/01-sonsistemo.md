@@ -498,7 +498,7 @@ je C2 vi devas kompreni ankaŭ la plej rapidan formon. Tri procezoj okazas ĉiam
 |----------|-----------|
 | *[ˈwɒtʃə ˈɡɒnə du]* | *What are you going to do?* |
 | *[aɪ ˈdʌnəʊ]* | *I don't know.* |
-| *[ʃʊdə tɒld miː]* | *You should have told me.* |
+| *[jə ʃʊdə təʊld miː]* | *You should have told me.* |
 | *[ɪts ˈkaɪndə ˈhɑːd]* | *It's kind of hard.* |
 
 - *We should have checked the data first.* — Ni devus esti kontrolintaj la datumojn unue. (rapide: [wi ʃʊdəv ˈtʃekt])
@@ -517,7 +517,7 @@ parolanto ofte diras *ne* nur per la tono. La bazoj estas en [Intonacio](01-sons
 - **Falanta-leviĝanta tono** (↘↗) sur unu vorto: rezervo, *sed...* ne dirita.
   *The method is ↘↗interesting* = ĝi estas interesa, sed mi havas dubojn.
 - **Kontrasta akcento**: la akcento movas sin al la vorto, kiun vi kontrastas.
-  *I didn't say SHE took it* (iu alia diris) / *I didn't say she TOOK it* (ŝi pruntis ĝin).
+  *I didn't say SHE took it* (iu alia prenis ĝin) / *I didn't say she TOOK it* (eble ŝi nur pruntis ĝin) / *I didn't SAY she took it* (mi nur sugestis tion).
 - **Ebena aŭ tro alta tono** sur ĝentilaĵo (*Oh, how lovely*) povas signifi
   ironion aŭ malintereson.
 

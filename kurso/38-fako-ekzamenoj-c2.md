@@ -135,17 +135,10 @@ transformation*.
 
 **Jean-Bosco:** Then spend fewer words on the summaries. One sentence for each main idea, in your own words, and then evaluate. The opinion is where the marks are.
 
-**Claudine:** One sentence each. All right. Give me another transformation.
-
-**Jean-Bosco:** *Nobody expected the results to be so poor.* Key word: *LESS*.
-
-**Claudine:** Hmm. *The results were... far less good than*... no. *The results were much poorer than anyone had expected.* But that doesn't use *LESS*.
-
-**Jean-Bosco:** Try *nothing less than*, or think of *anything but*... Actually, I'm not sure that one works. Let's skip it. Not every practice question online is a good one.
+**Claudine:** One sentence each. All right.
 
 </div>
 
 - *You caught yourself.* — Vi kaptis vin mem (korektis vin).
 - *I always run out of words before I've given my own opinion.* — Mi ĉiam elĉerpas la vortojn, antaŭ ol doni mian propran opinion.
 - *The opinion is where the marks are.* — La poentoj troviĝas en la opinio.
-- *Not every practice question online is a good one.* — Ne ĉiu ekzerca demando en la reto estas bona.

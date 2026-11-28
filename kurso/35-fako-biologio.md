@@ -17,7 +17,7 @@ laboro kaj de la ekologia argumento.
 ## Priskribi procezon {#procezo nivelo=C2}
 
 Biologio priskribas procezojn: kiel ĉelo dividiĝas, kiel nutraĵo moviĝas tra ekosistemo,
-kiel gento esprimiĝas. La lingvo havas tri trajtojn:
+kiel geno esprimiĝas. La lingvo havas tri trajtojn:
 
 1. **Prezenco** por ĝeneralaj procezoj: *The enzyme breaks down starch into sugars.*
 2. **Pasivo kaj netransitivaj verboj** por paŝoj sen aganto: *The DNA is copied*; *the cell
@@ -101,7 +101,7 @@ sinteno](31-fako-scienca-sinteno.md)), kaj iuj vortoj havas precizan sencon:
 ĉiam ĉeestanta en regiono (*malaria is endemic in...*). La prepozicio ankaŭ ŝanĝiĝas: *endemic
 to* (specio), *endemic in* (malsano).
 
-## Gentoj kaj molekuloj {#molekula nivelo=C2}
+## Genoj kaj molekuloj {#molekula nivelo=C2}
 
 Moderna biologio estas ankaŭ molekula. Kelkaj bazaj formuloj de la laboratorio:
 

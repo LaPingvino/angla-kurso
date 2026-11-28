@@ -141,7 +141,7 @@ nomojn de la signoj kaj kelkajn konvenciojn.
 
 Mallongigoj: iuj legiĝas litero post litero (*URL* /juː ɑːr el/, *API*, *CPU*), aliaj kiel vorto
 (*GUI* /ˈɡuːi/, *JSON* /ˈdʒeɪsən/, *SQL* /es kjuː el/ aŭ /ˈsiːkwəl/). *char* (signo) estas
-/tʃɑː/ aŭ /kɛə/; ambaŭ estas oftaj.
+/tʃɑː/ aŭ /keə/; ambaŭ estas oftaj.
 
 - *Put the key in square brackets, then add a semicolon.* — Metu la ŝlosilon inter kvadrataj krampoj, poste aldonu punktokomon.
 

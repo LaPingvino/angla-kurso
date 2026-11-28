@@ -25,11 +25,12 @@ sources linked; pages seen only through a search summary are marked weak.
   or always skip English-language conferences because of the language, and
   about half avoid giving talks there. Self-reported, but it names the
   gap between C1 and C2 exactly: writing, reviewing and speaking in public.
-- **Research is in English.** About 90% of the documents in Scopus and 96%
-  in the CWTS version of Web of Science are in English
-  ([Visser et al., "Large-scale comparison of bibliographic data sources"](https://arxiv.org/pdf/2005.10732);
-  seen through a search summary: weak). The SciELO figure for Latin America
-  (77% in 2021) is in C1-ESPLORO.
+- **Research is in English.** The SciELO figure for Latin America (77% of
+  articles in 2021) is in C1-ESPLORO. A share across all research was not
+  pinned down here: a search summary gave about 90% for Scopus and 96% for
+  Web of Science, but the paper it pointed to
+  ([Visser, van Eck and Waltman 2020](https://arxiv.org/abs/2005.10732))
+  does not give those figures in its abstract, so they are not used.
 - **Preprints and computing.** arXiv, the preprint server that grew out of
   physics, is English in practice; in October 2024 computer science was the
   area with the most new submissions, out of 24,226 that month

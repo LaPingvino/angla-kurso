@@ -31,6 +31,7 @@ Cholera outbreaks around Lake Victoria are frequent but poorly documented. Using
 This manuscript has not been published and is not under consideration elsewhere. All authors have approved the submission and declare no conflict of interest.
 
 Yours sincerely,
+
 Grace Namutebi, on behalf of the authors
 
 </div>

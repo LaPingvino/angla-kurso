@@ -19,6 +19,9 @@ fs.mkdirSync(outDir, { recursive: true });
 const page = "file://" + path.join(ROOT, "wiki", "output", "index.html");
 const port = 9300 + Math.floor(Math.random() * 500);
 const profile = path.join(outDir, ".profilo");
+// A fresh profile every run: progress left from an earlier run changes what the
+// rating and the repetition checks see.
+fs.rmSync(profile, { recursive: true, force: true });
 
 const chrome = spawn(
   "chromium",

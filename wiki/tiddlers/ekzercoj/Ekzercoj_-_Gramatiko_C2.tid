@@ -5,7 +5,7 @@ caption: Gramatiko C2
 angla-priskribo: Has yet to be, but for, if anything, be to, needn't have, la perfekta infinitivo, fendaj frazoj, as kiel rilativo, latinaj multenombroj kaj kompleksaj prepozicioj. Vidu [[Gramatiko - Altnivela Stilo]] kaj la gramatikajn temojn.
 
 <$ekzercaro reen="Gramatiko - Altnivela Stilo">
-<$ekzerco id="g2-01" speco="plenigi" demando="The cause of the outbreak has ___ to be identified. (ankoraŭ ne)" respondoj="yet" traduko="La kaŭzo de la epidemio ankoraŭ ne estas identigita." klarigo="Has yet to be + participo = ankoraŭ ne, sed oni atendas."/>
+<$ekzerco id="g2-01" speco="plenigi" demando="The cause of the outbreak has ___ to be identified. (ankoraŭ ne)" respondoj="yet / still" traduko="La kaŭzo de la epidemio ankoraŭ ne estas identigita." klarigo="Has yet to be + participo = ankoraŭ ne, sed oni atendas."/>
 <$ekzerco id="g2-02" speco="elekto" demando="___ the new road, the clinic would still be cut off in the rainy season." opcioj="If not|But for|Unless" gusta="1" traduko="Sen la nova vojo la kliniko ankoraŭ estus izolita en la pluva sezono." klarigo="But for + substantivo = se ne estus. Unless bezonas subfrazon."/>
 <$ekzerco id="g2-03" speco="elekto" demando="I ___ an umbrella: it didn't rain, and I carried it all day for nothing." opcioj="needn't bring|needn't have brought|mustn't have brought" gusta="1" traduko="Mi vane portis ombrelon: ne pluvis." klarigo="Needn't have + participo: vi faris ion nenecesan."/>
 <$ekzerco id="g2-04" speco="elekto" demando="These ___ were applied to all samples." opcioj="criteria|criterion|criterias" gusta="0" traduko="Ĉi tiuj kriterioj estis aplikitaj al ĉiuj specimenoj." klarigo="Criterion (ununombro), criteria (multenombro)."/>

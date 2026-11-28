@@ -426,7 +426,7 @@ simple aldonas *-j* (*fenomenoj*, *kriterioj*), kaj esperantistoj tial ofte skri
 | *appendix* | *appendices* (libro) / *appendixes* (korpo) | aldono / apendico |
 | *formula* | *formulae* (scienca) / *formulas* | formulo |
 | *datum* | *data* | datumo |
-| *medium* | *media* (komunikiloj) / *mediums* (kulturaj) | medio, komunikilo |
+| *medium* | *media* (komunikiloj, kulturaj medioj) / *mediums* (spiritistoj, artaj teknikoj) | medio, komunikilo |
 
 ***Data*** estas speciala: en scienco ofte multenombro (*the data are*), en ĉiutaga kaj
 komputika angla nekalkulebla ununombro (*the data is*). Ambaŭ estas akceptataj;

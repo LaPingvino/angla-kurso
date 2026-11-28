@@ -371,7 +371,7 @@ streketon.
 | Ŝablono | Ekzemploj |
 |---------|-----------|
 | substantivo + *-ed*-participo | *evidence-based*, *drought-affected*, *state-owned* |
-| adjektivo/adverbo + *-ed*-participo | *well-established*, *widely-used* (aŭ *widely used*), *poorly understood* |
+| adjektivo/adverbo + *-ed*-participo | *well-established*, *ill-defined*, *poorly understood* (sen streketo post *-ly*) |
 | adjektivo + substantivo | *long-term*, *high-risk*, *low-income*, *full-time* |
 | nombro + substantivo (ununombre!) | *a three-year study*, *a 20-minute walk*, *a five-page report* |
 | substantivo + adjektivo | *cost-effective*, *drug-resistant*, *world-famous* |

@@ -13,6 +13,6 @@ angla-priskribo: Priskribi procezojn, nomoj de specioj, la kampa raporto, ekolog
 <$ekzerco id="bi-06" speco="elekto" demando="Specio, sen kiu la tuta ekosistemo ŝanĝiĝus multe:" opcioj="an invasive species|a keystone species|an indicator species" gusta="1" traduko="ŝlosila specio" klarigo="Indicator species montras la staton de la medio; invasive species estas fremda kaj disvastiĝas."/>
 <$ekzerco id="bi-07" speco="elekto" demando="Once the seed has absorbed enough water, the embryo ___ to grow." opcioj="begins|is begun|has began" gusta="0" traduko="Kiam la semo absorbis sufiĉe da akvo, la embrio komencas kreski." klarigo="Ĝenerala procezo: prezenco."/>
 <$ekzerco id="bi-08" speco="elekto" demando="A resistant ___ of the parasite: kio mankas?" opcioj="strain|stain|strand" gusta="0" traduko="rezista linio de la parazito" klarigo="Strain en mikrobiologio = linio, varianto."/>
-<$ekzerco id="bi-09" speco="auskulti" opcioj="zebra kun /e/|zebra kun /iː/" ipa="ˈzebrə|ˈziːbrə" teksto="zebra" voco="ba" gusta="0" traduko="zebra = zebro" klarigo="BA: mallonga /e/; UA: longa /iː/."/>
+<$ekzerco id="bi-09" speco="auskulti" opcioj="SPEcies|speCIES" ipa="ˈspiːʃiːz|spiːˈʃiːz" teksto="species" gusta="0" traduko="species = specio" klarigo="SPE-cies: la akcento sur la unua silabo, en ambaŭ landoj."/>
 <$ekzerco id="bi-10" speco="ordigi" respondoj="Individuals were marked and released at the point of capture." traduko="La individuoj estis markitaj kaj liberigitaj en la loko de kaptado."/>
 </$ekzercaro>

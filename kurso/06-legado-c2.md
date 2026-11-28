@@ -171,7 +171,7 @@ In later years, she turned her attention to the forests that were disappearing f
 - *to be survived by* — postlasi (familianojn)
 
 *Formidable* ĉi tie estas laŭdo kun iom da timo: ŝi estis forta kaj postulema kolegino. Ne
-konfuzu ĝin kun la Esperanta *formidabla* (bonega). Nekrologoj ofte kritikas tre milde:
+konfuzu ĝin kun la franca *formidable* (bonega). Nekrologoj ofte kritikas tre milde:
 *She had little patience for...*
 
 ## Mombasa: modesta propono pri kunvenoj {#mombasa nivelo=C2}
@@ -283,9 +283,11 @@ unua. Komparu la tonon.
 **Letters to the Editor**
 
 *Sir,* — Your report on the new vaccination campaign (12 March) was welcome, but it overlooked an uncomfortable fact. Many families in the eastern districts remember the last epidemic, when health workers arrived with instructions but no explanations. Trust, once lost, is slow to return. Unless the campaign takes the time to answer people's questions honestly, including the awkward ones, it will struggle to reach the communities that need it most.
+
 *Fatmata Kamara, Kenema*
 
 *Sir,* — Fatmata Kamara (Letters, 15 March) is right that trust matters, but she does the campaign an injustice. As a nurse in one of the districts she mentions, I can report that every team now includes at least one member from the local community, and that question-and-answer meetings are held in every village before vaccination begins. These measures were introduced precisely because of the lessons she describes. Much remains to be done, but it would be a pity if readers concluded that nothing had been learnt.
+
 *Ibrahim Sesay, Kailahun*
 
 </div>

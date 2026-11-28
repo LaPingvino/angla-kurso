@@ -308,7 +308,7 @@ En altnivela lingvo la artikolo portas nuancojn:
 - ✗ *What nice day!* → ✓ *What a nice day!* — Kia bela tago!
 - ✗ *We went to the home.* → ✓ *We went home.* — Ni iris hejmen.
 
-## Artikoloj en titoloj, difinoj kaj ĝeneralaj asertoj {#c2 nivelo=C2}
+## Artikoloj en titoloj, difinoj kaj ĝeneralaj asertoj {#titoloj-difinoj nivelo=C2}
 
 Je C2 restas la artikoloj de tekstoj kun propraj reguloj.
 

@@ -67,7 +67,7 @@
     "artikoloj/determinantoj",
     "artikoloj/subtilaj",
     "artikoloj/eraroj",
-    "artikoloj/c2"
+    "artikoloj/titoloj-difinoj"
    ]
   },
   {
@@ -1522,7 +1522,7 @@
    "resumo": ""
   },
   {
-   "id": "artikoloj/c2",
+   "id": "artikoloj/titoloj-difinoj",
    "temo": "artikoloj",
    "tiddler": "Gramatiko - Artikoloj - Artikoloj en titoloj, difinoj kaj ĝeneralaj asertoj",
    "titolo": "Artikoloj en titoloj, difinoj kaj ĝeneralaj asertoj",
@@ -6402,8 +6402,8 @@
   {
    "id": "fako-biologio/molekula",
    "temo": "fako-biologio",
-   "tiddler": "Fako - Biologio - Gentoj kaj molekuloj",
-   "titolo": "Gentoj kaj molekuloj",
+   "tiddler": "Fako - Biologio - Genoj kaj molekuloj",
+   "titolo": "Genoj kaj molekuloj",
    "nivelo": "C2",
    "kontrasto": false,
    "resumo": "Moderna biologio estas ankaŭ molekula."
