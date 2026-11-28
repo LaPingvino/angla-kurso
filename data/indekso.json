@@ -1140,6 +1140,81 @@
     "fako-ekzamenoj-c2/parola",
     "fako-ekzamenoj-c2/sceno"
    ]
+  },
+  {
+   "temo": "fako-butiko",
+   "tiddler": "Fako - Butiko",
+   "titolo": "Labori en butiko",
+   "niveloj": "B1-B1",
+   "dosiero": "kurso/41-fako-butiko.md",
+   "punktoj": [
+    "fako-butiko/vortoj",
+    "fako-butiko/frazoj",
+    "fako-butiko/sceno",
+    "fako-butiko/sonoj"
+   ]
+  },
+  {
+   "temo": "fako-kafejo",
+   "tiddler": "Fako - Kafejo",
+   "titolo": "Labori en kafejo aŭ restoracio",
+   "niveloj": "B1-B1",
+   "dosiero": "kurso/42-fako-kafejo.md",
+   "punktoj": [
+    "fako-kafejo/vortoj",
+    "fako-kafejo/frazoj",
+    "fako-kafejo/sceno",
+    "fako-kafejo/sonoj"
+   ]
+  },
+  {
+   "temo": "fako-akceptejo",
+   "tiddler": "Fako - Akceptejo",
+   "titolo": "Labori en akceptejo",
+   "niveloj": "B1-B1",
+   "dosiero": "kurso/43-fako-akceptejo.md",
+   "punktoj": [
+    "fako-akceptejo/vortoj",
+    "fako-akceptejo/frazoj",
+    "fako-akceptejo/sceno",
+    "fako-akceptejo/sonoj"
+   ]
+  },
+  {
+   "temo": "fako-liverado",
+   "tiddler": "Fako - Liverado",
+   "titolo": "Labori kiel liveristo",
+   "niveloj": "B1-B1",
+   "dosiero": "kurso/44-fako-liverado.md",
+   "punktoj": [
+    "fako-liverado/vortoj",
+    "fako-liverado/frazoj",
+    "fako-liverado/sceno"
+   ]
+  },
+  {
+   "temo": "fako-purigado",
+   "tiddler": "Fako - Purigado",
+   "titolo": "Labori en purigado kaj ĉambroservo",
+   "niveloj": "B1-B1",
+   "dosiero": "kurso/45-fako-purigado.md",
+   "punktoj": [
+    "fako-purigado/vortoj",
+    "fako-purigado/frazoj",
+    "fako-purigado/sceno"
+   ]
+  },
+  {
+   "temo": "fako-telefona-helpo",
+   "tiddler": "Fako - Telefona helpo",
+   "titolo": "Telefona helpo kaj simpla vokcentro",
+   "niveloj": "B1-B1",
+   "dosiero": "kurso/46-fako-telefona-helpo.md",
+   "punktoj": [
+    "fako-telefona-helpo/vortoj",
+    "fako-telefona-helpo/frazoj",
+    "fako-telefona-helpo/sceno"
+   ]
   }
  ],
  "punktoj": [
@@ -6632,6 +6707,195 @@
    "nivelo": "C2",
    "kontrasto": false,
    "resumo": "En Buĵumburo, Claudine, instruistino de la angla en mezlernejo, preparas sin por C2 Proficiency kun sia amiko Jean-Bosco, tradukisto."
+  },
+  {
+   "id": "fako-butiko/vortoj",
+   "temo": "fako-butiko",
+   "tiddler": "Fako - Butiko - Vortoj",
+   "titolo": "Vortoj",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": ""
+  },
+  {
+   "id": "fako-butiko/frazoj",
+   "temo": "fako-butiko",
+   "tiddler": "Fako - Butiko - Tipaj frazoj",
+   "titolo": "Tipaj frazoj",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": "I'm afraid..."
+  },
+  {
+   "id": "fako-butiko/sceno",
+   "temo": "fako-butiko",
+   "tiddler": "Fako - Butiko - Sceno: ĉe la kaso en Akrao",
+   "titolo": "Sceno: ĉe la kaso en Akrao",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": "Abena laboras ĉe la kaso de superbazaro en Osu, kvartalo de Akrao."
+  },
+  {
+   "id": "fako-butiko/sonoj",
+   "temo": "fako-butiko",
+   "tiddler": "Fako - Butiko - Sonoj",
+   "titolo": "Sonoj",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": "Klientoj diras la prezojn rapide."
+  },
+  {
+   "id": "fako-kafejo/vortoj",
+   "temo": "fako-kafejo",
+   "tiddler": "Fako - Kafejo - Vortoj",
+   "titolo": "Vortoj",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": ""
+  },
+  {
+   "id": "fako-kafejo/frazoj",
+   "temo": "fako-kafejo",
+   "tiddler": "Fako - Kafejo - Tipaj frazoj",
+   "titolo": "Tipaj frazoj",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": "Mendi oni ofte diras per Can I have...?"
+  },
+  {
+   "id": "fako-kafejo/sceno",
+   "temo": "fako-kafejo",
+   "tiddler": "Fako - Kafejo - Sceno: matena deĵoro en Kigalo",
+   "titolo": "Sceno: matena deĵoro en Kigalo",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": "Aline laboras en kafejo en Kimihurura, kvartalo de Kigalo."
+  },
+  {
+   "id": "fako-kafejo/sonoj",
+   "temo": "fako-kafejo",
+   "tiddler": "Fako - Kafejo - Sonoj",
+   "titolo": "Sonoj",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": "Du vortoj, kiujn vi aŭdos ĉiutage, sonas malsame en Britio kaj Usono."
+  },
+  {
+   "id": "fako-akceptejo/vortoj",
+   "temo": "fako-akceptejo",
+   "tiddler": "Fako - Akceptejo - Vortoj",
+   "titolo": "Vortoj",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": ""
+  },
+  {
+   "id": "fako-akceptejo/frazoj",
+   "temo": "fako-akceptejo",
+   "tiddler": "Fako - Akceptejo - Tipaj frazoj",
+   "titolo": "Tipaj frazoj",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": "Atentu la etaĝojn:"
+  },
+  {
+   "id": "fako-akceptejo/sceno",
+   "temo": "fako-akceptejo",
+   "tiddler": "Fako - Akceptejo - Sceno: malfrua alveno en Kusko",
+   "titolo": "Sceno: malfrua alveno en Kusko",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": "Rosa laboras nokte en la akceptejo de malgranda hotelo en Kusko."
+  },
+  {
+   "id": "fako-akceptejo/sonoj",
+   "temo": "fako-akceptejo",
+   "tiddler": "Fako - Akceptejo - Sonoj",
+   "titolo": "Sonoj",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": "Akceptisto ofte literumas nomojn kaj diras numerojn."
+  },
+  {
+   "id": "fako-liverado/vortoj",
+   "temo": "fako-liverado",
+   "tiddler": "Fako - Liverado - Vortoj",
+   "titolo": "Vortoj",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": ""
+  },
+  {
+   "id": "fako-liverado/frazoj",
+   "temo": "fako-liverado",
+   "tiddler": "Fako - Liverado - Tipaj frazoj",
+   "titolo": "Tipaj frazoj",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": "Ĉe la telefono komencu ĉiam per via nomo kaj la firmao, por ke la kliento sciu, kiu vokas."
+  },
+  {
+   "id": "fako-liverado/sceno",
+   "temo": "fako-liverado",
+   "tiddler": "Fako - Liverado - Sceno: livero en Lagoso",
+   "titolo": "Sceno: livero en Lagoso",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": "Tunde liveras manĝaĵojn per motorciklo en Lagoso."
+  },
+  {
+   "id": "fako-purigado/vortoj",
+   "temo": "fako-purigado",
+   "tiddler": "Fako - Purigado - Vortoj",
+   "titolo": "Vortoj",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": ""
+  },
+  {
+   "id": "fako-purigado/frazoj",
+   "temo": "fako-purigado",
+   "tiddler": "Fako - Purigado - Tipaj frazoj",
+   "titolo": "Tipaj frazoj",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": "Kiam vi trovas ion, kion gasto forgesis, ne lasu ĝin en la ĉambro kaj ne donu ĝin al iu ajn:"
+  },
+  {
+   "id": "fako-purigado/sceno",
+   "temo": "fako-purigado",
+   "tiddler": "Fako - Purigado - Sceno: matena deĵoro en Zanzibaro",
+   "titolo": "Sceno: matena deĵoro en Zanzibaro",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": "Mwanaisha laboras kiel ĉambristino en hotelo apud la maro, en Stone Town, la malnova urbo de Zanzibaro."
+  },
+  {
+   "id": "fako-telefona-helpo/vortoj",
+   "temo": "fako-telefona-helpo",
+   "tiddler": "Fako - Telefona helpo - Vortoj",
+   "titolo": "Vortoj",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": ""
+  },
+  {
+   "id": "fako-telefona-helpo/frazoj",
+   "temo": "fako-telefona-helpo",
+   "tiddler": "Fako - Telefona helpo - Tipaj frazoj",
+   "titolo": "Tipaj frazoj",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": "Se vi ne komprenis, diru tion:"
+  },
+  {
+   "id": "fako-telefona-helpo/sceno",
+   "temo": "fako-telefona-helpo",
+   "tiddler": "Fako - Telefona helpo - Sceno: helpolinio en Kampalo",
+   "titolo": "Sceno: helpolinio en Kampalo",
+   "nivelo": "B1",
+   "kontrasto": false,
+   "resumo": "Grace laboras en la helpolinio de firmao, kiu vendas sunenergiajn lampojn en Ugando."
   }
  ]
 }

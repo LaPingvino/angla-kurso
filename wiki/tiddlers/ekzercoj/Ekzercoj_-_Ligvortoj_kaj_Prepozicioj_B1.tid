@@ -1,0 +1,18 @@
+title: Ekzercoj - Ligvortoj kaj Prepozicioj B1
+tags: Ekzercoj B1
+angla-temo: konjunkcioj
+caption: Ligvortoj kaj prepozicioj B1
+angla-priskribo: Although, unless, as kaj like, ligaj adverboj (however, therefore), fiksitaj prepozicioj post verboj kaj adjektivoj, la prepozicio fine. Vidu [[Gramatiko - Konjunkcioj kaj Subfrazoj]] kaj [[Gramatiko - Prepozicioj]].
+
+<$ekzercaro reen="Gramatiko - Konjunkcioj kaj Subfrazoj">
+<$ekzerco id="lv-01" speco="elekto" demando="___ it was raining, we went for a walk." opcioj="Although|Because|Unless" gusta="0" traduko="Kvankam pluvis, ni promenis." klarigo="Although = kvankam."/>
+<$ekzerco id="lv-02" speco="elekto" demando="You won't pass ___ you study." opcioj="if|unless|although" gusta="1" traduko="Vi ne sukcesos, se vi ne studos." klarigo="Unless = se ne."/>
+<$ekzerco id="lv-03" speco="elekto" demando="She works ___ a cook in a hotel." opcioj="like|as|how" gusta="1" traduko="Ŝi laboras kiel kuiristo en hotelo." klarigo="As = en la rolo de (ŝi estas kuiristo); like = simile al (ŝi kuiras kiel kuiristo, sed ne estas)."/>
+<$ekzerco id="lv-04" speco="elekto" demando="He sings ___ a bird." opcioj="like|as|how" gusta="0" traduko="Li kantas kiel birdo." klarigo="Like + substantivo: simile al."/>
+<$ekzerco id="lv-05" speco="elekto" demando="The bus was late. ___, we arrived on time." opcioj="However|Although|Because" gusta="0" traduko="La buso malfruis. Tamen ni alvenis ĝustatempe." klarigo="However (tamen) komencas novan frazon, kun komo; although ligas du partojn de unu frazo."/>
+<$ekzerco id="lv-06" speco="plenigi" demando="It depends ___ the weather. (de)" respondoj="on" traduko="Tio dependas de la vetero." klarigo="Fiksita prepozicio: depend on, ne depend of."/>
+<$ekzerco id="lv-07" speco="plenigi" demando="I'm afraid ___ dogs. (antaŭ)" respondoj="of" traduko="Mi timas hundojn."/>
+<$ekzerco id="lv-08" speco="plenigi" demando="She is married ___ a doctor. (kun)" respondoj="to" traduko="Ŝi estas edziniĝinta kun kuracisto." klarigo="Married to, ne married with."/>
+<$ekzerco id="lv-09" speco="elekto" demando="Kiu frazo estas ĝusta?" opcioj="We discussed about the problem.|We discussed the problem." gusta="1" traduko="Ni diskutis pri la problemo." klarigo="Discuss, enter, answer, reach: sen prepozicio en la angla."/>
+<$ekzerco id="lv-10" speco="ordigi" respondoj="What are you talking about?" traduko="Pri kio vi parolas?"/>
+</$ekzercaro>

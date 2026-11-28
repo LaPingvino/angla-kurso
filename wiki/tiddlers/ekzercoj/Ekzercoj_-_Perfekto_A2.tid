@@ -1,0 +1,18 @@
+title: Ekzercoj - Perfekto A2
+tags: Ekzercoj A2
+angla-temo: perfekto
+caption: La present perfect
+angla-priskribo: La formo kaj la senco de la present perfect, since kaj for, ever, just, yet. Vidu [[Gramatiko - Verboj - Perfekto]].
+
+<$ekzercaro reen="Gramatiko - Verboj - Perfekto">
+<$ekzerco id="pf-01" speco="plenigi" demando="I ___ (lose) my keys. I can't open the door." respondoj="have lost / 've lost" traduko="Mi perdis miajn ŝlosilojn. Mi ne povas malfermi la pordon." klarigo="Pasinta ago, kies rezulto gravas nun: present perfect."/>
+<$ekzerco id="pf-02" speco="plenigi" demando="She ___ (live) here since 2019." respondoj="has lived / 's lived" traduko="Ŝi loĝas ĉi tie de 2019." klarigo="Daŭro ĝis nun: la angla uzas la present perfect, Esperanto la prezencon."/>
+<$ekzerco id="pf-03" speco="elekto" demando="We have known each other ___ ten years." opcioj="since|for|from" gusta="1" traduko="Ni konas unu la alian jam de dek jaroj." klarigo="For + daŭro (ten years); since + la komenco (2019, Monday)."/>
+<$ekzerco id="pf-04" speco="elekto" demando="I have worked here ___ March." opcioj="for|since|during" gusta="1" traduko="Mi laboras ĉi tie ekde marto." klarigo="March estas la komenco, ne daŭro: since."/>
+<$ekzerco id="pf-05" speco="elekto" demando="I ___ him yesterday." opcioj="have seen|saw|have saw" gusta="1" traduko="Mi vidis lin hieraŭ." klarigo="Kun finita tempo (yesterday, last week, in 2010) uzu la simplan pasintecon."/>
+<$ekzerco id="pf-06" speco="plenigi" demando="___ you ever ___ (ride) a camel?" respondoj="Have|ridden" traduko="Ĉu vi iam rajdis kamelon?" klarigo="Ever en demando: «iam en via vivo». Ride – rode – ridden."/>
+<$ekzerco id="pf-07" speco="elekto" demando="Has the bus left ___?" opcioj="yet|already|still" gusta="0" traduko="Ĉu la buso jam foriris?" klarigo="Yet en demandoj kaj neaj frazoj, ĉe la fino; already en jesaj frazoj."/>
+<$ekzerco id="pf-08" speco="plenigi" demando="I have ___ finished my homework. (ĵus)" respondoj="just" traduko="Mi ĵus finis mian hejmtaskon." klarigo="Just staras inter have kaj la participo."/>
+<$ekzerco id="pf-09" speco="ordigi" respondoj="I have never seen the sea." traduko="Mi neniam vidis la maron."/>
+<$ekzerco id="pf-10" speco="elekto" demando="Kiu frazo estas ĝusta?" opcioj="I live here for five years.|I have lived here for five years.|I am living here since five years." gusta="1" traduko="Mi loĝas ĉi tie jam de kvin jaroj." klarigo="Mi loĝas ĉi tie de... = I have lived here for/since..., neniam la prezenco."/>
+</$ekzercaro>

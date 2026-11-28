@@ -1,0 +1,18 @@
+title: Ekzercoj - Pronomoj A2
+tags: Ekzercoj A2
+angla-temo: pronomoj
+caption: Pronomoj A2: myself, each other, one
+angla-priskribo: La refleksivo kaj kial la angla ne havas si, myself = mem, each other, it por bestoj kaj aĵoj, one. Vidu [[Gramatiko - Pronomoj]].
+
+<$ekzercaro reen="Gramatiko - Pronomoj">
+<$ekzerco id="po-01" speco="plenigi" demando="Be careful with that knife! Don't cut ___." respondoj="yourself" traduko="Atentu pri tiu tranĉilo! Ne tranĉu vin."/>
+<$ekzerco id="po-02" speco="elekto" demando="He washed ___ car. (sian aŭton)" opcioj="his|himself|its" gusta="0" traduko="Li lavis sian aŭton." klarigo="La angla ne havas si/sia: sia aŭto de li = his car."/>
+<$ekzerco id="po-03" speco="elekto" demando="She took ___ bag and went home. (ŝian propran sakon)" opcioj="her|herself|hers" gusta="0" traduko="Ŝi prenis sian sakon kaj iris hejmen." klarigo="Sia = his, her, its, their laŭ la subjekto. La angla ne distingas sian kaj ŝian."/>
+<$ekzerco id="po-04" speco="plenigi" demando="We painted the house ___. Nobody helped us. (mem)" respondoj="ourselves" traduko="Ni mem farbis la domon. Neniu helpis nin." klarigo="Emfazo: myself, yourself, ourselves... = mem."/>
+<$ekzerco id="po-05" speco="elekto" demando="Amina and Kofi love ___." opcioj="themselves|each other|theirselves" gusta="1" traduko="Amina kaj Kofi amas unu la alian." klarigo="Unu la alian = each other. Themselves = sin mem (ĉiu sin)."/>
+<$ekzerco id="po-06" speco="elekto" demando="I feel ___ today. (mi fartas bone)" opcioj="good|myself good|me good" gusta="0" traduko="Hodiaŭ mi fartas bone." klarigo="Multaj Esperantaj verboj kun si estas en la angla sen pronomo: feel, wash, get dressed, sit down."/>
+<$ekzerco id="po-07" speco="elekto" demando="Our dog is ill. ___ doesn't eat." opcioj="It|She|He" gusta="0" traduko="Nia hundo estas malsana. Ĝi ne manĝas." klarigo="Por bestoj oni kutime uzas it; he aŭ she, kiam la besto estas kiel familiano. Ĉiuj tri eblas, sed it estas la normala."/>
+<$ekzerco id="po-08" speco="plenigi" demando="I don't like this shirt. Can I see the blue ___?" respondoj="one" traduko="Mi ne ŝatas ĉi tiun ĉemizon. Ĉu mi povas vidi la bluan?" klarigo="La angla ne povas diri the blue sola: ĝi aldonas one (multenombre: ones)."/>
+<$ekzerco id="po-09" speco="plenigi" demando="These shoes are too small. Do you have bigger ___?" respondoj="ones" traduko="Ĉi tiuj ŝuoj estas tro malgrandaj. Ĉu vi havas pli grandajn?"/>
+<$ekzerco id="po-10" speco="ordigi" respondoj="Help yourself to some food." traduko="Bonvolu preni manĝaĵon, kiom vi volas." klarigo="Help yourself = prenu mem, sen ceremonio."/>
+</$ekzercaro>

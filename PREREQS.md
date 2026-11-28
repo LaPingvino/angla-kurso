@@ -13,8 +13,8 @@ How this list was made: `node tools/kursvortoj.mjs` lists every Esperanto word
 of the grammar whose root does not occur in esperanto-kurso-gae's seed
 (vocabulary cards and reading texts); since batch 1 (B2, 2026-11-27) it also
 reads `kurso/` (vocabulary, readings, sector tracks), batch 2 (C1, 2026-11-27)
-added the university-entry track, and batch 3 (C2, 2026-11-28) the science and
-specialist track; the authors then kept what a course
+added the university-entry track, batch 3 (C2, 2026-11-28) the science and
+specialist track, and batch 4 (2026-11-28) the B1 customer-facing job track; the authors then kept what a course
 should teach on purpose. The seed in the repo is smaller than the live course,
 so the tool also flags basic words (*kutime, laca, buso, diferenco, teksto,
 naĝi, bileto...*) that the live site may well teach already; those are left
@@ -152,6 +152,12 @@ out here. Rerun the tool after the course grows.
 | kvartalo, landlimo, limdato, valoro, trafiko, kontakti | `kurso/11`, `kurso/13#sceno`, `09#proksimumaj`, `19#fiksaj-ing`, `32#formalaj-leteroj` | B1 |
 | probabla, probableco | `15-modalaj-verboj.md#probableco` | B1 |
 | akurate | `27-prepozicioj.md#tempaj-paroj` | B1 |
+| kaso, kasisto, kvitanco, restmono, rabato, breto, stoko, garantio, interŝanĝi, repago, etikedo, provejo | `kurso/41-fako-butiko.md` | B1 |
+| mendi, mendo, menuo, kelnero, trinkmono, antaŭmanĝaĵo, deserto, alergio, ingredienco, vegetarano | `kurso/42-fako-kafejo.md` | B1 |
+| akceptejo, akceptisto, registriĝi, inkluzivita, teretaĝo, lifto, bagaĝo, pasvorto, formularo | `kurso/43-fako-akceptejo.md` | B1 |
+| aplikaĵo, liveri, liveristo, pakaĵo, kasko, orientilo, pordego, vojkruciĝo, motorciklo, blokita | `kurso/44-fako-liverado.md` | B1 |
+| ĉambristino, litotuko, kapkuseno, mantuko, balai, ŝvabri, senpolvigi, polvosuĉilo, rubujo, krano, liki, trovitaĵo | `kurso/45-fako-purigado.md` | B1 |
+| helpolinio, vokanto, revoki, literumi, konekti, glumarko, tajpi, teknikisto | `kurso/46-fako-telefona-helpo.md` | B1 |
 | akademia, ĵurnalista, oficiala | `34-altnivela-stilo.md#nominaligo` | B2 |
 | aktuale (vs fakte) | `34-altnivela-stilo.md#kohero` | B2 |
 | analizo, tendenco | `34-altnivela-stilo.md#nominaligo` | B2 |

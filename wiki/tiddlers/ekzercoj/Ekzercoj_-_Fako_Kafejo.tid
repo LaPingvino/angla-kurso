@@ -1,0 +1,18 @@
+title: Ekzercoj - Fako Kafejo
+tags: Ekzercoj B1
+angla-temo: fako-kafejo
+caption: Fako: kafejo kaj restoracio
+angla-priskribo: La vortoj kaj frazoj de kelnero kaj kelnerino. Vidu [[Fako - Kafejo]].
+
+<$ekzercaro reen="Fako - Kafejo">
+<$ekzerco id="jk-01" speco="plenigi" demando="Are you ready to ___? (mendi)" respondoj="order" traduko="Ĉu vi pretas mendi?"/>
+<$ekzerco id="jk-02" speco="elekto" demando="Could we have the ___, please? (la kalkulo, en Britio)" opcioj="bill|account|note" gusta="0" traduko="Ĉu ni povus ricevi la kalkulon, mi petas?" klarigo="BA the bill, UA the check. Account = konto en banko."/>
+<$ekzerco id="jk-03" speco="elekto" demando="Kliento lasas iom da mono por vi sur la tablo. Kio ĝi estas?" opcioj="a tip|a change|a bill" gusta="0" traduko="Ĝi estas trinkmono."/>
+<$ekzerco id="jk-04" speco="elekto" demando="Kiel la kelnero demandas plej ĝentile?" opcioj="What do you want?|Can I get you something to drink?|Drink?" gusta="1" traduko="Ĉu mi alportu al vi ion por trinki?"/>
+<$ekzerco id="jk-05" speco="plenigi" demando="My son is ___ to nuts. (alergia)" respondoj="allergic" traduko="Mia filo estas alergia al nuksoj." klarigo="Allergic to: la prepozicio estas to, kiel en Esperanto al."/>
+<$ekzerco id="jk-06" speco="elekto" demando="Is that for here or to ___ away?" opcioj="take|bring|carry" gusta="0" traduko="Ĉu por manĝi ĉi tie aŭ por kunpreni?" klarigo="BA to take away; UA to go."/>
+<$ekzerco id="jk-07" speco="elekto" demando="I'm sorry, the fish is ___ today. Can I suggest the chicken?" opcioj="finished|ended|closed" gusta="0" traduko="Bedaŭrinde la fiŝo jam finiĝis hodiaŭ. Ĉu mi povas proponi la kokidaĵon?"/>
+<$ekzerco id="jk-08" speco="ordigi" respondoj="Is everything all right with your meal?" traduko="Ĉu ĉio estas en ordo kun via manĝo?"/>
+<$ekzerco id="jk-09" speco="plenigi" demando="It comes with toast or chips. Which would you ___? (preferi)" respondoj="prefer / like" traduko="Ĝi venas kun rostita pano aŭ fritita terpomo. Kion vi preferas?"/>
+<$ekzerco id="jk-10" speco="auskulti" demando="Kion la kliento petas?" teksto="Can I have some still water, please?" opcioj="still water|sparkling water|a milkshake" gusta="0" traduko="Ĉu mi povas ricevi akvon sen gaso, mi petas?" klarigo="Still water = sen gaso; sparkling water = gasa akvo."/>
+</$ekzercaro>

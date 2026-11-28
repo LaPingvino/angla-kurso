@@ -1,0 +1,19 @@
+title: Ekzercoj - Pasinteco A2
+tags: Ekzercoj A2
+angla-temo: pasinteco
+caption: La pasinteco: simpla, progressive, used to
+angla-priskribo: La simpla pasinteco, la prononco de -ed, la past progressive kaj used to. Vidu [[Gramatiko - Verboj - Pasinteco]].
+
+<$ekzercaro reen="Gramatiko - Verboj - Pasinteco">
+<$ekzerco id="pt-01" speco="plenigi" demando="Yesterday we ___ (walk) to the market." respondoj="walked" traduko="Hieraŭ ni piediris al la bazaro."/>
+<$ekzerco id="pt-02" speco="plenigi" demando="She ___ (not / see) the bus." respondoj="didn't see / did not see" traduko="Ŝi ne vidis la buson." klarigo="Neado en la pasinteco: didn't + la baza formo."/>
+<$ekzerco id="pt-03" speco="plenigi" demando="___ you ___ (go) to school yesterday?" respondoj="Did|go" traduko="Ĉu vi iris al la lernejo hieraŭ?" klarigo="Post did venas la baza formo: go, ne went."/>
+<$ekzerco id="pt-04" speco="elekto" demando="I ___ TV when the phone rang." opcioj="watched|was watching|am watching" gusta="1" traduko="Mi spektis televidon, kiam la telefono sonoris." klarigo="La longa ago (was watching) kaj la mallonga ago, kiu interrompas ĝin (rang)."/>
+<$ekzerco id="pt-05" speco="plenigi" demando="At eight o'clock last night they ___ (eat) dinner." respondoj="were eating" traduko="Je la oka hieraŭ vespere ili ĝuste vespermanĝis." klarigo="Ago, kiu daŭris je certa momento: was/were + -ing."/>
+<$ekzerco id="pt-06" speco="elekto" demando="When I was a child, I ___ in a village." opcioj="used to live|use to live|am used to live" gusta="0" traduko="Kiam mi estis infano, mi loĝis en vilaĝo." klarigo="Pasinta kutimo aŭ stato, kiu ne plu estas vera: used to + la baza formo."/>
+<$ekzerco id="pt-07" speco="plenigi" demando="Did you ___ walk to school when you were young?" respondoj="use to" traduko="Ĉu vi kutimis piediri al la lernejo, kiam vi estis juna?" klarigo="Post did: use to, sen -d."/>
+<$ekzerco id="pt-08" speco="auskulti" demando="Kiel sonas la -ed?" teksto="wanted" opcioj="/t/|/d/|/ɪd/" gusta="2" traduko="wanted = volis" klarigo="Post /t/ kaj /d/ la -ed estas aparta silabo /ɪd/: wanted, needed."/>
+<$ekzerco id="pt-09" speco="auskulti" demando="Kiel sonas la -ed?" teksto="stopped" opcioj="/t/|/d/|/ɪd/" gusta="0" traduko="stopped = haltis" klarigo="Post senvoĉa konsonanto (ĉi tie /p/) la -ed sonas /t/. Stopped havas nur unu silabon."/>
+<$ekzerco id="pt-10" speco="auskulti" demando="Kiel sonas la -ed?" teksto="cleaned" opcioj="/t/|/d/|/ɪd/" gusta="1" traduko="cleaned = purigis" klarigo="Post vokalo aŭ voĉa konsonanto (ĉi tie /n/) la -ed sonas /d/."/>
+<$ekzerco id="pt-11" speco="ordigi" respondoj="What were you doing at six o'clock?" traduko="Kion vi faris je la sesa?"/>
+</$ekzercaro>

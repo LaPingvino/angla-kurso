@@ -1,0 +1,18 @@
+title: Ekzercoj - Frazverboj B1
+tags: Ekzercoj B1
+angla-temo: frazverboj
+caption: Phrasal verbs B1
+angla-priskribo: La signifoj de la vortetoj, Esperantaj prefiksoj kaj anglaj vortetoj, disigeblaj phrasal verbs kaj la pronomo en la mezo. Vidu [[Gramatiko - Frazverboj]].
+
+<$ekzercaro reen="Gramatiko - Frazverboj">
+<$ekzerco id="fv-01" speco="plenigi" demando="Please turn ___ the lights when you leave. (malŝalti)" respondoj="off" traduko="Bonvolu malŝalti la lumojn, kiam vi foriros."/>
+<$ekzerco id="fv-02" speco="plenigi" demando="Can you pick me ___ from the station? (veni preni)" respondoj="up" traduko="Ĉu vi povas preni min ĉe la stacio?"/>
+<$ekzerco id="fv-03" speco="plenigi" demando="I'm looking ___ my glasses. Have you seen them? (serĉi)" respondoj="for" traduko="Mi serĉas miajn okulvitrojn. Ĉu vi vidis ilin?"/>
+<$ekzerco id="fv-04" speco="elekto" demando="The plane took ___ at six. (ekflugis)" opcioj="off|up|out" gusta="0" traduko="La aviadilo ekflugis je la sesa."/>
+<$ekzerco id="fv-05" speco="elekto" demando="Kiu frazo estas ĝusta?" opcioj="Turn off it.|Turn it off.|It turn off." gusta="1" traduko="Malŝaltu ĝin." klarigo="Kun pronomo (it, them, me) la pronomo devas stari inter la verbo kaj la vorteto."/>
+<$ekzerco id="fv-06" speco="elekto" demando="Kiu frazo estas ĝusta?" opcioj="I look after them.|I look them after." gusta="0" traduko="Mi prizorgas ilin." klarigo="Look after ne estas disigebla: la objekto ĉiam venas post after."/>
+<$ekzerco id="fv-07" speco="elekto" demando="Please fill ___ this form. (plenigi)" opcioj="in|on|at" gusta="0" traduko="Bonvolu plenigi ĉi tiun formularon." klarigo="Fill in (BA) aŭ fill out (UA) a form."/>
+<$ekzerco id="fv-08" speco="elekto" demando="I gave ___ smoking last year. (ĉesis)" opcioj="up|out|away" gusta="0" traduko="Mi ĉesis fumi pasintjare." klarigo="Give up = rezigni, ĉesi; post ĝi -ing."/>
+<$ekzerco id="fv-09" speco="ordigi" respondoj="Could you write it down for me?" traduko="Ĉu vi povus noti ĝin por mi?"/>
+<$ekzerco id="fv-10" speco="plenigi" demando="We ran ___ of milk, so I went to the shop. (ne plu havis)" respondoj="out" traduko="Ni ne plu havis lakton, do mi iris al la butiko." klarigo="Run out of = elĉerpi, ne plu havi."/>
+</$ekzercaro>

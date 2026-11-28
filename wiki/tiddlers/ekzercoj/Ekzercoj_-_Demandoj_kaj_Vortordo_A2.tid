@@ -1,0 +1,18 @@
+title: Ekzercoj - Demandoj kaj Vortordo A2
+tags: Ekzercoj A2
+angla-temo: demandoj-kaj-neado
+caption: Demandoj kaj vortordo
+angla-priskribo: Demandoj pri la subjekto, prepozicio fine de demando, any kaj neniu duobla neado, la loko de adverboj kaj objektoj, say kaj tell. Vidu [[Gramatiko - Demandoj kaj Neado]] kaj [[Gramatiko - Frazstrukturo]].
+
+<$ekzercaro reen="Gramatiko - Demandoj kaj Neado">
+<$ekzerco id="dv-01" speco="elekto" demando="Who ___ the window? (Kiu rompis la fenestron?)" opcioj="broke|did break|did broke" gusta="0" traduko="Kiu rompis la fenestron?" klarigo="Kiam who aŭ what estas la subjekto, ne uzu do/did."/>
+<$ekzerco id="dv-02" speco="elekto" demando="Who ___ yesterday? (Kiun vi vidis hieraŭ?)" opcioj="saw you|did you see|you saw" gusta="1" traduko="Kiun vi vidis hieraŭ?" klarigo="Ĉi tie who estas la objekto: tiam la demando bezonas did."/>
+<$ekzerco id="dv-03" speco="ordigi" respondoj="Who are you waiting for?" traduko="Kiun vi atendas?" klarigo="En parolata angla la prepozicio staras fine de la demando."/>
+<$ekzerco id="dv-04" speco="ordigi" respondoj="Where do you come from?" traduko="De kie vi venas?"/>
+<$ekzerco id="dv-05" speco="elekto" demando="I didn't see ___." opcioj="anybody|nobody|somebody" gusta="0" traduko="Mi vidis neniun." klarigo="Unu neado sufiĉas: didn't + anybody, aŭ saw + nobody. Didn't see nobody estas eraro en norma angla."/>
+<$ekzerco id="dv-06" speco="plenigi" demando="Have you got ___ money? (iom da)" respondoj="any" traduko="Ĉu vi havas iom da mono?" klarigo="Any en demandoj kaj neaj frazoj; some en jesaj."/>
+<$ekzerco id="dv-07" speco="elekto" demando="Kiu frazo estas ĝusta?" opcioj="She speaks very well English.|She speaks English very well.|She very well speaks English." gusta="1" traduko="Ŝi parolas la anglan tre bone." klarigo="Neniam metu adverbon inter la verbon kaj ĝian objekton."/>
+<$ekzerco id="dv-08" speco="ordigi" respondoj="He gave his sister a present." traduko="Li donis donacon al sia fratino." klarigo="Sen to: unue la persono, poste la aĵo. Kun to: He gave a present to his sister."/>
+<$ekzerco id="dv-09" speco="elekto" demando="She ___ me that she was hungry." opcioj="said|told|said to" gusta="1" traduko="Ŝi diris al mi, ke ŝi malsatas." klarigo="Tell + persono (sen to); say sen persono, aŭ say to someone."/>
+<$ekzerco id="dv-10" speco="elekto" demando="He ___ that he was busy." opcioj="said|told|told to" gusta="0" traduko="Li diris, ke li estas okupata." klarigo="Sen aŭskultanto: say. He told that... ne eblas."/>
+</$ekzercaro>

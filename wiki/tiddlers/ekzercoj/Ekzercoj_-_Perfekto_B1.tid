@@ -1,0 +1,18 @@
+title: Ekzercoj - Perfekto B1
+tags: Ekzercoj B1
+angla-temo: perfekto
+caption: Perfekto B1: been, gone, had, will have
+angla-priskribo: Been kaj gone, la present perfect progressive, la past perfect kaj la future perfect. Vidu [[Gramatiko - Verboj - Perfekto]].
+
+<$ekzercaro reen="Gramatiko - Verboj - Perfekto">
+<$ekzerco id="pe-01" speco="elekto" demando="Where's Kemal? – He's ___ to the bank. He'll be back soon." opcioj="been|gone" gusta="1" traduko="Kie estas Kemal? – Li iris al la banko. Li baldaŭ revenos." klarigo="Gone = iris kaj ankoraŭ estas tie; been = iris kaj jam revenis."/>
+<$ekzerco id="pe-02" speco="elekto" demando="Have you ever ___ to Mombasa?" opcioj="been|gone" gusta="0" traduko="Ĉu vi iam estis en Mombaso?" klarigo="Sperto (iam en la vivo): have been."/>
+<$ekzerco id="pe-03" speco="plenigi" demando="I'm tired because I ___ (work) all day." respondoj="have been working / 've been working" traduko="Mi estas laca, ĉar mi laboris la tutan tagon." klarigo="Daŭra agado ĝis nun, kies spuroj videblas: have been + -ing."/>
+<$ekzerco id="pe-04" speco="plenigi" demando="How long ___ you ___ (wait)? – For twenty minutes." respondoj="have|been waiting" traduko="Kiom longe vi jam atendas? – Dum dudek minutoj."/>
+<$ekzerco id="pe-05" speco="elekto" demando="I ___ three emails this morning." opcioj="have been writing|have written" gusta="1" traduko="Mi skribis tri retmesaĝojn ĉi-matene." klarigo="Kun nombro (three emails) oni rigardas la rezulton: simpla present perfect."/>
+<$ekzerco id="pe-06" speco="plenigi" demando="When we arrived, the film ___ already ___ (start)." respondoj="had|started" traduko="Kiam ni alvenis, la filmo jam komenciĝis." klarigo="Ago antaŭ alia pasinta momento: had + participo. Esperanto: jam komenciĝis aŭ estis komenciĝinta."/>
+<$ekzerco id="pe-07" speco="elekto" demando="She was nervous because she ___ by plane before." opcioj="had never travelled|has never travelled|never travels" gusta="0" traduko="Ŝi estis nervoza, ĉar ŝi neniam antaŭe vojaĝis per aviadilo."/>
+<$ekzerco id="pe-08" speco="plenigi" demando="By next June I ___ (finish) my course." respondoj="will have finished / 'll have finished" traduko="Ĝis la venonta junio mi estos fininta mian kurson." klarigo="Future perfect: will have + participo; ofte kun by (ĝis, plej malfrue)."/>
+<$ekzerco id="pe-09" speco="ordigi" respondoj="I have been learning English for two years." traduko="Mi lernas la anglan jam de du jaroj."/>
+<$ekzerco id="pe-10" speco="elekto" demando="Kiu frazo estas ĝusta?" opcioj="I know her since we were children.|I have known her since we were children.|I have been knowing her since we were children." gusta="1" traduko="Mi konas ŝin de kiam ni estis infanoj." klarigo="Know estas stative verb: neniu -ing, eĉ en la perfekto."/>
+</$ekzercaro>

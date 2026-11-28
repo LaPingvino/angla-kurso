@@ -1,0 +1,18 @@
+title: Ekzercoj - Literumo kaj Registro A2
+tags: Ekzercoj A2
+angla-temo: literumaj-reguloj
+caption: Literumo, mallongigoj kaj ĝentileco
+angla-priskribo: La literumaj reguloj (-ed, duobligo, muta e, y kaj i), la apostrofo, mallongigoj, ĝentilaj petoj, brita kaj usona literumo. Vidu [[Gramatiko - Literumaj Reguloj]] kaj [[Gramatiko - Formala kaj Neformala Lingvaĵo]].
+
+<$ekzercaro reen="Gramatiko - Literumaj Reguloj">
+<$ekzerco id="lr-01" speco="plenigi" demando="We ___ (stop) at the shop on the way home." respondoj="stopped" traduko="Ni haltis ĉe la butiko survoje hejmen." klarigo="Mallonga akcentita silabo kun unu vokalo + unu konsonanto: duobligu la konsonanton (stop → stopped)."/>
+<$ekzerco id="lr-02" speco="plenigi" demando="The children are ___ (swim) in the lake." respondoj="swimming" traduko="La infanoj naĝas en la lago."/>
+<$ekzerco id="lr-03" speco="plenigi" demando="She is ___ (make) tea." respondoj="making" traduko="Ŝi preparas teon." klarigo="La muta e falas antaŭ -ing kaj -ed: make → making."/>
+<$ekzerco id="lr-04" speco="plenigi" demando="He ___ (study) for three hours last night." respondoj="studied" traduko="Li studis dum tri horoj hieraŭ nokte." klarigo="Konsonanto + y: la y fariĝas i antaŭ -ed kaj -es (study → studied, studies). Sed: studying."/>
+<$ekzerco id="lr-05" speco="plenigi" demando="This road is ___ (busy) than the other one." respondoj="busier" traduko="Ĉi tiu vojo estas pli trafika ol la alia."/>
+<$ekzerco id="lr-06" speco="elekto" demando="Kiu skribo estas ĝusta?" opcioj="my sister's car|my sisters car|my sister car" gusta="0" traduko="la aŭto de mia fratino" klarigo="Posedo: 's (ununombro). La aŭto de miaj fratinoj = my sisters' car."/>
+<$ekzerco id="lr-07" speco="elekto" demando="Kiu frazo estas ĝusta?" opcioj="The dog wagged it's tail.|The dog wagged its tail.|The dog wagged its' tail." gusta="1" traduko="La hundo svingis sian voston." klarigo="Its = ĝia (sen apostrofo); it's = it is."/>
+<$ekzerco id="lr-08" speco="elekto" demando="En vendejo, kiu peto estas la plej ĝentila?" opcioj="Give me a bottle of water.|Could I have a bottle of water, please?|I want water." gusta="1" traduko="Ĉu mi povus ricevi botelon da akvo, mi petas?" klarigo="La angla petas per demando: Could I have...? Can you...? kaj please."/>
+<$ekzerco id="lr-09" speco="elekto" demando="Kiu vorto estas la usona literumo?" opcioj="colour|color" gusta="1" traduko="koloro" klarigo="BA -our (colour, favour), UA -or (color, favor)."/>
+<$ekzerco id="lr-10" speco="plenigi" demando="I ___ know. (ne scias, mallongigo de do not)" respondoj="don't" traduko="Mi ne scias." klarigo="En parolado kaj neformala skribo: don't, isn't, I'm; en formala skribo: do not, is not, I am."/>
+</$ekzercaro>

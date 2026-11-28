@@ -1,0 +1,18 @@
+title: Ekzercoj - Modalaj Verboj A2
+tags: Ekzercoj A2
+angla-temo: modalaj-verboj
+caption: Modal verbs: permeso, devo, konsilo, ebleco
+angla-priskribo: Can, may, must, have to, mustn't, should, had better, might. Vidu [[Gramatiko - Verboj - Modalaj Verboj]].
+
+<$ekzercaro reen="Gramatiko - Verboj - Modalaj Verboj">
+<$ekzerco id="ma-01" speco="elekto" demando="___ I use your phone, please?" opcioj="Can|Must|Should" gusta="0" traduko="Ĉu mi rajtas uzi vian telefonon, mi petas?" klarigo="Permeso: can, could (pli ĝentila), may (formala)."/>
+<$ekzerco id="ma-02" speco="elekto" demando="You ___ smoke in the hospital. It is not allowed." opcioj="mustn't|don't have to|needn't" gusta="0" traduko="Vi ne rajtas fumi en la hospitalo. Tio ne estas permesita." klarigo="Mustn't = ne rajtas; don't have to = ne devas, ne necesas."/>
+<$ekzerco id="ma-03" speco="elekto" demando="Tomorrow is Sunday, so I ___ get up early." opcioj="mustn't|don't have to|can't" gusta="1" traduko="Morgaŭ estas dimanĉo, do mi ne devas frue ellitiĝi." klarigo="Don't have to = ne necesas. Mustn't estus malpermeso."/>
+<$ekzerco id="ma-04" speco="plenigi" demando="You look tired. You ___ go to bed. (konsilo)" respondoj="should" traduko="Vi aspektas laca. Vi devus enlitiĝi."/>
+<$ekzerco id="ma-05" speco="plenigi" demando="Yesterday I ___ work late. (devis)" respondoj="had to" traduko="Hieraŭ mi devis labori malfrue." klarigo="Must ne havas pasintan formon: had to."/>
+<$ekzerco id="ma-06" speco="elekto" demando="She can ___ three languages." opcioj="speak|to speak|speaks" gusta="0" traduko="Ŝi scipovas paroli tri lingvojn." klarigo="Post modal verb venas la baza formo, sen to kaj sen -s."/>
+<$ekzerco id="ma-07" speco="elekto" demando="Take an umbrella. It ___ rain later." opcioj="might|must|has to" gusta="0" traduko="Kunprenu ombrelon. Eble pluvos poste." klarigo="Ebleco: may, might, could."/>
+<$ekzerco id="ma-08" speco="elekto" demando="You'd better ___ now, or you'll miss the bus." opcioj="leave|to leave|leaving" gusta="0" traduko="Prefere foriru nun, alie vi maltrafos la buson." klarigo="Had better ('d better) + la baza formo, sen to."/>
+<$ekzerco id="ma-09" speco="ordigi" respondoj="Would you like a cup of tea?" traduko="Ĉu vi ŝatus tason da teo?"/>
+<$ekzerco id="ma-10" speco="plenigi" demando="At this school students ___ wear a uniform. It's the rule." respondoj="have to / must" traduko="En ĉi tiu lernejo la lernantoj devas porti uniformon. Tio estas la regulo."/>
+</$ekzercaro>

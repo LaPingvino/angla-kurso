@@ -1,0 +1,18 @@
+title: Ekzercoj - Futuro A2
+tags: Ekzercoj A2
+angla-temo: futuro
+caption: La futuro: will, going to, la prezenco
+angla-priskribo: Will kaj going to, la prezenco por planoj kaj horaroj, kaj neniu will post if kaj when. Vidu [[Gramatiko - Verboj - Futuro]].
+
+<$ekzercaro reen="Gramatiko - Verboj - Futuro">
+<$ekzerco id="fa-01" speco="elekto" demando="Look at those clouds! It ___ rain." opcioj="is going to|will|rains" gusta="0" traduko="Rigardu tiujn nubojn! Pluvos." klarigo="Vi vidas la signon nun (la nubojn): going to."/>
+<$ekzerco id="fa-02" speco="elekto" demando="The phone is ringing. – OK, I ___ answer it." opcioj="'ll|am going to|answer" gusta="0" traduko="La telefono sonoras. – Bone, mi respondos." klarigo="Decido en la momento de la parolado: will ('ll)."/>
+<$ekzerco id="fa-03" speco="plenigi" demando="I'm sure you ___ (pass) the exam." respondoj="will pass / 'll pass" traduko="Mi certas, ke vi sukcesos en la ekzameno." klarigo="Antaŭdiro aŭ opinio pri la futuro: will."/>
+<$ekzerco id="fa-04" speco="plenigi" demando="We ___ (meet) Amina at the station tomorrow. We agreed yesterday." respondoj="are meeting / 're meeting" traduko="Morgaŭ ni renkontos Aminan ĉe la stacio; ni interkonsentis hieraŭ." klarigo="Fiksa plano kun aliaj homoj: la present progressive."/>
+<$ekzerco id="fa-05" speco="plenigi" demando="The train ___ (leave) at 6:15 tomorrow morning." respondoj="leaves" traduko="La trajno foriros je la 6:15 morgaŭ matene." klarigo="Horaro: la simpla prezenco."/>
+<$ekzerco id="fa-06" speco="elekto" demando="Call me when you ___ home." opcioj="will get|get|got" gusta="1" traduko="Telefonu al mi, kiam vi alvenos hejmen." klarigo="Post when, if, until, before: la prezenco, ne will, kvankam Esperanto uzas -os."/>
+<$ekzerco id="fa-07" speco="plenigi" demando="If it ___ (rain), we will stay at home." respondoj="rains" traduko="Se pluvos, ni restos hejme." klarigo="Post if: la prezenco (first conditional)."/>
+<$ekzerco id="fa-08" speco="plenigi" demando="I won't leave until you ___ (come) back." respondoj="come" traduko="Mi ne foriros, ĝis vi revenos."/>
+<$ekzerco id="fa-09" speco="ordigi" respondoj="What are you going to do this weekend?" traduko="Kion vi faros ĉi-semajnfine?"/>
+<$ekzerco id="fa-10" speco="elekto" demando="Kiu frazo estas ĝusta?" opcioj="I will call you when I will arrive.|I will call you when I arrive.|I call you when I will arrive." gusta="1" traduko="Mi telefonos al vi, kiam mi alvenos."/>
+</$ekzercaro>

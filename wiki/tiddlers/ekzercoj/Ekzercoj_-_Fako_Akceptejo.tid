@@ -1,0 +1,18 @@
+title: Ekzercoj - Fako Akceptejo
+tags: Ekzercoj B1
+angla-temo: fako-akceptejo
+caption: Fako: akceptejo
+angla-priskribo: La vortoj kaj frazoj de akceptisto en hotelo aŭ oficejo. Vidu [[Fako - Akceptejo]].
+
+<$ekzercaro reen="Fako - Akceptejo">
+<$ekzerco id="ja-01" speco="plenigi" demando="Good evening. Do you have a ___? (rezervo)" respondoj="booking / reservation" traduko="Bonan vesperon. Ĉu vi havas rezervon?"/>
+<$ekzerco id="ja-02" speco="elekto" demando="Du amikoj volas dormi en apartaj litoj. Kiun ĉambron vi donas?" opcioj="a twin room|a double room|a single room" gusta="0" traduko="Ĉambron kun du litoj." klarigo="Twin = du litoj; double = unu granda lito por du."/>
+<$ekzerco id="ja-03" speco="elekto" demando="Gasto pagas kaj forlasas la hotelon. Kion li faras?" opcioj="He checks in.|He checks out.|He checks up." gusta="1" traduko="Li pagas kaj foriras (check out)."/>
+<$ekzerco id="ja-04" speco="plenigi" demando="Could you ___ in this form, please? (plenigi)" respondoj="fill" traduko="Ĉu vi bonvolus plenigi ĉi tiun formularon?"/>
+<$ekzerco id="ja-05" speco="elekto" demando="Usona gasto demandas pri la «first floor». Kie ĝi estas laŭ la usona kutimo?" opcioj="la teretaĝo|unu etaĝon supre" gusta="0" traduko="En Usono la first floor estas la teretaĝo." klarigo="BA ground floor = UA first floor; BA first floor = UA second floor."/>
+<$ekzerco id="ja-06" speco="elekto" demando="La duŝo en la ĉambro de gasto ne funkcias, kaj la teknikisto ne estas. Kion vi diras?" opcioj="Would you like me to move you to another room?|The technician comes tomorrow. Goodbye.|That's not possible." gusta="0" traduko="Ĉu vi volas, ke mi donu al vi alian ĉambron?"/>
+<$ekzerco id="ja-07" speco="plenigi" demando="Breakfast is ___ in the price. (inkluzivita)" respondoj="included" traduko="La matenmanĝo estas inkluzivita en la prezo."/>
+<$ekzerco id="ja-08" speco="ordigi" respondoj="Could I see your passport please?" traduko="Ĉu mi rajtas vidi vian pasporton, mi petas?"/>
+<$ekzerco id="ja-09" speco="ordigi" respondoj="You can leave your luggage here until your bus." traduko="Vi povas lasi vian bagaĝon ĉi tie ĝis via buso."/>
+<$ekzerco id="ja-10" speco="auskulti" demando="Kiun literon vi aŭdas?" teksto="E" opcioj="E|I|A" ipa="iː|aɪ|eɪ" gusta="0" traduko="La angla litero e sonas /iː/." klarigo="Literumante: A /eɪ/, E /iː/, I /aɪ/. Ili estas tute alie ol en Esperanto."/>
+</$ekzercaro>

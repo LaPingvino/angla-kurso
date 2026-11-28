@@ -1,0 +1,18 @@
+title: Ekzercoj - Fako Liverado
+tags: Ekzercoj B1
+angla-temo: fako-liverado
+caption: Fako: liverado
+angla-priskribo: La vortoj kaj frazoj de liveristo, ĉe la telefono kaj ĉe la pordo. Vidu [[Fako - Liverado]].
+
+<$ekzercaro reen="Fako - Liverado">
+<$ekzerco id="jl-01" speco="plenigi" demando="I'm on my ___. I'll be there in ten minutes. (survoje)" respondoj="way" traduko="Mi estas survoje. Mi estos tie post dek minutoj."/>
+<$ekzerco id="jl-02" speco="elekto" demando="I'll be there ___ ten minutes. (post dek minutoj)" opcioj="in|after|since" gusta="0" traduko="Mi estos tie post dek minutoj." klarigo="Post daŭro, de nun: in. After ten minutes signifas «post kiam pasis dek minutoj» en rakonto."/>
+<$ekzerco id="jl-03" speco="plenigi" demando="I'm sorry, I'm ___ in traffic. (blokita)" respondoj="stuck" traduko="Pardonu, mi estas blokita en la trafiko."/>
+<$ekzerco id="jl-04" speco="elekto" demando="Vi ne trovas la domon. Kion vi demandas?" opcioj="Is there a landmark near your house?|Where is you?|Why your house has no number?" gusta="0" traduko="Ĉu estas konata loko apud via domo?"/>
+<$ekzerco id="jl-05" speco="elekto" demando="I'm ___ the pharmacy. (ĉe la alia flanko de la strato)" opcioj="opposite|next to|behind" gusta="0" traduko="Mi estas kontraŭ la apoteko."/>
+<$ekzerco id="jl-06" speco="plenigi" demando="Can you ___ your location, please? (sendi per la telefono)" respondoj="share / send" traduko="Ĉu vi povas sendi vian lokon, mi petas?"/>
+<$ekzerco id="jl-07" speco="elekto" demando="La trinkaĵo mankas en la mendo. Kion vi diras?" opcioj="Please report it in the app, and you'll get a refund.|It's not my fault. Goodbye.|You must drink water." gusta="0" traduko="Bonvolu raporti tion en la aplikaĵo, kaj vi ricevos repagon."/>
+<$ekzerco id="jl-08" speco="ordigi" respondoj="Could you come down to the gate?" traduko="Ĉu vi povus malsupreniri al la pordego?"/>
+<$ekzerco id="jl-09" speco="ordigi" respondoj="Our house is the third gate after the pharmacy." traduko="Nia domo estas la tria pordego post la apoteko."/>
+<$ekzerco id="jl-10" speco="auskulti" demando="Kiun kodon diras la kliento?" teksto="It's four, seven, one, nine." opcioj="4719|4791|7419" gusta="0" traduko="Ĝi estas kvar, sep, unu, naŭ." klarigo="Ripetu la kodon por kontroli: Four, seven, one, nine."/>
+</$ekzercaro>

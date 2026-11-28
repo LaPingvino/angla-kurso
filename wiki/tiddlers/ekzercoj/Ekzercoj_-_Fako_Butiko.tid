@@ -1,0 +1,18 @@
+title: Ekzercoj - Fako Butiko
+tags: Ekzercoj B1
+angla-temo: fako-butiko
+caption: Fako: butiko
+angla-priskribo: La vortoj kaj frazoj de vendisto kaj kasisto. Vidu [[Fako - Butiko]].
+
+<$ekzercaro reen="Fako - Butiko">
+<$ekzerco id="jb-01" speco="plenigi" demando="Here's your change and your ___. (kvitanco)" respondoj="receipt" traduko="Jen via restmono kaj via kvitanco." klarigo="Receipt: la p estas muta, /rɪˈsiːt/."/>
+<$ekzerco id="jb-02" speco="elekto" demando="I'm sorry, we're ___. We'll have more on Monday." opcioj="out of stock|in stock|on offer" gusta="0" traduko="Bedaŭrinde ni ne plu havas ĝin. Ni ricevos pli lundon."/>
+<$ekzerco id="jb-03" speco="elekto" demando="Kliento donas al vi 100 por aĉeto de 70. Kion vi redonas?" opcioj="the change|the discount|the refund" gusta="0" traduko="Vi redonas la restmonon." klarigo="Change = restmono; refund = repago (kiam oni redonas la varon)."/>
+<$ekzerco id="jb-04" speco="elekto" demando="Kiu frazo estas la plej ĝentila ĉe la kaso?" opcioj="Bag?|You want a bag?|Would you like a bag?" gusta="2" traduko="Ĉu vi deziras sakon?" klarigo="Would you like...? estas la ĝentila propono."/>
+<$ekzerco id="jb-05" speco="plenigi" demando="How would you like to ___? – By mobile money, please." respondoj="pay" traduko="Kiel vi volas pagi? – Per poŝtelefono, mi petas."/>
+<$ekzerco id="jb-06" speco="elekto" demando="Kliento revenas kun rompita ŝargilo. Kion vi diras unue?" opcioj="That's not my problem.|Do you have the receipt?|You broke it." gusta="1" traduko="Ĉu vi havas la kvitancon?"/>
+<$ekzerco id="jb-07" speco="plenigi" demando="It's still under ___, so we can exchange it. (garantio)" respondoj="guarantee / warranty" traduko="Ĝi ankoraŭ havas garantion, do ni povas interŝanĝi ĝin."/>
+<$ekzerco id="jb-08" speco="ordigi" respondoj="Are you looking for anything in particular?" traduko="Ĉu vi serĉas ion specialan?"/>
+<$ekzerco id="jb-09" speco="ordigi" respondoj="It's in aisle three on the top shelf." traduko="Ĝi estas en la tria koridoro, sur la plej supra breto."/>
+<$ekzerco id="jb-10" speco="auskulti" demando="Kiun prezon diras la kliento?" teksto="That's thirteen cedis." opcioj="13|30" gusta="0" traduko="Tio kostas dek tri cedi." klarigo="thir-TEEN (akcento ĉe la fino, longa /iː/) kontraŭ THIR-ty. Se vi ne certas, demandu: Thirteen or thirty?"/>
+</$ekzercaro>

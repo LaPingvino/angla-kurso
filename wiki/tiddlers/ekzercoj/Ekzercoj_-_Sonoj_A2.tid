@@ -1,0 +1,18 @@
+title: Ekzercoj - Sonoj A2
+tags: Ekzercoj A2
+angla-temo: sonsistemo
+caption: Sonoj A2: akcento, -s kaj mutaj literoj
+angla-priskribo: La akcento en vortoj, la svao, la prononco de -s kaj la mutaj literoj. Vidu [[Gramatiko - Sonsistemo]] kaj [[Gramatiko - Literoj kaj Sonoj]].
+
+<$ekzercaro reen="Gramatiko - Sonsistemo">
+<$ekzerco id="sa-01" speco="auskulti" demando="Kie estas la akcento?" teksto="banana" opcioj="BAnana|baNAna|banaNA" gusta="1" traduko="banana = banano" klarigo="ba-NA-na: la akcento estas sur la dua silabo, kaj la du aliaj a sonas /ə/."/>
+<$ekzerco id="sa-02" speco="auskulti" demando="Kie estas la akcento?" teksto="photograph" opcioj="PHOtograph|phoTOgraph|photoGRAPH" gusta="0" traduko="photograph = foto" klarigo="PHO-to-graph, sed pho-TO-gra-pher: en la angla la akcento povas moviĝi en vortoj de la sama familio."/>
+<$ekzerco id="sa-03" speco="auskulti" demando="Kie estas la akcento?" teksto="computer" opcioj="COMputer|comPUter|computER" gusta="1" traduko="computer = komputilo" klarigo="com-PU-ter. La angla ne havas fiksan regulon kiel Esperanto (ĉiam la antaŭlasta silabo): lernu la akcenton kun la vorto."/>
+<$ekzerco id="sa-04" speco="elekto" demando="Kiu litero estas muta en «knife»?" opcioj="k|n|f" gusta="0" traduko="knife = tranĉilo" klarigo="Antaŭ n ĉe la komenco de vorto, k estas muta: knife, know, knee."/>
+<$ekzerco id="sa-05" speco="elekto" demando="Kiu litero estas muta en «listen»?" opcioj="l|s|t" gusta="2" traduko="listen = aŭskulti" klarigo="En listen kaj castle la t ne sonas."/>
+<$ekzerco id="sa-06" speco="auskulti" demando="Kiel sonas la fina -s?" teksto="watches" opcioj="/s/|/z/|/ɪz/" gusta="2" traduko="watches = rigardas; horloĝoj" klarigo="Post /s z ʃ tʃ dʒ/ la finaĵo estas aparta silabo /ɪz/: watches, buses, pages."/>
+<$ekzerco id="sa-07" speco="auskulti" demando="Kiel sonas la fina -s?" teksto="plays" opcioj="/s/|/z/|/ɪz/" gusta="1" traduko="plays = ludas" klarigo="Post vokalo aŭ voĉa konsonanto la -s sonas /z/."/>
+<$ekzerco id="sa-08" speco="auskulti" demando="Kiel sonas la fina -s?" teksto="works" opcioj="/s/|/z/|/ɪz/" gusta="0" traduko="works = laboras" klarigo="Post senvoĉa konsonanto (ĉi tie /k/) la -s sonas /s/."/>
+<$ekzerco id="sa-09" speco="elekto" demando="En «a cup of tea», kiel oni kutime diras «a» kaj «of»?" opcioj="plene: /eɪ/ kaj /ɒv/|malforte: /ə/ kaj /əv/" gusta="1" traduko="a cup of tea = taso da teo" klarigo="Malgravaj vortoj en frazo perdas sian vokalon: ĝi fariĝas la svao /ə/."/>
+<$ekzerco id="sa-10" speco="auskulti" opcioj="hurt|hut|hot" ipa="hɜːt|hʌt|hɒt" gusta="0" traduko="hurt = dolori, vundi; hut = kabano; hot = varmega" klarigo="ur, ir kaj er antaŭ konsonanto sonas /ɜː/ (BA) aŭ /ɝ/ (UA); en BA la r mem ne sonas."/>
+</$ekzercaro>

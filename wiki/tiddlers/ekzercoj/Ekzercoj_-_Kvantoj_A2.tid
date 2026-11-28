@@ -1,0 +1,18 @@
+title: Ekzercoj - Kvantoj A2
+tags: Ekzercoj A2
+angla-temo: determinantoj
+caption: Kvantoj: much, many, few, every, no
+angla-priskribo: Kalkuleblaj kaj nekalkuleblaj substantivoj, partoj de maso, few kaj little, no kaj none, every kaj all, another, la ĝenerala senco sen the. Vidu [[Gramatiko - Determinantoj kaj Kvantoroj]] kaj [[Gramatiko - Substantivoj]].
+
+<$ekzercaro reen="Gramatiko - Determinantoj kaj Kvantoroj">
+<$ekzerco id="kv-01" speco="elekto" demando="Can you give me some ___?" opcioj="advice|advices|an advice" gusta="0" traduko="Ĉu vi povas doni al mi kelkajn konsilojn?" klarigo="Advice estas nekalkulebla: some advice, a piece of advice."/>
+<$ekzerco id="kv-02" speco="elekto" demando="There isn't ___ milk in the fridge." opcioj="many|much|a few" gusta="1" traduko="Ne estas multe da lakto en la fridujo." klarigo="Much kun nekalkuleblaj; many kun kalkuleblaj en multenombro."/>
+<$ekzerco id="kv-03" speco="plenigi" demando="How ___ people came to the meeting?" respondoj="many" traduko="Kiom da homoj venis al la kunveno?"/>
+<$ekzerco id="kv-04" speco="plenigi" demando="I'd like a ___ of bread, please. (tranĉaĵo)" respondoj="slice / piece" traduko="Mi ŝatus tranĉaĵon da pano, mi petas." klarigo="Bread estas nekalkulebla; por unu parto: a slice of bread, a piece of bread."/>
+<$ekzerco id="kv-05" speco="elekto" demando="Hurry! We have very ___ time." opcioj="little|few|a few" gusta="0" traduko="Rapidu! Ni havas tre malmulte da tempo." klarigo="Little kun nekalkuleblaj (time), few kun kalkuleblaj. Little = malmulte; a little = iom."/>
+<$ekzerco id="kv-06" speco="elekto" demando="I have ___ good friends in this town, so I'm not lonely." opcioj="few|a few|a little" gusta="1" traduko="Mi havas kelkajn bonajn amikojn en ĉi tiu urbo, do mi ne estas soleca." klarigo="A few = kelkaj (sufiĉe); few = malmultaj (ne sufiĉe)."/>
+<$ekzerco id="kv-07" speco="elekto" demando="___ of my friends came. I was alone." opcioj="No|None|Nothing" gusta="1" traduko="Neniu el miaj amikoj venis. Mi estis sola." klarigo="None of + ...; no + substantivo (no friends came)."/>
+<$ekzerco id="kv-08" speco="elekto" demando="___ student in the class has a book." opcioj="Every|All|Both" gusta="0" traduko="Ĉiu lernanto en la klaso havas libron." klarigo="Every + ununombro; all + multenombro (all the students have books)."/>
+<$ekzerco id="kv-09" speco="plenigi" demando="This cup is dirty. Can I have ___ one?" respondoj="another" traduko="Ĉi tiu taso estas malpura. Ĉu mi povas ricevi alian?" klarigo="Another = an + other, skribata kiel unu vorto."/>
+<$ekzerco id="kv-10" speco="elekto" demando="___ is beautiful here." opcioj="Nature|The nature|A nature" gusta="0" traduko="La naturo estas bela ĉi tie." klarigo="Ĝenerala senco: la angla ne uzas the, kie Esperanto ofte havas la."/>
+</$ekzercaro>

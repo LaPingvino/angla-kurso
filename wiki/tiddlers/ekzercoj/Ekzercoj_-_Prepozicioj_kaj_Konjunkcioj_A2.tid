@@ -1,0 +1,18 @@
+title: Ekzercoj - Prepozicioj kaj Konjunkcioj A2
+tags: Ekzercoj A2
+angla-temo: prepozicioj
+caption: Prepozicioj kaj konjunkcioj A2
+angla-priskribo: Movo (through, across, along), tempo (for, during, while, until, by), direkto sen akuzativo, and/but/so/because, that, when kaj before. Vidu [[Gramatiko - Prepozicioj]] kaj [[Gramatiko - Konjunkcioj kaj Subfrazoj]].
+
+<$ekzercaro reen="Gramatiko - Prepozicioj">
+<$ekzerco id="pk-01" speco="elekto" demando="We walked ___ the bridge to the other side of the river." opcioj="across|along|through" gusta="0" traduko="Ni piediris trans la ponton al la alia flanko de la rivero." klarigo="Across = de unu flanko al la alia; along = laŭlonge; through = tra (interne de io)."/>
+<$ekzerco id="pk-02" speco="elekto" demando="The train goes ___ a long tunnel." opcioj="across|through|over" gusta="1" traduko="La trajno iras tra longa tunelo."/>
+<$ekzerco id="pk-03" speco="elekto" demando="I slept ___ the film." opcioj="while|during|for" gusta="1" traduko="Mi dormis dum la filmo." klarigo="During + substantivo (the film); while + subfrazo (while we were watching)."/>
+<$ekzerco id="pk-04" speco="elekto" demando="Please finish the work ___ Friday. (ne pli malfrue ol vendredo)" opcioj="until|by|since" gusta="1" traduko="Bonvolu fini la laboron ĝis vendredo (plej malfrue)." klarigo="By = ne pli malfrue ol; until = la tutan tempon ĝis."/>
+<$ekzerco id="pk-05" speco="elekto" demando="Kiu frazo estas ĝusta?" opcioj="I'm going to home now.|I'm going home now.|I'm going at home now." gusta="1" traduko="Mi iras hejmen nun." klarigo="Home, there, here, abroad: neniu prepozicio por direkto. Esperanto: hejmen, tien."/>
+<$ekzerco id="pk-06" speco="plenigi" demando="She went ___ the kitchen. (en la kuirejon)" respondoj="into" traduko="Ŝi iris en la kuirejon." klarigo="La akuzativo de direkto de Esperanto (en la kuirejon) estas into en la angla."/>
+<$ekzerco id="pk-07" speco="elekto" demando="I was tired, ___ I went to bed early." opcioj="so|because|but" gusta="0" traduko="Mi estis laca, do mi enlitiĝis frue." klarigo="So = do (la sekvo); because = ĉar (la kaŭzo)."/>
+<$ekzerco id="pk-08" speco="plenigi" demando="I think ___ he is right. (ke)" respondoj="that" traduko="Mi pensas, ke li pravas." klarigo="That (ke) ofte estas forlasata: I think he is right. Kaj neniu komo antaŭ that."/>
+<$ekzerco id="pk-09" speco="elekto" demando="Wash your hands ___ you eat." opcioj="before|after of|before of" gusta="0" traduko="Lavu viajn manojn, antaŭ ol vi manĝos." klarigo="Antaŭ ol = before; neniu of."/>
+<$ekzerco id="pk-10" speco="ordigi" respondoj="Both Ana and Luis speak French." traduko="Kaj Ana kaj Luis parolas la francan." klarigo="Kaj... kaj... = both... and..."/>
+</$ekzercaro>

@@ -1,0 +1,18 @@
+title: Ekzercoj - Rilativaj Subfrazoj B1
+tags: Ekzercoj B1
+angla-temo: rilativaj-subfrazoj
+caption: Rilativaj subfrazoj: who, which, that, whose
+angla-priskribo: Who, which, that kaj whose, la komoj, la forlaso de la pronomo, prepozicioj fine, what = tio, kio, kaj where, when, why. Vidu [[Gramatiko - Relativaj Subpropozicioj]].
+
+<$ekzercaro reen="Gramatiko - Relativaj Subpropozicioj">
+<$ekzerco id="rs-01" speco="elekto" demando="The woman ___ lives next door is a nurse." opcioj="who|which|what" gusta="0" traduko="La virino, kiu loĝas apude, estas flegistino." klarigo="Who por homoj, which por aĵoj kaj bestoj; that por ambaŭ."/>
+<$ekzerco id="rs-02" speco="elekto" demando="This is the phone ___ I bought yesterday." opcioj="who|which|what" gusta="1" traduko="Jen la telefono, kiun mi aĉetis hieraŭ."/>
+<$ekzerco id="rs-03" speco="plenigi" demando="That's the man ___ car was stolen. (kies)" respondoj="whose" traduko="Jen la viro, kies aŭto estis ŝtelita."/>
+<$ekzerco id="rs-04" speco="elekto" demando="I didn't understand ___ he said." opcioj="which|that|what" gusta="2" traduko="Mi ne komprenis tion, kion li diris." klarigo="Tio, kio / tion, kion = what. That ĉi tie ne eblas."/>
+<$ekzerco id="rs-05" speco="elekto" demando="My brother, ___ works in Lagos, is coming to visit." opcioj="who|that|which" gusta="0" traduko="Mia frato, kiu laboras en Lagoso, venos viziti nin." klarigo="Kun komoj (non-defining relative clause): who por homoj, which por aĵoj, neniam that; kaj la pronomo ne povas forfali."/>
+<$ekzerco id="rs-06" speco="elekto" demando="Kiu frazo estas ĝusta? (Vi havas plurajn fratinojn; unu loĝas en Accra.)" opcioj="My sister, who lives in Accra, is a teacher.|My sister who lives in Accra is a teacher." gusta="1" traduko="Mia fratino, kiu loĝas en Akrao, estas instruistino." klarigo="Sen komoj la subfrazo diras, kiu fratino: tiu en Akrao. Kun komoj vi havus nur unu fratinon. En Esperanto la komo ĉiam staras."/>
+<$ekzerco id="rs-07" speco="ordigi" respondoj="This is the house I grew up in." traduko="Jen la domo, en kiu mi kreskis." klarigo="La objekta pronomo povas forfali, kaj la prepozicio iras al la fino."/>
+<$ekzerco id="rs-08" speco="plenigi" demando="Do you remember the day ___ we met? (kiam)" respondoj="when / that" traduko="Ĉu vi memoras la tagon, kiam ni renkontiĝis?"/>
+<$ekzerco id="rs-09" speco="plenigi" demando="The town ___ I was born is very small. (kie)" respondoj="where" traduko="La urbo, kie mi naskiĝis, estas tre malgranda."/>
+<$ekzerco id="rs-10" speco="elekto" demando="Kiu frazo estas ĝusta?" opcioj="The book what you gave me is great.|The book that you gave me is great.|The book who you gave me is great." gusta="1" traduko="La libro, kiun vi donis al mi, estas bonega." klarigo="Post substantivo: that aŭ which (aŭ nenio), neniam what."/>
+</$ekzercaro>

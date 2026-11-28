@@ -7,12 +7,19 @@ The course beside the grammar, in the same Markdown format as `gramatiko/`
 `Fakoj`). File names are unique across `gramatiko/` and `kurso/`, so links
 such as `(13-perfekto.md#since-for)` work from here too.
 
-Why these tracks, and in this order: [docs/B2-ESPLORO.md](../docs/B2-ESPLORO.md)
+Why these tracks, and in this order: [docs/B1-ESPLORO.md](../docs/B1-ESPLORO.md)
+(B1, the customer-facing jobs), [docs/B2-ESPLORO.md](../docs/B2-ESPLORO.md)
 (B2), [docs/C1-ESPLORO.md](../docs/C1-ESPLORO.md) (C1, the university-entry track)
 and [docs/C2-ESPLORO.md](../docs/C2-ESPLORO.md) (C2, the science and specialist track).
 
 | File | Tiddler | Level |
 |------|---------|-------|
+| [41-fako-butiko.md](41-fako-butiko.md) | Fako - Butiko | B1 |
+| [42-fako-kafejo.md](42-fako-kafejo.md) | Fako - Kafejo | B1 |
+| [43-fako-akceptejo.md](43-fako-akceptejo.md) | Fako - Akceptejo | B1 |
+| [44-fako-liverado.md](44-fako-liverado.md) | Fako - Liverado | B1 |
+| [45-fako-purigado.md](45-fako-purigado.md) | Fako - Purigado | B1 |
+| [46-fako-telefona-helpo.md](46-fako-telefona-helpo.md) | Fako - Telefona helpo | B1 |
 | [01-vortoj-b2.md](01-vortoj-b2.md) | Vortoj B2 | B2 |
 | [02-legado-b2.md](02-legado-b2.md) | Legado B2 | B2 |
 | [11-fako-studado.md](11-fako-studado.md) | Fako - Studado kaj ekzamenoj | B2 |
@@ -38,6 +45,11 @@ and [docs/C2-ESPLORO.md](../docs/C2-ESPLORO.md) (C2, the science and specialist 
 | [36-fako-fiziko.md](36-fako-fiziko.md) | Fako - Fiziko | C2 |
 | [37-fako-komputiko.md](37-fako-komputiko.md) | Fako - Komputiko | C2 |
 | [38-fako-ekzamenoj-c2.md](38-fako-ekzamenoj-c2.md) | Fako - Ekzamenoj C2 | C2 |
+
+The B1 files 41–46 are the customer-facing job track: shop, café, reception,
+delivery, cleaning and a basic phone helpline, each with *Vortoj* (cards in
+Ripetoj), *Tipaj frazoj*, a scene set in the learners' own cities, *Sonoj*
+where it helps, and an exercise set `Ekzercoj - Fako ...` at B1.
 
 Each sector track has the sub-points *Vortoj*, *Tipaj frazoj*, *Sceno: ...*
 and *Sonoj* (the regional pronunciation widget, where the words differ by

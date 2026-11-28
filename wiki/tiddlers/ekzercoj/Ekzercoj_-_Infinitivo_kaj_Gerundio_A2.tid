@@ -1,0 +1,18 @@
+title: Ekzercoj - Infinitivo kaj Gerundio A2
+tags: Ekzercoj A2
+angla-temo: infinitivo-kaj-gerundio
+caption: To kaj -ing: la unuaj reguloj
+angla-priskribo: La infinitivo por celo, post adjektivoj kaj post want, la bare infinitive, la gerund kiel substantivo kaj post prepozicioj. Vidu [[Gramatiko - Gerundioj kaj Infinitivoj]].
+
+<$ekzercaro reen="Gramatiko - Gerundioj kaj Infinitivoj">
+<$ekzerco id="ga-01" speco="elekto" demando="I went to the shop ___ some rice." opcioj="to buy|for buy|for to buy" gusta="0" traduko="Mi iris al la butiko por aĉeti iom da rizo." klarigo="Por + -i = to + verbo. Neniam for to."/>
+<$ekzerco id="ga-02" speco="plenigi" demando="I'm happy ___ (meet) you." respondoj="to meet" traduko="Mi ĝojas renkonti vin." klarigo="Post multaj adjektivoj: to + verbo (happy to, easy to, ready to)."/>
+<$ekzerco id="ga-03" speco="plenigi" demando="She wants ___ (become) a nurse." respondoj="to become" traduko="Ŝi volas fariĝi flegistino."/>
+<$ekzerco id="ga-04" speco="elekto" demando="Let's ___ a taxi." opcioj="take|to take|taking" gusta="0" traduko="Ni prenu taksion." klarigo="Post let's kaj post modal verbs: la bare infinitive, sen to."/>
+<$ekzerco id="ga-05" speco="plenigi" demando="___ (swim) is good exercise." respondoj="Swimming" traduko="Naĝi estas bona ekzercado." klarigo="Kiel subjekto la angla kutime uzas la gerund (-ing), kie Esperanto uzas -i."/>
+<$ekzerco id="ga-06" speco="elekto" demando="Thank you for ___ me." opcioj="help|to help|helping" gusta="2" traduko="Dankon, ke vi helpis min." klarigo="Post prepozicio (for, of, about, before, after, without) ĉiam -ing."/>
+<$ekzerco id="ga-07" speco="plenigi" demando="She left without ___ (say) goodbye." respondoj="saying" traduko="Ŝi foriris sen adiaŭi." klarigo="Sen + -i = without + -ing."/>
+<$ekzerco id="ga-08" speco="plenigi" demando="I'm interested in ___ (learn) Chinese." respondoj="learning" traduko="Mi interesiĝas pri lernado de la ĉina."/>
+<$ekzerco id="ga-09" speco="elekto" demando="Kiu frazo estas ĝusta?" opcioj="I need to go home.|I need go home.|I need going home." gusta="0" traduko="Mi bezonas iri hejmen." klarigo="Need, want, hope, decide, plan: + to + verbo."/>
+<$ekzerco id="ga-10" speco="ordigi" respondoj="It is easy to make mistakes." traduko="Estas facile erari."/>
+</$ekzercaro>

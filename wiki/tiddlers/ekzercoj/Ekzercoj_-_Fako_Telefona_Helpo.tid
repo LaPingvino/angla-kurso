@@ -1,0 +1,18 @@
+title: Ekzercoj - Fako Telefona Helpo
+tags: Ekzercoj B1
+angla-temo: fako-telefona-helpo
+caption: Fako: telefona helpo
+angla-priskribo: La vortoj kaj frazoj de simpla helpolinio. Vidu [[Fako - Telefona helpo]].
+
+<$ekzercaro reen="Fako - Telefona helpo">
+<$ekzerco id="jt-01" speco="plenigi" demando="Good morning, SunLight helpline, Grace ___. How can I help you?" respondoj="speaking" traduko="Bonan matenon, helpolinio de SunLight, parolas Grace. Kiel mi povas helpi vin?" klarigo="Ĉe la telefono: nomo + speaking, ne I am Grace."/>
+<$ekzerco id="jt-02" speco="plenigi" demando="Could you ___ your surname for me, please? (literumi)" respondoj="spell" traduko="Ĉu vi povus literumi vian familian nomon por mi?"/>
+<$ekzerco id="jt-03" speco="elekto" demando="Vi ne bone aŭdas la vokanton. Kion vi diras?" opcioj="Sorry, the line is bad. Could you speak up a little?|What? Speak!|I don't hear you. Bye." gusta="0" traduko="Pardonu, la linio estas malbona. Ĉu vi povus paroli iom pli laŭte?"/>
+<$ekzerco id="jt-04" speco="elekto" demando="Could you ___ for a moment, please?" opcioj="hold|wait me|stay on" gusta="0" traduko="Ĉu vi bonvolus atendi momenton?" klarigo="Hold = atendi sur la linio. Wait me ne eblas: wait for me."/>
+<$ekzerco id="jt-05" speco="plenigi" demando="I'll put you ___ to a technician. (konekti)" respondoj="through" traduko="Mi konektos vin kun teknikisto."/>
+<$ekzerco id="jt-06" speco="elekto" demando="La persono, kiun la vokanto serĉas, ne estas tie. Kion vi proponas?" opcioj="Can I take a message?|Call again never.|She is not here, sorry, goodbye." gusta="0" traduko="Ĉu mi notu mesaĝon?"/>
+<$ekzerco id="jt-07" speco="plenigi" demando="A technician will call you ___ before five o'clock. (revoki)" respondoj="back" traduko="Teknikisto revokos vin antaŭ la kvina."/>
+<$ekzerco id="jt-08" speco="ordigi" respondoj="Let me read that back to you." traduko="Mi relegu ĝin al vi." klarigo="Por kontroli numeron aŭ nomon: ripetu ĝin."/>
+<$ekzerco id="jt-09" speco="ordigi" respondoj="Is there anything else I can help you with?" traduko="Ĉu mi povas helpi vin pri io alia?"/>
+<$ekzerco id="jt-10" speco="auskulti" demando="Kiun numeron diras la vokanto?" teksto="It's four four nine, two one oh, eight." opcioj="4492108|4492180|4429108" gusta="0" traduko="Ĝi estas kvar kvar naŭ, du unu nul, ok." klarigo="En numeroj la nulo ofte sonas oh /əʊ/. Kiam vi mem ripetas, zero estas pli klara."/>
+</$ekzercaro>

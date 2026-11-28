@@ -1,0 +1,18 @@
+title: Ekzercoj - Fako Purigado
+tags: Ekzercoj B1
+angla-temo: fako-purigado
+caption: Fako: purigado kaj ĉambroservo
+angla-priskribo: La vortoj kaj frazoj de ĉambristino kaj purigisto. Vidu [[Fako - Purigado]].
+
+<$ekzercaro reen="Fako - Purigado">
+<$ekzerco id="jp-01" speco="elekto" demando="Kion vi diras, kiam vi frapas ĉe la pordo de gasto?" opcioj="Housekeeping! May I come in?|Open the door!|Cleaning now!" gusta="0" traduko="Ĉambroservo! Ĉu mi rajtas eniri?"/>
+<$ekzerco id="jp-02" speco="plenigi" demando="Could I have two more ___, please? (mantukoj)" respondoj="towels" traduko="Ĉu mi povus ricevi du pliajn mantukojn, mi petas?"/>
+<$ekzerco id="jp-03" speco="elekto" demando="Sur la pordo estas ŝildo «Do not disturb». Kion vi faras?" opcioj="Mi revenas poste.|Mi eniras kaj purigas.|Mi frapas tre laŭte." gusta="0" traduko="Do not disturb = Ne ĝenu."/>
+<$ekzerco id="jp-04" speco="plenigi" demando="Please don't change the ___. They're fine. (litotukoj)" respondoj="sheets" traduko="Bonvolu ne ŝanĝi la litotukojn. Ili estas en ordo."/>
+<$ekzerco id="jp-05" speco="elekto" demando="Vi purigas la plankon per akvo kaj ŝvabrilo. Kion vi faras?" opcioj="I mop the floor.|I dust the floor.|I make the floor." gusta="0" traduko="Mi ŝvabras la plankon." klarigo="To dust = senpolvigi (meblojn); to sweep = balai; to mop = ŝvabri."/>
+<$ekzerco id="jp-06" speco="plenigi" demando="The tap in room 12 is ___. (likas)" respondoj="leaking" traduko="La krano en la ĉambro 12 likas."/>
+<$ekzerco id="jp-07" speco="elekto" demando="Vi trovis ringon sub lito. Kiel vi raportas tion al via estro?" opcioj="I found a ring in room 11. I've taken it to reception.|I have a ring now.|There was a ring, I left it." gusta="0" traduko="Mi trovis ringon en la ĉambro 11. Mi portis ĝin al la akceptejo."/>
+<$ekzerco id="jp-08" speco="elekto" demando="I'll ___ the bed and clean the bathroom." opcioj="make|do|order" gusta="0" traduko="Mi ordigos la liton kaj purigos la banĉambron." klarigo="To make the bed = ordigi la liton (ne fari ĝin)."/>
+<$ekzerco id="jp-09" speco="ordigi" respondoj="What time would be good for you?" traduko="Kioma horo konvenus al vi?"/>
+<$ekzerco id="jp-10" speco="ordigi" respondoj="I'll report it to my supervisor." traduko="Mi raportos tion al mia estro."/>
+</$ekzercaro>

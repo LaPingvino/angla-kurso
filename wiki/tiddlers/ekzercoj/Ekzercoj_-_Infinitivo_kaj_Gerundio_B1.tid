@@ -1,0 +1,18 @@
+title: Ekzercoj - Infinitivo kaj Gerundio B1
+tags: Ekzercoj B1
+angla-temo: infinitivo-kaj-gerundio
+caption: To aŭ -ing? B1
+angla-priskribo: Verboj kun gerund, verboj kun ambaŭ formoj, make kaj let, look forward to, objekto + to, how to. Vidu [[Gramatiko - Gerundioj kaj Infinitivoj]].
+
+<$ekzercaro reen="Gramatiko - Gerundioj kaj Infinitivoj">
+<$ekzerco id="gb-01" speco="plenigi" demando="Do you mind ___ (open) the window?" respondoj="opening" traduko="Ĉu ĝenus vin malfermi la fenestron?" klarigo="Post mind, enjoy, finish, avoid, suggest, keep: -ing."/>
+<$ekzerco id="gb-02" speco="plenigi" demando="I enjoy ___ (cook) for my family." respondoj="cooking" traduko="Mi ĝuas kuiri por mia familio."/>
+<$ekzerco id="gb-03" speco="elekto" demando="I look forward to ___ from you." opcioj="hear|hearing|be heard" gusta="1" traduko="Mi antaŭĝojas aŭdi de vi." klarigo="Ĉi tie to estas prepozicio, do sekvas -ing: look forward to, be used to, get used to."/>
+<$ekzerco id="gb-04" speco="elekto" demando="My parents didn't let me ___ out late." opcioj="go|to go|going" gusta="0" traduko="Miaj gepatroj ne permesis al mi eliri malfrue." klarigo="Make kaj let + objekto + la bare infinitive, sen to."/>
+<$ekzerco id="gb-05" speco="elekto" demando="She wants ___ with her." opcioj="that I come|me to come|me come" gusta="1" traduko="Ŝi volas, ke mi venu kun ŝi." klarigo="Voli, ke iu faru = want + objekto + to. Neniam want that."/>
+<$ekzerco id="gb-06" speco="elekto" demando="I stopped ___ a coffee. (Mi haltis por trinki kafon.)" opcioj="drinking|to drink" gusta="1" traduko="Mi haltis por trinki kafon." klarigo="Stop to do = halti por fari; stop doing = ĉesi fari."/>
+<$ekzerco id="gb-07" speco="elekto" demando="Please remember ___ the door when you leave." opcioj="locking|to lock" gusta="1" traduko="Bonvolu ne forgesi ŝlosi la pordon, kiam vi foriros." klarigo="Remember to do = ne forgesi fari (poste); remember doing = memori, ke oni faris."/>
+<$ekzerco id="gb-08" speco="plenigi" demando="I don't know how ___ (use) this machine." respondoj="to use" traduko="Mi ne scias, kiel uzi ĉi tiun maŝinon."/>
+<$ekzerco id="gb-09" speco="ordigi" respondoj="He made me wait for an hour." traduko="Li igis min atendi dum unu horo."/>
+<$ekzerco id="gb-10" speco="elekto" demando="Kiu frazo estas ĝusta?" opcioj="She suggested to go by bus.|She suggested going by bus.|She suggested go by bus." gusta="1" traduko="Ŝi proponis iri per buso." klarigo="Suggest + -ing (aŭ suggest that we go), ne suggest to."/>
+</$ekzercaro>

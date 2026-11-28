@@ -1,0 +1,18 @@
+title: Ekzercoj - Modalaj Verboj B1
+tags: Ekzercoj B1
+angla-temo: modalaj-verboj
+caption: Modal verbs B1: konkludo kaj la pasinteco
+angla-priskribo: Konkludo per must, can't, might, kaj modal verb + have + participo. Vidu [[Gramatiko - Verboj - Modalaj Verboj]].
+
+<$ekzercaro reen="Gramatiko - Verboj - Modalaj Verboj">
+<$ekzerco id="mb-01" speco="elekto" demando="She has worked twelve hours. She ___ be tired." opcioj="must|can't|mustn't" gusta="0" traduko="Ŝi laboris dek du horojn. Ŝi certe estas laca." klarigo="Must = mi estas certa, ke jes (konkludo)."/>
+<$ekzerco id="mb-02" speco="elekto" demando="That ___ be Ali. Ali is in Tehran this week." opcioj="must|can't|mustn't" gusta="1" traduko="Tio ne povas esti Ali. Ali estas en Teherano ĉi-semajne." klarigo="Por certa ne la angla diras can't, ne mustn't. Mustn't estas malpermeso."/>
+<$ekzerco id="mb-03" speco="elekto" demando="I'm not sure where she is. She ___ be at the market." opcioj="might|must|can't" gusta="0" traduko="Mi ne certas, kie ŝi estas. Eble ŝi estas ĉe la bazaro."/>
+<$ekzerco id="mb-04" speco="plenigi" demando="The ground is wet. It ___ have ___ (rain) in the night." respondoj="must|rained" traduko="La tero estas malseka. Certe pluvis en la nokto." klarigo="Konkludo pri la pasinteco: must have + participo."/>
+<$ekzerco id="mb-05" speco="plenigi" demando="You ___ have ___ (tell) me! I would have helped you." respondoj="should|told" traduko="Vi devus diri tion al mi (sed vi ne diris)! Mi estus helpinta vin." klarigo="Should have + participo: tio estus estinta bona, sed ne okazis."/>
+<$ekzerco id="mb-06" speco="elekto" demando="He ___ have seen us. It was too dark." opcioj="can't|mustn't|shouldn't" gusta="0" traduko="Li ne povis vidi nin. Estis tro mallume." klarigo="Can't have / couldn't have + participo: certe ne okazis."/>
+<$ekzerco id="mb-07" speco="elekto" demando="I don't know why he is late. He ___ have missed the bus." opcioj="might|must not|should" gusta="0" traduko="Mi ne scias, kial li malfruas. Eble li maltrafis la buson."/>
+<$ekzerco id="mb-08" speco="elekto" demando="Kiu frazo estas ĝusta?" opcioj="You should have came earlier.|You should have come earlier.|You should came earlier." gusta="1" traduko="Vi devus esti veninta pli frue." klarigo="Post have: la participo (come), ne la pasinteco (came)."/>
+<$ekzerco id="mb-09" speco="ordigi" respondoj="She must have forgotten our meeting." traduko="Ŝi certe forgesis nian kunvenon."/>
+<$ekzerco id="mb-10" speco="plenigi" demando="We ___ have taken a taxi. The walk was only five minutes. (ne necesis, sed ni faris)" respondoj="needn't / need not" traduko="Ne necesis preni taksion (sed ni prenis). La piedirado daŭris nur kvin minutojn." klarigo="Needn't have + participo: ni faris ĝin, sed ne necesis."/>
+</$ekzercaro>

@@ -1,0 +1,18 @@
+title: Ekzercoj - Substantivoj kaj Determinantoj B1
+tags: Ekzercoj B1
+angla-temo: substantivoj
+caption: Substantivoj, both, either kaj they
+angla-priskribo: Substantivoj nur en multenombro, kolektivaj kaj kunmetitaj substantivoj, both, either, neither, most, singular they, institucioj sen artikolo, la ordo de adjektivoj. Vidu [[Gramatiko - Substantivoj]], [[Gramatiko - Determinantoj kaj Kvantoroj]] kaj [[Gramatiko - Artikoloj]].
+
+<$ekzercaro reen="Gramatiko - Substantivoj">
+<$ekzerco id="sd-01" speco="elekto" demando="My new trousers ___ too long." opcioj="is|are" gusta="1" traduko="Mia nova pantalono estas tro longa." klarigo="Trousers, jeans, glasses, scissors: ĉiam multenombraj en la angla. Unu: a pair of trousers."/>
+<$ekzerco id="sd-02" speco="elekto" demando="The news ___ good today." opcioj="is|are" gusta="0" traduko="La novaĵoj estas bonaj hodiaŭ." klarigo="News estas nekalkulebla kaj ununombra, kvankam ĝi finiĝas per -s."/>
+<$ekzerco id="sd-03" speco="elekto" demando="I'll meet you at the ___. (bushaltejo)" opcioj="bus stop|stop of bus|bus's stop" gusta="0" traduko="Mi renkontos vin ĉe la bushaltejo." klarigo="Kunmetita substantivo: la unua vorto priskribas la duan, kiel en Esperanto (bus-haltejo)."/>
+<$ekzerco id="sd-04" speco="elekto" demando="___ my parents are teachers." opcioj="Both|Either|Each" gusta="0" traduko="Ambaŭ miaj gepatroj estas instruistoj."/>
+<$ekzerco id="sd-05" speco="elekto" demando="You can take ___ bus. They both go to the centre." opcioj="either|neither|both" gusta="0" traduko="Vi povas preni iun ajn el la du busoj. Ambaŭ iras al la centro." klarigo="Either = unu aŭ la alia (el du); neither = nek unu nek la alia."/>
+<$ekzerco id="sd-06" speco="plenigi" demando="Someone left ___ phone on the table. (sian; ni ne scias, ĉu viro aŭ virino)" respondoj="their" traduko="Iu lasis sian telefonon sur la tablo." klarigo="Singular they: they/their por unu persono, kies sekso ne estas konata aŭ grava."/>
+<$ekzerco id="sd-07" speco="elekto" demando="___ people in my town speak two languages." opcioj="Most|Most of|The most" gusta="0" traduko="Plejparto de la homoj en mia urbo parolas du lingvojn." klarigo="Most + substantivo (ĝenerale); most of + the/my... (most of the people)."/>
+<$ekzerco id="sd-08" speco="elekto" demando="Kiu frazo estas ĝusta? (Ŝi estas lernantino.)" opcioj="She goes to school by bus.|She goes to the school by bus." gusta="0" traduko="Ŝi iras al la lernejo per buso." klarigo="School, church, work, bed, prison: sen artikolo, kiam temas pri la kutima celo. The school = la konstruaĵo (ekzemple, kiam gepatro vizitas ĝin)."/>
+<$ekzerco id="sd-09" speco="elekto" demando="Kiu ordo estas ĝusta?" opcioj="a red big car|a big red car" gusta="1" traduko="granda ruĝa aŭto" klarigo="Ordo: opinio – grandeco – aĝo – formo – koloro – deveno – materialo."/>
+<$ekzerco id="sd-10" speco="ordigi" respondoj="Neither of us wanted to go." traduko="Neniu el ni (du) volis iri."/>
+</$ekzercaro>
