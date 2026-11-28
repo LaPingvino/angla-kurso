@@ -1,0 +1,19 @@
+title: Ekzercoj - Verboj A1
+tags: Ekzercoj A1
+angla-temo: verboj
+caption: Verboj: let's, can, I'd like, I like -ing
+angla-priskribo: La imperative, can, petoj kaj like + -ing. Vidu [[Gramatiko - Verboj]] kaj [[Gramatiko - Verboj - Modalaj Verboj]].
+
+<$ekzercaro reen="Gramatiko - Verboj">
+<$ekzerco id="v1-01" speco="elekto" demando="___ the door, please. (Fermu)" opcioj="Close|Closes|To close" gusta="0" traduko="Fermu la pordon, mi petas." klarigo="Imperative: la baza formo, sen subjekto."/>
+<$ekzerco id="v1-02" speco="plenigi" demando="___ go to the park! (Ni iru)" respondoj="Let's / Let us" traduko="Ni iru al la parko!"/>
+<$ekzerco id="v1-03" speco="plenigi" demando="Don't ___ the dog! (tuŝi)" respondoj="touch" traduko="Ne tuŝu la hundon!"/>
+<$ekzerco id="v1-04" speco="elekto" demando="I ___ swim, but I can't dance." opcioj="can|can to|cans" gusta="0" traduko="Mi scipovas naĝi, sed mi ne scipovas danci." klarigo="Post can venas la verbo sen to; can ne havas -s."/>
+<$ekzerco id="v1-05" speco="elekto" demando="Kiel peti ĝentile en kafejo?" opcioj="Can I have a coffee, please?|Give me a coffee.|I want coffee." gusta="0" traduko="Kafon, mi petas."/>
+<$ekzerco id="v1-06" speco="plenigi" demando="I'd like ___ pay by card." respondoj="to" traduko="Mi ŝatus pagi per karto." klarigo="I'd like + to + verbo."/>
+<$ekzerco id="v1-07" speco="plenigi" demando="She loves ___. (kuiri)" respondoj="cooking / to cook" traduko="Ŝi amas kuiri."/>
+<$ekzerco id="v1-08" speco="elekto" demando="I enjoy ___." opcioj="reading|to read|read" gusta="0" traduko="Mi ĝuas legi." klarigo="Post enjoy nur la -ing-formo."/>
+<$ekzerco id="v1-09" speco="elekto" demando="___ you like some tea?" opcioj="Would|Do|Are" gusta="0" traduko="Ĉu vi ŝatus teon?" klarigo="Por proponi: Would you like...?"/>
+<$ekzerco id="v1-10" speco="plenigi" demando="What did you ___ yesterday? (fari)" respondoj="do" traduko="Kion vi faris hieraŭ?" klarigo="Did estas la helpverbo; do la ĉefverbo."/>
+<$ekzerco id="v1-11" speco="ordigi" respondoj="Could you open the window?" traduko="Ĉu vi bonvolus malfermi la fenestron?"/>
+</$ekzercaro>

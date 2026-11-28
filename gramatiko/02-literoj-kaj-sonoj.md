@@ -22,10 +22,10 @@ reguloj ĉi tie helpas diveni kaj memori, sed ne anstataŭas la vortaron.
 
 ## La alfabeto kaj la nomoj de la literoj {#alfabeto nivelo=A0 kontrasto}
 
-La angla alfabeto havas 26 literojn: la samajn kiel Esperanto sen la ĉapelitaj (ĉ, ĝ,
-ĥ, ĵ, ŝ, ŭ), plus *q*, *w*, *x*, *y*. La nomoj de la literoj tute ne similas al la
-esperantaj (*a*, *bo*, *co*...). Oni bezonas ilin por literumi nomojn, adresojn kaj
-retadresojn, ekzemple ĉe telefono.
+La angla alfabeto havas 26 literojn: la samajn kiel Esperanto sen ĉ, ĝ, ĥ, ĵ, ŝ, ŭ,
+kaj kun *q*, *w*, *x*, *y*. La nomoj de la literoj tute ne similas al la esperantaj (*a*,
+*bo*, *co*...). Vi bezonas ilin, kiam vi diras vian nomon aŭ retadreson litero post
+litero, ankaŭ per telefono.
 
 | Litero | BA | UA | Esperante proksimume |
 |--------|----|----|----------------------|
@@ -56,19 +56,46 @@ retadresojn, ekzemple ĉe telefono.
 | *Y* | /waɪ/ | /waɪ/ | ŭaj |
 | *Z* | /zed/ | /zi/ | zed (BA), zi (UA) |
 
-La plej konfuzaj por esperantistoj: *E* sonas /iː/ kaj *I* sonas /aɪ/; *G* /dʒiː/ kaj
-*J* /dʒeɪ/; *A* /eɪ/ kaj *R* /ɑː/.
+Atentu ĉi tiujn: *E* sonas /iː/ kaj *I* sonas /aɪ/; *G* /dʒiː/ kaj *J*
+/dʒeɪ/; *A* /eɪ/ kaj *R* /ɑː/.
+
+<$prononcoj vorto="E · I" teksto="The letter E. The letter I." regionoj="ba ua" ipa="ba=iː · aɪ; ua=i · aɪ"/>
+
+<$prononcoj vorto="G · J" teksto="The letter G. The letter J." regionoj="ba ua" ipa="ba=dʒiː · dʒeɪ; ua=dʒi · dʒeɪ"/>
 
 - *My name is Kiefte: K-I-E-F-T-E.* — Mia nomo estas Kiefte: K-I-E-F-T-E. (dirite: kej, aj, i, ef, ti, i)
 - *Is that with a G or a J?* — Ĉu tio estas kun G aŭ kun J?
 - *Double L, double E.* — Du L, du E. (por *ll*, *ee*)
 
 En retadreso: *@* estas *at*, *.* estas *dot*, *-* estas *dash* aŭ *hyphen*, *_* estas
-*underscore*.
+*underscore*. Kiel demandi kaj respondi: [Literumi](02-literoj-kaj-sonoj.md#literumi).
 
-- *It's anna dot berg at example dot com.* — Ĝi estas anna punkto berg ĉe example punkto com.
+## Literumi: *How do you spell that?* {#literumi nivelo=A0}
 
-## Kurtaj kaj longaj vokaloj: la muta *e* {#muta-e nivelo=A1}
+*Spell* (literumi) estas diri vorton litero post litero. En la angla oni faras tion ofte,
+ĉar la literoj de nomo ne ĉiam estas klaraj el la sono. En hotelo, en lernejo aŭ per
+telefono oni demandas vin:
+
+- *What's your name?* — Kiel vi nomiĝas?
+- *How do you spell that?* — Kiel oni skribas tion, litero post litero?
+- *Can you spell it, please?* — Bonvolu diri ĝin litero post litero.
+
+Respondu per la nomoj de la literoj. Por du samaj literoj oni ofte diras *double*:
+*double L* = LL. Por granda litero: *capital A*.
+
+- *My name is Pedro: P-E-D-R-O.* — Mia nomo estas Pedro: P-E-D-R-O.
+- *Anna, with double N.* — Anna, kun du N.
+- *Is that B or V?* — Ĉu tio estas B aŭ V?
+
+La litero *Z* havas du nomojn: BA *zed*, UA *zee*.
+
+<$prononcoj vorto="Z" teksto="The letter Z." regionoj="ba ua au" ipa="ba=zed; ua=zi; au=zed"/>
+
+En retadreso: *@* estas *at*, la punkto estas *dot*.
+
+- *It's pedro at mail dot com.* — Ĝi estas pedro ĉe mail punkto com.
+
+## Kurtaj kaj longaj vokaloj: la *silent e* {#muta-e nivelo=A1}
 
 La plej utila regulo de la angla literumo: ĉiu vokala litero havas **kurtan** kaj
 **longan** valoron. La longa valoro estas la nomo de la litero.
@@ -84,7 +111,7 @@ La plej utila regulo de la angla literumo: ĉiu vokala litero havas **kurtan** k
 Kiel scii, kiu valoro validas? En unusilaba vorto:
 
 - vokalo + konsonanto fine: kurta (*hop*, *cap*, *kit*);
-- vokalo + konsonanto + **muta *e***: longa (*hope*, *cape*, *kite*).
+- vokalo + konsonanto + **fina *e***, kiu ne sonas (angle *silent e*): longa (*hope*, *cape*, *kite*).
 
 La fina *e* ne sonas; ĝi nur montras, ke la antaŭa vokalo estas longa. Ĉi tiu "magia
 *e*" klarigas centojn da vortoj. Ĝi ankaŭ klarigas, kial oni duobligas konsonanton
@@ -178,7 +205,7 @@ ofte /dʒ/ (*gentle*, *giant*, *gym*), sed ne ĉiam (*get*, *give*, *girl*, *beg
 
 **q**: preskaŭ ĉiam *qu* /kw/: *queen*, *question*, *quick*.
 
-**w**: /w/, esperanta *ŭ* (*we*, *window*); muta antaŭ *r* (*write*) kaj en kelkaj
+**w**: /w/, esperanta *ŭ* (*we*, *window*); ne sonas antaŭ *r* (*write*) kaj en kelkaj
 vortoj (*two*, *answer*).
 
 ## Literaj grupoj de konsonantoj {#konsonantaj-grupoj nivelo=A1 kontrasto}
@@ -191,7 +218,7 @@ vortoj (*two*, *answer*).
 | *tch* | /tʃ/ | *watch, kitchen* | ĉ |
 | *th* | /θ/ aŭ /ð/ | *think, three; the, this, mother* | — (vidu [th](01-sonsistemo.md#konsonantoj-novaj)) |
 | *ph* | /f/ | *phone, photo, alphabet* | f |
-| *gh* | /f/, muta | *laugh, enough; night, though* | — |
+| *gh* | /f/, aŭ ne sonas | *laugh, enough; night, though* | — |
 | *ng* | /ŋ/ | *sing, long, thing* | n en *banko*, sen g |
 | *nk* | /ŋk/ | *think, bank* | nk |
 | *ck* | /k/ | *back, check, rock* | k |
@@ -207,17 +234,17 @@ en plej multaj enhavaj vortoj (*think*, *thank*, *bath*, *month*), voĉa /ð/ en
 vortoj (*the*, *this*, *that*, *they*, *there*, *then*) kaj ofte inter vokaloj (*mother*,
 *other*, *weather*).
 
-**gh** estas la plej stranga: muta en *night*, *light*, *though*, *daughter*; /f/ en
+**gh** estas la plej stranga: ĝi ne sonas en *night*, *light*, *though*, *daughter*; /f/ en
 *laugh*, *enough*, *tough*, *cough*; /ɡ/ komence (*ghost*).
 
 - *Enough light for the night.* — Sufiĉe da lumo por la nokto. (/ɪˈnʌf laɪt fə ðə naɪt/)
 
-## Mutaj literoj {#mutaj-literoj nivelo=A2 kontrasto}
+## Literoj, kiuj ne sonas: *silent letters* {#mutaj-literoj nivelo=A2 kontrasto}
 
 Multaj anglaj vortoj havas literojn, kiuj ne sonas. Esperantistoj, kutimaj prononci
 ĉion skribitan, ofte prononcas ilin.
 
-| Muta litero | Kie | Ekzemploj |
+| Litero sen sono | Kie | Ekzemploj |
 |-------------|-----|-----------|
 | *k* | antaŭ *n* komence | *know, knife, knee* |
 | *w* | antaŭ *r* komence; kelkaj vortoj | *write, wrong; two, answer* |

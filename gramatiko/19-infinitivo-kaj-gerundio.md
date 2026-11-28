@@ -45,6 +45,31 @@ La nea formo metas *not* antaŭ *to*:
 Inter *to* kaj la verbo oni povas meti adverbon (*to really understand*, *to boldly
 go*). Iam lernejoj malpermesis tion, sed ĝi estas tute normala angla.
 
+## *Like*, *love*, *hate* + *-ing* {#like-ing nivelo=A1}
+
+Por diri, kion vi ŝatas fari, Esperanto uzas la infinitivon: *Mi ŝatas naĝi*. La angla
+diras tion plej ofte per la *-ing*-formo:
+
+- *I like swimming.* — Mi ŝatas naĝi.
+- *She loves cooking.* — Ŝi amas kuiri.
+- *They hate waiting.* — Ili malamas atendi.
+- *Do you like dancing?* — Ĉu vi ŝatas danci?
+- *I don't like getting up early.* — Mi ne ŝatas ellitiĝi frue.
+
+Post *like*, *love* kaj *hate* ankaŭ *to* + verbo estas ĝusta: *I like to swim*. Sed post
+*enjoy* (ĝui) kaj *don't mind* (ne ĝeni sin pri) nur *-ing*:
+
+- ✗ *I enjoy to read.* → ✓ *I enjoy reading.* — Mi ĝuas legi.
+
+Kaj ne konfuzu kun *I'd like* (mi ŝatus), post kiu venas ĉiam *to*:
+
+- *I like dancing.* — Mi ŝatas danci. (ĝenerale)
+- *I'd like to dance.* — Mi ŝatus danci. (nun)
+
+La literoj de la *-ing*-formo (*swim* → *swimming*, *dance* → *dancing*): vidu
+[La finaĵo *-ing*](30-literumaj-reguloj.md). Pli da verboj kun *-ing*:
+[La *gerund*](19-infinitivo-kaj-gerundio.md#gerundio) (A2).
+
 ## La infinitivo por celo: *por* + *-i* {#celo nivelo=A2 kontrasto}
 
 Esperanto diras *Mi venis por helpi*. La angla diras simple *to*: la infinitivo mem

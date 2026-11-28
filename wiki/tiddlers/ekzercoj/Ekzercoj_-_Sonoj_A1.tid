@@ -1,0 +1,18 @@
+title: Ekzercoj - Sonoj A1
+tags: Ekzercoj A1
+angla-temo: sonsistemo
+caption: Sonoj: cup aŭ cap, hat aŭ hate
+angla-priskribo: Pliaj vokaloj, la e fine de vorto kaj kelkaj konsonantoj. Vidu [[Gramatiko - Sonsistemo]] kaj [[Gramatiko - Literoj kaj Sonoj]].
+
+<$ekzercaro reen="Gramatiko - Sonsistemo">
+<$ekzerco id="s1-01" speco="auskulti" opcioj="cup|cap" ipa="kʌp|kæp" gusta="0" traduko="cup = taso; cap = kaskedo" klarigo="/ʌ/ en cup estas kurta, proksima al a; /æ/ en cap estas inter a kaj e."/>
+<$ekzerco id="s1-02" speco="auskulti" opcioj="full|fool" ipa="fʊl|fuːl" gusta="1" traduko="fool = malsaĝulo; full = plena" klarigo="Mallonga, mola /ʊ/ en full; longa /uː/ en fool."/>
+<$ekzerco id="s1-03" speco="auskulti" opcioj="hat|hate" ipa="hæt|heɪt" gusta="1" traduko="hate = malami; hat = ĉapelo" klarigo="La e fine ne sonas, sed ĝi ŝanĝas la a al /eɪ/ (silent e)."/>
+<$ekzerco id="s1-04" speco="auskulti" opcioj="not|note" ipa="nɒt|nəʊt" gusta="0" traduko="not = ne; note = noto" klarigo="Sen e: /ɒ/; kun e fine, kiu ne sonas: /əʊ/."/>
+<$ekzerco id="s1-05" speco="auskulti" opcioj="live|leave" ipa="lɪv|liːv" gusta="1" traduko="leave = foriri; live = loĝi, vivi" klarigo="Mola /ɪ/ en live; longa /iː/ en leave."/>
+<$ekzerco id="s1-06" speco="elekto" demando="Kiu vorto havas la saman vokalon kiel cut?" opcioj="but|put|cat" gusta="0" klarigo="Cut kaj but: /ʌ/. Put havas /ʊ/, cat /æ/."/>
+<$ekzerco id="s1-07" speco="elekto" demando="En kiu vorto la fina e ne sonas?" opcioj="make|me|she" gusta="0" klarigo="La fina e de make ne sonas: ĝi ŝanĝas la a al /eɪ/. En me kaj she la e estas la vokalo."/>
+<$ekzerco id="s1-08" speco="auskulti" opcioj="sing|sin" ipa="sɪŋ|sɪn" gusta="0" traduko="sing = kanti; sin = peko" klarigo="Ng fine: unu sono /ŋ/, sen aparta g."/>
+<$ekzerco id="s1-09" speco="elekto" demando="Kiel sonas la c en city?" opcioj="s|k|ĉ" gusta="0" klarigo="C antaŭ e, i, y sonas /s/; alie /k/ (cat)."/>
+<$ekzerco id="s1-10" speco="elekto" demando="Kiel sonas la ch en church?" opcioj="ĉ|k|ŝ" gusta="0" klarigo="Ch kutime sonas /tʃ/, la esperanta ĉ."/>
+</$ekzercaro>

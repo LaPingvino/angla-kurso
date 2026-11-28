@@ -1,0 +1,18 @@
+title: Ekzercoj - Determinantoj A1
+tags: Ekzercoj A1
+angla-temo: determinantoj
+caption: This, these, some, any, much, many
+angla-priskribo: This kaj that, some kaj any, much kaj many, kaj la posedaj vortoj. Vidu [[Gramatiko - Determinantoj kaj Kvantoroj]].
+
+<$ekzercaro reen="Gramatiko - Determinantoj kaj Kvantoroj">
+<$ekzerco id="t1-01" speco="elekto" demando="Look at ___ birds in the sky! (tiuj, malproksime)" opcioj="those|these|this" gusta="0" traduko="Rigardu tiujn birdojn en la ĉielo!" klarigo="Pluraj kaj malproksime: those."/>
+<$ekzerco id="t1-02" speco="plenigi" demando="Are ___ your keys? (ĉi tiuj)" respondoj="these" traduko="Ĉu ĉi tiuj estas viaj ŝlosiloj?"/>
+<$ekzerco id="t1-03" speco="elekto" demando="I'd like ___ water, please." opcioj="some|any|many" gusta="0" traduko="Mi ŝatus iom da akvo, mi petas." klarigo="En peto kaj jesa frazo: some."/>
+<$ekzerco id="t1-04" speco="elekto" demando="We don't have ___ milk." opcioj="any|some|many" gusta="0" traduko="Ni ne havas lakton." klarigo="En nea frazo: any."/>
+<$ekzerco id="t1-05" speco="elekto" demando="How ___ people live here?" opcioj="many|much|lot" gusta="0" traduko="Kiom da homoj loĝas ĉi tie?" klarigo="People estas kalkulebla: many."/>
+<$ekzerco id="t1-06" speco="elekto" demando="I don't have ___ time." opcioj="much|many|a lot" gusta="0" traduko="Mi ne havas multe da tempo." klarigo="Time ĉi tie estas nekalkulebla: much. A lot bezonas of."/>
+<$ekzerco id="t1-07" speco="plenigi" demando="There are a ___ of tourists in summer." respondoj="lot" traduko="Somere estas multaj turistoj."/>
+<$ekzerco id="t1-08" speco="elekto" demando="This is Tom. ___ sister is a doctor." opcioj="His|Her|Its" gusta="0" traduko="Jen Tom. Lia fratino estas kuracisto." klarigo="La angla elektas laŭ la posedanto (Tom): his."/>
+<$ekzerco id="t1-09" speco="plenigi" demando="How ___ is this bag? – Ten pounds." respondoj="much" traduko="Kiom kostas ĉi tiu sako? – Dek pundojn."/>
+<$ekzerco id="t1-10" speco="elekto" demando="These shoes ___ new." opcioj="are|is|be" gusta="0" traduko="Ĉi tiuj ŝuoj estas novaj."/>
+</$ekzercaro>

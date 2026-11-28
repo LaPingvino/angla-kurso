@@ -1,0 +1,19 @@
+title: Ekzercoj - Saluti A0
+tags: Ekzercoj A0
+angla-temo: vortoj-a0-saluti
+caption: Saluti kaj prezenti vin
+angla-priskribo: La unuaj frazoj: saluti, diri vian nomon, danki kaj adiaŭi. Vidu [[Vortoj A0 - Saluti kaj prezenti]].
+
+<$ekzercaro reen="Vortoj A0 - Saluti kaj prezenti">
+<$ekzerco id="g0-01" speco="elekto" demando="Estas la oka matene. Kion vi diras?" opcioj="Good morning!|Good evening!|Good night!" gusta="0" traduko="Bonan matenon!"/>
+<$ekzerco id="g0-02" speco="elekto" demando="Iu demandas: How are you? Kion vi respondas?" opcioj="Fine, thanks. And you?|I'm Maria.|Goodbye!" gusta="0" traduko="Bone, dankon. Kaj vi?"/>
+<$ekzerco id="g0-03" speco="plenigi" demando="My ___ is Ana. (nomo)" respondoj="name" traduko="Mia nomo estas Ana."/>
+<$ekzerco id="g0-04" speco="plenigi" demando="Where are you ___? – I'm from Peru." respondoj="from" traduko="De kie vi venas? – Mi estas el Peruo."/>
+<$ekzerco id="g0-05" speco="elekto" demando="Iu diras al vi: Thank you! Kion vi respondas?" opcioj="You're welcome.|Please.|Sorry." gusta="0" traduko="Ne dankinde."/>
+<$ekzerco id="g0-06" speco="elekto" demando="Vi volas demandi ion al nekonata homo sur la strato. Kiel vi komencas?" opcioj="Excuse me...|Goodbye!|You're welcome." gusta="0" traduko="Pardonu..." klarigo="Excuse me antaŭ demando aŭ kiam vi volas pasi; sorry post eraro."/>
+<$ekzerco id="g0-07" speco="ordigi" respondoj="Nice to meet you." traduko="Estas agrable koni vin."/>
+<$ekzerco id="g0-08" speco="ordigi" respondoj="What is your name?" traduko="Kiel vi nomiĝas?"/>
+<$ekzerco id="g0-09" speco="auskulti" opcioj="Goodbye!|Good morning!|Thank you!" gusta="0" traduko="Ĝis revido!"/>
+<$ekzerco id="g0-10" speco="plenigi" demando="I ___ Esperanto and a little English. (paroli)" respondoj="speak" traduko="Mi parolas Esperanton kaj iom da la angla."/>
+<$ekzerco id="g0-11" speco="elekto" demando="Vespere vi iras dormi. Kion vi diras al la familio?" opcioj="Good night!|Good evening!|Good afternoon!" gusta="0" traduko="Bonan nokton!" klarigo="Good evening estas saluto, kiam oni venas; good night, kiam oni foriras aŭ iras dormi."/>
+</$ekzercaro>

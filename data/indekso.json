@@ -8,6 +8,8 @@
    "dosiero": "gramatiko/01-sonsistemo.md",
    "punktoj": [
     "sonsistemo/modeloj",
+    "sonsistemo/vokaloj-komenco",
+    "sonsistemo/unuaj-konsonantoj",
     "sonsistemo/vokaloj",
     "sonsistemo/mallongaj-vokaloj",
     "sonsistemo/longaj-vokaloj",
@@ -36,6 +38,7 @@
    "dosiero": "gramatiko/02-literoj-kaj-sonoj.md",
    "punktoj": [
     "literoj-kaj-sonoj/alfabeto",
+    "literoj-kaj-sonoj/literumi",
     "literoj-kaj-sonoj/muta-e",
     "literoj-kaj-sonoj/vokalaj-kombinoj",
     "literoj-kaj-sonoj/vokaloj-kun-r",
@@ -51,9 +54,10 @@
    "temo": "artikoloj",
    "tiddler": "Gramatiko - Artikoloj",
    "titolo": "Artikoloj (the, a/an)",
-   "niveloj": "A1-C2",
+   "niveloj": "A0-C2",
    "dosiero": "gramatiko/03-artikoloj.md",
    "punktoj": [
+    "artikoloj/unua-rigardo",
     "artikoloj/a-an",
     "artikoloj/nedifina",
     "artikoloj/profesio",
@@ -96,9 +100,10 @@
    "temo": "pronomoj",
    "tiddler": "Gramatiko - Pronomoj",
    "titolo": "Pronomoj",
-   "niveloj": "A1-B2",
+   "niveloj": "A0-B2",
    "dosiero": "gramatiko/05-pronomoj.md",
    "punktoj": [
+    "pronomoj/personaj",
     "pronomoj/subjekto-objekto",
     "pronomoj/you",
     "pronomoj/posedaj",
@@ -191,6 +196,7 @@
    "dosiero": "gramatiko/09-numeraloj.md",
    "punktoj": [
     "numeraloj/bazaj-nombroj",
+    "numeraloj/ciutagaj-nombroj",
     "numeraloj/grandaj-nombroj",
     "numeraloj/ordaj",
     "numeraloj/frakcioj",
@@ -212,6 +218,8 @@
    "punktoj": [
     "verboj/formoj",
     "verboj/be",
+    "verboj/be-demandoj",
+    "verboj/have",
     "verboj/have-do",
     "verboj/tempo-aspekto",
     "verboj/helpverboj",
@@ -247,6 +255,7 @@
    "dosiero": "gramatiko/12-pasinteco.md",
    "punktoj": [
     "pasinteco/simpla-formo",
+    "pasinteco/was-were",
     "pasinteco/ed-prononco",
     "pasinteco/simpla-uzo",
     "pasinteco/progresiva",
@@ -289,6 +298,7 @@
     "futuro/will-formo",
     "futuro/will-uzo",
     "futuro/going-to",
+    "futuro/tempaj-vortoj",
     "futuro/prezenco",
     "futuro/progresiva",
     "futuro/perfekta",
@@ -309,6 +319,7 @@
    "punktoj": [
     "modalaj-verboj/formo",
     "modalaj-verboj/kapablo",
+    "modalaj-verboj/petoj",
     "modalaj-verboj/permeso",
     "modalaj-verboj/devo",
     "modalaj-verboj/mustnt",
@@ -389,6 +400,7 @@
    "dosiero": "gramatiko/19-infinitivo-kaj-gerundio.md",
    "punktoj": [
     "infinitivo-kaj-gerundio/to-infinitivo",
+    "infinitivo-kaj-gerundio/like-ing",
     "infinitivo-kaj-gerundio/celo",
     "infinitivo-kaj-gerundio/post-adjektivoj",
     "infinitivo-kaj-gerundio/nuda",
@@ -480,6 +492,7 @@
     "demandoj-kaj-neado/be-have",
     "demandoj-kaj-neado/mallongaj-respondoj",
     "demandoj-kaj-neado/demandvortoj",
+    "demandoj-kaj-neado/how-adjektivo",
     "demandoj-kaj-neado/subjekto",
     "demandoj-kaj-neado/prepozicio-fine",
     "demandoj-kaj-neado/neado",
@@ -574,6 +587,7 @@
     "prepozicioj/direkto",
     "prepozicioj/movo",
     "prepozicioj/tempo",
+    "prepozicioj/veturi",
     "prepozicioj/dauro",
     "prepozicioj/tempaj-paroj",
     "prepozicioj/aliaj-signifoj",
@@ -594,6 +608,7 @@
    "dosiero": "gramatiko/28-konjunkcioj.md",
    "punktoj": [
     "konjunkcioj/konjunkcioj",
+    "konjunkcioj/because-when",
     "konjunkcioj/paraj",
     "konjunkcioj/that",
     "konjunkcioj/tempo",
@@ -1215,6 +1230,59 @@
     "fako-telefona-helpo/frazoj",
     "fako-telefona-helpo/sceno"
    ]
+  },
+  {
+   "temo": "vortoj-a0-saluti",
+   "tiddler": "Vortoj A0 - Saluti kaj prezenti",
+   "titolo": "Saluti kaj prezenti vin",
+   "niveloj": "A0-A0",
+   "dosiero": "kurso/51-vortoj-a0-saluti.md",
+   "punktoj": [
+    "vortoj-a0-saluti/saluti",
+    "vortoj-a0-saluti/farti",
+    "vortoj-a0-saluti/prezenti",
+    "vortoj-a0-saluti/adiaui",
+    "vortoj-a0-saluti/gentilaj"
+   ]
+  },
+  {
+   "temo": "vortoj-a0-homoj",
+   "tiddler": "Vortoj A0 - Homoj kaj aferoj",
+   "titolo": "Homoj kaj aferoj ĉirkaŭ vi",
+   "niveloj": "A0-A0",
+   "dosiero": "kurso/52-vortoj-a0-homoj.md",
+   "punktoj": [
+    "vortoj-a0-homoj/familio",
+    "vortoj-a0-homoj/landoj",
+    "vortoj-a0-homoj/aferoj",
+    "vortoj-a0-homoj/koloroj"
+   ]
+  },
+  {
+   "temo": "vortoj-a0-tempo",
+   "tiddler": "Vortoj A0 - Tagoj kaj horoj",
+   "titolo": "Tagoj, monatoj kaj horoj",
+   "niveloj": "A0-A0",
+   "dosiero": "kurso/53-vortoj-a0-tempo.md",
+   "punktoj": [
+    "vortoj-a0-tempo/tagoj",
+    "vortoj-a0-tempo/monatoj",
+    "vortoj-a0-tempo/horo"
+   ]
+  },
+  {
+   "temo": "vortoj-a0-frazoj",
+   "tiddler": "Vortoj A0 - Ĉiutagaj frazoj",
+   "titolo": "Frazoj por la unuaj tagoj",
+   "niveloj": "A0-A0",
+   "dosiero": "kurso/54-vortoj-a0-frazoj.md",
+   "punktoj": [
+    "vortoj-a0-frazoj/kompreni",
+    "vortoj-a0-frazoj/vojo",
+    "vortoj-a0-frazoj/aceti",
+    "vortoj-a0-frazoj/mangi",
+    "vortoj-a0-frazoj/helpo"
+   ]
   }
  ],
  "punktoj": [
@@ -1225,7 +1293,25 @@
    "titolo": "Du modelaj prononcoj: BA kaj UA",
    "nivelo": "A0",
    "kontrasto": false,
-   "resumo": "La angla havas multajn naciajn kaj regionajn prononcojn (Britio, Usono, Irlando, Aŭstralio, Barato, Niĝerio...)."
+   "resumo": "La angla sonas iom alie en ĉiu lando (Britio, Usono, Irlando, Aŭstralio, Barato, Niĝerio...)."
+  },
+  {
+   "id": "sonsistemo/vokaloj-komenco",
+   "temo": "sonsistemo",
+   "tiddler": "Gramatiko - Sonsistemo - Kvin literoj, multaj sonoj",
+   "titolo": "Kvin literoj, multaj sonoj",
+   "nivelo": "A0",
+   "kontrasto": true,
+   "resumo": "En Esperanto la litero a ĉiam sonas same."
+  },
+  {
+   "id": "sonsistemo/unuaj-konsonantoj",
+   "temo": "sonsistemo",
+   "tiddler": "Gramatiko - Sonsistemo - Tri novaj sonoj: th, w kaj r",
+   "titolo": "Tri novaj sonoj: th, w kaj r",
+   "nivelo": "A0",
+   "kontrasto": true,
+   "resumo": "Plej multaj anglaj konsonantoj estas kiel en Esperanto:"
   },
   {
    "id": "sonsistemo/vokaloj",
@@ -1360,7 +1446,7 @@
    "titolo": "Kiel lerni la prononcon",
    "nivelo": "A0",
    "kontrasto": false,
-   "resumo": "Kelkaj konsiloj:"
+   "resumo": "Jen kion fari:"
   },
   {
    "id": "sonsistemo/akcentsxovo",
@@ -1399,10 +1485,19 @@
    "resumo": "La angla alfabeto havas 26 literojn:"
   },
   {
+   "id": "literoj-kaj-sonoj/literumi",
+   "temo": "literoj-kaj-sonoj",
+   "tiddler": "Gramatiko - Literoj kaj Sonoj - Literumi: How do you spell that?",
+   "titolo": "Literumi: How do you spell that?",
+   "nivelo": "A0",
+   "kontrasto": false,
+   "resumo": "Spell (literumi) estas diri vorton litero post litero."
+  },
+  {
    "id": "literoj-kaj-sonoj/muta-e",
    "temo": "literoj-kaj-sonoj",
-   "tiddler": "Gramatiko - Literoj kaj Sonoj - Kurtaj kaj longaj vokaloj: la muta e",
-   "titolo": "Kurtaj kaj longaj vokaloj: la muta e",
+   "tiddler": "Gramatiko - Literoj kaj Sonoj - Kurtaj kaj longaj vokaloj: la silent e",
+   "titolo": "Kurtaj kaj longaj vokaloj: la silent e",
    "nivelo": "A1",
    "kontrasto": false,
    "resumo": "La plej utila regulo de la angla literumo:"
@@ -1446,8 +1541,8 @@
   {
    "id": "literoj-kaj-sonoj/mutaj-literoj",
    "temo": "literoj-kaj-sonoj",
-   "tiddler": "Gramatiko - Literoj kaj Sonoj - Mutaj literoj",
-   "titolo": "Mutaj literoj",
+   "tiddler": "Gramatiko - Literoj kaj Sonoj - Literoj, kiuj ne sonas: silent letters",
+   "titolo": "Literoj, kiuj ne sonas: silent letters",
    "nivelo": "A2",
    "kontrasto": true,
    "resumo": "Multaj anglaj vortoj havas literojn, kiuj ne sonas."
@@ -1478,6 +1573,15 @@
    "nivelo": "B2",
    "kontrasto": false,
    "resumo": "Anglaj nomoj de lokoj ofte havas tre mallongigitan prononcon, kiun la literumo tute ne montras:"
+  },
+  {
+   "id": "artikoloj/unua-rigardo",
+   "temo": "artikoloj",
+   "tiddler": "Gramatiko - Artikoloj - Unua rigardo: a, an, the",
+   "titolo": "Unua rigardo: a, an, the",
+   "nivelo": "A0",
+   "kontrasto": true,
+   "resumo": "The estas la esperanta la:"
   },
   {
    "id": "artikoloj/a-an",
@@ -1721,6 +1825,15 @@
    "nivelo": "C2",
    "kontrasto": true,
    "resumo": "Multaj sciencaj vortoj konservas sian latinan aŭ grekan multenombron."
+  },
+  {
+   "id": "pronomoj/personaj",
+   "temo": "pronomoj",
+   "tiddler": "Gramatiko - Pronomoj - I, you, he, she, it, we, they",
+   "titolo": "I, you, he, she, it, we, they",
+   "nivelo": "A0",
+   "kontrasto": true,
+   "resumo": "En Esperanto vi povas diri Estas bele sen ĝi."
   },
   {
    "id": "pronomoj/subjekto-objekto",
@@ -2224,7 +2337,16 @@
    "titolo": "Bazaj nombroj 0–100",
    "nivelo": "A0",
    "kontrasto": false,
-   "resumo": "Rimarku:"
+   "resumo": "Atentu:"
+  },
+  {
+   "id": "numeraloj/ciutagaj-nombroj",
+   "temo": "numeraloj",
+   "tiddler": "Gramatiko - Numeraloj - Aĝo, telefono kaj prezo",
+   "titolo": "Aĝo, telefono kaj prezo",
+   "nivelo": "A0",
+   "kontrasto": true,
+   "resumo": "Aĝo."
   },
   {
    "id": "numeraloj/grandaj-nombroj",
@@ -2332,7 +2454,25 @@
    "titolo": "La verbo be",
    "nivelo": "A0",
    "kontrasto": false,
-   "resumo": "Be (esti) estas la plej neregula verbo de la angla."
+   "resumo": "Be estas esti."
+  },
+  {
+   "id": "verboj/be-demandoj",
+   "temo": "verboj",
+   "tiddler": "Gramatiko - Verboj - Be: ne kaj ĉu",
+   "titolo": "Be: ne kaj ĉu",
+   "nivelo": "A0",
+   "kontrasto": true,
+   "resumo": "Ne."
+  },
+  {
+   "id": "verboj/have",
+   "temo": "verboj",
+   "tiddler": "Gramatiko - Verboj - Have kaj has",
+   "titolo": "Have kaj has",
+   "nivelo": "A0",
+   "kontrasto": false,
+   "resumo": "Have estas havi."
   },
   {
    "id": "verboj/have-do",
@@ -2486,6 +2626,15 @@
    "nivelo": "A1",
    "kontrasto": false,
    "resumo": "Regulaj verboj ricevas -ed:"
+  },
+  {
+   "id": "pasinteco/was-were",
+   "temo": "pasinteco",
+   "tiddler": "Gramatiko - Verboj - Pasinteco - Was kaj were",
+   "titolo": "Was kaj were",
+   "nivelo": "A1",
+   "kontrasto": false,
+   "resumo": "La pasinteco de be (esti) havas du formojn:"
   },
   {
    "id": "pasinteco/ed-prononco",
@@ -2704,6 +2853,15 @@
    "resumo": "Am / is / are going to + baza formo esprimas:"
   },
   {
+   "id": "futuro/tempaj-vortoj",
+   "temo": "futuro",
+   "tiddler": "Gramatiko - Verboj - Futuro - Tomorrow, next week, in two days",
+   "titolo": "Tomorrow, next week, in two days",
+   "nivelo": "A1",
+   "kontrasto": true,
+   "resumo": "La vortoj de la futuro:"
+  },
+  {
    "id": "futuro/prezenco",
    "temo": "futuro",
    "tiddler": "Gramatiko - Verboj - Futuro - Present progressive kaj simpla prezenco por la futuro",
@@ -2801,6 +2959,15 @@
    "nivelo": "A1",
    "kontrasto": false,
    "resumo": "Can esprimas kapablon en la prezenco; could en la pasinteco (ĝenerala kapablo)."
+  },
+  {
+   "id": "modalaj-verboj/petoj",
+   "temo": "modalaj-verboj",
+   "tiddler": "Gramatiko - Verboj - Modalaj Verboj - Petoj: Can I...?, Can you...?, I'd like...",
+   "titolo": "Petoj: Can I...?, Can you...?, I'd like...",
+   "nivelo": "A1",
+   "kontrasto": true,
+   "resumo": "Por peti, la angla malofte uzas la u-modon de Esperanto (Donu al mi...)."
   },
   {
    "id": "modalaj-verboj/permeso",
@@ -3197,6 +3364,15 @@
    "nivelo": "A1",
    "kontrasto": false,
    "resumo": "La kutima formo de la angla infinitivo estas to + la baza formo:"
+  },
+  {
+   "id": "infinitivo-kaj-gerundio/like-ing",
+   "temo": "infinitivo-kaj-gerundio",
+   "tiddler": "Gramatiko - Gerundioj kaj Infinitivoj - Like, love, hate + -ing",
+   "titolo": "Like, love, hate + -ing",
+   "nivelo": "A1",
+   "kontrasto": false,
+   "resumo": "Por diri, kion vi ŝatas fari, Esperanto uzas la infinitivon:"
   },
   {
    "id": "infinitivo-kaj-gerundio/celo",
@@ -3692,6 +3868,15 @@
    "nivelo": "A1",
    "kontrasto": true,
    "resumo": "La demandvortoj (wh-words) respondas al la Esperantaj ki-vortoj; vidu Tabelvortoj ĉe esperanto-kurso.net."
+  },
+  {
+   "id": "demandoj-kaj-neado/how-adjektivo",
+   "temo": "demandoj-kaj-neado",
+   "tiddler": "Gramatiko - Demandoj kaj Neado - How old, how far: how + adjektivo",
+   "titolo": "How old, how far: how + adjektivo",
+   "nivelo": "A1",
+   "kontrasto": true,
+   "resumo": "Esperanto demandas per kiom aŭ per kia:"
   },
   {
    "id": "demandoj-kaj-neado/subjekto",
@@ -4216,6 +4401,15 @@
    "resumo": "La tri prepozicioj por tempo sekvas la saman ideon kiel por loko:"
   },
   {
+   "id": "prepozicioj/veturi",
+   "temo": "prepozicioj",
+   "tiddler": "Gramatiko - Prepozicioj - Veturi: by bus, on foot, in the car",
+   "titolo": "Veturi: by bus, on foot, in the car",
+   "nivelo": "A1",
+   "kontrasto": true,
+   "resumo": "Esperanto diras per buso, per aŭto, piede."
+  },
+  {
    "id": "prepozicioj/dauro",
    "temo": "prepozicioj",
    "tiddler": "Gramatiko - Prepozicioj - For, since, during, while, until, by",
@@ -4313,6 +4507,15 @@
    "nivelo": "A1",
    "kontrasto": false,
    "resumo": "Ripeto de la subjekto:"
+  },
+  {
+   "id": "konjunkcioj/because-when",
+   "temo": "konjunkcioj",
+   "tiddler": "Gramatiko - Konjunkcioj kaj Subfrazoj - Because kaj when",
+   "titolo": "Because kaj when",
+   "nivelo": "A1",
+   "kontrasto": true,
+   "resumo": "Du subjunkcioj venas tre frue:"
   },
   {
    "id": "konjunkcioj/paraj",
@@ -4587,11 +4790,11 @@
   {
    "id": "literumaj-reguloj/muta-e-forigo",
    "temo": "literumaj-reguloj",
-   "tiddler": "Gramatiko - Literumaj Reguloj - Forigo de la muta e",
-   "titolo": "Forigo de la muta e",
+   "tiddler": "Gramatiko - Literumaj Reguloj - Forigo de la silent e",
+   "titolo": "Forigo de la silent e",
    "nivelo": "A2",
    "kontrasto": false,
-   "resumo": "Fina muta e malaperas antaŭ finaĵo, kiu komenciĝas per vokalo, kaj restas antaŭ finaĵo, kiu komenciĝas per konsonanto:"
+   "resumo": "La fina e, kiu ne sonas (silent e), malaperas antaŭ finaĵo, kiu komenciĝas per vokalo, kaj restas antaŭ finaĵo, kiu komenciĝas per konsonanto:"
   },
   {
    "id": "literumaj-reguloj/y-i",
@@ -6896,6 +7099,159 @@
    "nivelo": "B1",
    "kontrasto": false,
    "resumo": "Grace laboras en la helpolinio de firmao, kiu vendas sunenergiajn lampojn en Ugando."
+  },
+  {
+   "id": "vortoj-a0-saluti/saluti",
+   "temo": "vortoj-a0-saluti",
+   "tiddler": "Vortoj A0 - Saluti kaj prezenti - Saluti",
+   "titolo": "Saluti",
+   "nivelo": "A0",
+   "kontrasto": false,
+   "resumo": "<$prononcoj vorto=\"hello\" teksto=\"Hello!\" regionoj=\"ba ua au in ng ke\" ipa=\"ba=həˈləʊ; ua=həˈloʊ\"/>"
+  },
+  {
+   "id": "vortoj-a0-saluti/farti",
+   "temo": "vortoj-a0-saluti",
+   "tiddler": "Vortoj A0 - Saluti kaj prezenti - Kiel vi fartas",
+   "titolo": "Kiel vi fartas",
+   "nivelo": "A0",
+   "kontrasto": false,
+   "resumo": "<$prononcoj vorto=\"how are you\" teksto=\"How are you?\" regionoj=\"ba ua au in ng\" ipa=\"ba=haʊ ə ˈjuː; ua=haʊ ər ˈju\"/>"
+  },
+  {
+   "id": "vortoj-a0-saluti/prezenti",
+   "temo": "vortoj-a0-saluti",
+   "tiddler": "Vortoj A0 - Saluti kaj prezenti - Prezenti vin",
+   "titolo": "Prezenti vin",
+   "nivelo": "A0",
+   "kontrasto": false,
+   "resumo": "<$prononcoj vorto=\"nice to meet you\" teksto=\"Nice to meet you.\" regionoj=\"ba ua au in ke\" ipa=\"ba=naɪs tə ˈmiːt juː; ua=naɪs tə ˈmit ju\"/>"
+  },
+  {
+   "id": "vortoj-a0-saluti/adiaui",
+   "temo": "vortoj-a0-saluti",
+   "tiddler": "Vortoj A0 - Saluti kaj prezenti - Adiaŭi",
+   "titolo": "Adiaŭi",
+   "nivelo": "A0",
+   "kontrasto": false,
+   "resumo": "<$prononcoj vorto=\"goodbye\" teksto=\"Goodbye!\" regionoj=\"ba ua au in ng\" ipa=\"ba=ɡʊdˈbaɪ; ua=ɡʊdˈbaɪ\"/>"
+  },
+  {
+   "id": "vortoj-a0-saluti/gentilaj",
+   "temo": "vortoj-a0-saluti",
+   "tiddler": "Vortoj A0 - Saluti kaj prezenti - Ĝentilaj vortoj",
+   "titolo": "Ĝentilaj vortoj",
+   "nivelo": "A0",
+   "kontrasto": false,
+   "resumo": "<$prononcoj vorto=\"thank you\" teksto=\"Thank you!\" regionoj=\"ba ua au in ng ke\" ipa=\"ba=ˈθæŋk juː; ua=ˈθæŋk ju\" noto=\"Th:"
+  },
+  {
+   "id": "vortoj-a0-homoj/familio",
+   "temo": "vortoj-a0-homoj",
+   "tiddler": "Vortoj A0 - Homoj kaj aferoj - Familio",
+   "titolo": "Familio",
+   "nivelo": "A0",
+   "kontrasto": false,
+   "resumo": "<$prononcoj vorto=\"mother\" teksto=\"This is my mother.\" regionoj=\"ba ua in ng\" ipa=\"ba=ˈmʌðə; ua=ˈmʌðɚ\" noto=\"La th de mother:"
+  },
+  {
+   "id": "vortoj-a0-homoj/landoj",
+   "temo": "vortoj-a0-homoj",
+   "tiddler": "Vortoj A0 - Homoj kaj aferoj - Landoj kaj lingvoj",
+   "titolo": "Landoj kaj lingvoj",
+   "nivelo": "A0",
+   "kontrasto": false,
+   "resumo": "<$prononcoj vorto=\"English\" teksto=\"I speak English.\" regionoj=\"ba ua au in ng ke\" ipa=\"ba=ˈɪŋɡlɪʃ; ua=ˈɪŋɡlɪʃ\"/>"
+  },
+  {
+   "id": "vortoj-a0-homoj/aferoj",
+   "temo": "vortoj-a0-homoj",
+   "tiddler": "Vortoj A0 - Homoj kaj aferoj - Aferoj ĉirkaŭ vi",
+   "titolo": "Aferoj ĉirkaŭ vi",
+   "nivelo": "A0",
+   "kontrasto": false,
+   "resumo": "<$prononcoj vorto=\"water\" teksto=\"Water, please.\" regionoj=\"ba ua au in\" ipa=\"ba=ˈwɔːtə; ua=ˈwɑɾɚ\" noto=\"En Usono la t sonas kiel rapida d.\"/>"
+  },
+  {
+   "id": "vortoj-a0-homoj/koloroj",
+   "temo": "vortoj-a0-homoj",
+   "tiddler": "Vortoj A0 - Homoj kaj aferoj - Koloroj kaj grandeco",
+   "titolo": "Koloroj kaj grandeco",
+   "nivelo": "A0",
+   "kontrasto": false,
+   "resumo": "En Esperanto mal- faras la malon:"
+  },
+  {
+   "id": "vortoj-a0-tempo/tagoj",
+   "temo": "vortoj-a0-tempo",
+   "tiddler": "Vortoj A0 - Tagoj kaj horoj - La tagoj de la semajno",
+   "titolo": "La tagoj de la semajno",
+   "nivelo": "A0",
+   "kontrasto": false,
+   "resumo": "<$prononcoj vorto=\"Wednesday\" teksto=\"See you on Wednesday.\" regionoj=\"ba ua au in\" ipa=\"ba=ˈwenzdeɪ; ua=ˈwɛnzdeɪ\" noto=\"La unua d ne sonas:"
+  },
+  {
+   "id": "vortoj-a0-tempo/monatoj",
+   "temo": "vortoj-a0-tempo",
+   "tiddler": "Vortoj A0 - Tagoj kaj horoj - La monatoj",
+   "titolo": "La monatoj",
+   "nivelo": "A0",
+   "kontrasto": false,
+   "resumo": "<$prononcoj vorto=\"January\" teksto=\"January.\" regionoj=\"ba ua\" ipa=\"ba=ˈdʒænjuəri; ua=ˈdʒænjuˌɛri\" noto=\"La j estas esperanta ĝ.\"/>"
+  },
+  {
+   "id": "vortoj-a0-tempo/horo",
+   "temo": "vortoj-a0-tempo",
+   "tiddler": "Vortoj A0 - Tagoj kaj horoj - Kioma horo estas",
+   "titolo": "Kioma horo estas",
+   "nivelo": "A0",
+   "kontrasto": false,
+   "resumo": "<$prononcoj vorto=\"o'clock\" teksto=\"It's three o'clock.\" regionoj=\"ba ua au\" ipa=\"ba=əˈklɒk; ua=əˈklɑk\"/>"
+  },
+  {
+   "id": "vortoj-a0-frazoj/kompreni",
+   "temo": "vortoj-a0-frazoj",
+   "tiddler": "Vortoj A0 - Ĉiutagaj frazoj - Kiam vi ne komprenas",
+   "titolo": "Kiam vi ne komprenas",
+   "nivelo": "A0",
+   "kontrasto": false,
+   "resumo": "<$prononcoj vorto=\"I don't understand\" teksto=\"Sorry, I don't understand.\" regionoj=\"ba ua in ng\" ipa=\"ba=aɪ dəʊnt ˌʌndəˈstænd; ua=aɪ doʊnt ˌʌndɚˈstænd\"/>"
+  },
+  {
+   "id": "vortoj-a0-frazoj/vojo",
+   "temo": "vortoj-a0-frazoj",
+   "tiddler": "Vortoj A0 - Ĉiutagaj frazoj - Demandi la vojon",
+   "titolo": "Demandi la vojon",
+   "nivelo": "A0",
+   "kontrasto": false,
+   "resumo": "<$prononcoj vorto=\"Where is the station?\" teksto=\"Excuse me, where is the station?\" regionoj=\"ba ua au in ke\" ipa=\"ba=weər ɪz ðə ˈsteɪʃn; ua=wɛr ɪz ðə ˈsteɪʃən\"/>"
+  },
+  {
+   "id": "vortoj-a0-frazoj/aceti",
+   "temo": "vortoj-a0-frazoj",
+   "tiddler": "Vortoj A0 - Ĉiutagaj frazoj - Aĉeti",
+   "titolo": "Aĉeti",
+   "nivelo": "A0",
+   "kontrasto": false,
+   "resumo": "<$prononcoj vorto=\"How much is it?\" teksto=\"How much is it?\" regionoj=\"ba ua au in ng ke\" ipa=\"ba=haʊ ˈmʌtʃ ɪz ɪt; ua=haʊ ˈmʌtʃ ɪz ɪt\"/>"
+  },
+  {
+   "id": "vortoj-a0-frazoj/mangi",
+   "temo": "vortoj-a0-frazoj",
+   "tiddler": "Vortoj A0 - Ĉiutagaj frazoj - Manĝi kaj trinki",
+   "titolo": "Manĝi kaj trinki",
+   "nivelo": "A0",
+   "kontrasto": false,
+   "resumo": "<$prononcoj vorto=\"coffee\" teksto=\"A coffee, please.\" regionoj=\"ba ua au in\" ipa=\"ba=ˈkɒfi; ua=ˈkɔfi\"/>"
+  },
+  {
+   "id": "vortoj-a0-frazoj/helpo",
+   "temo": "vortoj-a0-frazoj",
+   "tiddler": "Vortoj A0 - Ĉiutagaj frazoj - Peti helpon",
+   "titolo": "Peti helpon",
+   "nivelo": "A0",
+   "kontrasto": false,
+   "resumo": "<$prononcoj vorto=\"help\" teksto=\"Help!"
   }
  ]
 }

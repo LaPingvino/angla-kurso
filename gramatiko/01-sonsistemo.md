@@ -27,27 +27,90 @@ por komparo kun la sonoj, kiujn vi jam konas.
 
 ## Du modelaj prononcoj: BA kaj UA {#modeloj nivelo=A0}
 
-La angla havas multajn naciajn kaj regionajn prononcojn (Britio, Usono, Irlando,
-Aŭstralio, Barato, Niĝerio...). Ĉi tiu kurso donas du modelojn:
+La angla sonas iom alie en ĉiu lando (Britio, Usono, Irlando, Aŭstralio, Barato,
+Niĝerio...). Ĉi tiu kurso donas du modelojn:
 
-- **BA** (brita angla): la moderna norma prononco de suda Anglio, kiun oni aŭdas ĉe
-  BBC kaj en plej multaj britaj lerniloj.
-- **UA** (usona angla): la ĝenerala usona prononco (*General American*), kiun oni aŭdas
-  en plej multaj usonaj filmoj kaj novaĵoj.
+- **BA** (brita angla): la prononco de suda Anglio, kiun oni aŭdas ĉe la BBC kaj en
+  plej multaj britaj lernolibroj.
+- **UA** (usona angla): la plej ofta usona prononco (*General American*), kiun oni
+  aŭdas en usonaj filmoj kaj novaĵoj.
 
-Ambaŭ estas same ĝustaj kaj same bone komprenataj en la tuta mondo. Elektu unu kaj
-restu ĉe ĝi; miksi ne estas grava eraro, sed konsekvenca prononco sonas pli klare. Kie
-ili diferencas, ni donas ambaŭ: *car* BA /kɑː/, UA /kɑr/.
+Ambaŭ estas same ĝustaj, kaj oni komprenas ambaŭ en la tuta mondo. Elektu unu kaj
+restu ĉe ĝi: tiel via angla sonas pli klare. Kie ili ne estas samaj, ni donas ambaŭ:
+*car* BA /kɑː/, UA /kɑr/. La signoj inter la strekoj (/kɑː/) montras la sonon, ne la
+literojn.
 
 <$prononcoj vorto="car" ipa="ba=kɑː; ua=kɑr; au=kaː; ie=kɑːɹ; sk=kar; in=kaːr; za=kɑː"/>
 
-La ĉefaj diferencoj (pli en [Brita kaj usona angla](33-brita-kaj-usona.md#prononco)):
+Per la butono vi aŭdas la vorton en pluraj landoj. Kie BA kaj UA ne estas samaj
+(pli en [Brita kaj usona angla](33-brita-kaj-usona.md#prononco)):
 
 - UA prononcas ĉiun *r*; BA prononcas *r* nur antaŭ vokalo (*car* BA /kɑː/, UA /kɑr/).
-- La vokalo de *hot*, *stop*: BA /ɒ/ (rondigita), UA /ɑ/ (malferma, kiel longa
-  esperanta *a*).
+- La vokalo de *hot*, *stop*: BA /ɒ/ (kun rondaj lipoj, proksima al *o*), UA /ɑ/
+  (longa esperanta *a*).
 - La vokalo de *go*, *home*: BA /əʊ/, UA /oʊ/.
 - En UA *t* inter vokaloj sonas kiel rapida *d*: *water* UA [ˈwɑɾɚ].
+
+## Kvin literoj, multaj sonoj {#vokaloj-komenco nivelo=A0 kontrasto}
+
+En Esperanto la litero *a* ĉiam sonas same. En la angla ne: la *a* sonas alie en *cat*,
+*car* kaj *name*.
+
+<$prononcoj vorto="cat · car · name" regionoj="ba ua" ipa="ba=kæt · kɑː · neɪm; ua=kæt · kɑr · neɪm"/>
+
+Tial: **lernu ĉiun novan vorton kun ĝia sono**, ne nur kun ĝiaj
+literoj. Aŭskultu, kaj diru la vorton laŭte.
+
+Du anglaj sonoj venas en tre multaj vortoj, kaj Esperanto ne havas ilin:
+
+- La mallonga *i* de *ship*, *sit*, *big*. Ĝi estas iom inter esperanta *i* kaj *e*, kaj
+  ĝi estas alia ol la longa *ee* de *sheep*, *seat*. *Ship* estas ŝipo, *sheep* estas
+  ŝafo: du malsamaj vortoj.
+
+<$prononcoj vorto="ship · sheep" regionoj="ba ua au in" ipa="ba=ʃɪp · ʃiːp; ua=ʃɪp · ʃip" noto="La i de ship estas mallonga kaj mola; la ee de sheep estas longa."/>
+
+- La *a* de *cat*, *bad*, *man*. Ĝi estas inter esperanta *a* kaj *e*: diru *e*, kaj
+  malfermu la buŝon pli. *Man* estas viro, *men* estas viroj.
+
+<$prononcoj vorto="man · men" regionoj="ba ua" ipa="ba=mæn · men; ua=mæn · mɛn"/>
+
+- *This is my cat.* — Ĉi tio estas mia kato.
+- *The ship is big.* — La ŝipo estas granda.
+- *My name is Ana.* — Mia nomo estas Ana.
+
+Ĉiuj vokaloj, kun ĉiuj sonoj: [Vokaloj: la ĝenerala bildo](01-sonsistemo.md#vokaloj)
+(A1).
+
+## Tri novaj sonoj: *th*, *w* kaj *r* {#unuaj-konsonantoj nivelo=A0 kontrasto}
+
+Plej multaj anglaj konsonantoj estas kiel en Esperanto: *p, b, t, d, k, g, m, n, l, s*...
+Tri sonoj estas novaj, kaj vi aŭdos ilin ĉiutage.
+
+**Th.** Metu la langon inter la dentojn kaj lasu la aeron eliri. En *thank you* kaj
+*three* nur la aero eliras; en *this*, *the* kaj *mother* ankaŭ la voĉo sonas. Ne diru
+*s*, *t*, *z* aŭ *d*: *three* ne estas *tree* (arbo).
+
+<$prononcoj vorto="thank you · this" regionoj="ba ua au" ipa="ba=ˈθæŋk juː · ðɪs; ua=ˈθæŋk ju · ðɪs"/>
+
+**W.** Ĝi estas la esperanta *ŭ*, ankaŭ komence de vorto: *we* sonas kiel "ŭi". Ne diru
+*v*: *we* (ni) kaj *very* (tre) komenciĝas malsame.
+
+<$prononcoj vorto="we · very" regionoj="ba ua" ipa="ba=wiː · ˈveri; ua=wi · ˈvɛri"/>
+
+**R.** La angla *r* ne vibras: la lango ne tuŝas la buŝon. En BA oni ne diras *r* fine
+de vorto (*car*, *four*); en UA oni diras ĝin.
+
+<$prononcoj vorto="red · four" regionoj="ba ua sk ie" ipa="ba=red · fɔː; ua=rɛd · fɔr" noto="En Skotlando kaj Irlando oni diras la r ankaŭ fine, kiel en Usono."/>
+
+Kaj du literoj kun alia sono ol en Esperanto: la angla *y* estas esperanta *j* (*yes*), kaj
+la angla *j* estas esperanta *ĝ* (*job*).
+
+- *Thank you very much.* — Multan dankon.
+- *We are three.* — Ni estas tri.
+- *Yes, this is my job.* — Jes, ĉi tio estas mia laboro.
+- ✗ *Tank you* → ✓ *Thank you* — dankon (*tank* estas tanko aŭ ujo)
+
+Pli: [Konsonantoj, kiujn Esperanto ne havas](01-sonsistemo.md#konsonantoj-novaj) (A1).
 
 ## Vokaloj: la ĝenerala bildo {#vokaloj nivelo=A1 kontrasto}
 
@@ -181,7 +244,7 @@ Ekzerco: diru *banana* kun forta meza silabo kaj tre malforta unua kaj lasta: *b
 
 Plej multaj anglaj konsonantoj estas tre proksimaj al la esperantaj:
 
-| IFA | Angla ekzemplo | Esperanto |
+| Sono | Angla vorto | Esperanto |
 |-----|----------------|-----------|
 | /p b t d k ɡ/ | *pen, bad, top, dog, cat, go* | *p b t d k g* |
 | /f v s z/ | *fish, very, sun, zoo* | *f v s z* |
@@ -196,10 +259,11 @@ Plej multaj anglaj konsonantoj estas tre proksimaj al la esperantaj:
 Kelkaj notoj:
 
 - La angla *w* /w/ estas kiel esperanta *ŭ*, sed ankaŭ komence de vorto: *we* = *ŭi*.
-  Ne diru *v*: *wine* /waɪn/ (vino) kaj *vine* /vaɪn/ (vinberujo) estas malsamaj vortoj.
+  Ne diru *v*: *wine* /waɪn/ (vino) kaj *vine* /vaɪn/ (la planto de vinberoj) estas
+  malsamaj vortoj.
 - La angla *y* /j/ estas la esperanta *j*: *yes* = *jes*. La angla *j* /dʒ/ estas
   esperanta *ĝ*: *job* = *ĝob*.
-- /ʒ/ (esperanta *ĵ*) estas malofta kaj neniam havas propran literon: *measure*,
+- /ʒ/ (esperanta *ĵ*) ne estas ofta, kaj ĝi ne havas propran literon: *measure*,
   *television*, *usual*.
 
 - ✗ *[vi]* (por *we*) → ✓ *we /wiː/* — ni
@@ -424,17 +488,17 @@ brita voĉo: <$link to="Ekzercoj - Sonoj laŭ regiono">Sonoj laŭ regiono</$link
 
 ## Kiel lerni la prononcon {#lerni nivelo=A0}
 
-Kelkaj konsiloj:
+Jen kion fari:
 
-- **Lernu la prononcon kun ĉiu nova vorto**, ne nur la literumon. Bona reta vortaro
-  donas la IFA-skribon kaj sonregistraĵon en BA kaj UA.
-- **Aŭskultu kaj imitu**, eĉ troigante: tio, kio sonas al vi kiel karikaturo de angla
-  parolanto, ofte estas ĝuste la trajto, kiu mankas al via prononco.
-- **Komencu per la vokaloj** /æ ʌ ɜː ə/ kaj la paroj /ɪ–iː/, /ʊ–uː/, poste *th*, *w*,
-  *ŋ* kaj la akcento.
-- **Registru vin mem** kaj komparu kun modelo.
-- **Ne timu fremdan akcenton.** La celo estas esti klare komprenata, ne soni kiel denaska
-  parolanto. Klara akcento kaj bonaj vokaloj gravas pli ol perfekta *r*.
+- **Lernu la sonon kun ĉiu nova vorto**, ne nur la literojn. Bona vortaro en via
+  telefono montras la sonon per signoj (/kæt/), kaj vi povas aŭskulti ĝin en BA kaj UA.
+- **Aŭskultu kaj diru same**, eĉ iom tro forte: tio, kio al vi sonas tro "angla", ofte
+  estas ĝuste tio, kio mankas al via prononco.
+- **Komencu per la vokaloj**: la paroj *ship–sheep*, *full–fool*, kaj la *a* de *cat*.
+  Poste venas *th*, *w* kaj *r*.
+- **Registru vian voĉon** per la telefono, kaj aŭskultu, ĉu ĝi sonas kiel la modelo.
+- **Ne timu vian propran akcenton.** La celo estas, ke oni klare komprenu vin, ne ke vi
+  sonu kiel anglo aŭ usonano. Klaraj vokaloj gravas pli ol bela *r*.
 
 ## Akcento en vortfamilioj: *PHOtograph*, *phoTOgraphy*, *photoGRAPHic* {#akcentsxovo nivelo=C1 kontrasto}
 

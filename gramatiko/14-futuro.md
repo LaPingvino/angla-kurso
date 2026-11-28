@@ -112,6 +112,33 @@ call him*. Vi aŭdos tion ofte, sed skribu *going to*.
 - *I'm going to buy bread.* — Mi aĉetos panon. (*going to* + verbo = intenco)
 - *I'm going to go to the shop.* — Mi iros al la vendejo. (ambaŭ)
 
+## *Tomorrow*, *next week*, *in two days* {#tempaj-vortoj nivelo=A1 kontrasto}
+
+La vortoj de la futuro:
+
+| Angla | Esperanto |
+|-------|-----------|
+| *tomorrow* | morgaŭ |
+| *the day after tomorrow* | postmorgaŭ |
+| *tonight* | ĉi-vespere, ĉi-nokte |
+| *next week*, *next year* | la venontan semajnon, la venontan jaron |
+| *soon* | baldaŭ |
+| *later* | poste |
+| *in two days* | post du tagoj |
+
+Atentu: *post du tagoj* estas *in two days*, ne *after two days*. *In* + tempo diras,
+kiom da tempo de nun ĝis la ago. *After* staras antaŭ okazo aŭ momento: *after lunch*,
+*after the film*.
+
+- *I'll call you in ten minutes.* — Mi telefonos al vi post dek minutoj.
+- *The train leaves in an hour.* — La trajno foriras post unu horo.
+- *We're going to visit them next week.* — Ni vizitos ilin la venontan semajnon.
+- ✗ *I'll be back after five minutes.* → ✓ *I'll be back in five minutes.* — Mi revenos post kvin minutoj.
+- ✗ *the next week* (por la venonta) → ✓ *next week* — la venontan semajnon
+
+Kun *next* kaj *last* ne staras *the* nek prepozicio: *next Monday* (venontan lundon), *last
+year* (pasintan jaron).
+
 ## *Present progressive* kaj simpla prezenco por la futuro {#prezenco nivelo=A2}
 
 La ***present progressive*** estas la normala formo por **personaj aranĝoj**: renkontoj,

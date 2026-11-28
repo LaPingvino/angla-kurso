@@ -1,0 +1,18 @@
+title: Ekzercoj - Futuro A1
+tags: Ekzercoj A1
+angla-temo: futuro
+caption: La futuro: will kaj going to
+angla-priskribo: Will, be going to kaj la vortoj de la futuro (tomorrow, next, in two days). Vidu [[Gramatiko - Verboj - Futuro]].
+
+<$ekzercaro reen="Gramatiko - Verboj - Futuro">
+<$ekzerco id="u1-01" speco="plenigi" demando="I ___ call you tomorrow. (telefonos)" respondoj="will / 'll" traduko="Mi telefonos al vi morgaŭ."/>
+<$ekzerco id="u1-02" speco="elekto" demando="Look at the clouds! It's ___ rain." opcioj="going to|will|go to" gusta="0" traduko="Rigardu la nubojn! Baldaŭ pluvos." klarigo="Ni vidas la signon nun: going to."/>
+<$ekzerco id="u1-03" speco="elekto" demando="I'll be back ___ five minutes." opcioj="in|after|since" gusta="0" traduko="Mi revenos post kvin minutoj." klarigo="Post + tempo de nun: in."/>
+<$ekzerco id="u1-04" speco="plenigi" demando="We're going to visit them ___ week. (la venontan)" respondoj="next" traduko="Ni vizitos ilin la venontan semajnon."/>
+<$ekzerco id="u1-05" speco="elekto" demando="Will she come? – No, she ___." opcioj="won't|willn't|doesn't" gusta="0" traduko="Ĉu ŝi venos? – Ne." klarigo="Will not = won't."/>
+<$ekzerco id="u1-06" speco="plenigi" demando="I'm ___ to buy a new bike. (mi intencas)" respondoj="going" traduko="Mi aĉetos novan biciklon."/>
+<$ekzerco id="u1-07" speco="elekto" demando="The train leaves ___ an hour." opcioj="in|after|for" gusta="0" traduko="La trajno foriras post unu horo."/>
+<$ekzerco id="u1-08" speco="ordigi" respondoj="What are you going to do tomorrow?" traduko="Kion vi faros morgaŭ?"/>
+<$ekzerco id="u1-09" speco="elekto" demando="___ Monday we have an exam. (Venontan lundon)" opcioj="Next|The next|In next" gusta="0" traduko="Venontan lundon ni havos ekzamenon." klarigo="Next sen the kaj sen prepozicio."/>
+<$ekzerco id="u1-10" speco="plenigi" demando="It ___ be cold tomorrow. (estos)" respondoj="will / 'll" traduko="Morgaŭ estos malvarme."/>
+</$ekzercaro>

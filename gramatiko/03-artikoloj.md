@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Artikoloj
 slug: artikoloj
-niveloj: A1-C2
+niveloj: A0-C2
 etikedoj: [Substantivoj]
 ---
 
@@ -27,6 +27,28 @@ mankanta *a*.
 | la hundoj | *the dogs* |
 | akvo | *water* |
 | la akvo | *the water* |
+
+## Unua rigardo: *a*, *an*, *the* {#unua-rigardo nivelo=A0 kontrasto}
+
+*The* estas la esperanta *la*: *the book* = la libro.
+
+Esperanto ne havas vorton kiel *a* (aŭ *an*). La angla metas ĝin antaŭ **unu** aferon aŭ
+personon, kiam ĝi ne estas *the*: *a book* = libro. Antaŭ vokala sono oni diras *an*:
+*an apple* (pomo), *an egg* (ovo).
+
+En Esperanto *Mi havas libron* estas tute bona frazo. En la angla *book* ne povas stari
+sola: ĝi bezonas *a*, *the*, *my*...
+
+- *I have a book.* — Mi havas libron.
+- *The book is red.* — La libro estas ruĝa.
+- *This is an apple.* — Ĉi tio estas pomo.
+- *She is a teacher.* — Ŝi estas instruisto.
+- ✗ *I have book.* → ✓ *I have a book.* — Mi havas libron.
+- ✗ *He is doctor.* → ✓ *He is a doctor.* — Li estas kuracisto.
+
+Kun pluraj aferoj ne estas *a*: *books* = libroj, *the books* = la libroj. Pli:
+[*A* aŭ *an*](03-artikoloj.md#a-an) kaj [La nedifina artikolo](03-artikoloj.md#nedifina)
+(A1).
 
 ## *A* aŭ *an*: laŭ la sono {#a-an nivelo=A1}
 

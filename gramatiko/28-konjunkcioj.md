@@ -54,6 +54,31 @@ read the book and seen the film.*
 **Komenci frazon per *and* aŭ *but*** estas tute normale en moderna angla, ankaŭ en
 skribo, kvankam iuj malnovaj lernejaj reguloj malpermesas ĝin.
 
+## *Because* kaj *when* {#because-when nivelo=A1 kontrasto}
+
+Du subjunkcioj venas tre frue: *because* (ĉar) kaj *when* (kiam). Ili komencas
+subfrazon, same kiel en Esperanto.
+
+- *I'm tired because I worked all day.* — Mi estas laca, ĉar mi laboris la tutan tagon.
+- *When I was a child, I lived in Lima.* — Kiam mi estis infano, mi loĝis en Lima.
+- *Call me when you arrive.* — Telefonu al mi, kiam vi alvenos.
+
+**Komo.** Kiam *because* aŭ *when* venas post la ĉefa frazo, la angla ne metas komon:
+*Call me when you arrive.* Kiam la subfrazo venas unue, komo staras post ĝi: *When you
+arrive, call me.* Esperanto ofte metas komon en ambaŭ okazoj.
+
+**Demando kaj respondo.** Al *Why?* (Kial?) oni respondas per *Because...*:
+
+- *Why are you late? – Because the bus didn't come.* — Kial vi malfruas? – Ĉar la buso ne venis.
+
+Du tipaj eraroj:
+
+- ✗ *Because of I was ill.* → ✓ *Because I was ill.* — Ĉar mi estis malsana.
+- ✗ *Call me when you will arrive.* → ✓ *Call me when you arrive.* — Telefonu al mi, kiam vi alvenos.
+
+*Because of* (pro) staras antaŭ substantivo: *because of the rain*. Post *when* por la
+futuro staras la prezenco; vidu [Prezenco post *when*, *if*](11-prezenco.md#tempaj-subfrazoj) (A2).
+
 ## Paraj konjunkcioj {#paraj nivelo=A2 kontrasto}
 
 | Angla | Esperanto |

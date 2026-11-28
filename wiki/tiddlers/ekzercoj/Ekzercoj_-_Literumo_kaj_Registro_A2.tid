@@ -2,12 +2,12 @@ title: Ekzercoj - Literumo kaj Registro A2
 tags: Ekzercoj A2
 angla-temo: literumaj-reguloj
 caption: Literumo, mallongigoj kaj ĝentileco
-angla-priskribo: La literumaj reguloj (-ed, duobligo, muta e, y kaj i), la apostrofo, mallongigoj, ĝentilaj petoj, brita kaj usona literumo. Vidu [[Gramatiko - Literumaj Reguloj]] kaj [[Gramatiko - Formala kaj Neformala Lingvaĵo]].
+angla-priskribo: La literumaj reguloj (-ed, duobligo, la silent e, y kaj i), la apostrofo, mallongigoj, ĝentilaj petoj, brita kaj usona literumo. Vidu [[Gramatiko - Literumaj Reguloj]] kaj [[Gramatiko - Formala kaj Neformala Lingvaĵo]].
 
 <$ekzercaro reen="Gramatiko - Literumaj Reguloj">
 <$ekzerco id="lr-01" speco="plenigi" demando="We ___ (stop) at the shop on the way home." respondoj="stopped" traduko="Ni haltis ĉe la butiko survoje hejmen." klarigo="Mallonga akcentita silabo kun unu vokalo + unu konsonanto: duobligu la konsonanton (stop → stopped)."/>
 <$ekzerco id="lr-02" speco="plenigi" demando="The children are ___ (swim) in the lake." respondoj="swimming" traduko="La infanoj naĝas en la lago."/>
-<$ekzerco id="lr-03" speco="plenigi" demando="She is ___ (make) tea." respondoj="making" traduko="Ŝi preparas teon." klarigo="La muta e falas antaŭ -ing kaj -ed: make → making."/>
+<$ekzerco id="lr-03" speco="plenigi" demando="She is ___ (make) tea." respondoj="making" traduko="Ŝi preparas teon." klarigo="La fina e, kiu ne sonas, falas antaŭ -ing kaj -ed: make → making."/>
 <$ekzerco id="lr-04" speco="plenigi" demando="He ___ (study) for three hours last night." respondoj="studied" traduko="Li studis dum tri horoj hieraŭ nokte." klarigo="Konsonanto + y: la y fariĝas i antaŭ -ed kaj -es (study → studied, studies). Sed: studying."/>
 <$ekzerco id="lr-05" speco="plenigi" demando="This road is ___ (busy) than the other one." respondoj="busier" traduko="Ĉi tiu vojo estas pli trafika ol la alia."/>
 <$ekzerco id="lr-06" speco="elekto" demando="Kiu skribo estas ĝusta?" opcioj="my sister's car|my sisters car|my sister car" gusta="0" traduko="la aŭto de mia fratino" klarigo="Posedo: 's (ununombro). La aŭto de miaj fratinoj = my sisters' car."/>

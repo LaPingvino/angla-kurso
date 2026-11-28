@@ -1,0 +1,20 @@
+title: Ekzercoj - Nombroj A0
+tags: Ekzercoj A0
+angla-temo: numeraloj
+caption: Nombroj, tagoj kaj horoj
+angla-priskribo: Nombroj, aĝo, prezo, la tagoj kaj la monatoj. Vidu [[Gramatiko - Numeraloj]] kaj [[Vortoj A0 - Tagoj kaj horoj]].
+
+<$ekzercaro reen="Gramatiko - Numeraloj">
+<$ekzerco id="n0-01" speco="auskulti" opcioj="thirteen|thirty" ipa="θɜːˈtiːn|ˈθɜːti" gusta="0" traduko="thirteen = 13; thirty = 30" klarigo="Ĉe -teen la voĉo estas forta fine; ĉe -ty komence."/>
+<$ekzerco id="n0-02" speco="auskulti" opcioj="fifteen|fifty" ipa="fɪfˈtiːn|ˈfɪfti" gusta="1" traduko="fifty = 50; fifteen = 15" klarigo="FIFty: la voĉo forta komence."/>
+<$ekzerco id="n0-03" speco="plenigi" demando="12 = ___" respondoj="twelve" traduko="dek du"/>
+<$ekzerco id="n0-04" speco="plenigi" demando="40 = ___" respondoj="forty" traduko="kvardek" klarigo="Four, sed forty: sen u."/>
+<$ekzerco id="n0-05" speco="plenigi" demando="21 = ___" respondoj="twenty-one / twenty one" traduko="dudek unu"/>
+<$ekzerco id="n0-06" speco="elekto" demando="Kiel oni demandas la aĝon?" opcioj="How old are you?|How many years do you have?|What age you have?" gusta="0" traduko="Kiom vi aĝas?"/>
+<$ekzerco id="n0-07" speco="elekto" demando="Kiu tago venas post Tuesday?" opcioj="Wednesday|Thursday|Monday" gusta="0" traduko="Post mardo venas merkredo."/>
+<$ekzerco id="n0-08" speco="plenigi" demando="See you ___ Monday!" respondoj="on / next" traduko="Ĝis lundo!" klarigo="Antaŭ tago: on."/>
+<$ekzerco id="n0-09" speco="plenigi" demando="My birthday is ___ June." respondoj="in" traduko="Mia naskiĝtago estas en junio." klarigo="Antaŭ monato: in."/>
+<$ekzerco id="n0-10" speco="elekto" demando="Kiel oni demandas: Kioma horo estas?" opcioj="What time is it?|What hour is it?|How much hour is it?" gusta="0" traduko="Kioma horo estas?"/>
+<$ekzerco id="n0-11" speco="auskulti" demando="Kioma horo estas?" teksto="It's seven o'clock." opcioj="7:00|11:00|7:30" gusta="0" traduko="Estas la sepa."/>
+<$ekzerco id="n0-12" speco="auskulti" demando="Kiom ĝi kostas?" teksto="It's sixteen dollars." opcioj="16 dolaroj|60 dolaroj|6 dolaroj" gusta="0" traduko="Ĝi kostas dek ses dolarojn."/>
+</$ekzercaro>

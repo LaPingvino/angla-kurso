@@ -1,0 +1,22 @@
+title: Ekzercoj - Ĉiutagaj Frazoj A0
+tags: Ekzercoj A0
+angla-temo: vortoj-a0-frazoj
+caption: Frazoj por la unuaj tagoj
+angla-priskribo: Kompreni, demandi la vojon, aĉeti, manĝi kaj peti helpon. Vidu [[Vortoj A0 - Ĉiutagaj frazoj]] kaj [[Vortoj A0 - Homoj kaj aferoj]].
+
+<$ekzercaro reen="Vortoj A0 - Ĉiutagaj frazoj">
+<$ekzerco id="f0-01" speco="elekto" demando="Vi ne komprenas. Kion vi diras?" opcioj="Sorry, I don't understand.|Sorry, I don't know you.|You're welcome." gusta="0" traduko="Pardonu, mi ne komprenas."/>
+<$ekzerco id="f0-02" speco="plenigi" demando="More ___, please. (malrapide)" respondoj="slowly" traduko="Pli malrapide, mi petas."/>
+<$ekzerco id="f0-03" speco="elekto" demando="Excuse me, ___ is the station?" opcioj="where|what|who" gusta="0" traduko="Pardonu, kie estas la stacio?"/>
+<$ekzerco id="f0-04" speco="elekto" demando="Go straight on, then ___. (maldekstren)" opcioj="left|right|near" gusta="0" traduko="Iru rekte antaŭen, poste maldekstren." klarigo="Left = maldekstre(n); right = dekstre(n)."/>
+<$ekzerco id="f0-05" speco="plenigi" demando="How ___ is this? – It's five dollars." respondoj="much" traduko="Kiom kostas ĉi tio? – Ĝi kostas kvin dolarojn."/>
+<$ekzerco id="f0-06" speco="elekto" demando="Can I pay ___ card?" opcioj="by|on|at" gusta="0" traduko="Ĉu mi povas pagi per karto?" klarigo="Pagi per karto: pay by card."/>
+<$ekzerco id="f0-07" speco="ordigi" respondoj="Can you help me, please?" traduko="Ĉu vi povas helpi min, mi petas?"/>
+<$ekzerco id="f0-08" speco="elekto" demando="Kiel oni diras: Mi soifas?" opcioj="I'm thirsty.|I have thirst.|I thirsty." gusta="0" klarigo="Kiel hungry: I'm thirsty."/>
+<$ekzerco id="f0-09" speco="elekto" demando="Vi manĝis en restoracio kaj volas pagi. Kion vi diras?" opcioj="The bill, please.|The menu, please.|The money, please." gusta="0" traduko="La kalkulon, mi petas."/>
+<$ekzerco id="f0-10" speco="auskulti" demando="Kion la homo petas?" teksto="A tea with milk, please." opcioj="tea with milk|coffee with milk|water" gusta="0" traduko="Teon kun lakto, mi petas."/>
+<$ekzerco id="f0-11" speco="elekto" demando="Is it far? – No, it's ___." opcioj="near|right|cheap" gusta="0" traduko="Ĉu estas malproksime? – Ne, estas proksime."/>
+<$ekzerco id="f0-12" speco="elekto" demando="Kion signifas I'm lost?" opcioj="Mi ne scias, kie mi estas.|Mi estas malsana.|Mi malsatas." gusta="0"/>
+<$ekzerco id="f0-13" speco="elekto" demando="Kiel oni diras: Mi parolas la anglan?" opcioj="I speak English.|I speak the English.|I speak english." gusta="0" klarigo="Sen the, kaj English ĉiam kun granda litero."/>
+<$ekzerco id="f0-14" speco="plenigi" demando="This is my ___. (fratino)" respondoj="sister" traduko="Ĉi tiu estas mia fratino."/>
+</$ekzercaro>

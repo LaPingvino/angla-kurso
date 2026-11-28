@@ -1,0 +1,19 @@
+title: Ekzercoj - Pasinteco A1
+tags: Ekzercoj A1
+angla-temo: pasinteco
+caption: La pasinteco: worked, went, was
+angla-priskribo: La simpla pasinteco, did, was kaj were, ago. Vidu [[Gramatiko - Verboj - Pasinteco]].
+
+<$ekzercaro reen="Gramatiko - Verboj - Pasinteco">
+<$ekzerco id="p1-01" speco="plenigi" demando="I ___ (work) late yesterday." respondoj="worked" traduko="Mi laboris malfrue hieraŭ."/>
+<$ekzerco id="p1-02" speco="plenigi" demando="We ___ (go) to the beach last Sunday." respondoj="went" traduko="Ni iris al la plaĝo lastan dimanĉon." klarigo="Go estas neregula: went."/>
+<$ekzerco id="p1-03" speco="elekto" demando="Did you ___ him?" opcioj="see|saw|seen" gusta="0" traduko="Ĉu vi vidis lin?" klarigo="Post did la baza formo."/>
+<$ekzerco id="p1-04" speco="plenigi" demando="She ___ at home yesterday. (estis)" respondoj="was" traduko="Ŝi estis hejme hieraŭ."/>
+<$ekzerco id="p1-05" speco="elekto" demando="___ you at the party?" opcioj="Were|Did|Was" gusta="0" traduko="Ĉu vi estis ĉe la festo?" klarigo="Be ne bezonas did: Were you...?"/>
+<$ekzerco id="p1-06" speco="elekto" demando="Kiel oni diras: antaŭ du tagoj?" opcioj="two days ago|before two days|since two days" gusta="0" klarigo="Ago staras post la daŭro."/>
+<$ekzerco id="p1-07" speco="plenigi" demando="They didn't ___ (like) the film." respondoj="like" traduko="Ili ne ŝatis la filmon."/>
+<$ekzerco id="p1-08" speco="plenigi" demando="Where ___ you born?" respondoj="were" traduko="Kie vi naskiĝis?"/>
+<$ekzerco id="p1-09" speco="elekto" demando="I ___ a new phone last week." opcioj="bought|buyed|buy" gusta="0" traduko="Mi aĉetis novan telefonon la pasintan semajnon."/>
+<$ekzerco id="p1-10" speco="ordigi" respondoj="What did you do yesterday?" traduko="Kion vi faris hieraŭ?"/>
+<$ekzerco id="p1-11" speco="plenigi" demando="There ___ a lot of people at the market. (estis)" respondoj="were" traduko="Estis multaj homoj ĉe la bazaro."/>
+</$ekzercaro>

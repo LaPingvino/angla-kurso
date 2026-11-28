@@ -1,0 +1,18 @@
+title: Ekzercoj - Literoj kaj Sonoj A0
+tags: Ekzercoj A0
+angla-temo: literoj-kaj-sonoj
+caption: Literoj kaj sonoj: th, w, la nomoj de la literoj
+angla-priskribo: Aŭskultu la novajn sonojn kaj lernu la nomojn de la literoj. Vidu [[Gramatiko - Literoj kaj Sonoj]].
+
+<$ekzercaro reen="Gramatiko - Literoj kaj Sonoj">
+<$ekzerco id="s0-01" speco="auskulti" opcioj="thank|tank" ipa="θæŋk|tæŋk" gusta="0" traduko="thank = danki; tank = tanko, ujo" klarigo="Th: la lango inter la dentoj, kaj la aero eliras. Ne diru t."/>
+<$ekzerco id="s0-02" speco="auskulti" opcioj="man|men" ipa="mæn|men" gusta="1" traduko="men = viroj; man = viro" klarigo="La a de man estas inter a kaj e; men havas klaran e."/>
+<$ekzerco id="s0-03" speco="auskulti" opcioj="sit|seat" ipa="sɪt|siːt" gusta="0" traduko="sit = sidi; seat = sidloko" klarigo="Mallonga, mola i en sit; longa ee en seat."/>
+<$ekzerco id="s0-04" speco="auskulti" opcioj="thing|sing" ipa="θɪŋ|sɪŋ" gusta="0" traduko="thing = afero; sing = kanti" klarigo="Th ne estas s: la lango iras inter la dentojn."/>
+<$ekzerco id="s0-05" speco="auskulti" opcioj="west|vest" ipa="west|vest" gusta="0" traduko="west = okcidento; vest = subĉemizo" klarigo="W estas esperanta ŭ: la lipoj estas rondaj. V tuŝas la lipon per la dentoj."/>
+<$ekzerco id="s0-06" speco="elekto" demando="Kiun literon oni nomas /aɪ/, kiel aj?" opcioj="I|E|A" gusta="0" klarigo="E sonas /iː/ (i), A sonas /eɪ/ (ej), I sonas /aɪ/ (aj)."/>
+<$ekzerco id="s0-07" speco="elekto" demando="Kiun literon oni nomas /dʒiː/, kiel ĝi?" opcioj="G|J|Z" gusta="0" klarigo="G estas /dʒiː/ (ĝi), J estas /dʒeɪ/ (ĝej)."/>
+<$ekzerco id="s0-08" speco="elekto" demando="La angla y en yes sonas kiel la esperanta..." opcioj="j|i|ĝ" gusta="0" traduko="yes = jes" klarigo="La angla y antaŭ vokalo estas esperanta j; la angla j estas ĝ."/>
+<$ekzerco id="s0-09" speco="plenigi" demando="How do you ___ that? (diri litero post litero)" respondoj="spell" traduko="Kiel oni skribas tion, litero post litero?"/>
+<$ekzerco id="s0-10" speco="elekto" demando="En retadreso, kiel oni diras @?" opcioj="at|and|a" gusta="0" traduko="pedro@mail.com: pedro at mail dot com"/>
+</$ekzercaro>

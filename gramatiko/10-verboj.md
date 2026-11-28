@@ -54,39 +54,86 @@ working*, sed substantivo en *Working at night is hard* (vidu
 
 ## La verbo *be* {#be nivelo=A0}
 
-*Be* (*esti*) estas la plej neregula verbo de la angla. Ĝi havas ok formojn:
+*Be* estas *esti*. En Esperanto *estas* estas sama por ĉiuj; en la angla *be* havas tri
+formojn nun:
 
-| | Prezenco | Pasinteco |
-|---|----------|-----------|
-| *I* | *am* | *was* |
-| *you / we / they* | *are* | *were* |
-| *he / she / it* | *is* | *was* |
-| infinitivo, participoj | *be*, *been*, *being* | |
+| | Nun |
+|---|----------|
+| *I* | *am* |
+| *you / we / they* | *are* |
+| *he / she / it* | *is* |
 
-Mallongaj formoj: *I'm*, *you're*, *he's*, *she's*, *it's*, *we're*, *they're*; nee
-*isn't*, *aren't*, *wasn't*, *weren't*. Por *I am not* oni diras *I'm not* (la formo
-*amn't* ne ekzistas; en demandoj oni uzas *aren't I?*).
+En parolado oni diras ilin mallonge, kun la signo *'*: *I'm*, *you're*, *he's*, *she's*,
+*it's*, *we're*, *they're*.
 
 - *I am a teacher.* — Mi estas instruisto.
 - *You are late.* — Vi malfruas.
-- *She's not here.* — Ŝi ne estas ĉi tie.
-- *We were tired.* — Ni estis lacaj.
-- *Was it expensive?* — Ĉu ĝi estis multekosta?
+- *He's my brother.* — Li estas mia frato.
+- *We're from Kenya.* — Ni estas el Kenjo.
+- *They are at home.* — Ili estas hejme.
 
-*Be* havas du rolojn: kiel ĉefverbo (*She is a doctor*) kaj kiel helpverbo por la
-*progressive* (*She is working*) kaj la pasivo (*It was made in China*). En
-ambaŭ roloj ĝi formas demandojn kaj neajn frazojn sen *do*:
-
-- ✗ *Do you are ready?* → ✓ *Are you ready?* — Ĉu vi pretas?
-- ✗ *She doesn't be at home.* → ✓ *She isn't at home.* — Ŝi ne estas hejme.
-
-Kelkaj Esperantaj verboj tradukiĝas per *be* + adjektivo: *malfrui* = *be late*,
-*pravi* = *be right*, *malsati* = *be hungry*, *aĝi* = *be ... years old*.
+En Esperanto oni diras *Mi malfruas*, *Vi pravas*, *Mi malsatas*. En la angla tiuj estas
+*be* + vorto: *I'm late*, *you're right*, *I'm hungry*. Ankaŭ la aĝo venas per *be*.
 
 - *I'm hungry.* — Mi malsatas.
 - *You're right.* — Vi pravas.
-- *She is twenty years old.* — Ŝi aĝas dudek jarojn. / Ŝi estas dudekjara.
+- *She is twenty years old.* — Ŝi aĝas dudek jarojn.
 - ✗ *I have twenty years.* → ✓ *I am twenty (years old).* — Mi aĝas dudek jarojn.
+
+Ne, ĉu kaj la pasinteco (*was*, *were*): [*Be*: ne kaj ĉu](10-verboj.md#be-demandoj)
+(A0), [*Was* kaj *were*](12-pasinteco.md#was-were) (A1).
+
+## *Be*: ne kaj ĉu {#be-demandoj nivelo=A0 kontrasto}
+
+**Ne.** Metu *not* post *am*, *are*, *is*. Mallonge: *I'm not*, *isn't*, *aren't*.
+
+- *I am not tired.* / *I'm not tired.* — Mi ne estas laca.
+- *She isn't here.* — Ŝi ne estas ĉi tie.
+- *They aren't at school.* — Ili ne estas en la lernejo.
+
+**Ĉu.** La angla ne havas vorton *ĉu*. Por demandi, metu *am*, *are* aŭ *is* antaŭ la
+personon:
+
+| Jes-frazo | Demando |
+|-----------|---------|
+| *You are ready.* | *Are you ready?* |
+| *He is a doctor.* | *Is he a doctor?* |
+| *It is far.* | *Is it far?* |
+
+- *Are you from Spain?* — Ĉu vi estas el Hispanio?
+- *Is she your sister?* — Ĉu ŝi estas via fratino?
+- ✗ *You are ready?* → ✓ *Are you ready?* — Ĉu vi pretas?
+- ✗ *Do you are ready?* → ✓ *Are you ready?* — Ĉu vi pretas?
+
+Al tia demando oni ofte respondas mallonge: *Yes, I am.* / *No, I'm not.* — Jes. / Ne.
+Pli: [Jes/ne-demandoj kaj mallongaj respondoj](23-demandoj-kaj-neado.md#mallongaj-respondoj) (A1).
+
+## *Have* kaj *has* {#have nivelo=A0}
+
+*Have* estas *havi*. Ĝi havas du formojn nun: *has* por *he*, *she*, *it*; *have* por ĉiuj
+aliaj.
+
+| | Nun |
+|---|-----|
+| *I / you / we / they* | *have* |
+| *he / she / it* | *has* |
+
+- *I have a brother.* — Mi havas fraton.
+- *She has two children.* — Ŝi havas du infanojn.
+- *We have a small house.* — Ni havas malgrandan domon.
+- *My city has a big market.* — Mia urbo havas grandan bazaron.
+- ✗ *He have a car.* → ✓ *He has a car.* — Li havas aŭton.
+
+En brita angla oni ofte diras *have got*, kun la sama signifo: *I've got a brother* = *I have
+a brother*.
+
+Por *ne* kaj *ĉu* la angla bezonas la vorton *do* (*does* por *he*, *she*, *it*):
+
+- *Do you have a pen?* — Ĉu vi havas plumon?
+- *Does she have a car?* — Ĉu ŝi havas aŭton?
+- *I don't have time.* — Mi ne havas tempon.
+
+Pli pri *do*: [La verboj *have* kaj *do*](10-verboj.md#have-do) (A1).
 
 ## La verboj *have* kaj *do* {#have-do nivelo=A1}
 

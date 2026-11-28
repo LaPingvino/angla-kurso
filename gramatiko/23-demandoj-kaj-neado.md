@@ -146,6 +146,32 @@ tiu vorto?* estas normala ordo. En la angla oni bezonas *does*.
 *How much* iras kun nekalkuleblaj substantivoj, *how many* kun kalkuleblaj; vidu
 [*Determiners* kaj *quantifiers*](06-determinantoj.md).
 
+## *How old*, *how far*: *how* + adjektivo {#how-adjektivo nivelo=A1 kontrasto}
+
+Esperanto demandas per *kiom* aŭ per *kia*: *Kiom vi aĝas? Kiom longe? Kiom malproksime?*
+La angla metas *how* antaŭ adjektivon aŭ adverbon:
+
+| Angla | Esperanto |
+|-------|-----------|
+| *How old are you?* | Kiom vi aĝas? |
+| *How far is it?* | Kiom malproksime ĝi estas? |
+| *How tall is he?* | Kiom alta li estas? |
+| *How big is the room?* | Kiom granda estas la ĉambro? |
+| *How long is the film?* | Kiom longe daŭras la filmo? |
+| *How often do you go there?* | Kiom ofte vi iras tien? |
+
+La ordo estas kiel ĉe ĉiu demandvorto: *how* + adjektivo, poste *be* aŭ *do*, poste la
+subjekto.
+
+- *How old is your daughter?* — Kiom aĝas via filino?
+- *How far is the station?* — Kiom malproksime estas la stacio?
+- *How often does the bus come?* — Kiom ofte venas la buso?
+- ✗ *How much old are you?* → ✓ *How old are you?* — Kiom vi aĝas?
+- ✗ *How many years have you?* → ✓ *How old are you?* — Kiom vi aĝas?
+
+*How much* kaj *how many* (kiom da) restas por kvanto: *How many children do you have?*
+(Kiom da infanoj vi havas?).
+
 ## Demandoj pri la subjekto: sen *do* {#subjekto nivelo=A2 kontrasto}
 
 Kiam la demandvorto mem estas la **subjekto** (*who*, *what*, *which*... kiu faras la

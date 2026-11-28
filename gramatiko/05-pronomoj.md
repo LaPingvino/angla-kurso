@@ -1,7 +1,7 @@
 ---
 titolo: Gramatiko - Pronomoj
 slug: pronomoj
-niveloj: A1-B2
+niveloj: A0-B2
 etikedoj: [Substantivoj]
 ---
 
@@ -27,6 +27,37 @@ Vidu ankaŭ [Pronomoj ĉe esperanto-kurso.net](https://esperanto-kurso.net/ekzer
 | vi (pluraj) | *you* | *you* | *your* | *yours* | *yourselves* |
 | ili | *they* | *them* | *their* | *theirs* | *themselves* |
 | oni | *one* | *one* | *one's* | — | *oneself* |
+
+## *I*, *you*, *he*, *she*, *it*, *we*, *they* {#personaj nivelo=A0 kontrasto}
+
+| Esperanto | Angla |
+|-----------|-------|
+| mi | *I* |
+| vi (unu persono) | *you* |
+| li | *he* |
+| ŝi | *she* |
+| ĝi | *it* |
+| ni | *we* |
+| vi (pluraj personoj) | *you* |
+| ili | *they* |
+
+- *I* estas ĉiam granda litero, ankaŭ en la mezo de frazo: *Yesterday I was at home.*
+- *You* estas vi, por unu aŭ pluraj personoj, por amiko aŭ por instruisto: ĉiam *you*.
+- *It* estas por aferoj kaj bestoj: *the book* → *it*, *the dog* → *it*.
+- *They* estas por pluraj homoj kaj por pluraj aferoj.
+
+- *I am Ana.* — Mi estas Ana.
+- *He is from Brazil.* — Li estas el Brazilo.
+- *She is my friend.* — Ŝi estas mia amikino.
+- *It is a big dog.* — Ĝi estas granda hundo.
+- *We are at school.* — Ni estas en la lernejo.
+- *They are my children.* — Ili estas miaj infanoj.
+- ✗ *i am here.* → ✓ *I am here.* — Mi estas ĉi tie.
+
+En Esperanto vi povas diri *Estas bele* sen *ĝi*. En la angla la frazo ĉiam bezonas tian
+vorton: *It is nice.* (Estas bele.) Pli: [La malplena subjekto](05-pronomoj.md#it-there)
+(A1). La formoj *me*, *him*, *her*, *us*, *them* (min, lin, ŝin...) venas en
+[Subjekto kaj objekto](05-pronomoj.md#subjekto-objekto) (A1).
 
 ## Subjekto kaj objekto: la angla "akuzativo" {#subjekto-objekto nivelo=A1 kontrasto}
 

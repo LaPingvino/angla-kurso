@@ -81,6 +81,32 @@ Kun verboj de percepto *can* estas preskaŭ deviga, kie Esperanto uzas simple la
 verbon: *I can see the mountains* (Mi vidas la montojn), *Can you hear that?* (Ĉu vi
 aŭdas tion?).
 
+## Petoj: *Can I...?*, *Can you...?*, *I'd like...* {#petoj nivelo=A1 kontrasto}
+
+Por peti, la angla malofte uzas la u-modon de Esperanto (*Donu al mi...*). Ĝi uzas
+demandon kun *can* aŭ *could*, aŭ *I'd like*:
+
+| Kion vi volas | Angla | Esperanto |
+|---------------|-------|-----------|
+| ricevi ion | *Can I have a coffee, please?* | Kafon, mi petas. |
+| ke iu faru ion | *Can you help me, please?* | Bonvolu helpi min. |
+| pli ĝentile | *Could you open the window?* | Ĉu vi bonvolus malfermi la fenestron? |
+| mendi | *I'd like a ticket, please.* | Mi ŝatus bileton, mi petas. |
+| proponi | *Would you like some tea?* | Ĉu vi ŝatus teon? |
+
+*I'd like* estas mallonge *I would like*. Post ĝi venas aŭ afero (*I'd like a tea*) aŭ
+*to* + verbo (*I'd like to pay*).
+
+- *Can I see the menu, please?* — Ĉu mi povas vidi la menuon, mi petas?
+- *Could you say that again?* — Ĉu vi povus diri tion denove?
+- *I'd like to pay by card.* — Mi ŝatus pagi per karto.
+- *Would you like a seat?* — Ĉu vi ŝatus sidiĝi?
+- ✗ *Give me a coffee.* → ✓ *Can I have a coffee, please?* — Kafon, mi petas.
+- ✗ *I want a ticket.* (en vendejo) → ✓ *I'd like a ticket, please.* — Mi ŝatus bileton, mi petas.
+
+*I want* ne estas malĝusta, sed al nekonata homo ĝi sonas tro rekta. Diru ankaŭ *please*
+(mi petas): en la angla oni diras ĝin tre ofte. Pli: [Ĝentileco](32-registro.md#gentileco).
+
 ## Permeso: *can*, *could*, *may*, *be allowed to* {#permeso nivelo=A2 kontrasto}
 
 Por peti kaj doni permeson:

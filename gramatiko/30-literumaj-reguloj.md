@@ -15,7 +15,7 @@ estas malmultaj kaj regulaj, kaj ili validas por ĉiuj finaĵoj samtempe.
 
 Kial la ŝanĝoj? Ili konservas la prononcon de la vokalo. Ekzemple *hoping* (de *hope*)
 havas longan *o*, kaj *hopping* (de *hop*) havas kurtan; la duobla *p* montras la
-kurtan vokalon (vidu [La muta e](02-literoj-kaj-sonoj.md#muta-e)).
+kurtan vokalon (vidu [La *silent e*](02-literoj-kaj-sonoj.md#muta-e)).
 
 Pri la uzo de la formoj vidu [Substantivoj](04-substantivoj.md) (multenombro),
 [Prezenco](11-prezenco.md) (*-s*, *-ing*), [Pasinteco](12-pasinteco.md) (*-ed*),
@@ -80,7 +80,7 @@ La plej ofta eraro de esperantistoj: prononci *-ed* ĉiam kiel aparta silabo *[-
 | Regulo | Ekzemploj |
 |--------|-----------|
 | Ordinare: aldonu *-ing* | *work → working, read → reading, play → playing* |
-| Konsonanto + muta *-e*: forigu la *e* | *make → making, write → writing, live → living* |
+| Konsonanto + *-e*, kiu ne sonas: forigu la *e* | *make → making, write → writing, live → living* |
 | Sed *-ee, -oe, -ye*: konservu | *see → seeing, agree → agreeing, dye → dyeing* |
 | Fine *-ie*: *ie → y* | *lie → lying, die → dying, tie → tying* |
 | Unu vokalo + unu konsonanto, akcentita: duobligu | *sit → sitting, run → running, begin → beginning* |
@@ -122,9 +122,9 @@ canceled*. Vidu [Brita kaj usona angla](33-brita-kaj-usona.md#literumo).
 - ✗ *visitted, opend* → ✓ *visited, opened* — vizitis, malfermis
 - *The film is beginning.* — La filmo komenciĝas.
 
-## Forigo de la muta *e* {#muta-e-forigo nivelo=A2}
+## Forigo de la *silent e* {#muta-e-forigo nivelo=A2}
 
-Fina muta *e* malaperas antaŭ finaĵo, kiu komenciĝas per vokalo, kaj restas antaŭ
+La fina *e*, kiu ne sonas (*silent e*), malaperas antaŭ finaĵo, kiu komenciĝas per vokalo, kaj restas antaŭ
 finaĵo, kiu komenciĝas per konsonanto:
 
 | Antaŭ vokalo: *e* malaperas | Antaŭ konsonanto: *e* restas |

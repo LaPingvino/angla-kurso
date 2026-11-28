@@ -14,6 +14,10 @@ and [docs/C2-ESPLORO.md](../docs/C2-ESPLORO.md) (C2, the science and specialist 
 
 | File | Tiddler | Level |
 |------|---------|-------|
+| [51-vortoj-a0-saluti.md](51-vortoj-a0-saluti.md) | Vortoj A0 - Saluti kaj prezenti | A0 |
+| [52-vortoj-a0-homoj.md](52-vortoj-a0-homoj.md) | Vortoj A0 - Homoj kaj aferoj | A0 |
+| [53-vortoj-a0-tempo.md](53-vortoj-a0-tempo.md) | Vortoj A0 - Tagoj kaj horoj | A0 |
+| [54-vortoj-a0-frazoj.md](54-vortoj-a0-frazoj.md) | Vortoj A0 - Ĉiutagaj frazoj | A0 |
 | [41-fako-butiko.md](41-fako-butiko.md) | Fako - Butiko | B1 |
 | [42-fako-kafejo.md](42-fako-kafejo.md) | Fako - Kafejo | B1 |
 | [43-fako-akceptejo.md](43-fako-akceptejo.md) | Fako - Akceptejo | B1 |
@@ -45,6 +49,13 @@ and [docs/C2-ESPLORO.md](../docs/C2-ESPLORO.md) (C2, the science and specialist 
 | [36-fako-fiziko.md](36-fako-fiziko.md) | Fako - Fiziko | C2 |
 | [37-fako-komputiko.md](37-fako-komputiko.md) | Fako - Komputiko | C2 |
 | [38-fako-ekzamenoj-c2.md](38-fako-ekzamenoj-c2.md) | Fako - Ekzamenoj C2 | C2 |
+
+The A0 files 51–54 are the first words for absolute beginners: greetings and
+introducing oneself (it replaces the old *Saluti* page, which stays as an alias),
+family, countries and things, days and the time, and the phrases for the first days
+abroad. They are tagged `Vortaro`, so every word is a card in Ripetoj; their
+explanations keep to what esperanto-kurso.net teaches by its A1 (`node
+tools/kursvortoj.mjs --gis A1`).
 
 The B1 files 41–46 are the customer-facing job track: shop, café, reception,
 delivery, cleaning and a basic phone helpline, each with *Vortoj* (cards in

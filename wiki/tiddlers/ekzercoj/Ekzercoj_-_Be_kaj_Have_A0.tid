@@ -1,0 +1,21 @@
+title: Ekzercoj - Be kaj Have A0
+tags: Ekzercoj A0
+angla-temo: verboj
+caption: Esti kaj havi: I am, she has
+angla-priskribo: La plej gravaj verboj: be (esti) kaj have (havi), kun ne kaj ĉu. Vidu [[Gramatiko - Verboj - La verbo be]].
+
+<$ekzercaro reen="Gramatiko - Verboj - La verbo be">
+<$ekzerco id="b0-01" speco="plenigi" demando="I ___ a student." respondoj="am" traduko="Mi estas studento." klarigo="I am; mallonge I'm."/>
+<$ekzerco id="b0-02" speco="plenigi" demando="She ___ my sister." respondoj="is" traduko="Ŝi estas mia fratino."/>
+<$ekzerco id="b0-03" speco="plenigi" demando="We ___ from Nigeria." respondoj="are" traduko="Ni estas el Niĝerio."/>
+<$ekzerco id="b0-04" speco="elekto" demando="Ana is my friend. ___ is from Spain." opcioj="She|He|It" gusta="0" traduko="Ana estas mia amikino. Ŝi estas el Hispanio."/>
+<$ekzerco id="b0-05" speco="elekto" demando="___ you ready?" opcioj="Are|Do|Is" gusta="0" traduko="Ĉu vi pretas?" klarigo="Ĉe be oni ne uzas do: Are you...?"/>
+<$ekzerco id="b0-06" speco="plenigi" demando="He ___ not at home." respondoj="is" traduko="Li ne estas hejme."/>
+<$ekzerco id="b0-07" speco="plenigi" demando="My brother ___ two children. (havi)" respondoj="has" traduko="Mia frato havas du infanojn." klarigo="He, she, it: has."/>
+<$ekzerco id="b0-08" speco="plenigi" demando="I ___ a small car. (havi)" respondoj="have" traduko="Mi havas malgrandan aŭton."/>
+<$ekzerco id="b0-09" speco="elekto" demando="___ you have a pen?" opcioj="Do|Are|Have" gusta="0" traduko="Ĉu vi havas skribilon?" klarigo="Ĉe have la demando bezonas do."/>
+<$ekzerco id="b0-10" speco="elekto" demando="Kiel oni diras: Mi aĝas dudek jarojn?" opcioj="I'm twenty.|I have twenty years.|I'm twenty years." gusta="0" klarigo="La aĝo per be: I'm twenty aŭ I'm twenty years old."/>
+<$ekzerco id="b0-11" speco="elekto" demando="Kiel oni diras: Mi malsatas?" opcioj="I'm hungry.|I have hungry.|I hungry." gusta="0" klarigo="Hungry kun be: I'm hungry."/>
+<$ekzerco id="b0-12" speco="elekto" demando="I have ___ apple. (Mi havas pomon.)" opcioj="an|a" gusta="0" traduko="Mi havas pomon." klarigo="Antaŭ vokala sono: an."/>
+<$ekzerco id="b0-13" speco="ordigi" respondoj="Is she your sister?" traduko="Ĉu ŝi estas via fratino?"/>
+</$ekzercaro>

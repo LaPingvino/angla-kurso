@@ -61,6 +61,27 @@ Pliaj ekzemploj:
 - *What did you say?* — Kion vi diris?
 - *It was cold yesterday.* — Hieraŭ estis malvarme.
 
+## *Was* kaj *were* {#was-were nivelo=A1}
+
+La pasinteco de *be* (esti) havas du formojn: *was* por *I*, *he*, *she*, *it*; *were*
+por *you*, *we*, *they*. Ne kaj ĉu funkcias kiel ĉe *am/is/are*: sen *did*.
+
+| | Jes | Ne | Ĉu |
+|---|-----|----|----|
+| *I / he / she / it* | *was* | *wasn't* | *Was he...?* |
+| *you / we / they* | *were* | *weren't* | *Were you...?* |
+
+- *I was at home yesterday.* — Mi estis hejme hieraŭ.
+- *We were tired after the trip.* — Ni estis lacaj post la vojaĝo.
+- *The shop wasn't open.* — La vendejo ne estis malfermita.
+- *Were you at the party?* — Ĉu vi estis ĉe la festo?
+- *Where were you born?* — Kie vi naskiĝis?
+- ✗ *Did you be at home?* → ✓ *Were you at home?* — Ĉu vi estis hejme?
+- ✗ *They was late.* → ✓ *They were late.* — Ili malfruis.
+
+Rimarku *I was born* (mi naskiĝis): la angla diras ĝin per *be*. Kaj *there was / there
+were* = estis (ekzistis): *There was a problem.* — Estis problemo.
+
 ## Prononco de *-ed* {#ed-prononco nivelo=A2}
 
 La finaĵo *-ed* havas tri prononcojn. La *e* preskaŭ neniam sonas: *worked* havas

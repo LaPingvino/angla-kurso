@@ -1,0 +1,19 @@
+title: Ekzercoj - Demandoj kaj Neado A1
+tags: Ekzercoj A1
+angla-temo: demandoj-kaj-neado
+caption: Demandoj kaj neado: do, does, how old
+angla-priskribo: Demandoj kun do kaj does, mallongaj respondoj, how + adjektivo, because. Vidu [[Gramatiko - Demandoj kaj Neado]].
+
+<$ekzercaro reen="Gramatiko - Demandoj kaj Neado">
+<$ekzerco id="d1-01" speco="plenigi" demando="Where ___ you live? (nun)" respondoj="do" traduko="Kie vi loĝas?"/>
+<$ekzerco id="d1-02" speco="plenigi" demando="What ___ this word mean? (nun)" respondoj="does" traduko="Kion signifas ĉi tiu vorto?" klarigo="He, she, it: does; poste la baza formo mean."/>
+<$ekzerco id="d1-03" speco="elekto" demando="She ___ like coffee." opcioj="doesn't|don't|isn't" gusta="0" traduko="Ŝi ne ŝatas kafon."/>
+<$ekzerco id="d1-04" speco="elekto" demando="Do you speak French? – Yes, I ___." opcioj="do|speak|am" gusta="0" traduko="Ĉu vi parolas la francan? – Jes."/>
+<$ekzerco id="d1-05" speco="elekto" demando="Is he your teacher? – No, he ___." opcioj="isn't|doesn't|don't" gusta="0" traduko="Ĉu li estas via instruisto? – Ne."/>
+<$ekzerco id="d1-06" speco="plenigi" demando="How ___ are you? – I'm thirty." respondoj="old" traduko="Kiom vi aĝas? – Mi aĝas tridek jarojn."/>
+<$ekzerco id="d1-07" speco="elekto" demando="How ___ is the station? – About two kilometres." opcioj="far|long|much" gusta="0" traduko="Kiom malproksime estas la stacio? – Ĉirkaŭ du kilometroj."/>
+<$ekzerco id="d1-08" speco="ordigi" respondoj="Why are you late?" traduko="Kial vi malfruas?"/>
+<$ekzerco id="d1-09" speco="elekto" demando="I ___ eat meat." opcioj="never|no|not" gusta="0" traduko="Mi neniam manĝas viandon." klarigo="Sen do: never. Ne diru I no eat aŭ I not eat."/>
+<$ekzerco id="d1-10" speco="elekto" demando="Why are you learning English? – ___ I want to travel." opcioj="Because|Because of|So" gusta="0" traduko="Kial vi lernas la anglan? – Ĉar mi volas vojaĝi." klarigo="Antaŭ frazo: because; because of antaŭ substantivo."/>
+<$ekzerco id="d1-11" speco="plenigi" demando="___ shout, please. (Ne kriu)" respondoj="Don't / Do not" traduko="Ne kriu, mi petas."/>
+</$ekzercaro>

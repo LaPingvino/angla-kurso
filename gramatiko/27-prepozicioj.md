@@ -200,6 +200,28 @@ bezonas prepozicion, krom antaŭ *this*, *next*, *last*, *every*, *each*, *one*,
 
 En usona angla oni ofte forlasas *on* antaŭ tagoj: *I'll see you Monday.*
 
+## Veturi: *by bus*, *on foot*, *in the car* {#veturi nivelo=A1 kontrasto}
+
+Esperanto diras *per buso*, *per aŭto*, *piede*. La angla diras ***by*** + la veturilo, sen
+*the* kaj sen *a*:
+
+- *by bus*, *by car*, *by train*, *by bike*, *by plane*, *by boat* — per buso, per aŭto, per trajno, per biciklo, per aviadilo, per boato
+- *on foot* — piede
+
+- *I go to work by bus.* — Mi iras al la laboro per buso.
+- *She came by train.* — Ŝi venis per trajno.
+- *We walked: we came on foot.* — Ni marŝis: ni venis piede.
+- ✗ *with the bus* → ✓ *by bus* — per buso
+- ✗ *by foot* → ✓ *on foot* — piede
+
+Kiam la veturilo havas *the*, *my*, *a*..., venas alia prepozicio: ***in*** por aŭto kaj
+taksio, ***on*** por buso, trajno, aviadilo kaj biciklo.
+
+- *I'm in the car.* — Mi estas en la aŭto.
+- *She's on the bus.* — Ŝi estas en la buso.
+- *We met on the train.* — Ni renkontiĝis en la trajno.
+- *Get on the bus here.* — Eniru la buson ĉi tie.
+
 ## *For*, *since*, *during*, *while*, *until*, *by* {#dauro nivelo=A2 kontrasto}
 
 | Angla | Esperanto | Uzo |

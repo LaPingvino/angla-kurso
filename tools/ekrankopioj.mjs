@@ -217,8 +217,8 @@ try {
   // kept over a reload, and a backup that brings everything back after Forigi.
   const srs = `$tw.modules.execute('$:/plugins/angla-kurso/ekzercoj/ripetoj-starto.js')`;
   const rp = `(() => { let s = null; try { s = JSON.parse(localStorage.getItem('angla-kurso/ripetoj')); } catch (e) {} const t = $tw.wiki.getTiddler('$:/temp/angla-kurso/ripetoj'); const c = document.querySelector('.sh .ak-ripetoj-chip'); return { known: s ? Object.keys(s.c).length : 0, nun: t ? +t.fields.nun : -1, konataj: t ? +t.fields.konataj : -1, chip: c ? c.textContent : '', ex: $tw.wiki.filterTiddlers('[prefix[$:/state/angla-kurso/progreso/]]').length }; })()`;
-  const deck = await evaluate(`(() => { const k = ${srs}.kartoj($tw.wiki); const ids = Object.keys(k.byId); const has = (p) => ids.filter(i => i.startsWith(p)).length; return { size: k.size, b2: has('v>vortoj-b2/'), c1: has('v>vortoj-c1/'), ak: has('v>fako-akademiaj-vortoj/'), sano: has('v>fako-sano/vortoj/'), c2: has('v>vortoj-c2/'), sci: ['scienca-sinteno', 'metodo', 'publikigi', 'medicino', 'biologio', 'fiziko', 'komputiko'].reduce((n, f) => n + has('v>fako-' + f + '/vortoj/'), 0), b1: ['butiko', 'kafejo', 'akceptejo', 'liverado', 'purigado', 'telefona-helpo'].reduce((n, f) => n + has('v>fako-' + f + '/vortoj/'), 0), e: has('e:') }; })()`);
-  check(`ripetoj: ${deck.size} kartoj (${deck.e} ekzercoj; vortoj B2 ${deck.b2}, C1 ${deck.c1}, C2 ${deck.c2}, akademiaj ${deck.ak}, sano ${deck.sano}, scienco C2 ${deck.sci}, laboroj B1 ${deck.b1})`, deck.b1 > 100 && deck.b2 > 50 && deck.c1 > 50 && deck.c2 > 50 && deck.ak > 20 && deck.sano > 20 && deck.sci > 100 && deck.e > 100);
+  const deck = await evaluate(`(() => { const k = ${srs}.kartoj($tw.wiki); const ids = Object.keys(k.byId); const has = (p) => ids.filter(i => i.startsWith(p)).length; return { size: k.size, b2: has('v>vortoj-b2/'), c1: has('v>vortoj-c1/'), ak: has('v>fako-akademiaj-vortoj/'), sano: has('v>fako-sano/vortoj/'), c2: has('v>vortoj-c2/'), a0: has('v>vortoj-a0-'), sci: ['scienca-sinteno', 'metodo', 'publikigi', 'medicino', 'biologio', 'fiziko', 'komputiko'].reduce((n, f) => n + has('v>fako-' + f + '/vortoj/'), 0), b1: ['butiko', 'kafejo', 'akceptejo', 'liverado', 'purigado', 'telefona-helpo'].reduce((n, f) => n + has('v>fako-' + f + '/vortoj/'), 0), e: has('e:') }; })()`);
+  check(`ripetoj: ${deck.size} kartoj (${deck.e} ekzercoj; vortoj A0 ${deck.a0}, B2 ${deck.b2}, C1 ${deck.c1}, C2 ${deck.c2}, akademiaj ${deck.ak}, sano ${deck.sano}, scienco C2 ${deck.sci}, laboroj B1 ${deck.b1})`, deck.a0 > 100 && deck.b1 > 100 && deck.b2 > 50 && deck.c1 > 50 && deck.c2 > 50 && deck.ak > 20 && deck.sano > 20 && deck.sci > 100 && deck.e > 100);
   await open("Bonvenon");
   await sleep(300);
   const rp0 = await evaluate(rp);
@@ -277,6 +277,25 @@ try {
   await load(page + "#Lerni%20la%20alfabeton%20-%20A");
   const alias = await evaluate(`document.querySelector('.tc-story-river').textContent.includes('Literoj')`);
   check("malnova ligilo #Lerni la alfabeton - A → Literoj kaj sonoj", alias);
+
+  // The A0 starter level: its page lists the word pages and the six sets; the
+  // old Saluti page now shows the greetings page with its pronunciations; a
+  // greetings item can be answered.
+  await setView(PHONE, false);
+  await open("A0");
+  const a0 = await evaluate(`(() => { const r = document.querySelector('.tc-story-river'); const hrefs = [...r.querySelectorAll('a')].map(a => decodeURIComponent(a.getAttribute('href') || '')); return { sets: new Set(hrefs.filter(h => h.includes('Ekzercoj - '))).size, words: new Set(hrefs.filter(h => h.includes('Vortoj A0 - '))).size }; })()`);
+  check(`nivelpaĝo A0: ${a0.sets} aroj, ${a0.words} ligiloj al vortoj A0`, a0.sets >= 6 && a0.words >= 4);
+  await shot("16-nivelo-a0");
+  await open("Saluti");
+  const sal = await evaluate(`document.querySelector('.tc-story-river').textContent.includes('Saluti kaj prezenti')`);
+  await open("Vortoj A0 - Saluti kaj prezenti - Saluti");
+  const pr0 = await evaluate(`document.querySelectorAll('.tc-story-river .ak-prononcoj').length`);
+  check(`malnova paĝo Saluti → Vortoj A0; la unua punkto havas ${pr0} prononcojn`, sal && pr0 >= 2);
+  await shot("17-saluti");
+  await reopen("Ekzercoj - Saluti A0");
+  const r6 = await act(`tile('Good morning!').click(); btn.click();`);
+  check("saluti A0: Good morning! estas ĝusta", r6.dock.includes("right"));
+  await shot("18-saluti-a0", false);
 
   // Arrival from esperanto-kurso.net, with the way back.
   await load(page + "?de=esperanto-kurso");

@@ -26,20 +26,44 @@ telefonnumeroj, kaj ĝi uzas punkton kaj komon inverse ol multaj eŭropaj landoj
 | 20 *twenty* | 30 *thirty* | 40 *forty* | 50 *fifty* | 60 *sixty* |
 | 70 *seventy* | 80 *eighty* | 90 *ninety* | 100 *a / one hundred* | |
 
-Rimarku:
+Atentu:
 
-- 11 *eleven* kaj 12 *twelve* estas apartaj vortoj (ne "dek-unu").
-- 13–19 finiĝas per *-teen*; la dekoj per *-ty*. Ili sonas simile, sed la akcento
-  helpas: *thirˈteen* (13), sed *ˈthirty* (30). En UA la *t* de *-ty* ofte sonas kiel
-  rapida *d*: *thirty* [ˈθɝɾi].
-- Literumaj kaptiloj: *four* sed *forty* (sen *u*); *five* sed *fifteen*, *fifty*;
+- 11 *eleven* kaj 12 *twelve* estas novaj vortoj (ne "dek-unu").
+- 13–19 finiĝas per *-teen*; la dekoj per *-ty*. Ili sonas simile, sed aŭskultu, kie
+  la voĉo estas forta: *thirTEEN* (13), sed *THIRty* (30). En UA la *t* de *-ty* ofte
+  sonas kiel rapida *d*: *thirty* [ˈθɝɾi].
+
+<$prononcoj vorto="thirteen · thirty" regionoj="ba ua au in" ipa="ba=θɜːˈtiːn · ˈθɜːti; ua=θɝˈtin · ˈθɝɾi" noto="Ĉe -teen la voĉo estas forta fine; ĉe -ty komence."/>
+- Atentu la literojn: *four* sed *forty* (sen *u*); *five* sed *fifteen*, *fifty*;
   *three* sed *thirteen*, *thirty*; *eight* kaj *eighteen* (nur unu *t*), *eighty*;
   *nine* sed *ninety*.
-- Inter la deko kaj la unuo: streketo. *21 twenty-one*, *45 forty-five*, *99
-  ninety-nine*.
+- Inter la deko kaj la unuo staras mallonga streko (-): *21 twenty-one*, *45
+  forty-five*, *99 ninety-nine*.
 
 - *She is thirteen, not thirty.* — Ŝi aĝas dek tri jarojn, ne tridek.
 - ✗ *fourty, ninty* → ✓ *forty, ninety* — kvardek, naŭdek
+
+## Aĝo, telefono kaj prezo {#ciutagaj-nombroj nivelo=A0 kontrasto}
+
+**Aĝo.** La angla diras la aĝon per *be* (esti), ne per *have* (havi):
+
+- *How old are you?* — Kiom vi aĝas?
+- *I'm twenty-five.* — Mi aĝas dudek kvin jarojn.
+- *My son is eight years old.* — Mia filo aĝas ok jarojn.
+- ✗ *I have twenty years.* → ✓ *I'm twenty.* — Mi aĝas dudek jarojn.
+
+**Telefono.** Oni diras la ciferojn unu post la alia. *0* ofte estas *oh* (kiel la
+litero *O*), en UA ankaŭ *zero*. Du samaj ciferoj: en BA ofte *double*.
+
+- *What's your phone number?* — Kio estas via telefonnumero?
+- *It's 0 7 7 1 2.* — Ĝi estas 0 7 7 1 2. (dirite: *oh, seven, seven, one, two*; BA ankaŭ *oh, double seven, one, two*)
+
+**Prezo.** *How much is it?* (Kiom ĝi kostas?) La nomo de la mono venas post la
+nombro, kiel en Esperanto:
+
+- *How much is this?* — Kiom kostas ĉi tio?
+- *It's five dollars.* — Ĝi kostas kvin dolarojn.
+- *That's twelve pounds, please.* — Tio kostas dek du pundojn, mi petas. (en Britio)
 
 ## Grandaj nombroj {#grandaj-nombroj nivelo=A1 kontrasto}
 

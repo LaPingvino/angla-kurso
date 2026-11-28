@@ -5,14 +5,24 @@
 //   node tools/kursvortoj.mjs --konstrui [path/to/esperanto-kurso-gae/seed]
 //       reads the course's seed (vocabulary cards and every reading text) and
 //       writes data/kurso-radikoj.json (the roots the course shows);
-//   node tools/kursvortoj.mjs [gramatiko/NN-x.md | kurso/NN-x.md ...]
+//       and data/kurso-radikoj-a1.json (only the items rated below 1200, i.e.
+//       what the course shows by the end of its A1, plus the items tagged as
+//       basics, whose seed rating is a default);
+//   node tools/kursvortoj.mjs [--gis A1] [gramatiko/NN-x.md | kurso/NN-x.md ...]
 //       lists the Esperanto words of the grammar and of kurso/ (explanations and
-//       translations; not the English in italics) whose roots are not in it.
+//       translations; not the English in italics) whose roots are not in it;
+//       with --gis A1, the A0 sub-points only (and the Esperanto of the exercise
+//       sets tagged A0), against the A1 roots: the A0 reader has done just the
+//       first levels of the course.
 import fs from "node:fs";
 import path from "node:path";
 import { ROOT, GRAMATIKO, KURSO, topicFiles } from "./gramatiko.mjs";
 
 const ROOTS_FILE = path.join(ROOT, "data", "kurso-radikoj.json");
+const ROOTS_A1_FILE = path.join(ROOT, "data", "kurso-radikoj-a1.json");
+// esperanto-kurso.net's scale: A0 below 1000, A1 1000–1199.
+const A1_TOP = 1200;
+const BASICS = /^(baza|komencanto|a0|a1)$/i;
 
 // Grammatical words and affixes: always known after any Esperanto course.
 const SMALL = `la mi vi li ŝi ĝi ni ili oni si kaj aŭ sed ĉar ke se ĉu do ja ne jes nur
@@ -86,33 +96,73 @@ function esperantoText(src) {
 }
 
 function build(seedDir) {
-  const roots = new Set();
+  const all = new Set();
+  const a1 = new Set();
   for (const f of fs.readdirSync(seedDir).filter((f) => f.endsWith(".json"))) {
     for (const item of JSON.parse(fs.readFileSync(path.join(seedDir, f), "utf8"))) {
       const c = item.Content || item.content || {};
+      const rating = Number(item.Rating ?? item.rating ?? 0);
+      const early = rating < A1_TOP || (item.Tags || item.tags || []).some((t) => BASICS.test(t));
       const texts = [c.word, c.text, c.question, c.answer, c.title, ...(c.options || [])];
       for (const t of texts) {
         if (typeof t !== "string") continue;
         for (const w of tokens(cxToHat(t))) {
-          roots.add(w);
-          roots.add(stripEnding(w));
+          for (const r of [w, stripEnding(w)]) {
+            all.add(r);
+            if (early) a1.add(r);
+          }
         }
       }
     }
   }
-  const list = [...roots].filter((r) => r.length > 1).sort();
-  fs.writeFileSync(ROOTS_FILE, JSON.stringify(list) + "\n");
-  console.log(`kursvortoj: ${list.length} formoj kaj radikoj el ${seedDir}`);
+  const write = (file, set) => {
+    const list = [...set].filter((r) => r.length > 1).sort();
+    fs.writeFileSync(file, JSON.stringify(list) + "\n");
+    return list.length;
+  };
+  console.log(`kursvortoj: ${write(ROOTS_FILE, all)} formoj kaj radikoj el ${seedDir}; ${write(ROOTS_A1_FILE, a1)} ĝis A1`);
 }
 
-function report(files) {
-  const known = makeKnown(new Set(JSON.parse(fs.readFileSync(ROOTS_FILE, "utf8"))));
+// a0Only keeps the intro (when the whole topic is A0) and the nivelo=A0
+// sub-points of a topic file; other lines become empty, so line numbers stay.
+function a0Only(src) {
+  const whole = /^niveloj:\s*A0-A0\s*$/m.test(src);
+  let keep = whole;
+  return src
+    .split("\n")
+    .map((line) => {
+      const h = line.match(/^## .*\{#[^}]*nivelo=(A[0-2]|B[12]|C[12])/);
+      if (h) keep = h[1] === "A0";
+      return keep ? line : "";
+    })
+    .join("\n");
+}
+
+// setText: the Esperanto of an exercise set (.tid): description, prompts,
+// translations, explanations.
+function setText(src) {
+  const out = [];
+  const d = src.match(/^angla-priskribo: (.*)$/m);
+  if (d) out.push(d[1]);
+  for (const m of src.matchAll(/ (demando|traduko|klarigo)="([^"]*)"/g)) out.push(m[2]);
+  return out.join("\n");
+}
+
+const SETS = path.join(ROOT, "wiki", "tiddlers", "ekzercoj");
+const a0Sets = () =>
+  fs.readdirSync(SETS)
+    .filter((f) => f.endsWith(".tid") && /^tags:.*\bA0\b/m.test(fs.readFileSync(path.join(SETS, f), "utf8")))
+    .map((f) => path.join(SETS, f));
+
+function report(files, a1 = false) {
+  const known = makeKnown(new Set(JSON.parse(fs.readFileSync(a1 ? ROOTS_A1_FILE : ROOTS_FILE, "utf8"))));
   const unknown = new Map();
   for (const file of files) {
     const inDir = (d) => path.join(d, path.basename(file));
-    const p = path.isAbsolute(file) ? file : fs.existsSync(inDir(GRAMATIKO)) ? inDir(GRAMATIKO) : inDir(KURSO);
-    const src = fs.readFileSync(p, "utf8");
-    esperantoText(src)
+    const p = path.isAbsolute(file) ? file : fs.existsSync(file) ? file : fs.existsSync(inDir(GRAMATIKO)) ? inDir(GRAMATIKO) : inDir(KURSO);
+    let src = fs.readFileSync(p, "utf8");
+    const text = p.endsWith(".tid") ? setText(src) : esperantoText(a1 ? a0Only(src) : src);
+    text
       .split("\n")
       .forEach((line, i) => {
         for (const w of tokens(line)) {
@@ -133,5 +183,9 @@ const args = process.argv.slice(2);
 if (args[0] === "--konstrui") {
   build(args[1] || path.join(ROOT, "..", "esperanto-kurso-gae", "seed"));
 } else {
-  report(args.length ? args : [...topicFiles(), ...topicFiles(KURSO).map((f) => path.join(KURSO, f))]);
+  const a1 = args[0] === "--gis" && /^a1$/i.test(args[1] || "");
+  if (args[0] === "--gis" && !a1) throw new Error("kursvortoj: --gis knows only A1");
+  const files = a1 ? args.slice(2) : args;
+  const topics = [...topicFiles(), ...topicFiles(KURSO).map((f) => path.join(KURSO, f))];
+  report(files.length ? files : a1 ? [...topics, ...a0Sets()] : topics, a1);
 }

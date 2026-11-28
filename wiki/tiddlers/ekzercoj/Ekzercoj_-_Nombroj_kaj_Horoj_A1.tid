@@ -1,0 +1,19 @@
+title: Ekzercoj - Nombroj kaj Horoj A1
+tags: Ekzercoj A1
+angla-temo: numeraloj
+caption: Nombroj, datoj kaj horoj
+angla-priskribo: Grandaj nombroj, ordaj numeraloj, datoj kaj la horo. Vidu [[Gramatiko - Numeraloj]].
+
+<$ekzercaro reen="Gramatiko - Numeraloj">
+<$ekzerco id="n1-01" speco="plenigi" demando="1st = the ___" respondoj="first" traduko="la unua"/>
+<$ekzerco id="n1-02" speco="plenigi" demando="3rd = the ___" respondoj="third" traduko="la tria"/>
+<$ekzerco id="n1-03" speco="elekto" demando="Kiel oni diras 250?" opcioj="two hundred and fifty|two hundreds and fifty|second hundred fifty" gusta="0" traduko="ducent kvindek" klarigo="Hundred sen -s post nombro. En UA oni ofte diras ĝin sen and."/>
+<$ekzerco id="n1-04" speco="elekto" demando="It's 3:15. It's a quarter ___ three." opcioj="past|to|on" gusta="0" traduko="Estas la tria kaj kvarono." klarigo="Post la horo: past; antaŭ la horo: to."/>
+<$ekzerco id="n1-05" speco="elekto" demando="It's 2:30. It's half ___ two." opcioj="past|to|on" gusta="0" traduko="Estas la dua kaj duono."/>
+<$ekzerco id="n1-06" speco="elekto" demando="The meeting is ___ 10 o'clock." opcioj="at|in|on" gusta="0" traduko="La kunveno estas je la deka." klarigo="Je horo: at."/>
+<$ekzerco id="n1-07" speco="plenigi" demando="My birthday is ___ 5 May." respondoj="on" traduko="Mia naskiĝtago estas la 5-an de majo." klarigo="Antaŭ dato: on."/>
+<$ekzerco id="n1-08" speco="elekto" demando="Kiel oni plej ofte diras la jaron 2026?" opcioj="twenty twenty-six|twenty hundred twenty-six|two zero two six" gusta="0" klarigo="Ankaŭ two thousand and twenty-six estas ĝusta."/>
+<$ekzerco id="n1-09" speco="auskulti" demando="Kioma horo estas?" teksto="It's a quarter to eight." opcioj="7:45|8:15|8:45" gusta="0" traduko="Estas kvarono antaŭ la oka."/>
+<$ekzerco id="n1-10" speco="plenigi" demando="21st = the twenty-___" respondoj="first" traduko="la dudek unua"/>
+<$ekzerco id="n1-11" speco="elekto" demando="Kion signifas 1,500 en angla teksto?" opcioj="mil kvincent|unu komo kvin|dek kvin" gusta="0" klarigo="La angla metas komon inter la miloj kaj punkton antaŭ la decimala parto: 1.5 = unu komo kvin."/>
+</$ekzercaro>

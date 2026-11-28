@@ -14,8 +14,13 @@ of the grammar whose root does not occur in esperanto-kurso-gae's seed
 (vocabulary cards and reading texts); since batch 1 (B2, 2026-11-27) it also
 reads `kurso/` (vocabulary, readings, sector tracks), batch 2 (C1, 2026-11-27)
 added the university-entry track, batch 3 (C2, 2026-11-28) the science and
-specialist track, and batch 4 (2026-11-28) the B1 customer-facing job track; the authors then kept what a course
-should teach on purpose. The seed in the repo is smaller than the live course,
+specialist track, batch 4 (2026-11-28) the B1 customer-facing job track, and batch 5 (2026-11-28) the A0
+starter pages and the A1 gaps; the authors then kept what a course should teach on purpose.
+The A0 pages assume less: `node tools/kursvortoj.mjs --gis A1` checks only their A0
+sub-points (and the A0 exercise sets) against the roots the course shows by the end of
+its A1 (`data/kurso-radikoj-a1.json`: seed items rated below 1200, plus those tagged as
+basics). What the A0 pages still need beyond that is in the rows marked A1 with
+`A0 pages` under *Kie*. The seed in the repo is smaller than the live course,
 so the tool also flags basic words (*kutime, laca, buso, diferenco, teksto,
 naĝi, bileto...*) that the live site may well teach already; those are left
 out here. Rerun the tool after the course grows.
@@ -30,6 +35,18 @@ out here. Rerun the tool after the course grows.
 | naĝi | `19 (many)`, `22` | A1 |
 | prononco, prononci | `01-sonsistemo.md#modeloj`, `02-literoj-kaj-sonoj.md`, `11-prezenco#s-prononco` | A1 |
 | vokalo, konsonanto (course has vokal-, needs konsonanto) | `01-sonsistemo.md#vokaloj` | A1 |
+| angla, anglo, brita, usona, usonano; Anglio, Britio, Usono, Aŭstralio, Barato, Niĝerio, Ganao (Akro), Hispanio, Francio, Brazilo, Peruo; hispana, franca, portugala, ĉina (lingvoj) | A0 pages: `01#modeloj`, `kurso/51#prezenti`, `kurso/52#landoj` | A1 |
+| aĝo, aĝi (Kiom vi aĝas?) | A0 pages: `09-numeraloj.md#ciutagaj-nombroj`, `10-verboj.md#be` | A1 |
+| pluraj, koni, elekti, aŭskulti, ripeti, registri (voĉon) | A0 pages: `01#modeloj`, `01#lerni`, `kurso/51`, `kurso/54#kompreni` | A1 |
+| lango, dentoj, lipoj, aero; ronda, mola (sono) | A0 pages: `01-sonsistemo.md#unuaj-konsonantoj`, `01#vokaloj-komenco`, `Ekzercoj - Sonoj` | A1 |
+| literumi, litero post litero; retadreso, punkto (en adreso); cifero, telefonnumero | A0 pages: `02-literoj-kaj-sonoj.md#literumi`, `09#ciutagaj-nombroj` | A1 |
+| prononco, modelo, akcento (regiona), signo, streko (/kæt/), butono | A0 pages: `01-sonsistemo.md#modeloj`, `01#lerni` | A1 |
+| ĝentila / ĝentileco | A0 pages: `kurso/51-vortoj-a0-saluti.md#gentilaj`; `32-registro.md#gentileco` | A1 |
+| prezo, karto, dolaro, pundo, kontanta mono, kalkulo (en restoracio) | A0 pages: `09#ciutagaj-nombroj`, `kurso/54#aceti`, `kurso/54#mangi` | A1 |
+| everyday glosses of the A0 word lists not in the A1 seed: kuracisto, ŝlosilo, lito, sako, kato, ŝafo, pomo, ovo, rizo, fiŝo, kokidaĵo, stacio, restoracio, dekstre, maldekstre, malsata, soifa, studento | A0 pages: `kurso/52`, `kurso/54`, A0 sets | A1 |
+| artikolo (nedifina), subjekto, numeraloj, bildo (in link titles to the A1 points and pages) | A0 pages: `03#unua-rigardo`, `05#personaj`, `01#vokaloj-komenco`, A0 sets | A1 |
+| paro, suda, filmo, lasi, kurso, kanti, tanko, vinbero | A0 pages: `01-sonsistemo.md#modeloj`, `01#unuaj-konsonantoj`, `01#konsonantoj-samaj`, A0 sets | A1 |
+| glosses in the A0 sound sets: okcidento, subĉemizo, frapi, lavujo, vito, bestkuracisto, dorso, glacio | `Ekzercoj - Sonoj`, `Ekzercoj - Literoj kaj Sonoj A0` | A1 |
 | -ad- for repeated past habits (iradis, rakontadis) | `12-pasinteco#would` | A2 |
 | afikso, prefikso, sufikso | `29-vortfarado.md` | A2 |
 | akcento (vorta) | `04-substantivoj.md#kunmetitaj`, `29-vortfarado.md#konverto` | A2 |
@@ -47,9 +64,8 @@ out here. Rerun the tool after the course grows.
 | konversacio | `21#registro`, `23`, `25#whom` | A2 |
 | kutime, kutima, kutimo, kutimi | `everywhere (19`, `20`, `21` | A2 |
 | kutimo, kutima, kutime, kutimi, kutimiĝi | `11-prezenco#simpla-uzo`, `12-pasinteco#used-to` | A2 |
-| lango, lipoj, dentoj, palato | `01-sonsistemo.md#konsonantoj-novaj` | A2 |
+| palato | `01-sonsistemo.md#konsonantoj-novaj` | A2 |
 | listo | `21#listo`, `22#listo` | A2 |
-| literumo, literumi | `02-literoj-kaj-sonoj.md` | A2 |
 | majusklo | `03-artikoloj.md#generala` | A2 |
 | majusklo / minusklo, majuskligi | `31-interpunkcio.md#majuskloj` | A2 |
 | monbileto, valuto, pundo, dolaro | `09-numeraloj.md#mono-mezuroj` | A2 |
@@ -70,7 +86,6 @@ out here. Rerun the tool after the course grows.
 | volitivo | `28-konjunkcioj.md#that` | A2 |
 | vortordo | `24-vortordo.md#svo` | A2 |
 | ĉeffrazo, subfrazo | `25-rilativaj-subfrazoj.md`, `24-vortordo.md#frazoj` | A2 |
-| ĝentila / ĝentileco | `32-registro.md#gentileco` | A2 |
 | ĵus | `13-perfekto.md#adverboj` | A2 |
 | ŝteli, ŝtelita | `20`, `25#whose` | A2 |
 | everyday words of kurso/ and the new B2 grammar not in the seed: universitato, hospitalo, restoracio, oficejo, prezo, ŝoforo, ĵurnalo, vilaĝo, merkato, rizo, kilogramo, piedpilko, turisto, ponto, paŭzo | `kurso/ (various)`, `05#it-objekto`, `09#proksimumaj`, `28#dusencaj` | A2 |
