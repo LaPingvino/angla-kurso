@@ -14,5 +14,5 @@ angla-priskribo: Movo (through, across, along), tempo (for, during, while, until
 <$ekzerco id="pk-07" speco="elekto" demando="I was tired, ___ I went to bed early." opcioj="so|because|but" gusta="0" traduko="Mi estis laca, do mi enlitiĝis frue." klarigo="So = do (la sekvo); because = ĉar (la kaŭzo)."/>
 <$ekzerco id="pk-08" speco="plenigi" demando="I think ___ he is right. (ke)" respondoj="that" traduko="Mi pensas, ke li pravas." klarigo="That (ke) ofte estas forlasata: I think he is right. Kaj neniu komo antaŭ that."/>
 <$ekzerco id="pk-09" speco="elekto" demando="Wash your hands ___ you eat." opcioj="before|after of|before of" gusta="0" traduko="Lavu viajn manojn, antaŭ ol vi manĝos." klarigo="Antaŭ ol = before; neniu of."/>
-<$ekzerco id="pk-10" speco="ordigi" respondoj="Both Ana and Luis speak French." traduko="Kaj Ana kaj Luis parolas la francan." klarigo="Kaj... kaj... = both... and..."/>
+<$ekzerco id="pk-10" speco="ordigi" respondoj="Both Ana and Luis speak French. / Both Luis and Ana speak French." traduko="Kaj Ana kaj Luis parolas la francan." klarigo="Kaj... kaj... = both... and..."/>
 </$ekzercaro>

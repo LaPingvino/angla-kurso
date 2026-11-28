@@ -9,10 +9,8 @@ etikedoj: []
 # Labori en akceptejo
 
 Ĉi tiu fako estas por vi, se vi laboras en la akceptejo de hotelo, gastejo, kliniko aŭ
-oficejo. La akceptisto estas la unua persono, kiun la gasto vidas, kaj la angla ofte
-estas skribita en la anonco mem: «bone parolata kaj skribata angla»
-([akceptisto ĉe BrighterMonday](https://www.brightermonday.co.ke/listings/front-desk-representative-7jvxmd);
-[Jobberman, Niĝerio](https://www.jobberman.com/listings/front-desk-officer-6qqdr4)).
+oficejo. La akceptisto estas la unua persono, kiun la gasto vidas, kaj kie venas gastoj el
+aliaj landoj, la angla estas la laborlingvo de la akceptejo.
 
 Ĉe akceptejo vi bezonas klaran kaj ĝentilan anglan por kelkaj tre oftaj situacioj: la
 alveno, la ĉambro, demandoj pri la urbo, problemoj kaj la foriro. Ĉi tie vi trovas la

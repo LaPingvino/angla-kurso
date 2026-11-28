@@ -9,11 +9,9 @@ etikedoj: []
 # Labori en purigado kaj ĉambroservo
 
 Ĉi tiu fako estas por vi, se vi purigas ĉambrojn en hotelo, oficejojn, hospitalojn aŭ
-domojn. Eĉ por tia laboro multaj anoncoj petas la anglan: hoteloj en Kenjo, Niĝerio kaj
-Ganao skribas en siaj anoncoj por ĉambristinoj «Language Requirement: English»
-([Kenjo](https://brightermonday.co.ke/listings/housekeeping-attendant-wrmmzp),
-[Niĝerio](https://jobberman.com/listings/housekeeper-0knkr8),
-[Ganao](https://www.jobberman.com.gh/listings/room-attendant-local-hire-mg29wj-v1)).
+domojn. Eĉ por tia laboro hoteloj petas la anglan: ekzemple la anonco de hotelo en Akrao por
+ĉambristinoj skribas *Language Requirement: English*
+([Jobberman Ganao](https://www.jobberman.com.gh/listings/room-attendant-local-hire-mg29wj-v1)).
 La kialo estas simpla: la gastoj demandas, kaj la estro skribas la taskojn en la angla.
 
 Vi ne bezonas multajn vortojn, sed vi bezonas la ĝustajn: por kompreni la taskojn, por

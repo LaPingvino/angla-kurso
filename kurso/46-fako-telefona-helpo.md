@@ -9,10 +9,8 @@ etikedoj: []
 # Telefona helpo kaj simpla vokcentro
 
 Ĉi tiu fako estas por vi, se vi respondas telefonojn por loka firmao, banko, kooperativo,
-hospitalo aŭ helpolinio. Tia laboro ofte estas la unua paŝo al vokcentro. Anoncoj por
-komencantoj en Najrobo petas la anglan kaj la svahilan, kaj ofte nur unu jaron da sperto
-([BrighterMonday](https://www.brightermonday.co.ke/listings/call-center-agent-jqvkq6)).
-La grandaj internaciaj vokcentroj petas pli: Teleperformance en Najrobo petas C1
+hospitalo aŭ helpolinio. Tia laboro ofte estas la unua paŝo al vokcentro. La grandaj
+internaciaj vokcentroj petas pli: Teleperformance en Najrobo petas C1
 ([BrighterMonday](https://www.brightermonday.co.ke/listings/customer-service-representatives-call-centre-operations-6q6j0p)).
 Por tiu laboro vidu la fakon [Klientservo](12-fako-klientservo.md) ĉe B2.
 

@@ -13,9 +13,8 @@ vendejo de telefonoj kaj vestoj. Komerco, hoteloj kaj restoracioj estas la plej 
 laborkampo en multaj landoj: en Kenjo en 2023 laboris tie 9,7 milionoj el la 16,7
 milionoj da homoj de la neformala sektoro (Economic Survey 2024 de KNBS, laŭ
 [Money254](https://money254.co.ke/post/knbs-2024-survey-reveals-sectors-with-highest-employment-rates)).
-Anoncoj por vendistoj en Kenjo, Ganao kaj Niĝerio ofte petas la anglan kaj «bonan
-komunikadon kun klientoj»
-([ekzemplo ĉe BrighterMonday](https://www.brightermonday.co.ke/listings/shop-attendant-k7rr7n)).
+En Ganao, Niĝerio, Kenjo kaj Ugando la angla estas oficiala lingvo, kaj en la urboj
+multaj klientoj parolas ĝin.
 
 Ĉe la nivelo B1 vi povas servi klientojn en simplaj situacioj: saluti, montri, diri la
 prezon, akcepti pagon kaj helpi, kiam io ne funkcias. Ĉi tie vi trovas la vortojn, la

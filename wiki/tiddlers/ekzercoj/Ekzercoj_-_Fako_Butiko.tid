@@ -13,6 +13,6 @@ angla-priskribo: La vortoj kaj frazoj de vendisto kaj kasisto. Vidu [[Fako - But
 <$ekzerco id="jb-06" speco="elekto" demando="Kliento revenas kun rompita ŝargilo. Kion vi diras unue?" opcioj="That's not my problem.|Do you have the receipt?|You broke it." gusta="1" traduko="Ĉu vi havas la kvitancon?"/>
 <$ekzerco id="jb-07" speco="plenigi" demando="It's still under ___, so we can exchange it. (garantio)" respondoj="guarantee / warranty" traduko="Ĝi ankoraŭ havas garantion, do ni povas interŝanĝi ĝin."/>
 <$ekzerco id="jb-08" speco="ordigi" respondoj="Are you looking for anything in particular?" traduko="Ĉu vi serĉas ion specialan?"/>
-<$ekzerco id="jb-09" speco="ordigi" respondoj="It's in aisle three on the top shelf." traduko="Ĝi estas en la tria koridoro, sur la plej supra breto."/>
+<$ekzerco id="jb-09" speco="ordigi" respondoj="It's in aisle three on the top shelf. / It's on the top shelf in aisle three." traduko="Ĝi estas en la tria koridoro, sur la plej supra breto."/>
 <$ekzerco id="jb-10" speco="auskulti" demando="Kiun prezon diras la kliento?" teksto="That's thirteen cedis." opcioj="13|30" gusta="0" traduko="Tio kostas dek tri cedi." klarigo="thir-TEEN (akcento ĉe la fino, longa /iː/) kontraŭ THIR-ty. Se vi ne certas, demandu: Thirteen or thirty?"/>
 </$ekzercaro>

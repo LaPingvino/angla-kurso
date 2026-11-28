@@ -21,22 +21,22 @@ reports of statistics are marked as such.
   That is the range of a counter job: short, predictable exchanges, the same
   phrases every day, and a few problems to solve politely.
 - **Listings say "English", not a level.** Job boards in Kenya, Nigeria and
-  Ghana mostly have a field "Language Requirement: English", or ask for
-  "proficient in English (oral and written)", without a CEFR level. Read
-  against the CEFR, the tasks they list (greeting, taking orders, answering
-  questions, reporting problems) are B1 work; B2 is what the better-paid
-  posts of the same kind ask for.
+  Ghana have a field "Language Requirement", usually "English", and no CEFR
+  level. Read against the CEFR, the tasks such posts list (greeting, taking
+  orders, answering questions, reporting problems) are B1 work. Listings
+  expire fast: of the ten found by search on 2026-11-28, only three still
+  showed the posting when re-read the same day, and only those are cited.
 
 ## The jobs
 
 | Job | Evidence | Regions |
 |---|---|---|
-| Shop and supermarket | Kenya: wholesale and retail trade, hotels and restaurants employed 9.7 of the 16.7 million informal-sector workers in 2023, the largest group (KNBS Economic Survey 2024, as reported by [Money254](https://money254.co.ke/post/knbs-2024-survey-reveals-sectors-with-highest-employment-rates); secondary); about 90% of new jobs in 2024 were informal ([Kenyans.co.ke](https://www.kenyans.co.ke/news/111751-kenyas-economy-adds-782300-new-jobs-2024-self-employed-and-unpaid-family-workers-rise)). A shop-attendant listing in Kenya sets the language field to English and asks for "good communication and customer service skills" ([BrighterMonday](https://www.brightermonday.co.ke/listings/shop-attendant-k7rr7n)). | Everywhere; English is the shop language in Ghana, Nigeria, Kenya, Uganda |
-| Café and restaurant | The same KNBS group; Kenya's accommodation and food services rose 6.1% to 102,900 formal jobs in 2024 ([The Star](https://www.the-star.co.ke/news/2025-05-06-why-90-of-new-jobs-in-kenya-are-informal)). Rwanda's travel and tourism supported just under 386,000 jobs in 2024 ([WTTC via Hospitality Net](https://www.hospitalitynet.org/news/4127604/rwandas-travel-tourism-sector-broke-all-records-in-2024-reveals-wttc)). A Kenyan waitress post asks for "strong verbal communication skills in Swahili and English" ([BrighterMonday](https://www.brightermonday.co.ke/listings/waitresses-9k8mex)). | Tourist cities, capitals with NGO and office staff |
-| Reception (hotel, clinic, office) | Front-desk posts in Kenya ask for "proficient in English (oral and written)" ([BrighterMonday](https://www.brightermonday.co.ke/listings/front-desk-representative-7jvxmd)); Nigeria lists "Language Requirement: English" ([Jobberman](https://www.jobberman.com/listings/front-desk-officer-6qqdr4)). | Hotels in tourist areas (East Africa, the Andes), clinics and offices everywhere |
-| Delivery | App delivery (Glovo, Bolt Food, Jumia Food and local platforms) grew in Lagos, Nairobi and Accra; Fairwork rated them and found poor conditions: in Nigeria Glovo scored 4 of 10 and the others 0 ([Fairwork Nigeria 2022](https://fairwork.oii.ox.ac.uk/en/fw/publications/fairwork-nigeria-ratings-2022-towards-equitable-work-for-all-platform-workers/), [Fairwork Ghana 2021](https://fairwork.oii.ox.ac.uk/en/fw/publications/fairwork-ghana-ratings-2021-labour-standards-in-the-platform-economy/)). The apps and many customers use English. No source gives a language requirement; the case rests on the apps' language and on the phone calls the job needs. | Lagos, Nairobi, Accra; large cities elsewhere |
-| Cleaning and housekeeping | Hotel housekeeping posts in Kenya, Nigeria and Ghana almost all list English, often with no more than secondary school and one or two years of experience ([Kenya](https://brightermonday.co.ke/listings/housekeeping-attendant-wrmmzp), [Nigeria](https://jobberman.com/listings/housekeeper-0knkr8), [Ghana](https://www.jobberman.com.gh/listings/room-attendant-local-hire-mg29wj-v1)). | Hotels and resorts (Zanzibar, the coast, capitals) |
-| Basic call centre and helplines | Entry-level agent posts in Nairobi ask for English and Swahili and about a year of experience ([BrighterMonday](https://www.brightermonday.co.ke/listings/call-center-agent-jqvkq6)); the international outsourcers ask for more: Teleperformance in Nairobi wants C1 ([BrighterMonday](https://www.brightermonday.co.ke/listings/customer-service-representatives-call-centre-operations-6q6j0p)). So B1 is the level of local, inbound helplines (a utility, a cooperative, a pay-as-you-go solar company), and a step towards the B2 track *Klientservo*. | Kenya, Uganda, Rwanda, Nigeria |
+| Shop and supermarket | Kenya: wholesale and retail trade, hotels and restaurants employed 9.7 of the 16.7 million informal-sector workers in 2023, the largest group (KNBS Economic Survey 2024, as reported by [Money254](https://money254.co.ke/post/knbs-2024-survey-reveals-sectors-with-highest-employment-rates); secondary); about 90% of new jobs in 2024 were informal ([Kenyans.co.ke](https://www.kenyans.co.ke/news/111751-kenyas-economy-adds-782300-new-jobs-2024-self-employed-and-unpaid-family-workers-rise)). English is an official language in Ghana, Nigeria, Kenya and Uganda, so it is a shop language in their cities. | Everywhere |
+| Café and restaurant | The same KNBS group; Kenya's accommodation and food services rose 6.1% to 102,900 formal jobs in 2024 ([The Star](https://www.the-star.co.ke/news/2025-05-06-why-90-of-new-jobs-in-kenya-are-informal)). Rwanda's travel and tourism supported just under 386,000 jobs in 2024 ([WTTC via Hospitality Net](https://www.hospitalitynet.org/news/4127604/rwandas-travel-tourism-sector-broke-all-records-in-2024-reveals-wttc)). A waitress post in Kenya names one language, English ([BrighterMonday](https://www.brightermonday.co.ke/listings/waitresses-9k8mex)). | Tourist cities, capitals with NGO and office staff |
+| Reception (hotel, clinic, office) | No listing that could be re-read; the case rests on tourism (above) and on the job itself: the front desk is where foreign guests speak first. | Hotels in tourist areas (East Africa, the Andes), clinics and offices |
+| Delivery | App delivery (Glovo, Bolt Food, Jumia Food and local platforms) grew in Lagos, Nairobi and Accra; Fairwork rated the platforms and found poor conditions: in Nigeria Glovo scored 4 of 10 and the others 0 ([Fairwork Nigeria 2022](https://fairwork.oii.ox.ac.uk/en/fw/publications/fairwork-nigeria-ratings-2022-towards-equitable-work-for-all-platform-workers/), [Fairwork Ghana 2021](https://fairwork.oii.ox.ac.uk/en/fw/publications/fairwork-ghana-ratings-2021-labour-standards-in-the-platform-economy/)). No source gives a language requirement; the case rests on the apps' language and on the phone calls the job needs. | Lagos, Nairobi, Accra; large cities elsewhere |
+| Cleaning and housekeeping | A room-attendant post at a hotel in Accra: "Language Requirement: English" ([Jobberman Ghana](https://www.jobberman.com.gh/listings/room-attendant-local-hire-mg29wj-v1)). Search summaries showed the same for housekeeping posts in Kenya and Nigeria, but those listings had expired when re-read. | Hotels and resorts (Zanzibar, the coast, capitals) |
+| Basic call centre and helplines | The international outsourcers ask for more than B1: Teleperformance in Nairobi wants "C1 Advanced English proficiency" ([BrighterMonday](https://www.brightermonday.co.ke/listings/customer-service-representatives-call-centre-operations-6q6j0p)). So B1 is the level of local, inbound helplines (a utility, a cooperative, a pay-as-you-go solar company), and a step towards the B2 track *Klientservo*. Entry-level agent posts seen in search (Nairobi, English and Swahili, about a year of experience) had expired when re-read. | Kenya, Uganda, Rwanda, Nigeria |
 
 Thin or missing: figures for these jobs outside Africa, and any survey of the
 English level that employers really test at the counter. Iran and Latin
@@ -67,32 +67,36 @@ six job sets close B1.
 
 ## Terminology check (2026-11-28)
 
-The new pages and sets were checked as the C2 note describes: ReVo (revo-fonto
-of 2026-03, marks below) for words, PMEG and CONVENTIONS for grammar terms.
-Kept, attested: kaso and kasisto (`kas.0o`, `kas.0isto`), kvitanco
-(`kvitan.0o`), restmono (`mon.rest0o`), rabato, stoko, breto, garantio,
-interŝanĝi, trinkmono (`mon.trink0o`), menuo, kelnero, antaŭmanĝaĵo
-(`mangx.antaux0ajxo`, replacing "antaŭmanĝo"), deserto, ingredienco, kradrosti,
-vegetarano, alergio, pasifloro, ananaso, arakido, patkuko, akceptejo,
-akceptisto, registriĝi, rezervo, inkluzivi, teretaĝo, lifto, bagaĝo, pasvorto,
-kokao (the Andean plant, `koka.0o`), ĉambristino, litotuko, kapkuseno, mantuko,
-banĉambro, polvosuĉilo (`sucx.polvo0ilo`), ŝvabri, senpolvigi, balai,
-desinfekti, lavotaĵo, trovitaĵo, klimatizilo, krano, liki, aplikaĵo, pakaĵo,
-kasko, orientilo (*landmark*), pordego, vojkruciĝo, apoteko, hibisko,
-vojimposto, kapaŭskultilo, glumarko, tajpi, teknikisto (var. of teĥnikisto),
-revoki (`vok.re0i`, with "telefoni denove" beside it), Mombaso, Lagoso.
-Regular derivations of attested roots in their plain meaning stay as
+The new pages and sets were checked as the C2 note describes: every word that
+`tools/kursvortoj.mjs` flags in kurso/41–46 was looked up in ReVo (revo-fonto
+of 2026-03, marks below); the sets' explanations use only the grammar terms
+the grammar pages already use (CONVENTIONS' table and the English-only terms),
+so no new grammar term needed PMEG. Kept, attested: kaso and kasisto
+(`kas.0o`, `kas.0isto`), kvitanco (`kvitan.0o`), restmono (`mon.rest0o`),
+rabato, stoko, breto, garantio, interŝanĝi, trinkmono (`mon.trink0o`), menuo,
+kelnero, antaŭmanĝaĵo (`mangx.antaux0ajxo`, replacing "antaŭmanĝo"), deserto,
+ingredienco, kradrosti, spici, vegetarano, alergio, pasifloro, ananaso,
+arakido, patkuko, akceptejo, akceptisto, registriĝi, rezervo, inkluzivi,
+teretaĝo, lifto, bagaĝo, pasvorto, kokao (the Andean plant, `koka.0o`),
+ĉambristino, litotuko, kapkuseno, mantuko, banĉambro, polvosuĉilo
+(`sucx.polvo0ilo`), ŝvabri, senpolvigi, balai, desinfekti, lavotaĵo,
+trovitaĵo, klimatizilo, krano, liki, aplikaĵo, pakaĵo, kasko, motorciklo,
+orientilo (*landmark*), pordego, vojkruciĝo, bloki, apoteko, hibisko,
+vojimposto (`impost.voj0o`, "pagenda pro la uzo de strato"), kapaŭskultilo,
+glumarko, tajpi, konfuzi, teknikisto (var. of teĥnikisto), revoki
+(`vok.re0i`, with "telefoni denove" beside it), Mombaso, Lagoso. Regular
+derivations and compounds of attested roots in their plain meaning stay as
 paraphrases: vendisto, liveristo, liveraĵo, repago, provejo (ReVo's *vestejo*
-is a cloakroom), kokidaĵo, reŝargi, sendrata reto, kontonumero.
+is a cloakroom), kokidaĵo, reŝargi, sendrata reto, kontonumero, ĉambroservo,
+helpolinio (glossed "telefona servo por helpi klientojn" at first use).
 
 Replaced by a paraphrase: *side dish* "kromplado" → "aldona plado";
 *vacuum* "polvosuĉi" → "purigi per polvosuĉilo"; *beach towel* "strandotuko" →
 "granda tuko por la strando"; *toll gate* → "loko, kie oni pagas
-vojimposton"; *helpline* → "helpolinio, telefona servo por helpi klientojn";
-*check in / check out* → "alveni kaj registriĝi / pagi kaj forlasi la
-hotelon". The Ghanaian cedi has no Esperanto name in ReVo (*cedo* is from
-*cedi*, to yield), so it stays "cedi (la mono de Ganao)". Grammar terms that
-only English has stay English (*question tag*, *present perfect*, *past
-progressive*, *bare infinitive*, *stative verb*), as CONVENTIONS asks.
-City names follow the course's earlier pages (Kigalo, Najrobo) even where ReVo
-has another form (Kigalio, Najrobio), so the course stays consistent.
+vojimposton"; *jollof rice* "ĵolofa rizo" → "rizo kuirita kun tomatoj kaj
+spicoj"; *check in / check out* → "alveni kaj registriĝi / pagi kaj forlasi
+la hotelon". The Ghanaian cedi has no Esperanto name in ReVo (*cedo* is from
+*cedi*, to yield), so it stays "cedi (la mono de Ganao)". Language and place
+names ReVo lacks (la svahila, la luganda, Akrao, Kusko) follow the course's
+earlier pages or common usage; where the course already wrote Kigalo and
+Najrobo, those stay, though ReVo has Kigalio and Najrobio.

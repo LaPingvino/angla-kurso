@@ -11,8 +11,8 @@ etikedoj: []
 Ĉi tiu fako estas por vi, se vi servas en kafejo, restoracio aŭ hotela manĝejo. Tia
 laboro kreskas kun la turismo: en Ruando la turismo subtenis preskaŭ 386 000 laborojn en
 2024 ([WTTC, per Hospitality Net](https://www.hospitalitynet.org/news/4127604/rwandas-travel-tourism-sector-broke-all-records-in-2024-reveals-wttc)).
-Anoncoj por kelneroj en Kenjo petas «bonan parolan komunikadon en la svahila kaj la
-angla» ([ekzemplo ĉe BrighterMonday](https://www.brightermonday.co.ke/listings/waitresses-9k8mex)).
+Anonco por kelnerinoj en Kenjo petas kiel lingvon nur la anglan
+([BrighterMonday](https://www.brightermonday.co.ke/listings/waitresses-9k8mex)).
 
 En kafejo la frazoj estas mallongaj kaj ĉiam la samaj, do ili estas bona komenco: saluti,
 preni mendon, demandi pri alergioj, porti la fakturon. Ĉi tie vi trovas la vortojn, la
@@ -147,7 +147,7 @@ neregistaraj organizaĵoj, kaj kelkaj turistoj. Hodiaŭ venas virino kun sia fil
 
 Aline faras tion, kion bona kelnero ĉiam faras pri alergioj: ŝi dankas, ŝi kontrolas
 ĉiujn partojn de la plado (ne nur la patkukojn, ankaŭ la saŭcon) kaj ŝi proponas
-solvon. Pri alergio oni neniam diveni: se vi ne certas, diru *Let me check with the
+solvon. Pri alergio neniam divenu: se vi ne certas, diru *Let me check with the
 kitchen* (Mi demandos en la kuirejo).
 
 ## Sonoj {#sonoj nivelo=B1}

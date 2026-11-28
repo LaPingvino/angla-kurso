@@ -14,5 +14,5 @@ angla-priskribo: Neaj demandoj, question tags kaj nerektaj demandoj sen inversio
 <$ekzerco id="dn-07" speco="plenigi" demando="Do you know ___ the bus stops here? (ĉu)" respondoj="if / whether" traduko="Ĉu vi scias, ĉu la buso haltas ĉi tie?" klarigo="La Esperanta ĉu en nerekta demando = if aŭ whether."/>
 <$ekzerco id="dn-08" speco="elekto" demando="Don't you like it? – ___. I don't like it. (Ne, mi ne ŝatas ĝin.)" opcioj="Yes|No" gusta="1" traduko="Ĉu vi ne ŝatas ĝin? – Ne, mi ne ŝatas ĝin." klarigo="En la angla yes kaj no rilatas al la fakto: No = la nea fakto estas vera. Aldonu la mallongan respondon: No, I don't."/>
 <$ekzerco id="dn-09" speco="ordigi" respondoj="Could you tell me how much this costs?" traduko="Ĉu vi povus diri al mi, kiom ĉi tio kostas?"/>
-<$ekzerco id="dn-10" speco="elekto" demando="I'm late, ___?" opcioj="am I not|aren't I|isn't I" gusta="1" traduko="Mi malfruas, ĉu ne?" klarigo="La question tag por I am estas aren't I (am I not estas tre formala)."/>
+<$ekzerco id="dn-10" speco="elekto" demando="I'm late, ___?" opcioj="aren't I|isn't I|amn't I" gusta="0" traduko="Mi malfruas, ĉu ne?" klarigo="La question tag por I am estas aren't I. Isn't I kaj amn't I ne estas norma angla."/>
 </$ekzercaro>

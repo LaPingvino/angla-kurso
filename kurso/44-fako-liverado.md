@@ -11,7 +11,7 @@ etikedoj: []
 Ĉi tiu fako estas por vi, se vi liveras manĝaĵojn, pakaĵojn aŭ varojn per motorciklo,
 biciklo aŭ aŭto, ofte per aplikaĵo. En la grandaj urboj de Afriko tia laboro rapide
 kreskis: Fairwork (Universitato de Oksfordo) taksis la laborkondiĉojn de platformoj kiel
-Glovo, Bolt Food kaj Jumia Food en Kenjo, Niĝerio kaj Ganao, kaj trovis ilin ofte
+Glovo, Bolt Food kaj Jumia Food en Niĝerio kaj Ganao, kaj trovis ilin ofte
 malbonaj ([Fairwork Nigeria 2022](https://fairwork.oii.ox.ac.uk/en/fw/publications/fairwork-nigeria-ratings-2022-towards-equitable-work-for-all-platform-workers/),
 [Fairwork Ghana 2021](https://fairwork.oii.ox.ac.uk/en/fw/publications/fairwork-ghana-ratings-2021-labour-standards-in-the-platform-economy/)).
 
@@ -131,7 +131,7 @@ pluva vespero, kaj la trafiko estas terura.
 - *I'm close* — mi estas proksime
 - *a pharmacy with a green sign* — apoteko kun verda ŝildo
 - *on the same side* — sur la sama flanko
-- *jollof rice* — ĵolofa rizo, rizo kuirita kun tomatoj kaj spicoj
+- *jollof rice* — rizo kuirita kun tomatoj kaj spicoj, tipa en Okcidenta Afriko
 - *Zobo* — niĝeria trinkaĵo el hibisko
 
 En multaj urboj la numeroj de la domoj ne helpas multe. Tial la liveristo kaj la
