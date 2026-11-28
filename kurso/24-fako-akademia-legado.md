@@ -138,7 +138,7 @@ rapide ol la teksto, kio estas la rezulto. Legu ilin tiel:
 5. la notojn sub la tabelo: tie oni trovas la fonton kaj la limigojn.
 
 - *Figure 2 shows a steady decline in rainfall.* — La figuro 2 montras konstantan malkreskon de la pluvokvanto.
-- *The error bars indicate a 95% confidence interval.* — La erarstrekoj montras 95-procentan fidintervalon.
+- *The error bars indicate a 95% confidence interval.* — La strekoj de necerteco montras la intervalon, en kiu la vera valoro troviĝas kun 95-procenta probableco.
 - *Table 3 summarises the characteristics of the sample.* — La tabelo 3 resumas la ecojn de la specimeno.
 
 Vidu ankaŭ [Priskribi datumojn](09-numeraloj.md#datumoj).

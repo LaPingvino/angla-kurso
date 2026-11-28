@@ -310,7 +310,7 @@ Je C2 la pasivo aperas en kunmetitaj ŝablonoj, kiujn Esperanto diras tute alie.
 - ***Be made to*, *be seen to*, *be heard to***: en la aktivo sen *to* (*They made him
   wait*, *We saw her leave*), en la pasivo kun *to*: *He was made to wait*, *She was
   seen to leave*.
-- ***Be* + *-ing* + *-ed*** (pasivo progresiva) kaj perfekta progresiva: *The bridge is
+- ***Be* + *-ing* + *-ed*** (pasiva *progressive*) kaj pasiva *perfect progressive*: *The bridge is
   being repaired*; tre malofte *has been being repaired*, kion oni evitas.
 - ***Need* + *-ing*** kun pasiva senco (BA ankaŭ *want*): *The roof needs repairing* =
   *needs to be repaired*.

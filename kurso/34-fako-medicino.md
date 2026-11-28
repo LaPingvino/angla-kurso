@@ -45,8 +45,8 @@ en kaza prezento estas neŭtrala (*diras, ke ne*), ne akuzo pri mensogo.
 
 ## La klinika provo {#provo nivelo=C2}
 
-La plej alta ŝtupo de pruvo en medicino estas la hazardigita kontrolita provo (*randomised
-controlled trial*, *RCT*), kaj super ĝi la sistema revuo de pluraj provoj (*systematic
+La plej alta ŝtupo de pruvo en medicino estas la hazardigita klinika studo kun kontrola grupo (*randomised
+controlled trial*, *RCT*), kaj super ĝi la studoj, kiuj kunigas la rezultojn de multaj provoj (*systematic
 review*, *meta-analysis*). Ilia lingvo:
 
 | Angle | Esperanto |
@@ -55,16 +55,16 @@ review*, *meta-analysis*). Ilia lingvo:
 | *double-blind* | duoble blinda (nek paciento nek kuracisto scias) |
 | *placebo-controlled* | kontrolita per placebo |
 | *the primary outcome* / *secondary outcomes* | la ĉefa rezulto / la flankaj rezultoj |
-| *adverse events*, *side effects* | malfavoraj okazaĵoj, kromefikoj |
+| *adverse events*, *side effects* | malbonaj okazaĵoj ĉe la pacientoj, kromefikoj |
 | *the intervention arm* / *the control arm* | la interveno-grupo / la kontrola grupo |
-| *intention-to-treat analysis* | analizo laŭ la intenco kuraci |
+| *intention-to-treat analysis* | analizo de ĉiuj pacientoj en la grupo, al kiu ili estis asignitaj |
 | *loss to follow-up* | perdo de partoprenantoj dum la sekvado |
 | *number needed to treat (NNT)* | nombro kuracenda (por eviti unu kazon) |
 | *relative risk reduction* / *absolute risk reduction* | relativa / absoluta malpliigo de risko |
 
 - *Participants were randomly assigned to receive either the new drug or placebo.* — La partoprenantoj estis hazarde dividitaj por ricevi aŭ la novan medikamenton aŭ placebon.
 - *The primary outcome was death within 28 days.* — La ĉefa rezulto estis morto ene de 28 tagoj.
-- *Adverse events were rare and mostly mild.* — Malfavoraj okazaĵoj estis maloftaj kaj plejparte mildaj.
+- *Adverse events were rare and mostly mild.* — Malbonaj okazaĵoj ĉe la pacientoj estis maloftaj kaj plejparte mildaj.
 
 **Atentu la du riskojn.** *The drug halved the risk* (relativa) povas signifi falon de 2 % al
 1 % (absoluta malpliigo: unu procenta poento). Bona leganto ĉiam serĉas ambaŭ ciferojn.
@@ -163,18 +163,18 @@ Akcento de oftaj fakaj vortoj (la akcentita silabo grandlitere):
 - *a history of* — historio de, daŭro de (simptomo)
 - *on examination* — ĉe la ekzameno
 - *an impression* — impreso, provizora diagnozo
-- *a differential diagnosis* — diferenciga diagnozo
+- *a differential diagnosis* — la malsanoj, kiuj povus klarigi la simptomojn
 - *to rule out* — ekskludi
 - *an admission*, *to admit* — akcepto en hospitalon, akcepti
 - *to discharge* — eligi (el hospitalo)
 - *a referral*, *to refer* — sendo al specialisto, sendi
 - *a ward round* — vizito ĉe la litoj
-- *a randomised controlled trial* — hazardigita kontrolita provo
+- *a randomised controlled trial* — hazardigita klinika studo kun kontrola grupo
 - *double-blind* — duoble blinda
 - *the primary outcome* — la ĉefa rezulto
-- *an adverse event* — malfavora okazaĵo
+- *an adverse event* — malbona okazaĵo ĉe paciento dum kuracado aŭ studo
 - *a side effect* — kromefiko
-- *a meta-analysis* — metaanalizo
+- *a meta-analysis* — analizo, kiu kunigas la rezultojn de pluraj studoj
 - *a guideline* — gvidlinio
 - *a conditional recommendation* — kondiĉa rekomendo
 - *a contraindication* — kontraŭindiko
@@ -183,7 +183,7 @@ Akcento de oftaj fakaj vortoj (la akcentita silabo grandlitere):
 - *malignant* — maligna, kancera
 - *oedema* — edemo, ŝvelo
 - *to administer* — doni (medikamenton)
-- *informed consent* — informita konsento
+- *informed consent* — konsento post plena klarigo de la celo kaj la riskoj
 
 ## Sceno: kaza konferenco en Bukavu {#sceno nivelo=C2}
 

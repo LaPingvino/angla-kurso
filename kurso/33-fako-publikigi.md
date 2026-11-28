@@ -15,7 +15,7 @@ iuj grupoj ofte evitis paroli en anglalingvaj konferencoj
 ([PLOS Biology](https://pmc.ncbi.nlm.nih.gov/articles/PMC10353817)). La lingvo de ĉi tiuj
 situacioj estas tre fiksa, kaj tial lernebla.
 
-## La kovroletero {#kovroletero nivelo=C2}
+## La *cover letter* {#kovroletero nivelo=C2}
 
 Kun la artikolo vi sendas al la redaktoro mallongan leteron (*cover letter*). Ĝi diras,
 kion vi sendas, kial ĝi taŭgas por ĉi tiu revuo, kaj ke ĝi ne estas sendita aliloke.
@@ -85,7 +85,7 @@ encourage the authors to...* estas ĝentilaj, sed seriozaj: ili estas petoj, ne 
 ## Prezenti en konferenco {#prelego nivelo=C2}
 
 Konferenca prelego daŭras kutime 10–15 minutojn. Parolo ne estas laŭtlegata artikolo:
-mallongaj frazoj, multaj signovortoj (*signposting*), kaj ripeto de la ĉefa mesaĝo.
+mallongaj frazoj, multe da *signposting* (frazoj, kiuj montras la strukturon de la prelego), kaj ripeto de la ĉefa mesaĝo.
 
 **Komenco**: *Good morning. I'm Grace Namutebi from Makerere University, and I'm going to
 talk about cholera around Lake Victoria. The main message of this talk is simple: outbreaks
@@ -146,7 +146,7 @@ iliaj tipaj frazoj:
 interview 200 farmers*, ne ✗ *We would like to try to interview some farmers*. La
 singardo apartenas al la rezultoj, ne al la plano.
 
-- *Pilot data from three clinics indicate that the approach is feasible.* — Pilotaj datumoj el tri klinikoj montras, ke la aliro estas farebla.
+- *Pilot data from three clinics indicate that the approach is feasible.* — Datumoj el antaŭa malgranda provo en tri klinikoj montras, ke la aliro estas farebla.
 - *The findings will directly inform district health planning.* — La trovoj rekte informos la distriktan sanplanadon.
 
 ## Vortoj {#vortoj nivelo=C2}
@@ -154,26 +154,26 @@ singardo apartenas al la rezultoj, ne al la plano.
 - *a manuscript* — manuskripto
 - *to submit* — sendi (por publikigo)
 - *a submission* — sendaĵo
-- *a cover letter* — kovroletero
-- *peer review* — kolega recenzado
+- *a cover letter* — letero, kiu akompanas la manuskripton
+- *peer review* — recenzado de la artikolo fare de aliaj fakuloj antaŭ la publikigo
 - *a reviewer*, *a referee* — recenzisto
 - *minor revisions* — malgrandaj revizioj
 - *major revisions* — grandaj revizioj
 - *to resubmit* — resendi
 - *a rebuttal* — refuto, kontraŭargumento
-- *a preprint* — antaŭpresaĵo
+- *a preprint* — artikolo publikigita antaŭ la recenzado
 - *an abstract*, *a call for abstracts* — resumo, alvoko por resumoj
 - *a poster session* — afiŝa sesio
-- *a keynote* — ĉefprelego
-- *a panel discussion* — panela diskuto
+- *a keynote* — la ĉefa prelego de konferenco
+- *a panel discussion* — diskuto de pluraj fakuloj antaŭ la publiko
 - *to chair a session* — prezidi sesion
-- *signposting* — signovortoj, gvidaj frazoj
+- *signposting* — gvidaj frazoj, kiuj montras la strukturon
 - *a grant*, *a grant proposal* — subvencio, subvencia propono
 - *feasibility* — farebleco
-- *pilot data* — pilotaj datumoj
+- *pilot data* — datumoj el antaŭa malgranda provo
 - *an open-access fee* — kotizo por libera aliro
 - *a co-author* — kunaŭtoro
-- *the corresponding author* — la koresponda aŭtoro
+- *the corresponding author* — la aŭtoro, kiu respondas al la revuo kaj al la legantoj
 
 ## Sceno: la unua prelego, el Kampalo {#sceno nivelo=C2}
 

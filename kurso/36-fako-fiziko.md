@@ -67,7 +67,7 @@ vortoj havas: *five kilograms*. Inter nombro kaj simbolo staras spaco: *20 °C*,
 Eksperimentaj artikoloj priskribas la aparaton (*the experimental setup*), la mezurojn
 kaj la necertecojn.
 
-- *The setup consists of a laser, a beam splitter and two detectors.* — La aranĝo konsistas el lasero, radiodividilo kaj du detektiloj.
+- *The setup consists of a laser, a beam splitter and two detectors.* — La aranĝo konsistas el lasero, optika ilo, kiu dividas la radion en du, kaj du detektiloj.
 - *The sample is mounted on a rotating stage.* — La specimeno estas muntita sur turniĝanta platformo.
 - *Measurements were repeated five times, and the mean is reported.* — La mezuroj estis ripetitaj kvinfoje, kaj la meznombro estas raportita.
 - *The dominant source of uncertainty is the calibration of the detector.* — La ĉefa fonto de necerteco estas la kalibrado de la detektilo.
@@ -77,16 +77,16 @@ kaj la necertecojn.
 *a reading* (valoro legita sur instrumento), *resolution* (la plej malgranda distingebla
 diferenco), *sensitivity* (sentiveco), *noise* (bruo), *signal-to-noise ratio*.
 
-## Modeloj kaj proksimumoj {#modeloj nivelo=C2}
+## Modeloj kaj aproksimoj {#modeloj nivelo=C2}
 
-Teoria fiziko faras supozojn kaj proksimumojn, kaj la angla havas fiksajn formulojn por
+Teoria fiziko faras supozojn kaj aproksimojn, kaj la angla havas fiksajn formulojn por
 diri, kion oni forlasas.
 
 | Formulo | Senco |
 |---------|-------|
 | *We assume that...* | ni supozas, ke |
 | *We neglect friction.* | ni ne konsideras la frotadon |
-| *to first order* | en la unua proksimumo |
+| *to first order* | en la unua aproksimo |
 | *in the limit of small x* | kiam x estas tre malgranda |
 | *without loss of generality* | sen perdo de ĝeneraleco |
 | *it follows that* | el tio sekvas, ke |
@@ -95,7 +95,7 @@ diri, kion oni forlasas.
 | *a toy model* | tre simpligita modelo (por kompreni la principon) |
 | *a free parameter* | libera parametro (ne fiksita de la teorio) |
 
-- *To first order, the energy is independent of temperature.* — En la unua proksimumo la energio ne dependas de la temperaturo.
+- *To first order, the energy is independent of temperature.* — En la unua aproksimo la energio ne dependas de la temperaturo.
 - *In the limit of low density, the gas behaves ideally.* — Kiam la denseco estas tre malalta, la gaso kondutas ideale.
 - *Substituting equation (2) into (4), we obtain...* — Metante la ekvacion (2) en (4), ni ricevas...
 
@@ -139,7 +139,7 @@ Akcento de fizikaj vortoj (la akcentita silabo grandlitere): *PHYsics* /ˈfɪzɪ
 
 ## Vortoj {#vortoj nivelo=C2}
 
-- *squared* — kvadratita, en kvadrato
+- *squared* — kvadratigita, en kvadrato
 - *cubed* — en kubo
 - *the square root of* — la kvadrata radiko de
 - *proportional to* — proporcia al
@@ -147,15 +147,15 @@ Akcento de fizikaj vortoj (la akcentita silabo grandlitere): *PHYsics* /ˈfɪzɪ
 - *the derivative* — la derivaĵo
 - *the integral* — la integralo
 - *to tend to* (infinity) — iri al (senfino)
-- *an order of magnitude* — grandordo
+- *an order of magnitude* — proksimume dekobla diferenco
 - *the setup* — la eksperimenta aranĝo
 - *a detector* — detektilo
 - *calibration* — kalibrado
 - *resolution* — distingivo, rezolucio
 - *the signal-to-noise ratio* — la proporcio de signalo al bruo
 - *to neglect* — ne konsideri (por simpligi)
-- *to first order* — en la unua proksimumo
-- *an approximation* — proksimumo
+- *to first order* — en la unua aproksimo
+- *an approximation* — aproksimo
 - *a free parameter* — libera parametro
 - *a toy model* — tre simpligita modelo
 - *momentum* — movokvanto
@@ -192,6 +192,6 @@ malvarmaj atomoj al kolokvo; profesorino el Italio sekvas per video kaj demandas
 </div>
 
 - *The rate falls off roughly as one over the depth squared.* — La rapido malkreskas proksimume kiel unu dividita per la kvadrato de la profundo.
-- *That's where our approximation breaks down.* — Tie nia proksimumo ne plu validas.
-- *To first order your model works, but only in the limit of deep traps.* — En la unua proksimumo via modelo funkcias, sed nur por profundaj kaptiloj.
+- *That's where our approximation breaks down.* — Tie nia aproksimo ne plu validas.
+- *To first order your model works, but only in the limit of deep traps.* — En la unua aproksimo via modelo funkcias, sed nur por profundaj kaptiloj.
 - *Referees like to see where a model stops working.* — Recenzistoj ŝatas vidi, kie modelo ĉesas funkcii.

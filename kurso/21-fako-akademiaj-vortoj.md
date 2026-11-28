@@ -59,7 +59,7 @@ eseo. *Utilise* anstataŭ *use* ne faras vian tekston pli bona; ĝi nur faras ĝ
 - *to analyse* (UA *analyze*) — analizi
 - *findings* — rezultoj, trovoj (de esploro)
 - *to conduct* / *to carry out a study* — fari studon
-- *a case study* — kazesploro
+- *a case study* — detala esploro de unu kazo
 - *fieldwork* — kampa laboro (esplorado surloke)
 - *a limitation* — limigo, malforta punkto de studo
 - *The survey was carried out in four districts of Kampala.* — La enketo estis farita en kvar distriktoj de Kampalo.

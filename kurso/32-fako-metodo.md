@@ -29,7 +29,7 @@ reguloj:
 
 Ofta ordo: dezajno → loko kaj partoprenantoj → proceduroj → mezuroj → analizo → etiko.
 
-- *A cross-sectional survey was conducted in 24 villages between March and June 2025.* — Transversa enketo estis farita en 24 vilaĝoj inter marto kaj junio 2025.
+- *A cross-sectional survey was conducted in 24 villages between March and June 2025.* — Enketo je unu momento estis farita en 24 vilaĝoj inter marto kaj junio 2025.
 - *Participants were recruited through community health workers.* — La partoprenantoj estis varbitaj pere de komunumaj sanlaboristoj.
 - *Households were selected at random from the district register.* — La domanaroj estis hazarde elektitaj el la distrikta registro.
 - *The study was approved by the ethics committee of the University of Yaoundé I.* — La studo estis aprobita de la etika komitato de la Universitato de Jaundeo I.
@@ -44,21 +44,21 @@ elektita.
 |-------|-----------|-------|
 | *the mean*, *the average* | la meznombro, la mezumo | *mean* en artikoloj |
 | *the median* | la mediano | la meza valoro |
-| *the standard deviation (SD)* | la norma devio | *mean ± SD* |
-| *a confidence interval (CI)* | fidintervalo | *95% CI 1.2–3.4* |
-| *a p-value* | p-valoro | *p < 0.05* |
+| *the standard deviation (SD)* | la varianca devio | *mean ± SD* |
+| *a confidence interval (CI)* | intervalo, en kiu la vera valoro probable troviĝas | *95% CI 1.2–3.4* |
+| *a p-value* | la probablo de tia rezulto, se nur hazardo agus | *p < 0.05* |
 | *statistically significant* | statistike signifa | ne *grava*! |
-| *an odds ratio (OR)* | ŝancoproporcio | medicino, epidemiologio |
-| *a sample*, *sample size* | specimeno, specimena grandeco | *n = 240* |
+| *an odds ratio (OR)* | proporcio inter la ŝancoj en du grupoj | medicino, epidemiologio |
+| *a sample*, *sample size* | specimeno, nombro de partoprenantoj aŭ specimenoj | *n = 240* |
 | *a variable* | variablo | *dependent / independent* |
-| *an outlier* | ekstremaĵo, malkutima valoro | |
+| *an outlier* | malkutima valoro, malproksima de la aliaj | |
 | *to adjust for* | korekti laŭ | *adjusted for age and sex* |
 
 **Kiel legi laŭte**: *p < 0.05* = *p less than nought point nought five* (BA) aŭ *p less
 than point oh five* (UA); *95% CI* = *ninety-five per cent confidence interval*; *n = 240* =
 *n equals two hundred and forty*.
 
-- *Mean age was 34.2 years (SD 8.1).* — La meza aĝo estis 34,2 jaroj (norma devio 8,1).
+- *Mean age was 34.2 years (SD 8.1).* — La meza aĝo estis 34,2 jaroj (varianca devio 8,1).
 - *The difference was statistically significant (p = 0.003).* — La diferenco estis statistike signifa (p = 0,003).
 - *After adjusting for income, the association was no longer significant.* — Post korekto laŭ la enspezoj la asocio ne plu estis signifa.
 
@@ -85,24 +85,24 @@ Kaŭzaj vortoj kaŝiĝas: *the impact of*, *led to*, *resulted in*, *the effect 
 
 - ✗ *Our survey shows the impact of mobile phones on school results.* → ✓ *Our survey shows an association between mobile phone ownership and school results.* — Nia enketo montras asocion inter posedo de poŝtelefonoj kaj lernejaj rezultoj.
 
-***Reverse causation*** (inversa kaŭzeco): eble ne X kaŭzas Y, sed Y kaŭzas X. ***A
-confounder*** (konfuziga faktoro): tria afero Z kaŭzas ambaŭ.
+***Reverse causation*** (la kaŭzo iras en la mala direkto): eble ne X kaŭzas Y, sed Y kaŭzas X. ***A
+confounder*** (tria faktoro, kiu influas ambaŭ): tria afero Z kaŭzas ambaŭ.
 
 ## Necerteco kaj eraro {#necerteco nivelo=C2}
 
 Ĉiu mezuro havas necertecon, kaj la angla havas precizan lingvon por ĝi.
 
 - *approximately*, *roughly*, *of the order of* (proksimume; *of the order of 10⁶* = proksimume miliono)
-- *within the margin of error* (ene de la marĝeno de eraro)
+- *within the margin of error* (ene de la erarmarĝeno)
 - *an estimate*, *to estimate*, *an estimated 3,000 people* (ĉirkaŭ 3 000, laŭ takso)
 - *a range of*, *ranging from... to...*
-- *error bars* (erarstrekoj en figuro)
+- *error bars* (strekoj en figuro, kiuj montras la necertecon)
 - *a systematic error* / *a random error* (sistema / hazarda eraro)
 - *accuracy* / *precision*: *accuracy* = kiom proksime al la vera valoro; *precision* = kiom
   similaj estas ripetitaj mezuroj.
 
 - *An estimated 12,000 households were affected.* — Laŭ takso 12 000 domanaroj estis trafitaj.
-- *The two values agree within the margin of error.* — La du valoroj kongruas ene de la marĝeno de eraro.
+- *The two values agree within the margin of error.* — La du valoroj kongruas ene de la erarmarĝeno.
 - *The method is precise but not accurate: it gives the same wrong answer every time.* — La metodo estas preciza, sed ne ĝusta: ĝi donas ĉiufoje la saman malĝustan respondon.
 
 **Kontrasto kun Esperanto.** Esperanto ofte uzas *precizeco* por ambaŭ *accuracy* kaj
@@ -132,28 +132,28 @@ aŭ *To our knowledge, no study has...*
 
 ## Vortoj {#vortoj nivelo=C2}
 
-- *a cross-sectional study* — transversa studo (je unu momento)
-- *a longitudinal study* — longitudina studo (dum tempo)
-- *a randomised controlled trial* — hazardigita kontrolita provo
-- *a cohort* — kohorto
+- *a cross-sectional study* — studo je unu momento
+- *a longitudinal study* — studo, kiu sekvas la samajn homojn dum tempo
+- *a randomised controlled trial* — hazardigita studo kun kontrola grupo
+- *a cohort* — grupo de homoj, kiun oni sekvas dum tempo
 - *a control group* — kontrola grupo
 - *to recruit participants* — varbi partoprenantojn
 - *at random* — hazarde (laŭ metodo)
 - *the mean* — la meznombro
 - *the median* — la mediano
-- *the standard deviation* — la norma devio
-- *a confidence interval* — fidintervalo
+- *the standard deviation* — la varianca devio
+- *a confidence interval* — intervalo, en kiu la vera valoro probable troviĝas
 - *statistically significant* — statistike signifa
 - *to adjust for* — korekti laŭ
-- *an outlier* — ekstremaĵo, malkutima valoro
-- *a confounder* — konfuziga faktoro
-- *reverse causation* — inversa kaŭzeco
+- *an outlier* — malkutima valoro, malproksima de la aliaj
+- *a confounder* — tria faktoro, kiu influas ambaŭ variablojn
+- *reverse causation* — la kaŭzo iras en la mala direkto (Y kaŭzas X)
 - *an association* — asocio, ligo
-- *the margin of error* — la marĝeno de eraro
+- *the margin of error* — la erarmarĝeno
 - *accuracy* — ĝusteco (proksimeco al la vera valoro)
 - *precision* — precizeco (simileco de ripetitaj mezuroj)
 - *a gap in the literature* — breĉo en la literaturo
-- *a sample size* — specimena grandeco
+- *a sample size* — la nombro de partoprenantoj aŭ specimenoj
 - *to replicate* — ripeti (studon)
 
 ## Sceno: metoda laborejo en Jaundeo {#sceno nivelo=C2}

@@ -117,9 +117,9 @@ preskaŭ la sama konduto. *Assertive* estas bona, *aggressive* malbona.
 
 - *integrity* — integreco, honesteco
 - *accountability* — respondeco (antaŭ aliaj)
-- *transparency* — travideblo, malfermiteco
+- *transparency* — travidebleco, malfermiteco
 - *a conflict of interest* — konflikto de interesoj
-- *informed consent* — informita konsento
+- *informed consent* — konsento post plena klarigo de la celo kaj la riskoj
 - *plagiarism*, *to plagiarise* — plagiato, plagiati
 - *misconduct* — miskonduto (profesia, scienca)
 - *to fabricate data* — elpensi datumojn
@@ -141,7 +141,7 @@ faris.
 - *monetary* — mona (de la centra banko)
 - *austerity* — ŝparpolitiko
 - *remittances* — monsendoj (de elmigrintoj al familio)
-- *liquidity* — likvideco, disponebla mono
+- *liquidity* — disponebla mono
 - *inflation-adjusted*, *in real terms* — korektita laŭ inflacio
 - *a recession*, *a downturn* — recesio, malkresko
 - *debt relief* — malpliigo de ŝuldoj
@@ -163,19 +163,19 @@ faris.
 
 - *mitigation* — mildigo (malpliigi la kaŭzojn, ekz. la emisiojn)
 - *adaptation* — adaptiĝo (vivi kun la efikoj)
-- *resilience*, *resilient* — rezisteco, rezista (kapablo reveni post ŝoko)
+- *resilience*, *resilient* — kapablo reveni post ŝoko, kapabla reveni post ŝoko
 - *drought-prone*, *flood-prone* — ema al sekeco, al inundoj
-- *a carbon sink* — karbona absorbilo (arbaro, oceano)
+- *a carbon sink* — arbaro, oceano aŭ grundo, kiu sorbas pli da karbono, ol ĝi eligas
 - *deforestation*, *reforestation* — senarbarigo, rearbarigo
 - *desertification* — dezertiĝo
-- *a tipping point* — renversiĝa punkto
+- *a tipping point* — punkto, post kiu ŝanĝo ne plu haltas
 - *emissions*, *to curb emissions* — emisioj, bremsi emisiojn
 - *biodiversity loss* — perdo de biodiverseco
 - *loss and damage* — perdo kaj damaĝo (de klimata ŝanĝo)
 - *a just transition* — justa transiro
-- *Mangroves act as a carbon sink and protect the coast.* — Mangrovoj funkcias kiel karbona absorbilo kaj protektas la marbordon.
+- *Mangroves act as a carbon sink and protect the coast.* — Mangrovoj sorbas karbonon el la aero kaj protektas la marbordon.
 - *For drought-prone regions, adaptation is as urgent as mitigation.* — Por regionoj emaj al sekeco, adaptiĝo estas same urĝa kiel mildigo.
-- *Scientists warn that the forest may be nearing a tipping point.* — Sciencistoj avertas, ke la arbaro eble proksimiĝas al renversiĝa punkto.
+- *Scientists warn that the forest may be nearing a tipping point.* — Sciencistoj avertas, ke la arbaro eble proksimiĝas al punkto, post kiu la ŝanĝo ne plu haltos.
 
 **Atentu.** En klimata lingvo *mitigation* kaj *adaptation* estas teknikaj kontraŭaĵoj:
 la unua traktas la kaŭzon, la dua la sekvojn. Ne miksu ilin.
@@ -183,12 +183,12 @@ la unua traktas la kaŭzon, la dua la sekvojn. Ne miksu ilin.
 ## Teknologio kaj socio {#teknologio nivelo=C2}
 
 - *surveillance* — gvatado, observado
-- *misinformation*, *disinformation* — misinformo (erara), malinformo (intence falsa)
+- *misinformation*, *disinformation* — misinformo (erara), intence falsa informo
 - *algorithmic bias* — algoritma antaŭjuĝo
-- *the digital divide* — la cifereca breĉo
+- *the digital divide* — la diferenco inter tiuj, kiuj havas aliron al la reto, kaj tiuj, kiuj ne havas
 - *open access* — libera aliro
 - *data protection*, *privacy* — protekto de datumoj, privateco
-- *an echo chamber* — eĥa ĉambro
+- *an echo chamber* — rondo, en kiu oni aŭdas nur la proprajn opiniojn
 - *to go viral* — rapide disvastiĝi en la reto
 - *a platform*, *content moderation* — platformo, moderigo de enhavo
 - *to opt in*, *to opt out* — aliĝi, malaliĝi (laŭvole)

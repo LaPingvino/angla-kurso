@@ -132,3 +132,61 @@ volume, not a learner survey.
    learners work at home or online; nobody is assumed to emigrate.
 
 Each part has its exercise set at C2, in `Ekzercoj` after the C1 sets.
+
+## Terminology check (2026-11-28)
+
+The C2 pages (grammar points, Vortoj and Legado C2, the science track, their
+exercise sets) and the B2/C1 track pages were checked for Esperanto technical
+terms that are not established usage. Sources: ReVo (revo-fonto XML of
+2026-03, marks below are ReVo `drv`/`snc` marks), PMEG for grammar terms. PIV
+online (vortaro.net) needs a login, so it was not consulted. A term was kept
+only if ReVo attests it with the meaning used; otherwise it became the English
+term with a short Esperanto paraphrase, or an attested Esperanto term was put
+in its place. Plain descriptive phrases (*kontrola grupo*, *perdo de vivejo*)
+and regular derivations of attested words (*farebleco*, *ripetebleco*,
+*travidebleco*, *dezertiĝo*) count as paraphrases and stay.
+
+**Kept, attested:** povumo (`pov.0umo.FIZ`), movokvanto (`impuls.0o.FIZ`),
+distingivo (sufikso -iv, "distingivo de ekrano"), derivaĵo and integralo
+(`deriv.0ajxo.MAT`, `deriv.mal0ajxo.MAT`), momanto (`momant.0o`), ŝargo and
+elektra kampo (`elektr.0akampo`), detektilo (`detekt.0ilo`), kalibri, meznombro
+and mezumo (`nombr.mez0o`, `mez.0umo`), mediano (`median.0o.statistiko`),
+hazardigita and duoble blinda (`hazard.0igi.SCI`), kromefiko (`efik.krom0o`),
+kontraŭindiko (`indik.0o.MED`), gvidlinio (`lini.gvid0o`), edemo, benigna,
+maligna, prognozo, placebo, ŝlosila specio (`speci.sxlosila_0o.EKOL`),
+vivejo, sekvenco (`sekvenc.0o`), biodiverseco, cimo (`cim.0o.KOMP`),
+restrukturi (`strukt.re0i`, en *refactor*), malrekomendi, prizorganto,
+duoblaĵo, kunaŭtoro, recenzisto, recenzado, misinformo (`inform.mis0o`),
+ĉifrado, gvatado, dusenca/dusenceco (`ambigu.0a.LIN`), kromsenco, pontolingvo,
+aĉetpovo, emisii (`emisi.0i.FIZ`), dezertiĝi, sekurkopio (`kopi.sav0o`),
+enkursigilo (`kurs.en0igilo.RET`), horzono, alŝuti (`sxut.al0i.KOMP`),
+elizio (`elizi.0o.GRA`), asimilado, intonacio, koncedo, nerekta parolo
+(PMEG; `rekt.ne0a.LIN`).
+
+**Replaced by an attested term:** norma devio → varianca devio
+(`devi.varianca0o`, en *standard deviation*); la marĝeno de eraro →
+erarmarĝeno (`margxe.erar0o.SCI`); norma testaro → taksgarnituro
+(`garnit.taks0o.KOMP`, *benchmark*); enpenetra (specio) → invada
+(`speci.invada0o.EKOL`); proksimumo → aproksimo (`aproks.0o`); kvadratita →
+kvadratigita (`kvadra1.0igi.potencigi`); kalko → tradukprunto (ReVo *kalko*
+is lime; the calque is `kalke.0o`, RAR, "tradukprunto"); kohorto (ReVo only
+military and figurative) → paraphrase; respondigeblo → respondeco.
+
+**Replaced by English term + paraphrase:** fidintervalo, ŝancoproporcio,
+p-valoro, transversa / longitudina studo, kohorto, ekstremaĵo, konfuziga
+faktoro, inversa kaŭzeco, specimena grandeco, ĝeneraligeblo, fortigilo
+(*booster*), kovroletero, kolega recenzado, antaŭpresaĵo, ĉefprelego, panela
+diskuto, signovortoj (*signposting*), pilotaj datumoj, koresponda aŭtoro,
+diferenciga diagnozo, malfavora okazaĵo, metaanalizo (and "sistema revuo" for
+*systematic review*: *revuo* is a journal), analizo laŭ la intenco kuraci,
+informita konsento, dunoma nomo, indika specio, transekto, fotila kaptilo,
+sekvenci, esprimo de geno, vektoro (of disease; ReVo has only MAT/FIZ),
+grandordo, radiodividilo, cimraporto, kodrevizio, regreso (in software),
+enmeto (*commit*), tirpeto and kunfandpeto (*pull/merge request*), dependaĵo,
+retrokongrua, ablacia studo, skaliĝi, likvideco, rezisteco (*resilience*;
+ReVo: physics only), karbona absorbilo, renversiĝa punkto, malinformo,
+cifereca breĉo, eĥa ĉambro; at C1, kazesploro, valorĉeno, erarstrekoj.
+Grammar terms that only English has now use the English term (CONVENTIONS):
+fendaj frazoj → *cleft sentences*, perfekta infinitivo → *perfect infinitive*,
+libera nerekta stilo → *free indirect speech*, paralelismo → *parallelism*,
+(pasivo/perfekta) progresiva → *progressive*, rilativo → rilativa vorto.

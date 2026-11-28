@@ -3288,8 +3288,8 @@
   {
    "id": "infinitivo-kaj-gerundio/perfekta-formo",
    "temo": "infinitivo-kaj-gerundio",
-   "tiddler": "Gramatiko - Gerundioj kaj Infinitivoj - To have done, having done: la perfekta infinitivo kaj gerundio en uzo",
-   "titolo": "To have done, having done: la perfekta infinitivo kaj gerundio en uzo",
+   "tiddler": "Gramatiko - Gerundioj kaj Infinitivoj - To have done, having done: la perfect infinitive kaj la perfect gerund en uzo",
+   "titolo": "To have done, having done: la perfect infinitive kaj la perfect gerund en uzo",
    "nivelo": "C2",
    "kontrasto": false,
    "resumo": "La formoj to have done kaj having done (vidu la tabelon en Formoj) metas agon antaŭ la tempon de la ĉefverbo."
@@ -3855,8 +3855,8 @@
   {
    "id": "vortordo/fendaj-korekto",
    "temo": "vortordo",
-   "tiddler": "Gramatiko - Frazstrukturo - Fendaj frazoj por korekto: It is not X but Y that, It was only when",
-   "titolo": "Fendaj frazoj por korekto: It is not X but Y that, It was only when",
+   "tiddler": "Gramatiko - Frazstrukturo - Cleft sentences por korekto: It is not X but Y that, It was only when",
+   "titolo": "Cleft sentences por korekto: It is not X but Y that, It was only when",
    "nivelo": "C2",
    "kontrasto": false,
    "resumo": "La bazo de la cleft sentence estas en Cleft sentences."
@@ -3990,8 +3990,8 @@
   {
    "id": "rilativaj-subfrazoj/as-rilativa",
    "temo": "rilativaj-subfrazoj",
-   "tiddler": "Gramatiko - Relativaj Subpropozicioj - As kiel rilativo: as is often the case, as noted above",
-   "titolo": "As kiel rilativo: as is often the case, as noted above",
+   "tiddler": "Gramatiko - Relativaj Subpropozicioj - As kiel rilativa vorto: as is often the case, as noted above",
+   "titolo": "As kiel rilativa vorto: as is often the case, as noted above",
    "nivelo": "C2",
    "kontrasto": false,
    "resumo": "En formala skribo as povas komenci subfrazon, kiu rilatas al la tuta ĉefa frazo, kiel kio en Esperanto."
@@ -4089,8 +4089,8 @@
   {
    "id": "nerekta-parolo/libera-nerekta",
    "temo": "nerekta-parolo",
-   "tiddler": "Gramatiko - Nerekta Parolo - Libera nerekta stilo en literaturo",
-   "titolo": "Libera nerekta stilo en literaturo",
+   "tiddler": "Gramatiko - Nerekta Parolo - Free indirect speech en literaturo",
+   "titolo": "Free indirect speech en literaturo",
    "nivelo": "C2",
    "kontrasto": false,
    "resumo": "En romanoj kaj rakontoj vi trovos frazojn, kiuj havas la tempon kaj la pronomojn de nerekta parolo, sed sen she said aŭ he thought:"
@@ -4890,8 +4890,8 @@
   {
    "id": "altnivela-stilo/paralelismo",
    "temo": "altnivela-stilo",
-   "tiddler": "Gramatiko - Altnivela Stilo - Paralelismo kaj ritmo",
-   "titolo": "Paralelismo kaj ritmo",
+   "tiddler": "Gramatiko - Altnivela Stilo - Parallelism kaj ritmo",
+   "titolo": "Parallelism kaj ritmo",
    "nivelo": "C2",
    "kontrasto": false,
    "resumo": "En bona angla skribo, partoj ligitaj per and, or, but, not only..."
@@ -4908,8 +4908,8 @@
   {
    "id": "altnivela-stilo/kalkoj",
    "temo": "altnivela-stilo",
-   "tiddler": "Gramatiko - Altnivela Stilo - Kalkoj kaj troaj formuloj",
-   "titolo": "Kalkoj kaj troaj formuloj",
+   "tiddler": "Gramatiko - Altnivela Stilo - Tradukpruntoj kaj troaj formuloj",
+   "titolo": "Tradukpruntoj kaj troaj formuloj",
    "nivelo": "C2",
    "kontrasto": true,
    "resumo": "Iuj esprimoj estas gramatike ĝustaj, sed troe uzataj de ne-denaskuloj, ĉar ili estas laŭvortaj tradukoj el Esperanto aŭ el aliaj Eŭropaj lingvoj."
@@ -6105,11 +6105,11 @@
   {
    "id": "fako-scienca-sinteno/fortigiloj",
    "temo": "fako-scienca-sinteno",
-   "tiddler": "Fako - Scienca sinteno - Fortigiloj kaj iliaj danĝeroj",
-   "titolo": "Fortigiloj kaj iliaj danĝeroj",
+   "tiddler": "Fako - Scienca sinteno - Boosters kaj iliaj danĝeroj",
+   "titolo": "Boosters kaj iliaj danĝeroj",
    "nivelo": "C2",
    "kontrasto": true,
-   "resumo": "Boosters (fortigiloj) estas la malo de hedges:"
+   "resumo": "Boosters (vortoj, kiuj fortigas aserton) estas la malo de hedges:"
   },
   {
    "id": "fako-scienca-sinteno/vocxo",
@@ -6222,8 +6222,8 @@
   {
    "id": "fako-publikigi/kovroletero",
    "temo": "fako-publikigi",
-   "tiddler": "Fako - Publikigi kaj prezenti - La kovroletero",
-   "titolo": "La kovroletero",
+   "tiddler": "Fako - Publikigi kaj prezenti - La cover letter",
+   "titolo": "La cover letter",
    "nivelo": "C2",
    "kontrasto": false,
    "resumo": "Kun la artikolo vi sendas al la redaktoro mallongan leteron (cover letter)."
@@ -6307,7 +6307,7 @@
    "titolo": "La klinika provo",
    "nivelo": "C2",
    "kontrasto": false,
-   "resumo": "La plej alta ŝtupo de pruvo en medicino estas la hazardigita kontrolita provo (randomised controlled trial, RCT), kaj super ĝi la sistema revuo de pluraj provoj (systematic review, meta-analysis)."
+   "resumo": "La plej alta ŝtupo de pruvo en medicino estas la hazardigita klinika studo kun kontrola grupo (randomised controlled trial, RCT), kaj super ĝi la studoj, kiuj kunigas la rezultojn de multaj provoj (systematic review, meta-analysis)."
   },
   {
    "id": "fako-medicino/gvidlinioj",
@@ -6465,11 +6465,11 @@
   {
    "id": "fako-fiziko/modeloj",
    "temo": "fako-fiziko",
-   "tiddler": "Fako - Fiziko - Modeloj kaj proksimumoj",
-   "titolo": "Modeloj kaj proksimumoj",
+   "tiddler": "Fako - Fiziko - Modeloj kaj aproksimoj",
+   "titolo": "Modeloj kaj aproksimoj",
    "nivelo": "C2",
    "kontrasto": false,
-   "resumo": "Teoria fiziko faras supozojn kaj proksimumojn, kaj la angla havas fiksajn formulojn por diri, kion oni forlasas."
+   "resumo": "Teoria fiziko faras supozojn kaj aproksimojn, kaj la angla havas fiksajn formulojn por diri, kion oni forlasas."
   },
   {
    "id": "fako-fiziko/aliaj",
@@ -6519,20 +6519,20 @@
   {
    "id": "fako-komputiko/cimraporto",
    "temo": "fako-komputiko",
-   "tiddler": "Fako - Komputiko - Cimraporto",
-   "titolo": "Cimraporto",
+   "tiddler": "Fako - Komputiko - Raporto pri cimo",
+   "titolo": "Raporto pri cimo",
    "nivelo": "C2",
    "kontrasto": false,
-   "resumo": "Bona cimraporto (bug report, issue) estas mallonga, preciza kaj ripetebla."
+   "resumo": "Bona raporto pri cimo (bug report, issue) estas mallonga, preciza kaj ripetebla."
   },
   {
    "id": "fako-komputiko/kodrevizio",
    "temo": "fako-komputiko",
-   "tiddler": "Fako - Komputiko - Kodrevizio",
-   "titolo": "Kodrevizio",
+   "tiddler": "Fako - Komputiko - Code review",
+   "titolo": "Code review",
    "nivelo": "C2",
    "kontrasto": false,
-   "resumo": "En kodrevizio (code review) programistoj komentas la ŝanĝojn de aliaj."
+   "resumo": "En code review (kontrolo de kodo fare de aliaj programistoj) programistoj komentas la ŝanĝojn de aliaj."
   },
   {
    "id": "fako-komputiko/artikolo",

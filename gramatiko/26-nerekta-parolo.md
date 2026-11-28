@@ -289,18 +289,18 @@ Kiam vi tradukas nerektan parolon el Esperanto, demandu vin:
 - *He asked me to help him.* — Li petis, ke mi helpu lin.
 - *They asked if we had eaten yet.* — Ili demandis, ĉu ni jam manĝis.
 
-## Libera nerekta stilo en literaturo {#libera-nerekta nivelo=C2}
+## *Free indirect speech* en literaturo {#libera-nerekta nivelo=C2}
 
 En romanoj kaj rakontoj vi trovos frazojn, kiuj havas la tempon kaj la pronomojn de
 nerekta parolo, sed sen *she said* aŭ *he thought*: la rakontanto parolas per la voĉo de
-la persono. Ĉi tio nomiĝas *free indirect speech* (libera nerekta parolo).
+la persono. Ĉi tio nomiĝas *free indirect speech* (nerekta parolo sen enkonduka verbo).
 
-| Rekta | Nerekta | Libera nerekta |
+| Rekta | Nerekta | *Free indirect speech* |
 |-------|---------|----------------|
 | *She thought: "Will he come tomorrow?"* | *She wondered whether he would come the next day.* | *Would he come tomorrow?* |
 | *He thought: "I can't do this any more."* | *He thought that he couldn't do it any more.* | *He couldn't do this any more.* |
 
-Signoj de la libera nerekta stilo:
+Signoj de *free indirect speech*:
 
 - la tempo de la rakonto (pasinteco, *would*), sed demandoj, krioj kaj vortoj de la persono
   (*Oh God*, *well*, *surely*);

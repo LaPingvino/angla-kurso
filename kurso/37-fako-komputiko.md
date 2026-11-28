@@ -10,7 +10,7 @@ etikedoj: []
 
 La kvara el la sciencaj fakoj. En komputiko la angla ne estas nur la lingvo de la
 artikoloj, sed de la iloj mem: la ŝlosilvortoj de programlingvoj, la dokumentado, la
-erarmesaĝoj, la diskutoj en kodrevizio kaj en cimraportoj. Ĝi estas ankaŭ la fako, kie
+erarmesaĝoj, la diskutoj pri la kodo kaj en la raportoj pri cimoj. Ĝi estas ankaŭ la fako, kie
 memlernanto sen universitato povas kontribui al tutmondaj projektoj. La bazaj vortoj de
 reta laboro estas en la B2-fako [Reta laboro kaj IT](14-fako-reta-laboro.md); ĉi tie temas
 pri la lingvo de programistoj kaj esploristoj inter si.
@@ -40,9 +40,9 @@ avertoj (*Note:*, *Warning:*, *Deprecated:*).
 sed ne plu estas subtenata kaj malaperos. *Returns* (liveras) estas la normala verbo por la
 rezulto de funkcio.
 
-## Cimraporto {#cimraporto nivelo=C2}
+## Raporto pri cimo {#cimraporto nivelo=C2}
 
-Bona cimraporto (*bug report*, *issue*) estas mallonga, preciza kaj ripetebla. La norma
+Bona raporto pri cimo (*bug report*, *issue*) estas mallonga, preciza kaj ripetebla. La norma
 strukturo:
 
 <div lang="en" class="legajxo">
@@ -64,16 +64,16 @@ I'm happy to submit a fix if this is confirmed.
 </div>
 
 - *I can reproduce this on version 2.4.1.* — Mi povas reprodukti tion en la versio 2.4.1.
-- *This is a regression: it worked in 2.3.* — Tio estas regreso: ĝi funkciis en 2.3.
+- *This is a regression: it worked in 2.3.* — Tio estas *regression*: ĝi funkciis en 2.3.
 - *Closing as a duplicate of #412.* — Fermite kiel duoblaĵo de #412.
 
 **Atentu.** *Expected* kaj *actual* estas la ŝlosilo. *Actual* ĉi tie signifas *reala*, ne
 *aktuala* (vidu [Falsaj amikoj](05-vortoj-c2.md#falsaj-amikoj)). Kaj ne skribu nur ✗ *It doesn't
 work*: diru, kion vi faris, kion vi atendis kaj kion vi vidis.
 
-## Kodrevizio {#kodrevizio nivelo=C2}
+## *Code review* {#kodrevizio nivelo=C2}
 
-En kodrevizio (*code review*) programistoj komentas la ŝanĝojn de aliaj. La tono estas
+En *code review* (kontrolo de kodo fare de aliaj programistoj) programistoj komentas la ŝanĝojn de aliaj. La tono estas
 rekta, sed ĝentila; multaj projektoj havas skribitajn regulojn pri ĝi. Tipaj formuloj:
 
 | Celo | Formulo |
@@ -87,7 +87,7 @@ rekta, sed ĝentila; multaj projektoj havas skribitajn regulojn pri ĝi. Tipaj f
 
 - *Could you add a test for the empty case?* — Ĉu vi povus aldoni teston por la malplena kazo?
 - *I'd rather keep this in one place, so it doesn't drift out of sync.* — Mi preferus teni tion en unu loko, por ke ĝi ne malsinkroniĝu.
-- *Good catch, fixed in the latest commit.* — Bone rimarkite, korektita en la lasta enmeto.
+- *Good catch, fixed in the latest commit.* — Bone rimarkite, korektita en la lasta *commit*.
 
 **Atentu.** Komentu la kodon, ne la personon: *This function is hard to follow* anstataŭ
 ✗ *You wrote this badly*. Demandoj (*Is there a reason...?*) estas pli ĝentilaj ol ordonoj
@@ -101,18 +101,18 @@ precipe en maŝinlernado kaj sistemoj:
 - *We propose a novel method for...* — Ni proponas novan metodon por...
 - *Our approach outperforms the state of the art by 4%.* — Nia aliro superas la plej bonan konatan rezulton je 4 %.
 - *We compare against three strong baselines.* — Ni komparas kun tri fortaj bazaj metodoj.
-- *An ablation study shows that both components are necessary.* — Ablacia studo montras, ke ambaŭ komponantoj estas necesaj.
+- *An ablation study shows that both components are necessary.* — Studo, kiu forigas po unu parton (*ablation study*), montras, ke ambaŭ komponantoj estas necesaj.
 - *Code and data are available at...* — La kodo kaj la datumoj estas haveblaj ĉe...
 
 | Vorto | Senco |
 |-------|-------|
 | *the state of the art* | la plej bona konata metodo nun |
 | *a baseline* | baza metodo por komparo |
-| *a benchmark* | norma testaro por komparo |
+| *a benchmark* | taksgarnituro: aro de testoj por komparo |
 | *an ablation study* | studo, kiu forigas partojn unu post la alia |
 | *to scale* | funkcii ankaŭ ĉe granda kvanto |
 | *a trade-off* | kompromiso (rapido kontraŭ precizeco) |
-| *reproducibility* | ripeteblo |
+| *reproducibility* | ripetebleco: ĉu aliaj povas ricevi la samajn rezultojn |
 
 **Atentu.** *Novel* en artikolo signifas *nova, originala*, ne *romano*. Kaj *outperforms the
 state of the art* estas forta aserto: recenzistoj kontrolos, ĉu la komparo estas justa.
@@ -161,27 +161,27 @@ Ankaŭ *cache* kaj *suite* ofte estas prononcataj erare de lernantoj:
 ## Vortoj {#vortoj nivelo=C2}
 
 - *a bug* — cimo, programeraro
-- *a bug report*, *an issue* — cimraporto
+- *a bug report*, *an issue* — raporto pri cimo
 - *steps to reproduce* — paŝoj por reprodukti
 - *expected behaviour* — atendita konduto
 - *actual behaviour* — reala konduto
-- *a regression* — regreso
+- *a regression* — nova cimo en funkcio, kiu antaŭe funkciis
 - *a duplicate* — duoblaĵo
-- *a commit* — enmeto
-- *a pull request*, *a merge request* — tirpeto, kunfandpeto
-- *code review* — kodrevizio
+- *a commit* — registrita aro de ŝanĝoj en la historio de la kodo
+- *a pull request*, *a merge request* — peto, ke oni kunigu viajn ŝanĝojn en la ĉefan kodon
+- *code review* — kontrolo de kodo fare de aliaj programistoj
 - *a nit* — bagatela komento
 - *to refactor* — restrukturi (kodon)
 - *deprecated* — malrekomendata (malaperonta)
 - *to return* — liveri (rezulton)
-- *a dependency* — dependaĵo
-- *backwards compatible* — retrokongrua
+- *a dependency* — alia programo aŭ biblioteko, de kiu via kodo dependas
+- *backwards compatible* — kongrua kun la antaŭaj versioj
 - *the state of the art* — la plej bona konata metodo nun
 - *a baseline* — baza metodo por komparo
-- *a benchmark* — norma testaro
-- *an ablation study* — ablacia studo
-- *to scale* — skaliĝi
-- *reproducibility* — ripeteblo
+- *a benchmark* — taksgarnituro (aro de testoj por komparo)
+- *an ablation study* — studo, kiu forigas po unu parton por vidi ĝian efikon
+- *to scale* — funkcii bone ankaŭ ĉe multe pli granda kvanto
+- *reproducibility* — ripetebleco (ĉu aliaj ricevas la samajn rezultojn)
 - *a maintainer* — prizorganto (de projekto)
 - *a release* — eldono
 
@@ -189,7 +189,7 @@ Ankaŭ *cache* kaj *suite* ofte estas prononcataj erare de lernantoj:
 
 Valeria Quispe, programistino en Koĉabambo, estas unu el la prizorgantoj de libera
 programo por lernejaj registroj. Ŝi parolas per video kun nova kontribuanto, Arash el
-Ŝirazo, pri lia unua tirpeto.
+Ŝirazo, pri lia unua *pull request*.
 
 <div lang="en" class="legajxo">
 

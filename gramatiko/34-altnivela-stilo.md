@@ -309,11 +309,11 @@ Atentu la ordon en *tired though she was* kaj *much as I admire*: la adjektivo a
 Esperanto diras ĉion ĉi per *kvankam*, *malgraŭ*, *kiel ajn*, *tamen*. La angla
 elekto inter la formoj estas afero de registro kaj ritmo, ne de signifo.
 
-## Paralelismo kaj ritmo {#paralelismo nivelo=C2}
+## *Parallelism* kaj ritmo {#paralelismo nivelo=C2}
 
 En bona angla skribo, partoj ligitaj per *and*, *or*, *but*, *not only... but
 also*, *both... and*, *either... or* havas la **saman gramatikan formon**. Tio
-nomiĝas paralelismo. Esperanto estas pli tolerema; la angla leganto tuj sentas la
+nomiĝas *parallelism* (paraleleco de la formoj). Esperanto estas pli tolerema; la angla leganto tuj sentas la
 neregulaĵon.
 
 - ✗ *She likes swimming, to cycle and going for long walks.* → ✓ *She likes swimming, cycling and going for long walks.* — Ŝi ŝatas naĝi, bicikli kaj longe promeni.
@@ -367,13 +367,13 @@ participajn grupojn **post** la substantivo, aŭ uzas rilativan subfrazon (vidu
 having left*; vidu [La *perfect*](13-perfekto.md#esperanto) kaj
 [Participoj](20-participoj.md#kunmetitaj).
 
-## Kalkoj kaj troaj formuloj {#kalkoj nivelo=C2 kontrasto}
+## Tradukpruntoj kaj troaj formuloj {#kalkoj nivelo=C2 kontrasto}
 
 Iuj esprimoj estas gramatike ĝustaj, sed troe uzataj de ne-denaskuloj, ĉar ili
 estas laŭvortaj tradukoj el Esperanto aŭ el aliaj Eŭropaj lingvoj. En unu teksto ili
 ne ĝenas; en ĉiu alineo ili faras la tekston peza kaj "tradukita".
 
-| Kalko | Pli natura angla | Esperanta fonto |
+| Tradukprunto | Pli natura angla | Esperanta fonto |
 |-------|------------------|-----------------|
 | *It is to be noted that...* | *Note that...* / (simple diru ĝin) | Notindas, ke... |
 | *It is necessary that we...* | *We need to...* / *We must...* | Necesas, ke ni... |

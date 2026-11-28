@@ -300,7 +300,7 @@ vidu [Interpunkcio](31-interpunkcio.md). Pri la konjunkcioj vidu
 - ✗ *Explain me this.* → ✓ *Explain this to me.* — Klarigu tion al mi.
 - ✗ *The letter wrote my sister.* → ✓ *My sister wrote the letter.* — La leteron skribis mia fratino.
 
-## Fendaj frazoj por korekto: *It is not X but Y that*, *It was only when* {#fendaj-korekto nivelo=C2}
+## *Cleft sentences* por korekto: *It is not X but Y that*, *It was only when* {#fendaj-korekto nivelo=C2}
 
 La bazo de la *cleft sentence* estas en [Cleft sentences](24-vortordo.md#fendaj). Je C2 ĝi
 servas ankaŭ por korekti aŭ precizigi alies aserton, kaj por meti la gravan momenton de
@@ -320,7 +320,7 @@ rakonto en la fokuson.
 - *It was only after the third trial that the effect became clear.* — Nur post la tria provo la efiko fariĝis klara.
 
 Esperanto faras tion per vortordo kaj *ja*, *nur*, *ĝuste*: *Ĝuste ĉar la specimeno estas
-malgranda, ni devas esti singardaj*. En la angla tia vortordo ne eblas, do venas la fendo.
+malgranda, ni devas esti singardaj*. En la angla tia vortordo ne eblas, do venas la *cleft sentence*.
 
 - ✗ *Only when the river flooded the council acted.* → ✓ *It was only when the river flooded that the council acted.* — Nur kiam la rivero inundis, la konsilio agis.
 

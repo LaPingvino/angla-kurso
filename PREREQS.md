@@ -208,12 +208,12 @@ out here. Rerun the tool after the course grows.
 | gradigebla | `07-adjektivoj.md#grado` | C1 |
 | konata/nova informo | `34-altnivela-stilo.md#informa-strukturo` | C1 |
 | inversio | `24-vortordo.md#inversio` | C1 |
-| kalko | `34-altnivela-stilo.md#kalkoj` | C1 |
+| tradukprunto | `34-altnivela-stilo.md#kalkoj` | C1 |
 | kohero | `34-altnivela-stilo.md#kohero` | C1 |
 | koncedi, koncedo | `34-altnivela-stilo.md#koncedo` | C1 |
 | konverto (vortspeca) | `29-vortfarado.md#konverto` | C1 |
 | nominaligo | `34-altnivela-stilo.md#nominaligo` | C1 |
-| paralelismo, ritmo, retoriko | `34-altnivela-stilo.md#paralelismo` | C1 |
+| ritmo, retoriko | `34-altnivela-stilo.md#paralelismo` | C1 |
 | registro (lingva) | `32-registro.md` | C1 |
 | ŝvao | `01-sonsistemo.md#svao` | C1 |
 | kolokacio (English *collocation*) | `kurso/01-vortoj-b2.md#make-do` | C1 |
@@ -221,25 +221,24 @@ out here. Rerun the tool after the course grows.
 | koncedi, kontesti, valida, konvinka, sugesti | `kurso/03-vortoj-c1.md#argumento`, `kurso/22#kontrauargumento` | C1 |
 | specimeno, hipotezo, korelacio, variablo, procentpoento, tendenco | `kurso/21#esplorado`, `kurso/24-fako-akademia-legado.md`, `09-numeraloj.md#datumoj` | C1 |
 | plagiato, parafrazo, parafrazi | `kurso/22-fako-akademia-skribado.md#citi` | C1 |
-| sektoro (neformala / formala), subvencio, vivtenado, valorĉeno | `kurso/03-vortoj-c1.md#evoluigo` | C1 |
-| leĝaro, konstitucio, apelacii, travideblo, respondigeblo | `kurso/03-vortoj-c1.md#lego`, `#politiko` | C1 |
+| sektoro (neformala / formala), subvencio, vivtenado | `kurso/03-vortoj-c1.md#evoluigo` | C1 |
+| leĝaro, konstitucio, apelacii, travidebleco, respondeco | `kurso/03-vortoj-c1.md#lego`, `#politiko` | C1 |
 | ambivalenta, rankora, indignita, konsternita | `kurso/03-vortoj-c1.md#sentoj` | C1 |
 | litoto / mildigita neado (term) | `23-demandoj-kaj-neado.md#mildigita` | C1 |
 | elizio, asimilado (fonetikaj) | `01-sonsistemo.md#rapida-parolo` | C2 |
 | intonacio, tono (falanta-leviĝanta) | `01-sonsistemo.md#intonacio-sinteno` | C2 |
-| libera nerekta parolo (term) | `26-nerekta-parolo.md#libera-nerekta` | C2 |
 | amplekso de neado (term) | `23-demandoj-kaj-neado.md#amplekso` | C2 |
 | perverba priskribo de objekto (*igi ion facila*) | `10-verboj.md#objekta-priskribo` | C2 |
 | fiksaj juraj vortoj: ĉi-ene, ĉi-poste, la subskribinto, konforme al | `32-registro.md#juraj` | C2 |
 | grekaj/latinaj elementoj: hipertensio, -ito (inflamo), -cido, hidrofoba | `29-vortfarado.md#sciencaj-elementoj` | C2 |
-| aserti, pruvo, kongrui kun, ĝeneraligebla, fortika (rezulto), konfuziga faktoro | `kurso/31-fako-scienca-sinteno.md` | C2 |
-| meznombro, mediano, norma devio, fidintervalo, ŝancoproporcio, statistike signifa | `kurso/32-fako-metodo.md#statistiko` | C2 |
-| kaŭzeco, inversa kaŭzeco, asocio; ĝusteco kontraŭ precizeco | `kurso/32-fako-metodo.md#kauzeco`, `#necerteco` | C2 |
-| recenzisto, recenzado, revuo (scienca), manuskripto, antaŭpresaĵo, subvencio, farebleco | `kurso/33-fako-publikigi.md` | C2 |
-| kaza prezento, gvidlinio, kontraŭindiko, kromefiko, hazardigita provo, placebo | `kurso/34-fako-medicino.md` | C2 |
-| specio, genro, endemia, enpenetra (specio), vivejo, sekvenci, esprimo de geno | `kurso/35-fako-biologio.md` | C2 |
-| proporcia al, derivaĵo, integralo, grandordo, proksimumo, povumo, movokvanto | `kurso/36-fako-fiziko.md` | C2 |
-| cimo, regreso, kodrevizio, enmeto, tirpeto, dependaĵo, retrokongrua | `kurso/37-fako-komputiko.md` | C2 |
-| malinformo kontraŭ misinformo, eŭfemismo, kromsenco, alterni lingvojn | `kurso/05-vortoj-c2.md#teknologio`, `#lingvo` | C2 |
-| mildigo kontraŭ adaptiĝo (klimato), rezisteco, renversiĝa punkto | `kurso/05-vortoj-c2.md#klimato` | C2 |
-| informita konsento, konflikto de interesoj, miskonduto | `kurso/05-vortoj-c2.md#etiko` | C2 |
+| aserti, pruvo, kongrui kun, fortika (rezulto) | `kurso/31-fako-scienca-sinteno.md` | C2 |
+| meznombro, mezumo, mediano, varianca devio, statistike signifa | `kurso/32-fako-metodo.md#statistiko` | C2 |
+| kaŭzeco, asocio, erarmarĝeno; ĝusteco kontraŭ precizeco | `kurso/32-fako-metodo.md#kauzeco`, `#necerteco` | C2 |
+| recenzisto, recenzado, revuo (scienca), manuskripto, subvencio, farebleco | `kurso/33-fako-publikigi.md` | C2 |
+| kaza prezento, gvidlinio, kontraŭindiko, kromefiko, hazardigita klinika studo, duoble blinda, placebo | `kurso/34-fako-medicino.md` | C2 |
+| specio, genro, endemia, invada specio, ŝlosila specio, vivejo, sekvenco | `kurso/35-fako-biologio.md` | C2 |
+| proporcia al, derivaĵo, integralo, aproksimo, distingivo, povumo, movokvanto | `kurso/36-fako-fiziko.md` | C2 |
+| cimo, restrukturi, malrekomendata, taksgarnituro, ripetebleco | `kurso/37-fako-komputiko.md` | C2 |
+| misinformo, eŭfemismo, kromsenco, alterni lingvojn | `kurso/05-vortoj-c2.md#teknologio`, `#lingvo` | C2 |
+| mildigo kontraŭ adaptiĝo (klimato), dezertiĝo | `kurso/05-vortoj-c2.md#klimato` | C2 |
+| konflikto de interesoj, miskonduto | `kurso/05-vortoj-c2.md#etiko` | C2 |

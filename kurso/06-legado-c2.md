@@ -270,7 +270,7 @@ Congratulations. Go and be useful.
 - *to be useful* — esti utila
 
 Paroladoj uzas ripeton por esti memoreblaj: *No textbook will tell you...* tri fojojn. Vidu
-[Paralelismo kaj ritmo](34-altnivela-stilo.md#paralelismo). La kontrasto *necessary* /
+[*Parallelism* kaj ritmo](34-altnivela-stilo.md#paralelismo). La kontrasto *necessary* /
 *sufficient* estas logika, ne nur stila: io povas esti necesa sen esti sufiĉa.
 
 ## Fritaŭno: leteroj al la redakcio {#fritauno nivelo=C2}
@@ -308,7 +308,7 @@ malkonsento](32-registro.md#malkonsenti).
 
 ## Kito: la bazaro je tri mil metroj {#kito nivelo=C2}
 
-Komenco de elpensita novelo. Atentu la liberan nerektan stilon (vidu [Libera nerekta
+Komenco de elpensita novelo. Atentu la *free indirect speech* (vidu [*Free indirect speech*
 stilo](26-nerekta-parolo.md#libera-nerekta)).
 
 <div lang="en" class="legajxo">

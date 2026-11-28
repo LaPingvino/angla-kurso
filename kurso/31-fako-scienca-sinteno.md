@@ -43,9 +43,9 @@ sen aserti, ke ili pruvas ĝin.
 **Atentu.** *Prove* en scienco preskaŭ nur en matematiko kaj logiko. En empiria artikolo
 ✗ *This proves that...* tuj vekas la recenziston.
 
-## Fortigiloj kaj iliaj danĝeroj {#fortigiloj nivelo=C2 kontrasto}
+## *Boosters* kaj iliaj danĝeroj {#fortigiloj nivelo=C2 kontrasto}
 
-*Boosters* (fortigiloj) estas la malo de *hedges*: *clearly*, *undoubtedly*, *it is evident
+*Boosters* (vortoj, kiuj fortigas aserton) estas la malo de *hedges*: *clearly*, *undoubtedly*, *it is evident
 that*, *of course*, *strongly*. Ili estas bonaj por tio, pri kio vi vere certas, kaj por la
 ĉefa kontribuo de via artikolo. Ili estas danĝeraj, kiam la datumoj ne subtenas ilin.
 
@@ -97,12 +97,12 @@ Recenzistoj atendas ĝin; se vi ne mencias la evidentajn limigojn, ili mencios i
 malpli ĝentile. La strukturo: la limigo, ĝia efiko, kaj kial la rezulto tamen valoras.
 
 - *This study has several limitations.* — Ĉi tiu studo havas plurajn limigojn.
-- *First, the sample was drawn from a single district, which may limit the generalisability of the findings.* — Unue, la specimeno venis el unu sola distrikto, kio eble limigas la ĝeneraligeblon de la trovoj.
+- *First, the sample was drawn from a single district, which may limit the generalisability of the findings.* — Unue, la specimeno venis el unu sola distrikto, kio eble limigas, kiom la trovoj validas ankaŭ aliloke.
 - *Second, attendance was self-reported and may therefore be overestimated.* — Due, la ĉeesto estis raportita de la partoprenantoj mem kaj tial eble estas tro alte taksita.
 - *Despite these limitations, the consistency of the effect across schools suggests that it is robust.* — Malgraŭ ĉi tiuj limigoj, la konsekvenco de la efiko en ĉiuj lernejoj sugestas, ke ĝi estas fortika.
 
-Utilaj vortoj: *to generalise* (ĝeneraligi), *generalisability*, *to overestimate* /
-*underestimate*, *a confounding factor* (konfuziga faktoro), *selection bias*, *beyond the
+Utilaj vortoj: *to generalise* (ĝeneraligi), *generalisability* (kiom la rezultoj validas ankaŭ por aliaj grupoj kaj lokoj), *to overestimate* /
+*underestimate*, *a confounding factor* (tria faktoro, kiu influas ambaŭ variablojn), *selection bias*, *beyond the
 scope of this study* (ekster la kadro de ĉi tiu studo).
 
 **Atentu.** Ne pardonpetu: ✗ *Unfortunately, we could only...* sonas kiel kulpo. Skribu la
@@ -135,15 +135,15 @@ evidence differently* estas pli forta ol *Okello is wrong*.
 ## Vortoj {#vortoj nivelo=C2}
 
 - *a hedge*, *to hedge* — singarda vorto, singarde aserti
-- *a booster* — fortigilo (vorto, kiu fortigas aserton)
+- *a booster* — vorto, kiu fortigas aserton
 - *to overclaim* — aserti tro multe
 - *to be consistent with* — kongrui kun
 - *to corroborate* — konfirmi (per aliaj pruvoj)
 - *a discrepancy* — malkongruo, diferenco
 - *a limitation* — limigo
-- *generalisability* — ĝeneraligeblo
+- *generalisability* — kiom la rezultoj validas ankaŭ por aliaj grupoj kaj lokoj
 - *robust* — fortika (rezulto)
-- *a confounding factor* — konfuziga faktoro
+- *a confounding factor* — tria faktoro, kiu influas ambaŭ variablojn kaj tiel kreas ŝajnan ligon
 - *beyond the scope of* — ekster la kadro de
 - *a caveat* — averto, rezervo
 - *tentatively* — provizore, singarde

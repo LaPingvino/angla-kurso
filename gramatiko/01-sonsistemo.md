@@ -135,7 +135,7 @@ similan sonon. Ne diru *[vork]* por *work*: tio sonas kiel *walk* /wɔːk/ (pied
 Diftongo estas vokalo, kiu glitas de unu pozicio al alia en sama silabo. Esperanto
 havas *aj*, *ej*, *oj*, *uj*, *aŭ*, *eŭ*: ili estas tre helpaj por la angla.
 
-| BA | UA | Ekzemploj | Esperanta proksimumo |
+| BA | UA | Ekzemploj | Proksima Esperanta sono |
 |----|----|-----------|----------------------|
 | /eɪ/ | /eɪ/ | *day, name, rain, they* | *ej* |
 | /aɪ/ | /aɪ/ | *my, time, high, buy* | *aj* |

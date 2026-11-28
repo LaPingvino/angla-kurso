@@ -22,7 +22,7 @@ kiel geno esprimiĝas. La lingvo havas tri trajtojn:
 1. **Prezenco** por ĝeneralaj procezoj: *The enzyme breaks down starch into sugars.*
 2. **Pasivo kaj netransitivaj verboj** por paŝoj sen aganto: *The DNA is copied*; *the cell
    divides*.
-3. **Signovortoj de sinsekvo kaj kaŭzo**: *first*, *subsequently*, *once*, *as a result*,
+3. **Vortoj, kiuj montras sinsekvon kaj kaŭzon** (*signposting*): *first*, *subsequently*, *once*, *as a result*,
    *which in turn*, *thereby*.
 
 - *Once the seed has absorbed enough water, the embryo begins to grow.* — Kiam la semo absorbis sufiĉe da akvo, la embrio komencas kreski.
@@ -49,7 +49,7 @@ specio kun minusklo, ambaŭ kursive: *Homo sapiens*, *Anopheles gambiae*, *Coffe
 La pli altaj grupoj (familio, ordo) havas majusklon, sed ne kursivon: *Lemuridae*,
 *Primates*. Ĉi tiuj nomoj estas internaciaj; nur la ordinaraj nomoj ŝanĝiĝas laŭ lingvo.
 
-- *Anopheles funestus was the dominant vector at all sites.* — Anopheles funestus estis la ĉefa vektoro en ĉiuj lokoj.
+- *Anopheles funestus was the dominant vector at all sites.* — Anopheles funestus estis la ĉefa portanto de la malsano en ĉiuj lokoj.
 - *Three species of the genus were recorded.* — Tri specioj de la genro estis registritaj.
 
 **Atentu.** *Species* estas sama en ununombro kaj multenombro: *one species*, *two species*.
@@ -86,9 +86,9 @@ sinteno](31-fako-scienca-sinteno.md)), kaj iuj vortoj havas precizan sencon:
 |-------|-------|
 | *a driver of* | ĉefa kaŭzo de ŝanĝo (*land use is a major driver of biodiversity loss*) |
 | *a keystone species* | ŝlosila specio, sen kiu la sistemo ŝanĝiĝas multe |
-| *an indicator species* | indika specio, kiu montras la staton de la medio |
+| *an indicator species* | specio, kies ĉeesto montras la staton de la medio |
 | *endemic to* | endemia, troviĝanta nur en (*endemic to Madagascar*) |
-| *invasive* | enpenetra (fremda specio, kiu disvastiĝas) |
+| *invasive* | invada (fremda specio, kiu disvastiĝas) |
 | *habitat loss*, *fragmentation* | perdo de vivejo, fragmentiĝo |
 | *ecosystem services* | servoj de la ekosistemo (akvo, polenado, grundo) |
 | *a trade-off* | kompromiso inter du celoj |
@@ -106,16 +106,16 @@ to* (specio), *endemic in* (malsano).
 Moderna biologio estas ankaŭ molekula. Kelkaj bazaj formuloj de la laboratorio:
 
 - *DNA was extracted from leaf tissue using a commercial kit.* — DNA estis eltirita el folia histo per komerca kompleto.
-- *The gene was amplified by PCR and sequenced.* — La geno estis amplifita per PCR kaj sekvencita.
-- *Expression of the gene was upregulated under drought stress.* — La esprimo de la geno estis plifortigita sub streso de sekeco.
+- *The gene was amplified by PCR and sequenced.* — La geno estis amplifita per PCR, kaj oni determinis ĝian sekvencon.
+- *Expression of the gene was upregulated under drought stress.* — Sub streso de sekeco la ĉelo uzis la genon pli multe (*upregulated*).
 
 | Angle | Esperanto |
 |-------|-----------|
 | *a gene*, *genetic*, *the genome* | geno, genetika, la genaro |
-| *a sequence*, *to sequence* | sekvenco, sekvenci |
+| *a sequence*, *to sequence* | sekvenco, determini la sekvencon |
 | *a mutation*, *a variant* | mutacio, varianto |
-| *gene expression* | esprimo de geno |
-| *upregulated* / *downregulated* | plifortigita / malfortigita (esprimo) |
+| *gene expression* | la uzado de geno por fari proteinon aŭ RNA |
+| *upregulated* / *downregulated* | pli / malpli uzata (geno) |
 | *a strain* | linio, varianto (de bakterio, viruso) |
 | *a primer* | mallonga DNA-peco, kiu startigas la PCR |
 | *resistance* | rezisto (al medikamento, al insekticido) |
@@ -145,11 +145,11 @@ Esperante aŭ itale. Atentu nur la akcenton de oftaj vortoj: *SPEcies* /ˈspiː�
 
 - *a species* — specio
 - *a genus* — genro
-- *a binomial name* — dunoma nomo
+- *a binomial name* — scienca nomo el du partoj: genro kaj specio
 - *endemic to* — endemia en (specio)
-- *invasive* — enpenetra
+- *invasive* — invada (specio)
 - *a keystone species* — ŝlosila specio
-- *an indicator species* — indika specio
+- *an indicator species* — specio, kies ĉeesto montras la staton de la medio
 - *habitat loss* — perdo de vivejo
 - *fragmentation* — fragmentiĝo
 - *ecosystem services* — servoj de la ekosistemo
@@ -158,15 +158,15 @@ Esperante aŭ itale. Atentu nur la akcenton de oftaj vortoj: *SPEcies* /ˈspiː�
 - *abundance* — abundo (nombro de individuoj)
 - *species richness* — riĉeco de specioj
 - *a plot* — parcelo
-- *a transect* — transekto
-- *a camera trap* — fotila kaptilo
+- *a transect* — linio, laŭ kiu oni kalkulas aŭ kolektas specimenojn
+- *a camera trap* — fotilo, kiu mem fotas preterpasantajn bestojn
 - *a specimen* — specimeno
-- *to sequence* — sekvenci
-- *gene expression* — esprimo de geno
+- *to sequence* — determini la sekvencon (de DNA)
+- *gene expression* — la uzado de geno por fari proteinon aŭ RNA
 - *a strain* — linio, varianto (de mikrobo)
 - *resistance* — rezisto
 - *to upregulate* — plifortigi (esprimon de geno)
-- *a vector* — vektoro (portanto de malsano)
+- *a vector* — besto, kiu portas kaj transdonas malsanon (ekz. moskito)
 
 ## Sceno: kampa stacio en orienta Madagaskaro {#sceno nivelo=C2}
 

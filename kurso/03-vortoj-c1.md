@@ -124,8 +124,8 @@ juro. *Process* ne estas proceso en tribunalo: tio estas *a trial* aŭ *a case*.
 ## Politiko kaj regado {#politiko nivelo=C1}
 
 - *governance* — regado, la maniero regi
-- *accountability* — respondigeblo
-- *transparency* — travideblo
+- *accountability* — respondeco (antaŭ aliaj)
+- *transparency* — travidebleco, malfermiteco
 - *corruption*, *corrupt* — korupto, korupta
 - *an election*, *to run for office* — elekto, kandidatiĝi por posteno
 - *turnout* — partopreno en voĉdono
@@ -137,7 +137,7 @@ juro. *Process* ne estas proceso en tribunalo: tio estas *a trial* aŭ *a case*.
 - *civil society* — la civila socio (asocioj, ne la ŝtato)
 - *grassroots* — baza, de la popolo
 - *Turnout was low in the cities, but high in rural areas.* — La partopreno estis malalta en la urboj, sed alta en la kamparo.
-- *Civil society groups are calling for more transparency in the budget.* — Grupoj de la civila socio postulas pli da travideblo en la buĝeto.
+- *Civil society groups are calling for more transparency in the budget.* — Grupoj de la civila socio postulas pli da travidebleco en la buĝeto.
 - *Kenya's 2010 constitution introduced devolution to 47 counties.* — La konstitucio de Kenjo de 2010 transdonis potencon al 47 graflandoj.
 
 **Atentu.** Esperanto havas unu vorton *politiko*; la angla havas *policy* (konkreta
@@ -209,10 +209,10 @@ signifas nur la natursciencojn; por ĉiuj fakoj diru *research*, *scholarship* a
 - *foreign aid*, *a donor* — eksterlanda helpo, donacanto
 - *investment*, *to invest in* — investo, investi en
 - *a smallholder farmer* — malgranda kamparano
-- *value chain* — valorĉeno (de la bieno ĝis la aĉetanto)
+- *value chain* — la ĉeno de paŝoj, en kiuj varo gajnas valoron (de la bieno ĝis la aĉetanto)
 - *Most people in the city earn their livelihood in the informal sector.* — La plej multaj homoj en la urbo perlaboras sian vivtenadon en la neformala sektoro.
 - *Remittances are larger than foreign aid in many countries.* — En multaj landoj la mono sendita el eksterlando estas pli granda ol la eksterlanda helpo.
-- *Smallholder farmers receive only a small share of the value chain.* — Malgrandaj kamparanoj ricevas nur malgrandan parton de la valorĉeno.
+- *Smallholder farmers receive only a small share of the value chain.* — Malgrandaj kamparanoj ricevas nur malgrandan parton de la valoro, kiun la varo gajnas ĝis la aĉetanto.
 
 **Atentu.** *Development* estas evoluigo de lando aŭ disvolviĝo; *to develop* ankaŭ
 signifas *ellabori* (*to develop a plan*). *Investment* estas nekalkulebla en la ĝenerala

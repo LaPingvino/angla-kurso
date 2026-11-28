@@ -472,7 +472,7 @@ grado:
 
 - *The text was too technical for most readers to follow.* — La teksto estis tro teknika, por ke la plej multaj legantoj sekvu ĝin.
 
-## *To have done*, *having done*: la perfekta infinitivo kaj gerundio en uzo {#perfekta-formo nivelo=C2}
+## *To have done*, *having done*: la *perfect infinitive* kaj la *perfect gerund* en uzo {#perfekta-formo nivelo=C2}
 
 La formoj *to have done* kaj *having done* (vidu la tabelon en
 [Formoj](19-infinitivo-kaj-gerundio.md)) metas agon **antaŭ** la tempon de la ĉefverbo. Je C2

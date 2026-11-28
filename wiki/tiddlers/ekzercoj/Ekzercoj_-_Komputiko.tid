@@ -2,15 +2,15 @@ title: Ekzercoj - Komputiko
 tags: Ekzercoj C2
 angla-temo: fako-komputiko
 caption: Fako: komputiko
-angla-priskribo: Dokumentado kaj MUST/SHOULD/MAY, cimraportoj, kodrevizio, la komputika artikolo kaj paroli pri kodo. Vidu [[Fako - Komputiko]].
+angla-priskribo: Dokumentado kaj MUST/SHOULD/MAY, raportoj pri cimoj, code review, la komputika artikolo kaj paroli pri kodo. Vidu [[Fako - Komputiko]].
 
 <$ekzercaro reen="Fako - Komputiko">
 <$ekzerco id="km-01" speco="elekto" demando="En specifo: The client SHOULD retry after an error. Kion tio signifas?" opcioj="It is required.|It is recommended; there may be good reasons not to.|It is forbidden." gusta="1" traduko="Ĝi estas rekomendita; povas esti bonaj kialoj ne fari ĝin." klarigo="MUST = deviga, SHOULD = rekomendita, MAY = laŭvola."/>
 <$ekzerco id="km-02" speco="elekto" demando="This option is deprecated. Tio signifas, ke ĝi..." opcioj="never worked|still works but will be removed|is the newest option" gusta="1" traduko="ankoraŭ funkcias, sed estos forigita" klarigo="Deprecated: malrekomendata, malaperonta."/>
 <$ekzerco id="km-03" speco="plenigi" demando="Bug report: Expected behaviour: the file is created. ___ behaviour: the export stops with an error. (reala)" respondoj="Actual" traduko="Reala konduto: la eksporto haltas kun eraro." klarigo="Actual = reala, ne aktuala."/>
-<$ekzerco id="km-04" speco="elekto" demando="Kodrevizio: kiu komento estas plej bona?" opcioj="You wrote this badly.|This will break on empty input. Could you add a check?|Wrong." gusta="1" traduko="Ĉi tio rompiĝos ĉe malplena enigo. Ĉu vi povus aldoni kontrolon?" klarigo="Komentu la kodon, ne la personon, kaj diru kial."/>
-<$ekzerco id="km-05" speco="elekto" demando="Kion signifas nit: en kodrevizio?" opcioj="a serious bug|a small point that does not block approval|a request to delete the file" gusta="1" traduko="bagatela komento, kiu ne blokas la aprobon" klarigo="nit: extra space. LGTM = looks good to me."/>
-<$ekzerco id="km-06" speco="elekto" demando="It worked in version 2.3 but fails in 2.4. This is a ___." opcioj="regression|duplicate|baseline" gusta="0" traduko="regreso" klarigo="Regression: io, kio funkciis, ne plu funkcias."/>
+<$ekzerco id="km-04" speco="elekto" demando="Code review: kiu komento estas plej bona?" opcioj="You wrote this badly.|This will break on empty input. Could you add a check?|Wrong." gusta="1" traduko="Ĉi tio rompiĝos ĉe malplena enigo. Ĉu vi povus aldoni kontrolon?" klarigo="Komentu la kodon, ne la personon, kaj diru kial."/>
+<$ekzerco id="km-05" speco="elekto" demando="Kion signifas nit: en code review?" opcioj="a serious bug|a small point that does not block approval|a request to delete the file" gusta="1" traduko="bagatela komento, kiu ne blokas la aprobon" klarigo="nit: extra space. LGTM = looks good to me."/>
+<$ekzerco id="km-06" speco="elekto" demando="It worked in version 2.3 but fails in 2.4. This is a ___." opcioj="regression|duplicate|baseline" gusta="0" traduko="nova cimo en funkcio, kiu antaŭe funkciis" klarigo="Regression: io, kio funkciis, ne plu funkcias."/>
 <$ekzerco id="km-07" speco="elekto" demando="Artikolo: Our approach outperforms the state of the art. Kion la aŭtoroj asertas?" opcioj="Their method is better than the best known method.|Their method is a work of art.|Their method is as good as the others." gusta="0" traduko="Ilia metodo estas pli bona ol la plej bona konata metodo." klarigo="State of the art = la plej bona konata metodo nun."/>
 <$ekzerco id="km-08" speco="plenigi" demando="This function ___ null if the key is not found. (liveras)" respondoj="returns" traduko="Ĉi tiu funkcio liveras null, se la ŝlosilo ne estas trovita." klarigo="Return estas la normala verbo por la rezulto de funkcio."/>
 <$ekzerco id="km-09" speco="auskulti" opcioj="cash|catch" ipa="kæʃ|kætʃ" teksto="cache" gusta="0" traduko="cache = kaŝmemoro" klarigo="Cache sonas kiel cash."/>
