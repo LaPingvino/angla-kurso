@@ -308,8 +308,8 @@ malkonsento](32-registro.md#malkonsenti).
 
 ## Kito: la bazaro je tri mil metroj {#kito nivelo=C2}
 
-Komenco de elpensita novelo. Atentu la *free indirect speech* (vidu [*Free indirect speech*
-stilo](26-nerekta-parolo.md#libera-nerekta)).
+Komenco de elpensita novelo. Atentu la *free indirect speech* (vidu
+[*Free indirect speech*](26-nerekta-parolo.md#libera-nerekta)).
 
 <div lang="en" class="legajxo">
 

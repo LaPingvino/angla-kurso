@@ -225,7 +225,7 @@ out here. Rerun the tool after the course grows.
 | leĝaro, konstitucio, apelacii, travidebleco, respondeco | `kurso/03-vortoj-c1.md#lego`, `#politiko` | C1 |
 | ambivalenta, rankora, indignita, konsternita | `kurso/03-vortoj-c1.md#sentoj` | C1 |
 | litoto / mildigita neado (term) | `23-demandoj-kaj-neado.md#mildigita` | C1 |
-| elizio, asimilado (fonetikaj) | `01-sonsistemo.md#rapida-parolo` | C2 |
+| elizio, similiĝo (fonetikaj) | `01-sonsistemo.md#rapida-parolo` | C2 |
 | intonacio, tono (falanta-leviĝanta) | `01-sonsistemo.md#intonacio-sinteno` | C2 |
 | amplekso de neado (term) | `23-demandoj-kaj-neado.md#amplekso` | C2 |
 | perverba priskribo de objekto (*igi ion facila*) | `10-verboj.md#objekta-priskribo` | C2 |

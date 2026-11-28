@@ -138,13 +138,18 @@ Each part has its exercise set at C2, in `Ekzercoj` after the C1 sets.
 The C2 pages (grammar points, Vortoj and Legado C2, the science track, their
 exercise sets) and the B2/C1 track pages were checked for Esperanto technical
 terms that are not established usage. Sources: ReVo (revo-fonto XML of
-2026-03, marks below are ReVo `drv`/`snc` marks), PMEG for grammar terms. PIV
-online (vortaro.net) needs a login, so it was not consulted. A term was kept
+2026-03, marks below are ReVo `drv`/`snc` marks) and, for grammar terms, the
+PMEG index and its *Gramatika vortareto*. PIV online (vortaro.net) needs a
+login, so it was not consulted. PMEG has no entries for the phonetic and
+stylistic terms (elizio, similiĝo, intonacio, koncedo); those rest on ReVo. A term was kept
 only if ReVo attests it with the meaning used; otherwise it became the English
 term with a short Esperanto paraphrase, or an attested Esperanto term was put
 in its place. Plain descriptive phrases (*kontrola grupo*, *perdo de vivejo*)
-and regular derivations of attested words (*farebleco*, *ripetebleco*,
-*travidebleco*, *dezertiĝo*) count as paraphrases and stay.
+and regular derivations or compounds of attested words in their plain
+meaning count as paraphrases and stay: *farebleco*, *ripetebleco*,
+*travidebleco*, *dezertiĝo*, *ŝparpolitiko* (*austerity*), *monsendoj*
+(*remittances*), *afiŝa sesio* (*poster session*), *korfrekvenco*,
+*spirfrekvenco*, *riskofaktoro*, *falkaptiloj*, *programeraro*, *sendaĵo*.
 
 **Kept, attested:** povumo (`pov.0umo.FIZ`), movokvanto (`impuls.0o.FIZ`),
 distingivo (sufikso -iv, "distingivo de ekrano"), derivaĵo and integralo
@@ -160,8 +165,10 @@ duoblaĵo, kunaŭtoro, recenzisto, recenzado, misinformo (`inform.mis0o`),
 ĉifrado, gvatado, dusenca/dusenceco (`ambigu.0a.LIN`), kromsenco, pontolingvo,
 aĉetpovo, emisii (`emisi.0i.FIZ`), dezertiĝi, sekurkopio (`kopi.sav0o`),
 enkursigilo (`kurs.en0igilo.RET`), horzono, alŝuti (`sxut.al0i.KOMP`),
-elizio (`elizi.0o.GRA`), asimilado, intonacio, koncedo, nerekta parolo
-(PMEG; `rekt.ne0a.LIN`).
+asocio for a statistical association (`asoci.0o.kunligiteco`,
+"interrilato"), elizio (`elizi.0o.GRA`), intonacio (`intonaci.0o.FON`),
+koncedo (`konced.0o`), nerekta parolo (PMEG; `rekt.ne0a.LIN`), perverba
+priskribo (PMEG).
 
 **Replaced by an attested term:** norma devio → varianca devio
 (`devi.varianca0o`, en *standard deviation*); la marĝeno de eraro →
@@ -169,11 +176,14 @@ erarmarĝeno (`margxe.erar0o.SCI`); norma testaro → taksgarnituro
 (`garnit.taks0o.KOMP`, *benchmark*); enpenetra (specio) → invada
 (`speci.invada0o.EKOL`); proksimumo → aproksimo (`aproks.0o`); kvadratita →
 kvadratigita (`kvadra1.0igi.potencigi`); kalko → tradukprunto (ReVo *kalko*
-is lime; the calque is `kalke.0o`, RAR, "tradukprunto"); kohorto (ReVo only
-military and figurative) → paraphrase; respondigeblo → respondeco.
+is lime; the calque is `kalke.0o`, RAR, "tradukprunto"); asimilado (in
+phonetics ReVo marks it EVI) → similiĝo (`asimil.0o.FON`); rilativo →
+rilata vorto (PMEG: "rilativo → rilata KI-vorto"); respondigeblo →
+respondeco.
 
 **Replaced by English term + paraphrase:** fidintervalo, ŝancoproporcio,
-p-valoro, transversa / longitudina studo, kohorto, ekstremaĵo, konfuziga
+p-valoro, transversa / longitudina studo, kohorto (ReVo: only military and
+figurative), ekstremaĵo, konfuziga
 faktoro, inversa kaŭzeco, specimena grandeco, ĝeneraligeblo, fortigilo
 (*booster*), kovroletero, kolega recenzado, antaŭpresaĵo, ĉefprelego, panela
 diskuto, signovortoj (*signposting*), pilotaj datumoj, koresponda aŭtoro,
@@ -185,8 +195,9 @@ grandordo, radiodividilo, cimraporto, kodrevizio, regreso (in software),
 enmeto (*commit*), tirpeto and kunfandpeto (*pull/merge request*), dependaĵo,
 retrokongrua, ablacia studo, skaliĝi, likvideco, rezisteco (*resilience*;
 ReVo: physics only), karbona absorbilo, renversiĝa punkto, malinformo,
-cifereca breĉo, eĥa ĉambro; at C1, kazesploro, valorĉeno, erarstrekoj.
+cifereca breĉo, eĥa ĉambro, antaŭpresa servilo, plifortigi (genon) for
+*upregulate*; at C1, kazesploro, valorĉeno, erarstrekoj.
 Grammar terms that only English has now use the English term (CONVENTIONS):
 fendaj frazoj → *cleft sentences*, perfekta infinitivo → *perfect infinitive*,
 libera nerekta stilo → *free indirect speech*, paralelismo → *parallelism*,
-(pasivo/perfekta) progresiva → *progressive*, rilativo → rilativa vorto.
+(pasivo/perfekta) progresiva → *progressive*.

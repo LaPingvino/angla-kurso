@@ -165,7 +165,7 @@ Esperante aŭ itale. Atentu nur la akcenton de oftaj vortoj: *SPEcies* /ˈspiː�
 - *gene expression* — la uzado de geno por fari proteinon aŭ RNA
 - *a strain* — linio, varianto (de mikrobo)
 - *resistance* — rezisto
-- *to upregulate* — plifortigi (esprimon de geno)
+- *to upregulate* — igi la ĉelon pli uzi (genon)
 - *a vector* — besto, kiu portas kaj transdonas malsanon (ekz. moskito)
 
 ## Sceno: kampa stacio en orienta Madagaskaro {#sceno nivelo=C2}

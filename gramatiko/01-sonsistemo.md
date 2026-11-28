@@ -477,7 +477,7 @@ antaŭlastan silabon: ✗ *photoGRAphy*, ✗ *univerSIty*, ✗ *anaLYsis*. Foje 
 estas ĝusta (*ecoNOmic*, *eduCAtion*), sed ne fidu je tio. Lernu la akcenton kune kun
 la vorto, kaj aŭskultu ĝin en la vortaro.
 
-## Rapida parolo: elizio, asimilado kaj reduktitaj formoj {#rapida-parolo nivelo=C2}
+## Rapida parolo: elizio, similiĝo kaj reduktitaj formoj {#rapida-parolo nivelo=C2}
 
 En prelego, en filmo aŭ en reta kunveno inter denaskaj parolantoj vi ne aŭdas la
 vortojn unu post la alia, kiel en lernolibro. La bazoj estas en [Malfortaj
@@ -487,7 +487,7 @@ je C2 vi devas kompreni ankaŭ la plej rapidan formon. Tri procezoj okazas ĉiam
 - **Elizio**: sono malaperas, precipe /t/ kaj /d/ inter du konsonantoj kaj
   neakcentita /ə/: *next week* [neks wiːk], *last year* [lɑːs jɪə], *probably*
   [ˈprɒbli], *camera* [ˈkæmrə].
-- **Asimilado**: sono similiĝas al la sekva: *ten people* [tem ˈpiːpl], *that person*
+- **Similiĝo** (*assimilation*): sono similiĝas al la sekva: *ten people* [tem ˈpiːpl], *that person*
   [ðæp ˈpɜːsn], *good boy* [ɡʊb bɔɪ]; kaj /t/, /d/ + /j/ fariĝas /tʃ/, /dʒ/: *don't you*
   [ˈdəʊntʃu], *would you* [ˈwʊdʒu].
 - **Reduktitaj formoj**: *going to* → *gonna*, *want to* → *wanna*, *got to* → *gotta*,

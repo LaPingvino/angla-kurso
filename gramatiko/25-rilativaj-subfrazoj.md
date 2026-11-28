@@ -277,7 +277,7 @@ per *which*. Vidu ankaŭ [Which pri tuta frazo](25-rilativaj-subfrazoj.md#which-
 - ✗ *The girl who her bike was stolen...* → ✓ *The girl whose bike was stolen...* — La knabino, kies biciklo estis ŝtelita...
 - ✗ *the town in that I live* → ✓ *the town I live in* — la urbo, en kiu mi loĝas
 
-## *As* kiel rilativa vorto: *as is often the case*, *as noted above* {#as-rilativa nivelo=C2}
+## *As* kiel rilata vorto: *as is often the case*, *as noted above* {#as-rilativa nivelo=C2}
 
 En formala skribo *as* povas komenci subfrazon, kiu rilatas al la **tuta** ĉefa frazo,
 kiel *kio* en Esperanto. Ĝi povas stari antaŭ aŭ post la ĉefa frazo.

@@ -8,7 +8,7 @@ etikedoj: []
 
 # Scienco: fiziko
 
-La tria el la kvar sciencaj fakoj. La antaŭpresa servilo arXiv kreskis el la fiziko, kaj en
+La tria el la kvar sciencaj fakoj. arXiv, la servilo por artikoloj antaŭ la recenzado (*preprint server*), kreskis el la fiziko, kaj en
 fiziko preskaŭ la tuta esplorado estas en la angla. Fiziko ankaŭ bezonas lertecon, kiun
 neniu alia fako instruas: legi matematikon laŭte, en seminario aŭ prelego. Ĉi tie vi lernas
 tion, kaj la lingvon de unuoj, de eksperimentoj kaj de modeloj.
