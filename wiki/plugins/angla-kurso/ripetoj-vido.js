@@ -4,7 +4,9 @@ type: application/javascript
 module-type: widget
 
 <$ripetoj reen="Bonvenon"/>: today's repetition session on the activity
-stage, one card at a time (cards and scheduling: ripetoj-starto.js).
+stage, one card at a time (cards and scheduling: ripetoj-starto.js). The
+session is a fixed set, fixed when it begins (at most 20 cards, a wrong one
+back once); the top bar shows "7 / 20" and the session ends with the set.
 A word shows one side, "Montri" turns it, and four grades (Ankoraŭ ne /
 Malfacile / Bone / Facile, keys 1–4) say how well it came; the wait each
 grade gives stands under it. An exercise is the <$ekzerco> itself, graded by
@@ -21,6 +23,7 @@ exercises) as a file, one taking it back from such a file.
   var ik = require("$:/plugins/angla-kurso/ekzercoj/ikonoj.js");
   var V = require("$:/plugins/angla-kurso/ekzercoj/vocoj.js");
   var srs = require("$:/plugins/angla-kurso/ekzercoj/ripetoj-starto.js");
+  var R = require("$:/plugins/angla-kurso/ekzercoj/ripetoj.js");
   var GRADES = ["Ankoraŭ ne", "Malfacile", "Bone", "Facile"];
   var GRADE_CLS = ["ak-n1", "ak-n2", "ak-n3", "ak-n4"];
   var MORE = 5;
@@ -59,7 +62,6 @@ exercises) as a file, one taking it back from such a file.
     this.fill = el(doc, "i");
     bar.appendChild(this.fill);
     this.count = el(doc, "span", "count");
-    this.count.setAttribute("aria-label", "Restas");
     var close = button(doc, "icon-btn");
     close.setAttribute("aria-label", "Fermi");
     close.innerHTML = ik.svg("x");
@@ -72,9 +74,7 @@ exercises) as a file, one taking it back from such a file.
     stage.appendChild(this.box);
     this.stageEl = stage;
     this.bar = bar;
-    this.done = 0;
-    this.sinceNew = 0;
-    this.lastId = null;
+    this.s = srs.plano(this.wiki, Date.now());
     this.children = [];
     // On the document, so keys work wherever the focus is; gone once the stage is.
     this.keys = function (e) {
@@ -94,20 +94,24 @@ exercises) as a file, one taking it back from such a file.
     this.onKey = null;
   };
 
+  // "7 / 20": the card shown and the set; the bar, the cards done.
   Ripetoj.prototype.progress = function () {
-    var left = srs.counts(this.wiki, Date.now()).nun;
-    var total = this.done + left;
-    this.count.textContent = String(left);
-    this.fill.style.width = (total ? Math.round(this.done / total * 100) : 100) + "%";
-    this.bar.setAttribute("aria-valuenow", String(this.done));
-    this.bar.setAttribute("aria-valuemax", String(total));
+    var p = R.progress(this.s);
+    this.count.textContent = p.total ? Math.min(p.done + 1, p.total) + " / " + p.total : "";
+    this.fill.style.width = (p.total ? Math.round(p.done / p.total * 100) : 100) + "%";
+    this.bar.setAttribute("aria-valuenow", String(p.done));
+    this.bar.setAttribute("aria-valuemax", String(p.total));
+    this.bar.setAttribute("aria-valuetext", p.done + " el " + p.total);
   };
 
   Ripetoj.prototype.step = function () {
     this.clear();
-    var n = srs.sekva(this.wiki, Date.now(), this.sinceNew, this.lastId);
+    var e = R.current(this.s), deck = srs.kartoj(this.wiki);
+    // A card gone from the content since the set was made is left out.
+    while (e && !deck.byId[e.id]) { R.pass(this.s); e = R.current(this.s); }
     this.progress();
-    if (!n || !n.card) { this.finish(); return; }
+    if (!e) { this.finish(); return; }
+    var n = { card: deck.byId[e.id], nova: !!e.n };
     this.current = n;
     if (n.card.kind === "e") this.showExercise(n); else this.showWord(n);
   };
@@ -131,8 +135,8 @@ exercises) as a file, one taking it back from such a file.
     var tree = [{ type: "tiddler", attributes: { tiddler: { type: "string", value: n.card.aro } }, children: [n.card.node] }];
     var ws = this.mount(tree, this.box);
     var item = this.findItem(ws);
-    if (!item) { this.after(n); return; }
-    item.stage = { next: function () { self.after(n); } };
+    if (!item) { R.pass(this.s); this.step(); return; }
+    item.stage = { next: function () { self.after(n, srs.notoDe(n.card.id)); } };
     if (n.nova) this.badge(item.root);
     var first = item.root && item.root.querySelector("input, .tile, .play");
     if (first) first.focus();
@@ -217,13 +221,13 @@ exercises) as a file, one taking it back from such a file.
     if (this.current !== n) return;
     this.current = null;
     srs.respondi(this.wiki, n.card.id, g);
-    this.after(n);
+    this.after(n, g);
   };
 
-  Ripetoj.prototype.after = function (n) {
-    if (n.nova && srs.konata(n.card.id)) { srs.novaKomencita(this.wiki); this.sinceNew = 0; } else this.sinceNew++;
-    this.done++;
-    this.lastId = n.card.id;
+  // The card answered with grade g: the set moves on (a wrong card comes back once).
+  Ripetoj.prototype.after = function (n, g) {
+    if (n.nova && srs.konata(n.card.id)) srs.novaKomencita(this.wiki);
+    if (!R.answer(this.s, n.card.id, g)) R.pass(this.s);
     this.step();
   };
 
@@ -236,8 +240,9 @@ exercises) as a file, one taking it back from such a file.
     stamp.innerHTML = "Finita<b></b>";
     stamp.querySelector("b").textContent = "angla.org";
     end.appendChild(stamp);
-    end.appendChild(el(doc, "p", "ask", this.done ? "Bone farite!" : "Nenio por hodiaŭ."));
-    if (this.done) end.appendChild(el(doc, "p", "muted", this.done + (this.done === 1 ? " karto" : " kartoj")));
+    var done = this.s.set.length;
+    end.appendChild(el(doc, "p", "ask", done ? "Bone farite!" : "Nenio por hodiaŭ."));
+    if (done) end.appendChild(el(doc, "p", "muted", done + (done === 1 ? " karto" : " kartoj")));
     var dock = el(doc, "div", "dock");
     var row = el(doc, "div", "stack");
     var go = button(doc, "btn big", "Daŭrigi");
@@ -246,7 +251,7 @@ exercises) as a file, one taking it back from such a file.
     var k = srs.counts(this.wiki, Date.now()), deck = srs.kartoj(this.wiki);
     if (k.konataj < deck.size) {
       var more = button(doc, "btn quiet ak-pli", "+" + MORE + " novaj");
-      more.addEventListener("click", function () { srs.pliNovaj(self.wiki, MORE); self.step(); });
+      more.addEventListener("click", function () { srs.pliNovaj(self.wiki, MORE); self.s = srs.plano(self.wiki, Date.now()); self.step(); });
       row.appendChild(more);
     }
     dock.appendChild(row);

@@ -105,24 +105,89 @@ t("new cards per day: a limit, counted per day, extra on request", () => {
   assert.equal(R.newLeft(s, now, 10), 11);
   assert.equal(R.newLeft(s, now + F.DAY, 10), 10, "a new day");
 });
-t("next: learning cards when due, reviews before the day ends, new mixed in", () => {
+t("due: learning cards once their step has passed, reviews before the day ends", () => {
   const now = new Date(2026, 10, 27, 12).getTime();
   const s = { c: {}, k: { day: "", n: 0, extra: 0 } };
   s.c.l1 = F.review(null, F.AGAIN, now - 120000);  // learning, due a minute ago
-  s.c.l2 = F.review(null, F.GOOD, now);            // learning, due in 10 min
+  s.c.l2 = F.review(null, F.HARD, now);            // learning, due in 5 min: not yet
   s.c.r1 = { ...F.review(null, F.EASY, now - 30 * F.DAY), due: now + 3600000 };  // review, due later today
   s.c.r2 = { ...F.review(null, F.EASY, now), due: now + 2 * F.DAY };            // review, not today
-  const ids = { l1: 1, l2: 1, r1: 1, r2: 1 };
-  const d = J(R.due(s, ids, now));
-  assert.deepEqual(d.learn, ["l1", "l2"]);
+  const d = J(R.due(s, { l1: 1, l2: 1, r1: 1, r2: 1 }, now));
+  assert.deepEqual(d.learn, ["l1"]);
   assert.deepEqual(d.rev, ["r1"]);
-  assert.equal(R.next(s, ids, now, true, 0), "learn:l1");
-  assert.equal(R.next(s, ids, now, true, 0, "l1"), "rev:r1");
-  assert.equal(R.next(s, ids, now, true, 3, "l1"), "new");
-  assert.equal(R.next(s, { l2: 1 }, now, false, 0), "learn:l2", "learning a little ahead when nothing else is left");
-  assert.equal(R.next(s, { r2: 1 }, now, false, 0), "");
-  assert.equal(R.next(s, { l2: 1, r1: 1, r2: 1 }, now, false, 0, "l2"), "rev:r1");
 });
+t("grade: a new card answered right graduates at once; FSRS otherwise", () => {
+  const now = new Date(2026, 10, 27, 12).getTime();
+  assert.equal(R.grade(F, null, F.GOOD, now).t, F.REVIEW);
+  assert.ok(R.grade(F, null, F.GOOD, now).due - now >= F.DAY);
+  assert.equal(R.grade(F, null, F.AGAIN, now).t, F.LEARNING);
+  assert.equal(R.grade(F, null, F.HARD, now).t, F.LEARNING);
+  const a = F.review(null, F.AGAIN, now);
+  assert.deepEqual(J(R.grade(F, a, F.GOOD, now + 60000)), J(F.review(a, F.GOOD, now + 60000)));
+});
+{
+  const now = new Date(2026, 10, 27, 12).getTime();
+  const deck = (k) => {
+    const chains = [], ids = {};
+    for (let i = 0; i < k; i++) { chains.push([{ id: "c" + i, r: 900 + i, sib: "w" + (i >> 1) }]); ids["c" + i] = true; }
+    return { chains, ids };
+  };
+  const withDue = (d, k) => {
+    const s = R.clean(null);
+    for (let i = 0; i < k; i++) {
+      s.c["r" + i] = R.grade(F, null, F.GOOD, now - 30 * F.DAY);
+      d.chains.push([{ id: "r" + i, r: 900 }]);
+      d.ids["r" + i] = true;
+    }
+    return s;
+  };
+  const run = (s, state, g) => {
+    let n = 0;
+    for (let e = R.current(s); e; e = R.current(s)) {
+      if (e.n && !state.c[e.id]) R.countNew(state, now);
+      state.c[e.id] = R.grade(F, state.c[e.id] || null, g, now + n * 60000);
+      assert.ok(R.answer(s, e.id, g));
+      assert.ok(++n < 1000, "the session does not end");
+    }
+    return n;
+  };
+  t("session: what is due, then today's new cards, at most CAP; a new card every third", () => {
+    const d = deck(30), st = withDue(d, 7);
+    const s = R.plan(st, d.chains, d.ids, now, 10, 900);
+    assert.equal(s.set.length, 17);
+    assert.deepEqual(J(s.set.slice(0, 3).map((e) => !!e.n)), [false, false, true]);
+    const d2 = deck(5), st2 = withDue(d2, 25);
+    assert.equal(R.plan(st2, d2.chains, d2.ids, now, 10, 900).set.length, R.CAP);
+  });
+  t("session: all right ends after exactly the set and leaves nothing for today (no endless tail)", () => {
+    const d = deck(40), st = withDue(d, 6);
+    const s = R.plan(st, d.chains, d.ids, now, 10, 900);
+    const size = s.set.length;
+    assert.equal(run(s, st, F.GOOD), size);
+    assert.ok(R.progress(s).finished);
+    for (const later of [now + 20 * 60000, now + 3 * 3600000]) {
+      assert.equal(R.plan(st, d.chains, d.ids, later, R.newLeft(st, later, 10), 900).set.length, 0);
+    }
+  });
+  t("session: a wrong card comes back once, GAP later, counted in the set", () => {
+    const d = deck(20);
+    const s = R.plan(R.clean(null), d.chains, d.ids, now, 10, 900);
+    const first = s.set[0].id;
+    R.answer(s, first, F.AGAIN);
+    assert.equal(s.set.length, 11);
+    assert.equal(s.set[1 + R.GAP].id, first);
+    const s2 = R.plan(R.clean(null), d.chains, d.ids, now, 10, 900);
+    assert.equal(run(s2, R.clean(null), F.AGAIN), 20, "each card back once only");
+    assert.equal(R.answer(s2, first, F.GOOD), null, "a finished set takes no more");
+  });
+  t("session: a word's other direction waits while other new cards are open", () => {
+    const d = deck(8);
+    const skip = (card, picked) => d.chains.some((ch) => ch[0].sib === card.sib && picked[ch[0].id]);
+    const s = R.plan(R.clean(null), d.chains, d.ids, now, 4, 900, 20, skip);
+    const sibs = s.set.map((e) => "w" + (+e.id.slice(1) >> 1));
+    assert.equal(new Set(sibs).size, 4, `both directions of a word in one session: ${s.set.map((e) => e.id)}`);
+  });
+}
 t("merge: per card the later review; bad cards dropped", () => {
   const a = { c: { x: { t: 2, s: 3, d: 5, due: 10, l: 5 }, y: { t: 2, s: 3, d: 5, due: 10, l: 9 } }, k: { day: "2026-11-27", n: 2 } };
   const b = { c: { x: { t: 2, s: 4, d: 5, due: 20, l: 8 }, y: { t: 2, s: 1, d: 5, due: 30, l: 1 }, z: { t: 1, s: 1, d: 5, due: 1, l: 1 }, bad: { t: 9 } } };

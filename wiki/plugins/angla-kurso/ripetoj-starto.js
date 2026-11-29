@@ -18,12 +18,14 @@ needed and again after a page changes:
 
 The state lives in localStorage under "angla-kurso/ripetoj" (seen cards only);
 $:/temp/angla-kurso/ripetoj (never saved) holds the counts for the pages:
-  nun      what a session would show today (due + new still allowed)
+  nun      what is there today (due now + new still allowed); a session
+           takes at most 20 of them (ripetoj.js plan)
   ripetoj  due cards, novaj  new cards still allowed today, konataj  cards seen
 Deleting that tiddler (Mia progreso → Forigi) forgets the state.
 
 An answer to an exercise, in its set or in a session, grades its card: a hit
-is Good (Bone), a miss Again (Ankoraŭ ne).
+is Good (Bone), a miss Again (Ankoraŭ ne). A new card answered right
+graduates at once (ripetoj.js grade).
 
 \*/
 (function () {
@@ -38,7 +40,7 @@ is Good (Bone), a miss Again (Ankoraŭ ne).
   var PROGRESO = "$:/state/angla-kurso/progreso/";
   var NEW_PER_DAY = 10;
 
-  var state = R.clean(null), deck = null, timer = null;
+  var state = R.clean(null), deck = null, timer = null, lastGrade = {};
 
   function storage() {
     try { return typeof window !== "undefined" ? window.localStorage : null; } catch (e) { return null; }
@@ -160,7 +162,8 @@ is Good (Bone), a miss Again (Ankoraŭ ne).
     now = now || Date.now();
     var old = state.c[id] || null;
     var h = R.hash(id + ":" + (old ? old.r : 0));
-    state.c[id] = F.review(old, grade, now, { fuzz: function () { return (h % 100000) / 100000; } });
+    state.c[id] = R.grade(F, old, grade, now, { fuzz: function () { return (h % 100000) / 100000; } });
+    lastGrade[id] = grade;
     store();
     mirror(wiki);
     return state.c[id];
@@ -170,28 +173,19 @@ is Good (Bone), a miss Again (Ankoraŭ ne).
   }
   // What each grade would give: [wait label for 1, 2, 3, 4].
   function antauvido(id, now) {
-    return [1, 2, 3, 4].map(function (g) { return R.wait(F.review(state.c[id] || null, g, now).due - now); });
+    return [1, 2, 3, 4].map(function (g) { return R.wait(R.grade(F, state.c[id] || null, g, now).due - now); });
   }
-  // The next card of a session, or null: {card, nova}.
-  function sekva(wiki, now, sinceNew, skipId) {
-    var k = kartoj(wiki);
-    var canNew = R.newLeft(state, now, limit(wiki)) > 0;
-    var n = R.next(state, k.ids, now, canNew, sinceNew, skipId);
-    if (n === "new") {
-      var start = R.dayStart(now);
-      var seen = function (id) { return !!state.c[id]; };
-      var buried = function (card) {
-        return (k.bySib[card.sib] || []).some(function (id) { return state.c[id] && state.c[id].l >= start; });
-      };
-      // A word's other direction waits for another day, unless nothing else is open.
-      var seed = R.dayKey(now) + ":" + (state.k.day === R.dayKey(now) ? state.k.n : 0), r = takso.stato(wiki).r;
-      var card = R.pickNew(k.chains, seen, r, seed, buried) || R.pickNew(k.chains, seen, r, seed);
-      if (card) return { card: card, nova: true };
-      n = R.next(state, k.ids, now, false, sinceNew, skipId);
-    }
-    if (!n) return null;
-    return { card: k.byId[n.slice(n.indexOf(":") + 1)], nova: false };
+  // A session begun now: its fixed set (ripetoj.js plan), at most 20 cards.
+  function plano(wiki, now) {
+    var k = kartoj(wiki), start = R.dayStart(now);
+    // A word's other direction waits for another day, unless nothing else is open.
+    var buried = function (card, picked) {
+      return (k.bySib[card.sib] || []).some(function (id) { return picked[id] || (state.c[id] && state.c[id].l >= start); });
+    };
+    return R.plan(state, k.chains, k.ids, now, R.newLeft(state, now, limit(wiki)), takso.stato(wiki).r, R.CAP, buried);
   }
+  // The grade the card's last answer got here (an exercise grades itself).
+  function notoDe(id) { return lastGrade[id] || 0; }
   function novaKomencita(wiki, now) { R.countNew(state, now || Date.now()); store(); mirror(wiki); }
   function pliNovaj(wiki, n) { R.moreNew(state, Date.now(), n); store(); mirror(wiki); }
   function konata(id) { return !!state.c[id]; }
@@ -234,7 +228,8 @@ is Good (Bone), a miss Again (Ankoraŭ ne).
   exports.respondi = respondi;
   exports.ekzerco = ekzerco;
   exports.antauvido = antauvido;
-  exports.sekva = sekva;
+  exports.plano = plano;
+  exports.notoDe = notoDe;
   exports.novaKomencita = novaKomencita;
   exports.pliNovaj = pliNovaj;
   exports.konata = konata;
